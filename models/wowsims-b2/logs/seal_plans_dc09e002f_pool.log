@@ -1,0 +1,72 @@
+# wowsims Forever master dc09e002f, item pool Retribution set and enchants (enchants_fair.json). APLs of seal_plans_apl.py.
+### FEEDBACK_APL=fb_r1c3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=938.5 tto=454.4 oom=0.0
+### FEEDBACK_APL=fb_r1c2 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=940.1 tto=520.4 oom=0.0
+### FEEDBACK_APL=fb_r2c2 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=917.7 tto=451.1 oom=0.0
+### FEEDBACK_APL=fb_r1c1 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=926.0 tto=362.1 oom=0.0
+### FEEDBACK_APL=fb_r3c3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=907.4 tto=479.9 oom=0.0
+### FEEDBACK_APL=fb_r3c1 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=882.5 tto=460.5 oom=0.0
+### FEEDBACK_APL=fb_r1c3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=938.5 tto=454.4 oom=0.0
+### FEEDBACK_APL=fb_r1c3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=316.0 tto=60.5 oom=151.8
+### FEEDBACK_APL=fb_F1C3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=920.6 tto=450.5 oom=0.0
+### FEEDBACK_APL=fb_F1C3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=274.2 tto=60.3 oom=180.1
+### FEEDBACK_APL=fb_L1C3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=882.9 tto=455.4 oom=0.0
+### FEEDBACK_APL=fb_L1C3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=264.9 tto=60.2 oom=139.9
+### FEEDBACK_APL=fb_W1C3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=882.8 tto=1073.8 oom=0.0
+### FEEDBACK_APL=fb_W1C3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=345.2 tto=88.8 oom=60.5
+### FEEDBACK_APL=fb_J1C3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=883.7 tto=444.1 oom=0.0
+### FEEDBACK_APL=fb_J1C3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=259.7 tto=60.5 oom=147.1
+### FEEDBACK_APL=fb_onlyC FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=823.1 tto=734.1 oom=0.0
+### FEEDBACK_APL=fb_onlyC FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=265.6 tto=81.9 oom=128.9
+### FEEDBACK_APL=fb_F1R3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=814.9 tto=566.9 oom=0.0
+### FEEDBACK_APL=fb_F1R3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=262.2 tto=60.3 oom=180.8
+### FEEDBACK_APL=fb_R1F1 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=658.5 tto=414.3 oom=0.0
+### FEEDBACK_APL=fb_R1F1 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=227.6 tto=69.7 oom=87.9
+### FEEDBACK_APL=fb_R1F3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=655.1 tto=407.0 oom=0.0
+### FEEDBACK_APL=fb_R1F3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=220.4 tto=71.1 oom=90.2
+### FEEDBACK_APL=fb_onlyR FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=746.4 tto=589.6 oom=0.0
+### FEEDBACK_APL=fb_onlyR FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=252.2 tto=79.6 oom=140.1
+### FEEDBACK_APL=fb_W1R3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=782.1 tto=677.5 oom=0.0
+### FEEDBACK_APL=fb_W1R3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=318.7 tto=76.3 oom=69.9
+### FEEDBACK_APL=fb_onlyF FEEDBACK_DUR=120 FEEDBACK_BUFFS=full
+RESULT dur=120 buffs=full propose="" dps=598.9 tto=439.7 oom=0.0
+### FEEDBACK_APL=fb_onlyF FEEDBACK_DUR=300 FEEDBACK_BUFFS=none
+RESULT dur=300 buffs=none propose="" dps=193.5 tto=73.3 oom=83.8
+### FEEDBACK_APL=fb_r1c3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=lean
+RESULT dur=300 buffs=lean propose="" dps=710.4 tto=296.9 oom=6.3
+### FEEDBACK_APL=fb_F1C3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=lean
+RESULT dur=300 buffs=lean propose="" dps=696.0 tto=297.4 oom=6.5
+### FEEDBACK_APL=fb_W1C3 FEEDBACK_DUR=300 FEEDBACK_BUFFS=lean
+RESULT dur=300 buffs=lean propose="" dps=675.3 tto=1324.6 oom=0.0
+### FEEDBACK_APL=fb_r1c3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=none
+RESULT dur=120 buffs=none propose="" dps=332.7 tto=60.5 oom=48.9
+### FEEDBACK_APL=fb_W1C3 FEEDBACK_DUR=120 FEEDBACK_BUFFS=none
+RESULT dur=120 buffs=none propose="" dps=352.5 tto=85.2 oom=22.4
+DONE
