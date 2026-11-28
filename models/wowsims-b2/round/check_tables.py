@@ -81,6 +81,9 @@ def main():
         g = a[2]
         miss = [l for l in logs_of(g, c) if not os.path.exists(os.path.join(R, '..', 'logs', l))]
         if miss: sys.exit(f'no log {miss} for {c}: run the group first')
+        # The finals logs have no commit in their name: the first line of the log must name the commit.
+        old_logs = [l for l in logs_of(g, c) if c not in open(os.path.join(R, '..', 'logs', l)).readline()]
+        if old_logs: sys.exit(f'the first line of {old_logs} does not name {c}: run the group on this commit first')
         n = 0
         for e in old:
             if g in e['source'].split(','): e['commit'] = c; n += 1

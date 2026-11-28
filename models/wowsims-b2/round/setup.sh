@@ -1,18 +1,19 @@
 #!/bin/bash
 # One setup for a wowsims round (28 November 2026). It replaces the copy and build steps of ../run.sh,
 # ../tank_gear/run_pool.sh, ../run_seals_tank.sh and the search READMEs.
-# Usage: ./setup.sh <wowsims clone> <commit> [work dir]
+# Usage: [WORK=<work dir>] ./setup.sh <wowsims clone> <commit>   (run.py and searches.sh read the same WORK variable)
 #   - Checks out <commit> (the clone must have no local work: the script resets it).
 #   - Applies each patch of PATCHES only if all its hunks apply (patch --dry-run), and lists the result.
 #   - Generates the protobuf code, copies the feedback tests, the APL files and the cmd tools.
-#   - Builds all test binaries and tools once into <work dir>/bin (default: $HOME/wowsims-work).
+#   - Builds all test binaries and tools once into $WORK/bin (default: $HOME/wowsims-work).
 #   - Makes the old paths of the scripts (/tmp/bin, /tmp/prottest, /tmp/zztank, /tmp/ms/zzbatch, /tmp/wowsims-forever)
 #     point to these files. Thus, the old scripts run with no change.
 #   - Writes the effect list (../tank_gear/effects_<commit>.txt), the spec test dumps (/tmp/zzdump) and the tank dumps
-#     (<work dir>/dumps). The searches need them.
+#     ($WORK/dumps). The searches need them.
 # Needs Go (the toolchain of go.mod is downloaded if necessary), Python 3 with grpcio-tools, protoc-gen-go v1.36.10.
 set -e
-W="$(cd "${1:?wowsims clone}" && pwd)"; C="${2:?commit}"; WORK="${3:-${WORK:-$HOME/wowsims-work}}"
+W="$(cd "${1:?wowsims clone}" && pwd)"; C="${2:?commit}"; WORK="${WORK:-$HOME/wowsims-work}"
+[ -z "$3" ] || { echo "the work dir is the WORK variable: WORK=$3 $0 $1 $2"; exit 1; }
 D="$(cd "$(dirname "$0")/.." && pwd)"
 mkdir -p "$WORK/bin" "$WORK/dumps" "$WORK/ms"
 export PATH="$HOME/go/bin:$PATH"
@@ -64,7 +65,8 @@ for n in zzbatch zzlink zztank zzeffects zzsets; do go build -tags with_db -o "$
 echo "$C9" > "$WORK/commit"
 
 # Old paths of the scripts
-lnk() { if [ -e "$2" ] && [ ! -L "$2" ]; then echo "keep $2 (not a link)"; else ln -sfn "$1" "$2"; fi; }
+# A real file or folder at an old path holds old binaries or an old database: stop, so that no script uses them.
+lnk() { if [ -e "$2" ] && [ ! -L "$2" ]; then echo "ERROR: $2 is not a link. Move it away, then run setup.sh again."; exit 1; else ln -sfn "$1" "$2"; fi; }
 lnk "$B" /tmp/bin
 for x in prottest wartest beartest wardps zztank; do lnk "$B/$x" /tmp/$x; done
 mkdir -p "$WORK/ms"; lnk "$WORK/ms" /tmp/ms; ln -sfn "$B/zzbatch" "$WORK/ms/zzbatch"

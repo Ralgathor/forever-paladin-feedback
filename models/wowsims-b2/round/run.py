@@ -133,7 +133,7 @@ GROUPS = {
     'seals_weapons': g_seals_weapons,
 }
 
-# ---- command groups (finals.py has its own pool of 4 threads) --------------------------------------------------
+# ---- command groups (finals.py has its own pool of threads, one for each core) --------------------------------------------------
 COMMANDS = {
     'finals': ('finals.log', [], 'python3 finals.py',
                '3 min, 3,000 iterations (search.py: FEEDBACK_ITEMS of matched_gear/set_Retribution.json and tank_gear/set_prot.json). Protection: tank consumables (feedbackConsumables). Item pool sets and enchants of the repository.'),
@@ -159,20 +159,42 @@ def bin_hash(name):
         _bin_hash[name] = h.hexdigest()[:12]
     return _bin_hash[name]
 
+_ui_hash = {}
+def ui_hash(W, cwd):
+    """The files of the spec in the clone (APL files, gear sets): a changed or missing APL file gives a new key."""
+    d = os.path.join(W, 'ui/specs', os.path.relpath(cwd, 'sim'))
+    if d not in _ui_hash:
+        h = hashlib.sha1()
+        for root, _, files in sorted(os.walk(d)):
+            for x in sorted(files):
+                h.update(os.path.relpath(os.path.join(root, x), d).encode())
+                with open(os.path.join(root, x), 'rb') as f: h.update(f.read())
+        _ui_hash[d] = h.hexdigest()[:12]
+    return _ui_hash[d]
+
+# The jobs run with this environment only, plus their own settings: a FEEDBACK_* or PROPOSE variable of the shell
+# does not change a job, thus the cache key holds all the settings.
+BASE_ENV = {k: os.environ[k] for k in ('PATH', 'HOME', 'LANG', 'TMPDIR') if k in os.environ}
+
 def run_job(W, cache, job):
     title, tag, fixed, etext, grep = job
     b, cwd, test = TESTS[tag]
     env = fixed + env_list(etext)
-    key = hashlib.sha1(json.dumps([bin_hash(b), cwd, test, env, grep]).encode()).hexdigest()[:16]
+    key = hashlib.sha1(json.dumps([bin_hash(b), ui_hash(W, cwd), cwd, test, env, grep]).encode()).hexdigest()[:16]
     f = os.path.join(cache, key + '.out')
     if os.path.exists(f):
         return open(f).read(), True
-    e = dict(os.environ); e.update(dict(env))
+    e = dict(BASE_ENV); e.update(dict(env))
     p = subprocess.run([os.path.join(BIN, b), '-test.run', test, '-test.v'], cwd=os.path.join(W, cwd), env=e,
                        capture_output=True, text=True)
     out = ''.join(l + '\n' for l in (p.stdout + p.stderr).splitlines() if re.search(grep, l))
-    with open(f + '.tmp', 'w') as o: o.write(out)
-    os.replace(f + '.tmp', f)
+    # Only a complete result goes to the cache: a job with no line, or a failed job with no panic line (a crash of
+    # the binary, a missing file), runs again at the next start. A panic is a result: the C1 jobs panic on each run.
+    if out.strip() and (p.returncode == 0 or 'panic' in out):
+        with open(f + '.tmp', 'w') as o: o.write(out)
+        os.replace(f + '.tmp', f)
+    elif p.returncode != 0:
+        out += f'ERROR exit code {p.returncode}: ' + (p.stderr.strip().splitlines() or [''])[-1][:200] + '\n'
     return out, False
 
 def main():
@@ -219,8 +241,8 @@ def main():
                 o.write(j[0] + '\n' + res[(g, i)])
             if x.get('done'): o.write('DONE\n')
         bad = sum('panic' in res[(g, i)] for i in range(len(x['jobs'])))
-        empty = sum(not res[(g, i)].strip() for i in range(len(x['jobs'])))
-        print(f'{g}: logs/{os.path.basename(p)}' + (f'  WARNING: {bad} jobs panic' if bad else '') + (f'  WARNING: {empty} jobs give no line' if empty else ''))
+        empty = sum(not res[(g, i)].strip() or 'ERROR exit code' in res[(g, i)] for i in range(len(x['jobs'])))
+        print(f'{g}: logs/{os.path.basename(p)}' + (f'  WARNING: {bad} jobs panic' if bad else '') + (f'  WARNING: {empty} jobs give no line or fail (not in the cache: start again)' if empty else ''))
     date = subprocess.run(['git', '-C', W, 'log', '-1', '--format=%cs'], capture_output=True, text=True).stdout.strip()
     for g in sel:
         if g not in COMMANDS: continue
@@ -229,7 +251,9 @@ def main():
         e = dict(os.environ, WOWSIMS=W, RETTEST=os.path.join(BIN, 'rettest'), PROTTEST=os.path.join(BIN, 'prottest')); e.update(dict(env))
         out = subprocess.run(cmd, shell=True, cwd=D, env=e, capture_output=True, text=True)
         if log:
-            with open(os.path.join(D, 'logs', log), 'w') as o:
+            # A failed command does not replace the log of the last round: its output goes to <log>.failed
+            p = os.path.join(D, 'logs', log + ('' if out.returncode == 0 else '.failed'))
+            with open(p, 'w') as o:
                 o.write(f'# wowsims Forever master {c} ({date}), {what}\n' + out.stdout)
         print(f'{g}: {"logs/" + log if log else "done"}, {time.time() - t1:.0f} s' + (f'  WARNING: {out.stderr.strip()[-300:]}' if out.returncode else ''))
     print(f'all done, {time.time() - t0:.0f} s. Next: python3 {os.path.relpath(os.path.join(R, "check_tables.py"))} {c}')

@@ -104,8 +104,9 @@ if os.environ.get('ENCH_START'): de = json.loads(os.environ['ENCH_START'])
 elif os.path.exists(CURF) and not os.environ.get('ENCH_COLD'): de = json.load(open(CURF))
 else: de = default_enchants()
 cur = [(de[s] if de and s < len(de) and SET[s] else 0) for s in range(17)]
-for s in range(17):  # an enchant that does not fit the item of the slot (a new item) is removed
-    if cur[s] and not any(e['effectId'] == cur[s] and fits(e, s, items[SET[s]]) for e in db['enchants']): cur[s] = 0
+for s in range(17):  # an enchant that breaks the rules, or does not fit the item of the slot (a new item), is removed
+    if cur[s] and not any(e['effectId'] == cur[s] and legal(e) and fits(e, s, items[SET[s]]) for e in db['enchants']):
+        print('REMOVE', s, cur[s], flush=True); cur[s] = 0
 SLOTS = {int(x) for x in os.environ['ENCH_SLOTS'].split(',')} if os.environ.get('ENCH_SLOTS') else None
 start = list(cur)
 ref = run(cur, 1000)

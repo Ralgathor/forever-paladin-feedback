@@ -9,7 +9,8 @@ An item is in the list if:
     proc rate, class, set). A change of the sources counts only if the item pool rule (opt.pre_raid) changes;
   - its effect is new or removed in the sim (core.HasItemEffect: the effect lists ../tank_gear/effects_<commit>.txt);
   - its id is in a changed line of the item and set code of the sim (sim/common, sim/core/items*, item_sets*.go).
-    A proc rate change in the Go code then also opens the item.
+    A proc rate change in the Go code then also opens the item. For a set bonus, the set id or the set name in a
+    changed line opens all pieces of the set;
 An enchant is in the list if it is new or one of its fields changed, or its effect id is in a changed line of the
 enchant code (sim/common/**/enchant*.go).
 """
@@ -50,6 +51,11 @@ def main():
     diff = git(W, 'diff', '-U0', o9, n9, '--', *paths)
     nums = {int(x) for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) for x in re.findall(r'\b(\d{3,6})\b', l)}
     code = nums & set(ib)
+    # Set bonus code names the set id or the set name, not the item ids: open all pieces of such a set
+    text = '\n'.join(l for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')))
+    for it in ib.values():
+        sid, sn = it.get('setId'), it.get('setName')
+        if (sid and sid in nums) or (sn and sn in text): code.add(it['id'])
     # only the items that can enter a set: item level 45 or higher, uncommon or better (the pool rule of the searches)
     def can(i):
         it = ib.get(i)

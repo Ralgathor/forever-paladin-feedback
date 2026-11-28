@@ -9,7 +9,7 @@
 # The searches do not change the set files of the repository, except the enchant searches (enchants_*.json,
 # enchants_fair.json: check them with git diff). Take a new set only with the rules of tank_gear/README.md
 # (0.5% better score at 3,000 iterations).
-set -e
+set -e -o pipefail
 W="$(cd "${1:?wowsims clone}" && pwd)"; OLD="${2:?commit of the last search}"; MODE="${3:-delta}"; STEPS="${4:-tank,sets,tank_ench,shock,dps,dps_ench}"
 R="$(cd "$(dirname "$0")" && pwd)"; D="$(dirname "$R")"; WORK="${WORK:-$HOME/wowsims-work}"; B="$WORK/bin"
 C9=$(git -C "$W" rev-parse --short=9 HEAD)
@@ -39,22 +39,22 @@ for t in prot war bear; do for v in "" _surv; do
   if has tank || has sets; then dump $t "$v"; fi
   if has tank; then step "tank search $t$v"
     TANK_SCORE=$SC SUF=$v python3 search_open.py $t "$O/cur_$t$v.json" pool > "$O/log_$t$v.txt"
-    grep -E "^(SLOT|FINAL)" "$O/log_$t$v.txt" | cut -c1-200; fi
+    { grep -E "^(SLOT|FINAL)" "$O/log_$t$v.txt" || true; } | cut -c1-200; fi
   if has sets; then step "set bonus search $t$v"
     TANK_SCORE=$SC SUF=$v python3 search_sets.py $t "$O/cur_$t$v.json" > "$O/log_sets_$t$v.txt"
-    grep -E "^(BASE5000|C5000)" "$O/log_sets_$t$v.txt" | cut -c1-200 || echo "  no candidate"; fi
+    { grep -E "^(BASE5000|C5000)" "$O/log_sets_$t$v.txt" || echo "  no candidate"; } | cut -c1-200; fi
   if has tank_ench; then step "tank enchants $t$v"
     python3 search_enchants.py "$W" $t ${v:+surv} > "$O/log_ench_$t$v.txt"
-    grep -E "^(  ->|FINAL new)" "$O/log_ench_$t$v.txt" | cut -c1-200; fi
+    { grep -E "^(  ->|FINAL new)" "$O/log_ench_$t$v.txt" || true; } | cut -c1-200; fi
 done; done
 if has shock; then step "Shockadin search"
   START="$D/tank_gear/set_shock.json" python3 search_tank.py shock "$WORK/dumps/shock.json" > "$O/log_shock.txt"
-  grep -E "^(PROC SLOT|FINAL)" "$O/log_shock.txt" | cut -c1-200; fi
+  { grep -E "^(PROC SLOT|FINAL)" "$O/log_shock.txt" || true; } | cut -c1-200; fi
 cd "$D/matched_gear"
 if has dps; then for s in DpsWarrior Hunter DemonologyFireBrand Fire Rogue Retribution; do step "damage search $s"
   E=""; [ $s = Hunter ] && E=1
   EPFULL=$E SEED="$D/matched_gear/set_$s.json" python3 main.py $s > /dev/null
-  cp /tmp/ms/log_$s.txt /tmp/ms/set_$s.json "$O/"; grep -E "^(  pass.*->|FINAL)" "$O/log_$s.txt" | cut -c1-200
+  cp /tmp/ms/log_$s.txt /tmp/ms/set_$s.json "$O/"; { grep -E "^(  pass.*->|FINAL)" "$O/log_$s.txt" || true; } | cut -c1-200
 done; fi
 if has dps_ench; then step "damage enchants"
   python3 enchants_consumables.py

@@ -59,9 +59,13 @@ E0 = E0 or json.load(open(os.path.join(D, 'enchants.json')))[spec]
 SLOTS = {int(x) for x in os.environ['ENCH_SLOTS'].split(',')} if os.environ.get('ENCH_SLOTS') else None
 cur = [int(E0.get(str(s), 0)) if SET[s].get('id') else 0 for s in range(17)]
 ok = {e['effectId'] for e in db['enchants'] if legal(e)}
+byid = {e['effectId']: e for e in db['enchants']}
 for s in range(17):
     if cur[s] and cur[s] not in ok:
         print('REMOVE', s, name.get(cur[s]), flush=True); cur[s] = 0
+    # 28 November 2026: a start enchant that does not fit the item of the slot (a new item) is removed too
+    if cur[s] and not any(fits(e, s, items[SET[s]['id']]) for e in [byid[cur[s]]] if cur[s] in byid):
+        print('REMOVE (does not fit)', s, name.get(cur[s]), flush=True); cur[s] = 0
 os.makedirs('/tmp/ms/solo', exist_ok=True)
 def run(ench, iters, tag):
     it = [dict(x, **({'enchant': e} if e and x.get('id') else {})) for x, e in zip(SET, ench)]
