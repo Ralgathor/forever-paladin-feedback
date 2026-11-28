@@ -37,6 +37,13 @@ for s in range(17):
     # for example proc weapons such as Flurry Axe and Ironfoe. Their stat value is low, but the sim gives their full value.
     if os.environ.get('EFFECTS'): eff=[it for it in L if it.get('itemEffects') and it['id'] in EFF]
     cand[s]=[it['id'] for it in L[:n]]+[it['id'] for it in eff if it['id'] not in [x['id'] for x in L[:n]]]
+# 28 November 2026 (../round/README.md): DELTA=<file of item ids> (../round/delta.py) keeps only the items of the list as
+# candidates. SCREEN=<iterations> [SCREEN_TOP=<k>, default 5]: the candidates of a slot run with SCREEN iterations first,
+# then the k best run with 1,000 iterations. The choice uses the 1,000 iteration values only.
+if os.environ.get('DELTA'):
+    DL=set(int(x) for x in open(os.environ['DELTA']))
+    cand={s:[i for i in v if i in DL] for s,v in cand.items()}
+SCREEN,TOP=int(os.environ.get('SCREEN','0')),int(os.environ.get('SCREEN_TOP','5'))
 P('cands',{s:len(v) for s,v in cand.items()})
 # fill empty slots with EP best
 for s in range(17):
@@ -59,6 +66,9 @@ for p in range(3):
             if s==14 and dual and items[15].get('id')==i and by[i].get('unique'): continue
             t=[dict(x) for x in items]; t[s]={'id':i}; jobs.append({'spec':spec,'items':t,'iters':1000}); ids.append(i)
         if not jobs: continue
+        if SCREEN and len(jobs)>TOP:
+            pre=run([dict(j,iters=SCREEN) for j in jobs]); keep=sorted(range(len(jobs)),key=lambda k:-pre[k]['dps'])[:TOP]
+            jobs=[jobs[k] for k in keep]; ids=[ids[k] for k in keep]
         r=run(jobs); k=max(range(len(r)),key=lambda k:r[k]['dps'])
         P(f'  pass{p} slot{s} all:',' ; '.join(f"{by[i]['name']} {x['dps']:.1f}" for i,x in zip(ids,r)))  # every candidate run (11 November 2026)
         if r[k]['dps']>best*1.002:

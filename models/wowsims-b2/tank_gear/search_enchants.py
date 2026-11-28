@@ -15,6 +15,11 @@ Warrior set with 9 enchants. This search gives the three tanks the same enchant 
   better. Two passes at most. Final: 3,000 iterations.
 - Consumables: FEEDBACK_CONSUMES=full (threat sets) or fullsurv (survival sets, with Greater Stoneshield Potion).
 
+28 November 2026 (../round/README.md): the search starts from the current enchants (enchants_<tank>[_surv].json) when
+the file exists. Then the first pass mostly finds no change, and the search ends after one pass. ENCH_START='[]' or
+ENCH_COLD=1 starts from the default set as before. ENCH_SLOTS=<slots> (for example 5,14) tries only these slots:
+the slots with a new item, or with a new or changed enchant (../round/delta.py).
+
 Usage: [ENCH_START='[...]'] python3 search_enchants.py <wowsims clone> <prot|war|bear> [surv]. Needs the test binaries of run_pool.sh in /tmp/bin.
 Output: enchants_<tank>[_surv].json (17 enchant ids) and the log on stdout (log_ench_<tank>[_surv].txt).
 """
@@ -94,8 +99,14 @@ E_ALL = [e for e in db['enchants'] if legal(e) and useful(e)]
 name = {e['effectId']: e['name'] for e in db['enchants']}
 # 28 November 2026: wowsims dc09e002f0 has no Warrior prebis file (now prebis_balanced and prebis_offensive). ENCH_START
 # gives the start enchants as a JSON list, for example the START line of the earlier log.
-de = json.loads(os.environ['ENCH_START']) if os.environ.get('ENCH_START') else default_enchants()
-cur = [(de[s] if de and SET[s] else 0) for s in range(17)]
+CURF = os.path.join(D, f"enchants_{tank}{'_surv' if surv else ''}.json")
+if os.environ.get('ENCH_START'): de = json.loads(os.environ['ENCH_START'])
+elif os.path.exists(CURF) and not os.environ.get('ENCH_COLD'): de = json.load(open(CURF))
+else: de = default_enchants()
+cur = [(de[s] if de and s < len(de) and SET[s] else 0) for s in range(17)]
+for s in range(17):  # an enchant that does not fit the item of the slot (a new item) is removed
+    if cur[s] and not any(e['effectId'] == cur[s] and fits(e, s, items[SET[s]]) for e in db['enchants']): cur[s] = 0
+SLOTS = {int(x) for x in os.environ['ENCH_SLOTS'].split(',')} if os.environ.get('ENCH_SLOTS') else None
 start = list(cur)
 ref = run(cur, 1000)
 print('START', json.dumps(cur), json.dumps(ref), flush=True)
@@ -103,8 +114,8 @@ base = ref
 for p in range(2):
     changed = False
     for s in range(17):
-        if not SET[s]: continue
-        cands = sorted({e['effectId'] for e in E_ALL if fits(e, s, items[SET[s]])} | {0})
+        if not SET[s] or (SLOTS is not None and s not in SLOTS): continue
+        cands = sorted({e['effectId'] for e in E_ALL if fits(e, s, items[SET[s]])} | {0, cur[s]})
         if len(cands) < 2: continue
         tries = [cur[:s] + [c] + cur[s + 1:] for c in cands]
         with ThreadPoolExecutor(4) as ex: res = list(ex.map(lambda x: run(x, 1000), tries))

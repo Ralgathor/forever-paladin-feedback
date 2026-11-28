@@ -4,6 +4,7 @@
 # has the best tank stat sum over the current item. Each candidate runs 1,000 iterations, the best ones 5,000.
 # The score is as in search_tank.py, against the current set (1.0 = no change).
 # Usage: [TANK_SCORE=survival SUF=_surv] python3 search_sets.py <prot|war|bear> <dumped request of the current set>
+# 28 November 2026: DELTA=<file of item ids> (../round/delta.py) tests only the item sets with a piece in the list.
 import json, os, sys
 from collections import defaultdict
 TG = os.path.dirname(os.path.abspath(__file__))
@@ -24,8 +25,10 @@ base = run([cur], 1000)[0]
 sets = defaultdict(list)
 for it in pool:
     if it.get('setId'): sets[(it['setId'], it.get('setName'))].append(it)
+DELTA = set(int(x) for x in open(os.environ['DELTA'])) if os.environ.get('DELTA') else None
 cands = []
 for (sid, sn), L in sets.items():
+    if DELTA is not None and not any(it['id'] in DELTA for it in L): continue
     best = {}
     for s in range(17):
         if not cur[s]: continue

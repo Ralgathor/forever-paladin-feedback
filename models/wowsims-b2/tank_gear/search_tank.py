@@ -7,6 +7,7 @@
 # Score (as search.py): 40% threat, 20% damage, 20% damage taken, 20% TMI, each against the default set.
 # Shockadin (shock): the same method, with damage only as the score.
 # Usage: [START=<set file>] EFFECTS=<zzeffects list> python3 search_tank.py <prot|war|bear|shock> <dumped request> ; needs /tmp/zztank (zztank_main.go).
+# 28 November 2026: DELTA=<file of item ids> (../round/delta.py) keeps only the items of the list as candidates.
 import json, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'matched_gear'))
 from opt import d, by, pre_raid, ok_class, ilvl, st, SLOT_TYPE, ARMOR, WEAP, RANGED
@@ -50,6 +51,8 @@ def score(r, ref):
         return 0.4 * r['tps'] / ref['tps'] + 0.3 * ref['dtps'] / r['dtps'] + 0.3 * ref['tmi'] / r['tmi']
     return 0.4 * r['tps'] / ref['tps'] + 0.2 * r['dps'] / ref['dps'] + 0.2 * ref['dtps'] / r['dtps'] + 0.2 * ref['tmi'] / r['tmi']
 def name(i): return by[i]['name'] if i in by else '-'
+DELTA = set(int(x) for x in open(os.environ['DELTA'])) if os.environ.get('DELTA') else None
+def dl(L): return L if DELTA is None else [it for it in L if it['id'] in DELTA]
 ref = run([start], 1000)[0]
 bad = [s for s, i in enumerate(start) if i and not pre_raid(by[i])]
 print('DEFAULT', json.dumps(ref)); print('OUT OF POOL', [(s, name(start[s])) for s in bad])
@@ -59,6 +62,8 @@ for s in ([] if os.environ.get('START') else bad):
     used = set(cur)
     L = sorted([it for it in pool if fits(it, s) and it['id'] not in used], key=lambda it: -val(it))[:12]
     L += [it for it in pool if fits(it, s) and it['id'] not in used and it['id'] in EFF and it.get('itemEffects') and it not in L]
+    L = dl(L)
+    if not L: continue
     sets = []
     for it in L:
         x = list(cur); x[s] = it['id']; sets.append(x)
@@ -76,7 +81,7 @@ if EFF:
     for s in range(17):
         if s in bad or not cur[s]: continue
         used = set(cur)
-        L = [it for it in pool if fits(it, s) and it['id'] not in used and it['id'] in EFF and it.get('itemEffects')]
+        L = dl([it for it in pool if fits(it, s) and it['id'] not in used and it['id'] in EFF and it.get('itemEffects')])
         if not L: continue
         sets = []
         for it in L:

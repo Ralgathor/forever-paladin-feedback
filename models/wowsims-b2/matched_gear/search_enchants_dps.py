@@ -51,7 +51,12 @@ def fits(e, slot, item):
     return et in (0, 4) if wt == 8 else et == 0
 
 SET = json.load(open(os.path.join(D, f'set_{spec}.json')))['items']
-E0 = json.load(open(os.path.join(D, 'enchants.json')))[spec]
+# 28 November 2026 (../round/README.md): start from the enchants of enchants_fair.json when the spec is in it (ENCH_COLD=1:
+# from enchants.json as before). ENCH_SLOTS=<slots> tries only these slots.
+FAIR = os.path.join(D, 'enchants_fair.json')
+E0 = json.load(open(FAIR)).get(spec) if os.path.exists(FAIR) and not os.environ.get('ENCH_COLD') else None
+E0 = E0 or json.load(open(os.path.join(D, 'enchants.json')))[spec]
+SLOTS = {int(x) for x in os.environ['ENCH_SLOTS'].split(',')} if os.environ.get('ENCH_SLOTS') else None
 cur = [int(E0.get(str(s), 0)) if SET[s].get('id') else 0 for s in range(17)]
 ok = {e['effectId'] for e in db['enchants'] if legal(e)}
 for s in range(17):
@@ -72,7 +77,7 @@ ref = run(cur, 1000, 'ref'); print('START', json.dumps(start), round(ref, 1), fl
 for p in range(2):
     changed = False
     for s in range(17):
-        if not SET[s].get('id'): continue
+        if not SET[s].get('id') or (SLOTS is not None and s not in SLOTS): continue
         cands = sorted({e['effectId'] for e in E_ALL if fits(e, s, items[SET[s]['id']])} | {0, cur[s]})
         if len(cands) < 2: continue
         tries = [cur[:s] + [c] + cur[s + 1:] for c in cands]
