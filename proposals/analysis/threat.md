@@ -382,43 +382,43 @@ The tables below use the runs of 28 November.
 - **Faster boss attacks help the Warrior and the Paladin.** The Warrior receives more rage. The Paladin blocks more, thus Holy Shield hits more.
 - **Against a boss with two weapons, Redoubt adds little threat** (0% to +1.4%). The Holy Shield charges are empty too soon (Crushing blows, part 3).
 
-**Other Seals (wowsims, 3 min, item pool threat set of the first search of 15 November, consumables of 16 November).** Threat each sec, damage taken each sec and TMI. Seal of Command needs a build with 13 Retribution points: [`b201005-05302102213301531-50223001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b201005-05302102213301531-50223001). It takes Conviction 2, Sanctified Judgement 3 and Seal of Command in place of Divine Strength 4 and Holy Conduit 2.
+**Other Seals (wowsims master dc09e002f0, 3 min, item pool threat set of 28 November, full threat consumables).** Threat each sec, damage taken each sec and TMI. Seal of Command needs a build with 13 Retribution points: [`b201005-05302102213301531-50223001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b201005-05302102213301531-50223001). It takes Conviction 2, Sanctified Judgement 3 and Seal of Command in place of Divine Strength 4 and Holy Conduit 2.
 
 | Build and Seal | Live: threat | Live: damage taken | Live: TMI | C25 and C-P1: threat |
 | --- | --- | --- | --- | --- |
-| Live build, Seal of Fury | 1,151 | 317 | 50.5 | 1,721 |
-| Live build, Seal of Righteousness | 1,136 (−1.3%) | 328 | 52.6 | 1,698 (−1.4%) |
-| Seal of Command build, Seal of Fury | 1,173 | 316 | 50.4 | 1,753 |
-| Seal of Command build, Seal of Righteousness | 1,158 (−1.3%) | 329 | 52.7 | 1,729 (−1.4%) |
-| Seal of Command build, Seal of Command | 1,085 (−7.5%) | 333 | 53.4 | 1,622 (−7.5%) |
+| Live build, Seal of Fury | 1,470 | 285 | 38.0 | 2,168 |
+| Live build, Seal of Righteousness | 1,453 (−1.2%) | 303 | 40.6 | 2,145 (−1.0%) |
+| Seal of Command build, Seal of Fury | 1,502 | 284 | 37.9 | 2,214 |
+| Seal of Command build, Seal of Righteousness | 1,484 (−1.2%) | 303 | 40.7 | 2,190 (−1.0%) |
+| Seal of Command build, Seal of Command | 1,363 (−9.3%) | 305 | 40.9 | 2,006 (−9.4%) |
 
-- **Seal of Fury stays the best tank Seal.** Seal of Righteousness gives 1.3% less threat, and Seal of Command 7.5% less. The proposals do not change this order.
-- **The other Seals also cost survival.** Without the Seal of Fury absorb shield, the Paladin takes 4–5% more damage, and the TMI increases by 2–3 points.
+- **Seal of Fury stays the best tank Seal.** Seal of Righteousness gives 1.2% less threat, and Seal of Command 9.3% less (15 November: 1.3% and 7.5%). The proposals do not change this order.
+- **The other Seals also cost survival.** Without the Seal of Fury absorb shield, the Paladin takes 6–7% more damage, and the TMI increases by 2.5–3 points.
 - **Seal of Command procs only on a part of the swings.** Seal of Fury and Seal of Righteousness hit on each swing. Judgement of Command is a melee attack, and Judgement of Righteousness is a ranged attack. Since 15 November, the Windfury Totem strike also triggers the Seals in wowsims, thus Seal of Command gains 1.9% (other Seals: 1.0–1.2%).
-- **The Seal of Command build has more threat with Seal of Fury** (+1.9% against the live build, 1,173 against 1,151). It has almost the same values as BS1 with the same set (Builds, first sets of 15 November: 1,171 threat, 319 damage taken). Against BS2 (1,165), it has +0.7% threat, but 2.3% more damage taken (316 against 309). Thus, BS2 stays the tank build.
-- **Files.** `models/wowsims-b2/apl/sor.apl.siml` and `soc.apl.siml` (flag `FEEDBACK_APL`), log `logs/seals_6084403a9.log` (13 November: `logs/seals_8c7b5a5f5.log`).
+- **The Seal of Command build has more threat with Seal of Fury** (+2.2% against the live build, 1,502 against 1,470). Against BS2 (Builds, sets of 28 November: 1,488), it has +1.0% threat, but 2.2% more damage taken (284 against 278). Thus, BS2 stays the tank build.
+- **Files.** `models/wowsims-b2/apl/sor.apl.siml` and `soc.apl.siml` (flag `FEEDBACK_APL`), log `logs/seals_dc09e002f.log` (15 November: `logs/seals_6084403a9.log`, 13 November: `logs/seals_8c7b5a5f5.log`).
 
-**Seals and weapon speed (same settings, first threat set of 15 November, consumables of 16 November, main hand replaced).** Threat each sec. The percent is the difference against Seal of Fury with the same weapon and build.
+**Seals and weapon speed (same settings, threat set of 28 November, full threat consumables, main hand replaced).** Threat each sec. The percent is the difference against Seal of Fury with the same weapon and build.
 
 | Main hand | Speed | Live: Fury | Live: Righteousness | SoC build: Fury | SoC build: Righteousness | SoC build: Command |
 | --- | --- | --- | --- | --- | --- | --- |
-| Flurry Axe | 1.5 | 1,132 | 1,108 (−2.1%) | 1,153 | 1,129 (−2.1%) | 1,052 (−8.8%) |
-| Hand of Edward the Odd (set, +90 spell damage) | 1.6 | 1,151 | 1,136 (−1.3%) | 1,173 | 1,158 (−1.3%) | 1,085 (−7.5%) |
-| Masterwork Stormhammer | 1.6 | 1,102 | 1,086 (−1.5%) | 1,123 | 1,107 (−1.5%) | 1,055 (−6.0%) |
-| Phase Blade | 2.1 | 1,062 | 1,070 (+0.7%) | 1,081 | 1,088 (+0.7%) | 1,069 (−1.1%) |
-| Ironfoe | 2.4 | 1,080 | 1,099 (+1.8%) | 1,098 | 1,117 (+1.7%) | 1,121 (+2.1%) |
-| Mastersmith's Hammer (+68 spell damage) | 2.4 | 1,080 | 1,095 (+1.5%) | 1,096 | 1,112 (+1.4%) | 1,098 (+0.1%) |
-| Elderwild Construction Hammer (+68 spell damage) | 2.4 | 1,073 | 1,091 (+1.6%) | 1,091 | 1,110 (+1.7%) | 1,091 (−0.1%) |
-| Masterwork Crimson Hammer | 2.4 | 1,054 | 1,072 (+1.7%) | 1,070 | 1,089 (+1.8%) | 1,073 (+0.3%) |
-| Hammer of the Vesper | 2.5 | 1,052 | 1,073 (+2.0%) | 1,068 | 1,090 (+2.0%) | 1,097 (+2.7%) |
-| Frostguard | 2.8 | 1,046 | 1,073 (+2.6%) | 1,061 | 1,089 (+2.6%) | 1,114 (+5.0%) |
-| Sword of Zeal | 2.8 | 1,051 | 1,078 (+2.6%) | 1,065 | 1,094 (+2.7%) | 1,119 (+5.1%) |
+| Flurry Axe | 1.5 | 1,468 | 1,441 (−1.8%) | 1,500 | 1,473 (−1.8%) | 1,327 (−11.5%) |
+| Hand of Edward the Odd (set, +90 spell damage) | 1.6 | 1,470 | 1,453 (−1.2%) | 1,502 | 1,484 (−1.2%) | 1,363 (−9.3%) |
+| Masterwork Stormhammer | 1.6 | 1,419 | 1,403 (−1.1%) | 1,450 | 1,433 (−1.1%) | 1,332 (−8.1%) |
+| Phase Blade | 2.1 | 1,356 | 1,368 (+0.8%) | 1,384 | 1,396 (+0.9%) | 1,350 (−2.5%) |
+| Ironfoe | 2.4 | 1,379 | 1,399 (+1.4%) | 1,408 | 1,428 (+1.5%) | 1,418 (+0.7%) |
+| Mastersmith's Hammer (+68 spell damage) | 2.4 | 1,371 | 1,389 (+1.3%) | 1,399 | 1,418 (+1.4%) | 1,385 (−1.0%) |
+| Elderwild Construction Hammer (+68 spell damage) | 2.4 | 1,364 | 1,385 (+1.5%) | 1,393 | 1,414 (+1.5%) | 1,380 (−0.9%) |
+| Masterwork Crimson Hammer | 2.4 | 1,344 | 1,364 (+1.5%) | 1,372 | 1,393 (+1.5%) | 1,361 (−0.8%) |
+| Hammer of the Vesper | 2.5 | 1,338 | 1,362 (+1.7%) | 1,365 | 1,390 (+1.8%) | 1,383 (+1.3%) |
+| Frostguard | 2.8 | 1,327 | 1,358 (+2.3%) | 1,355 | 1,386 (+2.3%) | 1,406 (+3.8%) |
+| Sword of Zeal | 2.8 | 1,333 | 1,364 (+2.3%) | 1,360 | 1,393 (+2.4%) | 1,410 (+3.7%) |
 
-- **Seal of Righteousness and Seal of Command increase with a slow weapon.** With a 2.8 sec weapon, Seal of Righteousness gives +2.6% and Seal of Command +5.0% against Seal of Fury. With a 1.5–1.6 sec weapon, Seal of Righteousness gives −1.3 to −2.1%, and Seal of Command −6 to −9%.
-- **The change point is at approximately 2 sec for Seal of Righteousness and 2.4 sec for Seal of Command.** Above this speed, the Seal is better than Seal of Fury with the same weapon.
-- **The weapon is more important than the Seal.** Hand of Edward the Odd with Seal of Fury stays the best (1,173 in the Seal of Command build). The best slow weapon with its best Seal (Sword of Zeal, Seal of Command) gives 1,119, 5% less. Hand of Edward the Odd has +90 spell damage, and the Holy spells give most of the tank threat.
-- **A fast weapon increases the damage taken.** With Hand of Edward the Odd, the boss swings 81.4 times in 3 min, against 79 with a 2.4–2.8 sec weapon. The damage taken is 3% more (317 against 307–309).
-- **Log.** `logs/seals_weapons_6084403a9.log` (13 November: `logs/seals_weapons_8c7b5a5f5.log`).
+- **Seal of Righteousness and Seal of Command increase with a slow weapon.** With a 2.8 sec weapon, Seal of Righteousness gives +2.3% and Seal of Command +3.7% against Seal of Fury. With a 1.5–1.6 sec weapon, Seal of Righteousness gives −1.1 to −1.8%, and Seal of Command −8 to −12%.
+- **The change point is at approximately 2 sec for Seal of Righteousness and 2.4–2.5 sec for Seal of Command.** Above this speed, the Seal is better than Seal of Fury with the same weapon.
+- **The weapon is more important than the Seal.** Hand of Edward the Odd with Seal of Fury stays the best (1,502 in the Seal of Command build). Flurry Axe is almost equal (1,500). The best slow weapon with its best Seal (Sword of Zeal, Seal of Command) gives 1,410, 6% less. Hand of Edward the Odd has +90 spell damage, and the Holy spells give most of the tank threat.
+- **A fast weapon increases the damage taken.** With Hand of Edward the Odd, the boss swings 79.6 times in 3 min, against 77–79 with a 2.4–2.8 sec weapon. The damage taken is 1% more (285 against 281–283).
+- **Log.** `logs/seals_weapons_dc09e002f.log` (15 November: `logs/seals_weapons_6084403a9.log`, 13 November: `logs/seals_weapons_8c7b5a5f5.log`).
 
 ## 7. Groups of enemies
 

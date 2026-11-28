@@ -1,0 +1,167 @@
+# Same settings as seals_dc09e002f.log, main hand (slot 14 of FEEDBACK_ITEMS) replaced by WPN, no proposals. WPN: 2243 Hand of Edward the Odd 1.6, 12794 Masterwork Stormhammer 1.6, 871 Flurry Axe 1.5, 13182 Phase Blade 2.1, 18683 Hammer of the Vesper 2.5, 12797 Frostguard 2.8, 6622 Sword of Zeal 2.8, 18048 Mastersmith's Hammer 2.4, 281586 Elderwild Construction Hammer 2.4, 276404 Masterwork Crimson Hammer 2.4, 11684 Ironfoe 2.4.
+### W | WPN=2243 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=37.97 std=4.72
+RESULT dur=180 propose="" tps=1469.9 dps=595.3 dtps=284.6 swings=79.6 hit=3.8% miss=10.8% dodge=17.3% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=2243 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=40.64 std=4.78
+RESULT dur=180 propose="" tps=1452.5 dps=588.4 dtps=303.0 swings=79.6 hit=3.9% miss=10.8% dodge=17.3% parry=13.6% block=43.2% crit=0.8% crush=10.4%
+### W | WPN=2243 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=37.89 std=4.69
+RESULT dur=180 propose="" tps=1502.4 dps=608.1 dtps=284.0 swings=79.6 hit=3.9% miss=10.8% dodge=17.4% parry=13.7% block=43.3% crit=0.8% crush=10.1%
+### W | WPN=2243 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=40.66 std=4.81
+RESULT dur=180 propose="" tps=1483.9 dps=600.7 dtps=303.2 swings=79.6 hit=3.9% miss=10.8% dodge=17.3% parry=13.7% block=43.2% crit=0.8% crush=10.4%
+### W | WPN=2243 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=40.91 std=4.82
+RESULT dur=180 propose="" tps=1363.1 dps=552.8 dtps=305.1 swings=80.3 hit=4.0% miss=10.8% dodge=17.3% parry=13.7% block=43.2% crit=0.8% crush=10.2%
+### W | WPN=12794 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=38.22 std=4.68
+RESULT dur=180 propose="" tps=1419.3 dps=583.0 dtps=286.5 swings=79.5 hit=4.0% miss=10.8% dodge=17.3% parry=13.6% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=12794 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=40.66 std=4.94
+RESULT dur=180 propose="" tps=1403.2 dps=576.4 dtps=303.0 swings=79.5 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.2% crit=0.8% crush=10.3%
+### W | WPN=12794 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=38.16 std=4.66
+RESULT dur=180 propose="" tps=1449.9 dps=595.3 dtps=286.1 swings=79.5 hit=4.0% miss=10.8% dodge=17.3% parry=13.6% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=12794 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=40.67 std=4.91
+RESULT dur=180 propose="" tps=1433.4 dps=588.5 dtps=303.1 swings=79.5 hit=4.1% miss=10.8% dodge=17.2% parry=13.7% block=43.2% crit=0.8% crush=10.2%
+### W | WPN=12794 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=40.83 std=4.84
+RESULT dur=180 propose="" tps=1331.8 dps=547.7 dtps=305.1 swings=80.3 hit=4.0% miss=10.9% dodge=17.3% parry=13.7% block=43.2% crit=0.8% crush=10.2%
+### W | WPN=871 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=38.74 std=4.88
+RESULT dur=180 propose="" tps=1468.1 dps=601.2 dtps=290.7 swings=80.4 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=871 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=41.18 std=4.89
+RESULT dur=180 propose="" tps=1441.4 dps=590.8 dtps=306.5 swings=80.4 hit=4.0% miss=10.7% dodge=17.2% parry=13.7% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=871 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=38.64 std=4.84
+RESULT dur=180 propose="" tps=1500.1 dps=613.8 dtps=290.1 swings=80.4 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=871 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=41.15 std=4.87
+RESULT dur=180 propose="" tps=1472.6 dps=603.1 dtps=306.2 swings=80.4 hit=4.0% miss=10.7% dodge=17.3% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=871 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=41.55 std=4.98
+RESULT dur=180 propose="" tps=1327.2 dps=543.3 dtps=309.0 swings=81.1 hit=4.0% miss=10.9% dodge=17.2% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=13182 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=37.12 std=4.55
+RESULT dur=180 propose="" tps=1356.3 dps=558.3 dtps=284.9 swings=78.7 hit=4.0% miss=10.7% dodge=17.2% parry=13.6% block=43.1% crit=0.8% crush=10.4%
+### W | WPN=13182 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.01 std=4.56
+RESULT dur=180 propose="" tps=1367.8 dps=562.9 dtps=298.8 swings=78.7 hit=4.0% miss=10.7% dodge=17.4% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=13182 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=37.09 std=4.55
+RESULT dur=180 propose="" tps=1384.3 dps=569.4 dtps=284.7 swings=78.7 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.1% crit=0.8% crush=10.4%
+### W | WPN=13182 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.04 std=4.53
+RESULT dur=180 propose="" tps=1396.5 dps=574.5 dtps=299.3 swings=78.7 hit=4.0% miss=10.7% dodge=17.4% parry=13.6% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=13182 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.42 std=4.52
+RESULT dur=180 propose="" tps=1349.6 dps=557.1 dtps=302.2 swings=79.5 hit=4.0% miss=10.9% dodge=17.2% parry=13.6% block=43.3% crit=0.8% crush=10.1%
+### W | WPN=18683 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=36.61 std=4.26
+RESULT dur=180 propose="" tps=1338.1 dps=555.3 dtps=281.7 swings=78.2 hit=4.0% miss=10.9% dodge=17.1% parry=13.7% block=43.2% crit=0.8% crush=10.2%
+### W | WPN=18683 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=38.80 std=4.47
+RESULT dur=180 propose="" tps=1361.5 dps=564.6 dtps=297.4 swings=78.2 hit=4.0% miss=10.8% dodge=17.2% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=18683 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=36.60 std=4.25
+RESULT dur=180 propose="" tps=1365.3 dps=566.3 dtps=281.7 swings=78.2 hit=4.0% miss=10.9% dodge=17.1% parry=13.7% block=43.2% crit=0.8% crush=10.3%
+### W | WPN=18683 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=38.86 std=4.47
+RESULT dur=180 propose="" tps=1389.5 dps=576.0 dtps=297.8 swings=78.2 hit=4.0% miss=10.8% dodge=17.2% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=18683 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.04 std=4.54
+RESULT dur=180 propose="" tps=1383.0 dps=575.8 dtps=299.0 swings=78.9 hit=4.0% miss=10.9% dodge=17.3% parry=13.8% block=43.0% crit=0.8% crush=10.2%
+### W | WPN=12797 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=37.47 std=4.64
+RESULT dur=180 propose="" tps=1327.2 dps=552.7 dtps=280.9 swings=77.3 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=12797 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.44 std=4.58
+RESULT dur=180 propose="" tps=1357.6 dps=564.9 dtps=294.6 swings=77.3 hit=4.0% miss=10.7% dodge=17.3% parry=13.7% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=12797 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=37.45 std=4.64
+RESULT dur=180 propose="" tps=1355.0 dps=564.0 dtps=280.7 swings=77.3 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.3% crit=0.8% crush=10.3%
+### W | WPN=12797 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.46 std=4.58
+RESULT dur=180 propose="" tps=1386.0 dps=576.4 dtps=294.7 swings=77.4 hit=4.0% miss=10.7% dodge=17.3% parry=13.7% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=12797 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.76 std=4.51
+RESULT dur=180 propose="" tps=1406.2 dps=587.5 dtps=297.9 swings=78.2 hit=4.0% miss=10.8% dodge=17.2% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=6622 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=37.27 std=4.48
+RESULT dur=180 propose="" tps=1332.8 dps=556.3 dtps=280.7 swings=78.0 hit=4.0% miss=10.9% dodge=17.2% parry=13.5% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=6622 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.09 std=4.52
+RESULT dur=180 propose="" tps=1363.7 dps=568.6 dtps=293.8 swings=78.0 hit=3.9% miss=10.8% dodge=17.3% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=6622 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=37.22 std=4.48
+RESULT dur=180 propose="" tps=1360.1 dps=567.5 dtps=280.3 swings=78.0 hit=4.0% miss=10.9% dodge=17.2% parry=13.5% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=6622 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.14 std=4.53
+RESULT dur=180 propose="" tps=1392.9 dps=580.6 dtps=294.3 swings=78.0 hit=3.9% miss=10.8% dodge=17.3% parry=13.7% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=6622 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.66 std=4.54
+RESULT dur=180 propose="" tps=1410.2 dps=590.6 dtps=298.3 swings=78.8 hit=4.0% miss=10.7% dodge=17.4% parry=13.5% block=43.2% crit=0.8% crush=10.4%
+### W | WPN=18048 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=36.77 std=4.53
+RESULT dur=180 propose="" tps=1370.9 dps=559.7 dtps=281.9 swings=78.3 hit=4.0% miss=10.8% dodge=17.2% parry=13.6% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=18048 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.10 std=4.45
+RESULT dur=180 propose="" tps=1389.2 dps=567.0 dtps=298.8 swings=78.3 hit=4.1% miss=10.7% dodge=17.2% parry=13.7% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=18048 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=36.73 std=4.53
+RESULT dur=180 propose="" tps=1398.8 dps=570.8 dtps=281.5 swings=78.3 hit=4.0% miss=10.7% dodge=17.2% parry=13.6% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=18048 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.12 std=4.46
+RESULT dur=180 propose="" tps=1418.4 dps=578.6 dtps=298.9 swings=78.3 hit=4.1% miss=10.7% dodge=17.2% parry=13.7% block=43.4% crit=0.8% crush=10.2%
+### W | WPN=18048 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.35 std=4.54
+RESULT dur=180 propose="" tps=1385.2 dps=567.4 dtps=300.3 swings=78.9 hit=4.0% miss=10.8% dodge=17.2% parry=13.8% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=281586 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=36.88 std=4.49
+RESULT dur=180 propose="" tps=1364.3 dps=557.5 dtps=281.2 swings=78.3 hit=3.9% miss=10.9% dodge=17.3% parry=13.7% block=43.2% crit=0.8% crush=10.2%
+### W | WPN=281586 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.25 std=4.59
+RESULT dur=180 propose="" tps=1385.2 dps=565.5 dtps=298.9 swings=78.3 hit=4.0% miss=10.8% dodge=17.1% parry=13.6% block=43.5% crit=0.8% crush=10.1%
+### W | WPN=281586 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=36.81 std=4.50
+RESULT dur=180 propose="" tps=1392.9 dps=568.8 dtps=280.9 swings=78.3 hit=3.9% miss=10.9% dodge=17.3% parry=13.6% block=43.2% crit=0.8% crush=10.3%
+### W | WPN=281586 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.28 std=4.59
+RESULT dur=180 propose="" tps=1414.1 dps=576.9 dtps=299.2 swings=78.3 hit=4.1% miss=10.8% dodge=17.1% parry=13.6% block=43.5% crit=0.8% crush=10.1%
+### W | WPN=281586 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.46 std=4.54
+RESULT dur=180 propose="" tps=1379.8 dps=565.2 dtps=300.4 swings=78.9 hit=4.0% miss=10.8% dodge=17.3% parry=13.6% block=43.2% crit=0.8% crush=10.3%
+### W | WPN=276404 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=36.79 std=4.47
+RESULT dur=180 propose="" tps=1343.5 dps=549.2 dtps=281.6 swings=78.3 hit=3.9% miss=10.9% dodge=17.2% parry=13.7% block=43.2% crit=0.8% crush=10.2%
+### W | WPN=276404 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.10 std=4.57
+RESULT dur=180 propose="" tps=1364.3 dps=557.2 dtps=298.9 swings=78.3 hit=4.0% miss=10.8% dodge=17.1% parry=13.6% block=43.5% crit=0.8% crush=10.1%
+### W | WPN=276404 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=36.73 std=4.48
+RESULT dur=180 propose="" tps=1371.5 dps=560.3 dtps=281.4 swings=78.3 hit=3.9% miss=10.9% dodge=17.3% parry=13.6% block=43.3% crit=0.8% crush=10.3%
+### W | WPN=276404 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.13 std=4.57
+RESULT dur=180 propose="" tps=1392.6 dps=568.4 dtps=299.2 swings=78.3 hit=4.1% miss=10.8% dodge=17.1% parry=13.6% block=43.5% crit=0.8% crush=10.1%
+### W | WPN=276404 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=39.31 std=4.52
+RESULT dur=180 propose="" tps=1360.9 dps=557.6 dtps=300.4 swings=78.9 hit=4.0% miss=10.8% dodge=17.3% parry=13.6% block=43.2% crit=0.8% crush=10.3%
+### W | WPN=11684 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=37.72 std=4.43
+RESULT dur=180 propose="" tps=1379.1 dps=576.5 dtps=283.4 swings=78.5 hit=4.0% miss=10.7% dodge=17.4% parry=13.5% block=43.3% crit=0.8% crush=10.3%
+### W | WPN=11684 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=39.88 std=4.61
+RESULT dur=180 propose="" tps=1398.6 dps=584.0 dtps=298.5 swings=78.4 hit=4.0% miss=10.8% dodge=17.3% parry=13.5% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=11684 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=37.67 std=4.43
+RESULT dur=180 propose="" tps=1407.7 dps=588.1 dtps=283.0 swings=78.5 hit=4.0% miss=10.7% dodge=17.4% parry=13.5% block=43.3% crit=0.8% crush=10.3%
+### W | WPN=11684 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=39.88 std=4.58
+RESULT dur=180 propose="" tps=1428.5 dps=596.2 dtps=298.7 swings=78.4 hit=4.0% miss=10.8% dodge=17.3% parry=13.5% block=43.3% crit=0.8% crush=10.2%
+### W | WPN=11684 FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=40.13 std=4.64
+RESULT dur=180 propose="" tps=1417.9 dps=596.1 dtps=300.5 swings=79.1 hit=4.0% miss=10.9% dodge=17.3% parry=13.6% block=43.2% crit=0.8% crush=10.2%
+DONE
