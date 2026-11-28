@@ -157,14 +157,14 @@ The wowsims rotation uses plan 1 + 3: 1 swing with Seal of Righteousness, then 3
 
 | Seal plan | wowsims: live, full buffs, 2 min | Model: damage | Model: mana each sec | Model: mana empty after |
 | --- | --- | --- | --- | --- |
-| 1 + 3 (wowsims rotation) | 910 DPS | 100% | 27.8 | 3 min 43 sec |
-| 1 + 2 | −0.6% | 99.2% | 35.6 | 2 min 21 sec |
-| 2 + 2 | −1.9% | 97.5% | 27.8 | 3 min 43 sec |
-| 1 + 1 (a Seal change after each swing) | −3.0% | 97.5% | 51.2 | 1 min 21 sec |
-| 3 + 1 | −5.3% | 94.9% | 27.8 | 3 min 43 sec |
+| 1 + 3 (wowsims rotation) | 939 DPS | 100% | 27.8 | 3 min 43 sec |
+| 1 + 2 | +0.2% | 99.2% | 35.6 | 2 min 21 sec |
+| 2 + 2 | −2.2% | 97.5% | 27.8 | 3 min 43 sec |
+| 1 + 1 (a Seal change after each swing) | −1.3% | 97.5% | 51.2 | 1 min 21 sec |
+| 3 + 1 | −6.0% | 94.9% | 27.8 | 3 min 43 sec |
 | Seal of Command only | — | 85.7% | 10.2 | No limit |
 
-- **Plan 1 + 3 is the best plan.** A copy of Seal of Command has more value than a copy of Seal of Righteousness.
+- **Plan 1 + 3 is the best plan.** Plan 1 + 2 gives +0.2% in wowsims (commit dc09e002f0), in the noise of the sim, but it uses more mana. A copy of Seal of Command has more value than a copy of Seal of Righteousness.
 - **At fresh 60, plan 1 + 3 lasts for a 3 min fight.** In a 5 min fight, plan 3 + 3 is the best (−2.5%). In Naxxramas, plan 1 + 3 lasts 5 min.
 - **In wowsims, the mana lasts 5 min,** because the consumables include Major Mana Potion.
 - **A 20% Seal cost decrease on Unsealed Wrath (W29)** gives 0% in a 2 min fight and +2.6% in a 5 min fight (model). In wowsims, it gives −0.2% to +0.9%.

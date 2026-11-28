@@ -18,18 +18,23 @@ SEAL = {"R": ("seal_of_righteousness", "seal_of_righteousness_20293", "echo_of_r
         "W": ("seal_of_wisdom", "seal_of_wisdom_20357", "echo_of_wisdom"),
         "L": ("seal_of_light", "seal_of_light_20349", "echo_of_light"),
         "J": ("seal_of_justice", "seal_of_justice", "echo_of_justice")}
-SOC_STACKS = "aura(echo_of_righteousness).num_stacks(include_reaction_time=true) >= 1"
-SOR_STACKS = "aura(echo_of_command).num_stacks(include_reaction_time=true) == 3"
-assert SOC_STACKS in base and SOR_STACKS in base
+# 28 November 2026: wowsims dc09e002f0 has a new default APL. The stack counts are now the APL variables
+# "Max Seal of Righteousness Stacks" (1) and "Max Seal of Command Stacks" (3). A plan sets these two values, and
+# replaces the casts, the auras and the copy auras of the two Seals.
+VR = "var ${Max Seal of Righteousness Stacks} = 1"
+VC = "var ${Max Seal of Command Stacks} = 3"
+assert VR in base and VC in base
 
 def plan(a, r, b, c):
     """Seal b (role of Seal of Command) after r copies of Seal a; Seal a (role of Righteousness) after c copies of b."""
-    t = base.replace(SOC_STACKS, "@A_ECHO@ >= %d" % r).replace(SOR_STACKS, "@B_ECHO@ >= %d" % c)
-    t = (t.replace("aura(seal_of_command_20920)", "@B_AURA@").replace("aura(seal_of_righteousness_20293)", "@A_AURA@")
-          .replace("cast seal_of_command", "@B_CAST@").replace("cast seal_of_righteousness", "@A_CAST@"))
+    t = base.replace(VR, VR[:-1] + str(r)).replace(VC, VC[:-1] + str(c))
+    t = (t.replace("seal_of_command_20920", "@B_AURA@").replace("seal_of_righteousness_20293", "@A_AURA@")
+          .replace("echo_of_command", "@B_ECHO@").replace("echo_of_righteousness", "@A_ECHO@")
+          .replace("cast seal_of_command", "@B_CAST@").replace("cast seal_of_righteousness", "@A_CAST@")
+          .replace("spell(seal_of_command)", "@B_SPELL@").replace("spell(seal_of_righteousness)", "@A_SPELL@"))
     for k, s in (("A", SEAL[a]), ("B", SEAL[b])):
-        t = (t.replace("@%s_ECHO@" % k, "aura(%s).num_stacks(include_reaction_time=true)" % s[2])
-              .replace("@%s_AURA@" % k, "aura(%s)" % s[1]).replace("@%s_CAST@" % k, "cast " + s[0]))
+        t = (t.replace("@%s_ECHO@" % k, s[2]).replace("@%s_AURA@" % k, s[1])
+              .replace("@%s_CAST@" % k, "cast " + s[0]).replace("@%s_SPELL@" % k, "spell(%s)" % s[0]))
     return t
 
 def only(x):

@@ -44,7 +44,7 @@ The live version changes most of the Retribution tree. Unsealed Wrath replaces T
 
   The search of 12 November gives a new set with Warblade of Caer Darrow: +0.8% (841 → 848). Commit 129fcd89e gives Hand of Justice its full proc chance only against Dwarves: −2.1% (848 → 831). The evening search takes Demonshear: +0.9% (831 → 838). The hotfixes of 11 November make the judgements ranged attacks. Thus, they no longer trigger melee weapon procs. The late hotfix of 13 November makes Judgement of Command a melee attack again.
 
-  Judgement of Righteousness and Judgement of Fury stay ranged. With the Two-Handed Weapon Specialization fix of commit 8c7b5a5f5, the value was 831 (825 with all three judgements ranged). Commit 6084403a9 (15 November) makes the Seals proc from the Windfury Totem strike: +6.1% (831 → 882). wowsims now has the ranged judgements itself. The search of 15 November takes Counterattack Lodestone in place of Hand of Justice, with the same value (882). Commit ad6b13af8 (18 November) changes the proc rates of many items: −0.2% with the same set. The search of 18 November takes Destiny: +2.7% (882 → 905). In the evening of 18 November, all specs take enchants with the same rules (no raid source, no Revered or Exalted reputation source, phase 1 only). Retribution takes Superior Strength on the bracers in place of Healing Power: +0.6% (905 → 910). Commit dc09e002f0 (27 November) gives Judgement of Command one weapon proc roll for each hit, not two. With the same set, the value is 915. The search of 28 November takes three pieces of Justice Battlegear (a new crafted Blacksmithing set) and Chained Essence of Eranikus: +2.5% (915 → 939). The model gives the increase with gear. The pure average table uses 939. The six item pool sets open in wowsims from the [item pool sets](https://ralgathor.github.io/forever-paladin-feedback/sets/) page. The Seal plan tables below come from commit 8298ab833 with the item pool set of 4 November (910 DPS).
+  Judgement of Righteousness and Judgement of Fury stay ranged. With the Two-Handed Weapon Specialization fix of commit 8c7b5a5f5, the value was 831 (825 with all three judgements ranged). Commit 6084403a9 (15 November) makes the Seals proc from the Windfury Totem strike: +6.1% (831 → 882). wowsims now has the ranged judgements itself. The search of 15 November takes Counterattack Lodestone in place of Hand of Justice, with the same value (882). Commit ad6b13af8 (18 November) changes the proc rates of many items: −0.2% with the same set. The search of 18 November takes Destiny: +2.7% (882 → 905). In the evening of 18 November, all specs take enchants with the same rules (no raid source, no Revered or Exalted reputation source, phase 1 only). Retribution takes Superior Strength on the bracers in place of Healing Power: +0.6% (905 → 910). Commit dc09e002f0 (27 November) gives Judgement of Command one weapon proc roll for each hit, not two. With the same set, the value is 915. The search of 28 November takes three pieces of Justice Battlegear (a new crafted Blacksmithing set) and Chained Essence of Eranikus: +2.5% (915 → 939). The model gives the increase with gear. The pure average table uses 939. The six item pool sets open in wowsims from the [item pool sets](https://ralgathor.github.io/forever-paladin-feedback/sets/) page. The Seal plan tables below come from commit dc09e002f0 with the item pool set of 28 November and its enchants (939 DPS).
 - **Increase with gear.** Retribution damage increases less with gear than Fury damage: ×1.65 against ×1.73 from fresh level 60 to Naxxramas. Fixed base values of the Seals, Judgement and Holy Strike cause this (see Analysis, Damage, part 3).
 - **Pure average.** wowsims Forever, with the same pre-raid item pool, enchants and consumables for each spec (Analysis, Damage, part 7). The pure sets come from new searches on master commits 3633d376a (11 November 2026, 464 new items) and 52471a100 (12 November, 69 new items). Five more searches ran. They used 129fcd89e (12 November, evening, Hand of Justice and Ironfoe change), 8c7b5a5f5 (13 November, 46 new items), 6084403a9 (15 November, 98 new items), ad6b13af8 (18 November, new item proc rates) and dc09e002f0 (27 November, crafted class sets). The searches also try all weapons and other items with a proc effect that wowsims implements, for example Ironfoe and Flurry Axe.
 
@@ -72,16 +72,16 @@ The live version changes most of the Retribution tree. Unsealed Wrath replaces T
 
 | Seal plan | wowsims: full buffs, 2 min | Model: damage | Model: mana each sec | Model: mana empty after |
 | --- | --- | --- | --- | --- |
-| 1 + 3 (wowsims rotation) | 910 DPS | 100% | 27.8 | 3 min 43 sec |
-| 1 + 2 | 905 (−0.6%) | 99.2% | 35.6 | 2 min 21 sec |
-| 2 + 2 | 893 (−1.9%) | 97.5% | 27.8 | 3 min 43 sec |
-| 1 + 1 (a Seal change after each swing) | 883 (−3.0%) | 97.5% | 51.2 | 1 min 21 sec |
-| 3 + 3 | 886 (−2.6%) | 97.5% | 19.9 | 8 min 45 sec |
-| 3 + 1 | 862 (−5.3%) | 94.9% | 27.8 | 3 min 43 sec |
+| 1 + 3 (wowsims rotation) | 939 DPS | 100% | 27.8 | 3 min 43 sec |
+| 1 + 2 | 940 (+0.2%) | 99.2% | 35.6 | 2 min 21 sec |
+| 2 + 2 | 918 (−2.2%) | 97.5% | 27.8 | 3 min 43 sec |
+| 1 + 1 (a Seal change after each swing) | 926 (−1.3%) | 97.5% | 51.2 | 1 min 21 sec |
+| 3 + 3 | 907 (−3.3%) | 97.5% | 19.9 | 8 min 45 sec |
+| 3 + 1 | 883 (−6.0%) | 94.9% | 27.8 | 3 min 43 sec |
 | Seal of Command only | — | 85.7% | 10.2 | No limit |
 
 - **Model columns.** Fresh level 60, Blessing of Wisdom, no consumables.
-- **Result.** Plan 1 + 3 gives the most damage, with half the Seal casts of plan 1 + 1. A copy of Seal of Command has more value than a copy of Seal of Righteousness. Thus, plan 3 + 1 is the weakest plan with copies.
+- **Result.** Plans 1 + 3 and 1 + 2 give the most damage. The difference (+0.2% for 1 + 2) is in the noise of the sim, and plan 1 + 3 uses less mana (model). A copy of Seal of Command has more value than a copy of Seal of Righteousness. Thus, plan 3 + 1 is the weakest plan with copies.
 - **Mana.** At fresh level 60, plan 1 + 3 lasts for a 3 min fight. In a 5 min fight, plan 3 + 3 is the best: −2.5% (model). From Molten Core, plan 1 + 3 is the best in a 5 min fight. The mana costs 2.0% in Molten Core, 0.7% in Blackwing Lair and 0% in Naxxramas. With Reverence 50% (C-H1), plan 1 + 3 lasts 5 min 20 sec at fresh level 60. It is then the best plan at all gear levels.
 - **The pure average table above uses plan 1 + 3 and no mana limit.** The start value (939) comes from wowsims with the same plan.
 - **Spell data.** Unsealed Wrath has a Seal cost effect at 0% (wowsims spell data, spell 1310735). A −20% value, as Twist of Light had, gives 0% in a 2 min fight and +2.6% in a 5 min fight (model). Plan 1 + 3 then lasts 5 min 40 sec.
@@ -90,30 +90,31 @@ The live version changes most of the Retribution tree. Unsealed Wrath replaces T
 
 | Second Seal | Full buffs, 2 min | No buffs and no consumables, 5 min |
 | --- | --- | --- |
-| Righteousness | 910 DPS | 287 DPS (mana empty after 1 min 2 sec) |
-| Fury | 883 (−3.0%) | 267 (−7.1%) |
-| Light | 795 (−13%) | 217 (−24%) |
-| Wisdom | 793 (−13%) | 332 (+16%, mana empty after 3 min 46 sec) |
-| Justice | 793 (−13%) | 222 (−23%) |
+| Righteousness | 939 DPS | 316 DPS (mana empty after 1 min 1 sec) |
+| Fury | 921 (−1.9%) | 274 (−13%) |
+| Light | 883 (−5.9%) | 265 (−16%) |
+| Wisdom | 883 (−5.9%) | 345 (+9%, mana empty after 1 min 29 sec) |
+| Justice | 884 (−5.8%) | 260 (−18%) |
 
-- **With buffs, Seal of Righteousness is the best second Seal.** Lean buffs, 5 min: Righteousness 675, Fury 659 (−2.4%), Wisdom 607 (−10%).
-- **Without buffs, Seal of Wisdom is the best second Seal in long fights.** Its copies return mana, thus the Seal changes continue for all of the fight. In a 2 min fight, Wisdom is 9% above Righteousness (342 and 313).
+- **With buffs, Seal of Righteousness is the best second Seal.** Lean buffs, 5 min: Righteousness 710, Fury 696 (−2.0%), Wisdom 675 (−4.9%).
+- **Without buffs, Seal of Wisdom is the best second Seal in long fights.** Its copies return mana, thus the Seal changes continue for all of the fight. In a 2 min fight, Wisdom is 6% above Righteousness (353 and 333).
 
 **Plans without Seal of Command (wowsims).** "Fury 1 + Righteousness 3" is 1 swing with Seal of Fury, then 3 swings with Seal of Righteousness.
 
 | Plan | Full buffs, 2 min | No buffs and no consumables, 5 min |
 | --- | --- | --- |
-| Righteousness 1 + Command 3 (wowsims rotation) | 910 DPS | 287 DPS |
-| Fury 1 + Righteousness 3 | 801 (−12%) | 242 (−16%) |
-| Righteousness 1 + Fury 1 | 771 (−15%) | 232 (−19%) |
-| Command only | 767 (−16%) | 241 (−16%) |
-| Righteousness 1 + Fury 3 | 760 (−16%) | 237 (−17%) |
-| Righteousness only | 729 (−20%) | 233 (−19%) |
-| Wisdom 1 + Righteousness 3 | 723 (−21%) | 295 (+3%) |
-| Fury only | 679 (−25%) | 209 (−27%) |
+| Righteousness 1 + Command 3 (wowsims rotation) | 939 DPS | 316 DPS |
+| Command only | 823 (−12%) | 266 (−16%) |
+| Fury 1 + Righteousness 3 | 815 (−13%) | 262 (−17%) |
+| Wisdom 1 + Righteousness 3 | 782 (−17%) | 319 (+1%) |
+| Righteousness only | 746 (−20%) | 252 (−20%) |
+| Righteousness 1 + Fury 1 | 659 (−30%) | 228 (−28%) |
+| Righteousness 1 + Fury 3 | 655 (−30%) | 220 (−30%) |
+| Fury only | 599 (−36%) | 194 (−39%) |
 
-- **Each plan without Seal of Command is 12% or more below the wowsims rotation with buffs.** Seal of Command copies are the main value of Unsealed Wrath.
-- **Two Seals give more than one Seal.** Fury 1 + Righteousness 3 is 10% above Righteousness only, because each Fury swing releases 3 Righteousness copies.
+- **Each plan without Seal of Command is 13% or more below the wowsims rotation with buffs.** Seal of Command copies are the main value of Unsealed Wrath.
+- **Two Seals give more than one Seal.** Fury 1 + Righteousness 3 is 9% above Righteousness only, because each Fury swing releases 3 Righteousness copies.
+- **No Judgement under Seal of Fury.** Since commit dc09e002f0, the wowsims rotation casts no Judgement while Seal of Fury is active, because Judgement of Fury taunts. Thus, the plans with Seal of Fury on 2 or more swings of 4 lose the most (−30% to −36%). Logs: `models/wowsims-b2/logs/seal_plans_dc09e002f_pool.log` (commit dc09e002f0) and `seal_plans_8298ab833_pool.log` (commit 8298ab833, the values until 28 November).
 
 ## wowsims check
 
