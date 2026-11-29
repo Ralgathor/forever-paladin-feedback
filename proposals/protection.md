@@ -32,7 +32,7 @@ The live version changes most of the Protection tree. Righteous Fury now increas
 - **Change.** Only the Holy Shield trigger is new. If Redoubt is active, a new trigger sets it again to 10 sec and 5 blocks.
 - **Why.** It removes most crushing blows (see Analysis, Crushing blows).
 - **Live.** The live version gives Redoubt 6–30% again (beta of 18 October: 4–20%). Holy Shield is now in row 5.
-- **Value (wowsims, live version).** With Holy Shield (30%) and Redoubt 5/5 (30%), block from talents can be 60%. This removes almost all crushing blows: 10.2% → 1.1% of the boss attacks. The Warrior has 1.0%. Thus, 60% is not too much. Keep 6–30% (see Protection, wowsims check).
+- **Value (wowsims, live version).** With Holy Shield (30%) and Redoubt 5/5 (30%), block from talents can be 60%. This removes almost all crushing blows: 10.1% → 1.1% of the boss attacks. The Warrior has 1.0%. Thus, 60% is not too much. Keep 6–30% (see Protection, wowsims check).
 - **Other specs.** Holy and Retribution can take Holy Shield with 20 Protection points. Then their Redoubt also starts with each Holy Shield.
 
 ## C-P5. Shoulder the Burden (baseline spell)

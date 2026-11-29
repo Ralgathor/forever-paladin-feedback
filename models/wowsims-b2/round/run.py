@@ -145,8 +145,8 @@ COMMANDS = {
                      'item pool Shockadin set (tank_gear/set_shock.json), 3 min, 3,000 iterations.'),
     # Pure damage average (Analysis, Damage, parts 1 and 7): writes matched_gear/ec_results.json, no log.
     # Needs the spec dumps of setup.sh (/tmp/zzdump). Then run models/beta-30-oct/retribution_b2.py.
-    'pure_average': (None, [], 'cd matched_gear && python3 enchants_consumables.py && mkdir -p /tmp/ms/solo && python3 solo.py ec_jobs.json /tmp/ms/ec_out.json'
-                     ' && python3 ../round/ec_summary.py /tmp/ms/ec_out.json ec_results.json',
+    'pure_average': (None, [], 'cd matched_gear && python3 enchants_consumables.py && rm -rf /tmp/ms/solo && mkdir -p /tmp/ms/solo && python3 solo.py ec_jobs.json /tmp/ms/ec_out.json'
+                     ' && python3 ../round/ec_summary.py ec_jobs.json /tmp/ms/ec_out.json ec_results.json',
                      'pure damage specs, item pool sets, enchants and consumables, 10,000 iterations'),
 }
 
