@@ -1,14 +1,14 @@
-# wowsims links of the tank and builds sets (28 November 2026)
+# wowsims links of the tank and builds sets (28 November 2026, Paladin threat set of 29 November)
 
 The `sets/` pages at the root of the repository open these sets in wowsims Forever: https://ralgathor.github.io/forever-paladin-feedback/sets/
 
-| Page | Sim | Check on commit dc09e002f0 |
+| Page | Sim | Check (commit dc09e002f0; item pool tank sets: commit a0c26b1758) |
 | --- | --- | --- |
-| tank-pool-protection-paladin.html | feedback_prot_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_prot.json | 1,469.9 threat per sec |
-| tank-pool-protection-warrior.html | feedback_warrior_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_war.json | 1,952.5 threat per sec |
+| tank-pool-protection-paladin.html | feedback_prot_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_prot.json | 1,453.2 threat per sec |
+| tank-pool-protection-warrior.html | feedback_warrior_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_war.json | 1,920.6 threat per sec |
 | tank-pool-bear-druid.html | feedback_bear_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_bear.json | 2,699.3 threat per sec |
-| tank-surv-protection-paladin.html | feedback_prot_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_prot_surv.json | 1,290.1 threat per sec |
-| tank-surv-protection-warrior.html | feedback_warrior_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_war_surv.json | 1,596.8 threat per sec |
+| tank-surv-protection-paladin.html | feedback_prot_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_prot_surv.json | 1,277.3 threat per sec |
+| tank-surv-protection-warrior.html | feedback_warrior_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_war_surv.json | 1,566.6 threat per sec |
 | tank-surv-bear-druid.html | feedback_bear_test.go, `FEEDBACK_DUR=180`, `FEEDBACK_ITEMS` of ../tank_gear/set_bear_surv.json | 2,489.8 threat per sec |
 | tank-protection-paladin.html | feedback_prot_test.go, `FEEDBACK_DUR=180` | 1,052.6 threat per sec |
 | tank-protection-warrior.html | feedback_warrior_test.go, `FEEDBACK_DUR=180` | 1,881.2 threat per sec |
@@ -43,5 +43,7 @@ On 19 November 2026, the two Paladin item pool tank links come again from commit
 Later on 19 November 2026, the Paladin survival link comes again from commit ad6b13af8 with the same steps. The Paladin survival set now has the 5 pieces of Deathbone Guardian (`../tank_gear/search_sets.py`). The other links do not change.
 
 On 28 November 2026, all links come again from master commit dc09e002f0 (27 November) with the same steps. The searches of 28 November changed all six item pool tank sets, their enchants and the Retribution and Shockadin sets (`../tank_gear/README.md`, `../matched_gear/README.md`). The sets now have pieces of the crafted class sets of Forever, for example Justice Battleplate. The tank links have the full consumables with one elixir for each group. wowsims has no `prebis` Warrior set on this commit: the default Warrior link now has `prebis_balanced`, the wowsims default set (`../go/feedback_warrior_test.go`). On this commit, the wowsims Holy Shock talents of the test are not SB1. Thus, the Shockadin link now sets the SB1 talents (`FEEDBACK_TALENTS`).
+
+On 29 November 2026, the delta search on master commit a0c26b1758 changed the Paladin threat set: Bracers of Valor and Blackhand's Breadth (`../tank_gear/README.md`). Only `tank-pool-protection-paladin.html` changed, with the same steps on commit a0c26b1758. The other links stay. On this commit, the Warrior sets lose 1.6–1.9% threat, and the other sets do not change.
 
 The links have the live talents and no proposal. Since commit 9a8624af9, wowsims gives the Warrior and the Druid the threat multipliers of the hotfixes of 4 November (Defensive Stance +80%, Defiance 20%, Bear Form +115%). The Paladin default set link has the tank consumables of `feedbackConsumables` (`../go/feedback_prot_test.go`).

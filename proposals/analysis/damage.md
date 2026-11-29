@@ -32,6 +32,7 @@ All values are DPS on one level 63 boss. The start values come from wowsims (mas
 - **wowsims master dc09e002f0 (27 November) and new searches (28 November).** With the sets of 18 November, the pure average goes from 935.0 to 924.1, and Retribution from 919.5 to 918.2. Fury loses 5.7%, mostly from the Unbridled Wrath rule of 24 November. Judgement of Command now has one weapon proc roll for each hit (Retribution −0.8% since 24 November).
 
   New item, enchant and consumable searches then give the Demonology Warlock +10.1%, the Fire Mage +4.0%, Fury +3.7%, Retribution +2.8%, the Hunter +1.9% and the Combat Rogue +0.5%. Most new items are pieces of the new crafted class sets, for example Justice Battlegear and Demonheart Raiment. The pure average goes to 962.4, and Retribution to 943.6: 98% of the pure average and 97% of Fury (part 7). The test run value of Retribution goes from 910 to 939.
+- **wowsims master a0c26b1758 (29 November).** Only the Fire Mage changes: +0.4% with consumables (966.0 → 970.3). The commit raises the current mana before the pull when a consumable gives more maximum mana. The item and enchant searches change no damage set. The pure average goes to 963.2. Retribution stays at 98% of the pure average and 97% of Fury.
 - **The wowsims update of 1 November** gives Retribution +7% (848 → 906): a new rotation, the Unsealed Wrath fix and new weapon oils.
 - **The Holy Strike Seal trigger (C1) gives +5.2–5.7%.** With C1, Retribution has 103% of the pure average at fresh 60 and 99% in Naxxramas.
 - **C1 is withdrawn (2 November 2026).** On 2 November, it put Retribution 15–20 points above the target. On 9 November, the decision was to keep C1 withdrawn after the Windfury Totem rule. The C1 rows below stay for reference.
@@ -40,9 +41,9 @@ All values are DPS on one level 63 boss. The start values come from wowsims (mas
 
 ## 1. Against the pure average
 
-wowsims values with the same item pool, enchants and consumables for each spec (part 7). Fury Warrior 968, Combat Rogue 876, Hunter 937, Fire Mage 966, Demonology Warlock 1,065. The pure average is 962. Without the Rogue, it is 984. Retribution does 944 in the same runs.
+wowsims values with the same item pool, enchants and consumables for each spec (part 7). Fury Warrior 968, Combat Rogue 876, Hunter 937, Fire Mage 970, Demonology Warlock 1,065. The pure average is 963. Without the Rogue, it is 985. Retribution does 944 in the same runs.
 
-- **At fresh 60,** the live Retribution is 98% of the pure average and 97% of Fury. With C1 (withdrawn), it is 104% and 103%.
+- **At fresh 60,** the live Retribution is 98% of the pure average and 97% of Fury. With C1 (withdrawn), it is 103% and 103%.
 - **Without the Rogue,** the live version is 96%. C1 gives 101%.
 - **The tables use ratios.** Retribution (939, item pool set, full buffs and consumables, 2 min) is the start value. The other classes keep their ratio to Retribution in the same item pool runs.
 
@@ -51,11 +52,11 @@ The increase of Hunter, Mage and Warlock with gear is not known. The table uses 
 | Build | Fresh 60 | Pre-raid | Molten Core | Blackwing Lair | Naxxramas |
 | --- | --- | --- | --- | --- | --- |
 | **Live** | **98%** | **97%** | **97%** | **95%** | **94%** |
-| C1 (withdrawn) | 104% | 103% | 102% | 100% | 100% |
+| C1 (withdrawn) | 103% | 103% | 102% | 100% | 100% |
 | C1 (withdrawn), Sacred Arbiter +10% | 102% | 102% | 101% | 99% | 99% |
-| C1 (withdrawn), Sacred Arbiter +0% | 101% | 101% | 100% | 98% | 98% |
+| C1 (withdrawn), Sacred Arbiter +0% | 101% | 100% | 100% | 98% | 97% |
 | Live, no more spell damage on plate after fresh 60 | 98% | 95% | 93% | 89% | 87% |
-| C1 (withdrawn), no more spell damage on plate after fresh 60 | 104% | 101% | 98% | 94% | 92% |
+| C1 (withdrawn), no more spell damage on plate after fresh 60 | 103% | 101% | 98% | 94% | 92% |
 
 - **The live version is at the target or above it up to Blackwing Lair.** It is 3 points above at fresh 60, at the target in Blackwing Lair, and 1 point below in Naxxramas (94.3%). From 18 to 27 November, it was at the target in Naxxramas (94.6%). Before the enchant rules of 18 November evening, it was 1 point below in Naxxramas. On 13 November, it was below the target at all gear levels (94–90%). wowsims master 6084403a9 (15 November) gave most of the change: the Seals now proc from the Windfury Totem strike. Destiny (18 November) gives the rest.
 - **C1 puts Retribution above the target at all gear levels** (5–9 points). At fresh 60, Retribution with C1 is 2% below Fury.
@@ -68,12 +69,12 @@ The increase of Hunter, Mage and Warlock with gear is not known. The table uses 
 
 | Spec | Fresh 60 | Pre-raid | Molten Core | Blackwing Lair | Naxxramas |
 | --- | --- | --- | --- | --- | --- |
-| Demonology Warlock | 1,060 (111%) | 1,197 (111%) | 1,397 (112%) | 1,597 (112%) | 1,854 (113%) |
-| Fury Warrior | 963 (101%) | 1,096 (101%) | 1,253 (100%) | 1,443 (101%) | 1,666 (101%) |
-| Fire Mage | 961 (100%) | 1,086 (100%) | 1,267 (102%) | 1,449 (102%) | 1,682 (102%) |
-| **Pure average** | **958** | **1,081** | **1,248** | **1,425** | **1,647** |
+| Demonology Warlock | 1,060 (111%) | 1,197 (111%) | 1,397 (112%) | 1,597 (112%) | 1,854 (112%) |
+| Fire Mage | 966 (101%) | 1,091 (101%) | 1,273 (102%) | 1,455 (102%) | 1,690 (102%) |
+| Fury Warrior | 963 (100%) | 1,096 (101%) | 1,253 (100%) | 1,443 (101%) | 1,666 (101%) |
+| **Pure average** | **959** | **1,082** | **1,249** | **1,426** | **1,649** |
 | **Retribution, live** | **939 (98%)** | **1,051 (97%)** | **1,207 (97%)** | **1,352 (95%)** | **1,553 (94%)** |
-| Hunter | 933 (97%) | 1,054 (97%) | 1,230 (99%) | 1,406 (99%) | 1,632 (99%) |
+| Hunter | 933 (97%) | 1,054 (97%) | 1,230 (98%) | 1,406 (99%) | 1,632 (99%) |
 | Combat Rogue | 871 (91%) | 973 (90%) | 1,091 (87%) | 1,229 (86%) | 1,402 (85%) |
 
 - **Retribution is fourth at fresh 60, and fifth at the other gear levels.** At fresh 60, only the Hunter and the Rogue are below it. It has 97% of Fury and 89% of the Warlock. In Naxxramas, it has 93% of Fury and 84% of the Warlock.
@@ -241,13 +242,14 @@ Later on 12 November, master commit 129fcd89e decreases the Hand of Justice and 
 | Fury Warrior | 730 | 817 | 875 | 968 | 60.5 | 8 | [Fury Warrior set](https://ralgathor.github.io/forever-paladin-feedback/sets/fury-warrior.html) |
 | Hunter | 772 | 836 | 871 | 937 | 60.6 | 3 | [Hunter set](https://ralgathor.github.io/forever-paladin-feedback/sets/hunter.html) |
 | Demonology Warlock | 723 | 818 | 965 | 1,065 | 59.8 | 7 | [Demonology Warlock set](https://ralgathor.github.io/forever-paladin-feedback/sets/demonology-warlock.html) |
-| Fire Mage | 706 | 766 | 902 | 966 | 59.8 | 8 | [Fire Mage set](https://ralgathor.github.io/forever-paladin-feedback/sets/fire-mage.html) |
+| Fire Mage | 706 | 766 | 906 | 970 | 59.8 | 8 | [Fire Mage set](https://ralgathor.github.io/forever-paladin-feedback/sets/fire-mage.html) |
 | Combat Rogue | 704 | 753 | 823 | 876 | 59.4 | 6 | [Combat Rogue set](https://ralgathor.github.io/forever-paladin-feedback/sets/combat-rogue.html) |
-| **Pure average** | **727** | **798** | **887** | **962** | | | |
+| **Pure average** | **727** | **798** | **888** | **963** | | | |
 | **Retribution, live** | **704 (97%)** | **756 (95%)** | **888 (100%)** | **944 (98%)** | **60.5** | **8** | [Retribution set](https://ralgathor.github.io/forever-paladin-feedback/sets/retribution.html) |
 | Retribution, % of Fury | 96% | 93% | 101% | 97% | | | |
 
 - **Set links.** Each link opens the final set of the spec in wowsims, with enchants, consumables, raid buffs and the fight. Select Simulate to run it. A later wowsims version can give a different DPS. All six links: [item pool sets](https://ralgathor.github.io/forever-paladin-feedback/sets/).
+- **Master commit a0c26b1758 (29 November).** With the same sets, only the Fire Mage changes: +0.4% with consumables (902.1 → 906.3, both columns 966.0 → 970.3). The values without consumables do not change. The pure average goes from 962.4 to 963.2, and Retribution from 98.1% to 98.0%. The values on commit dc09e002f0: `ec_results_dc09e002f0.json`.
 - **Master commit dc09e002f0 (27 November) and the new searches (28 November).** Against commit ad6b13af8 (both columns): Demonology Warlock +13.0% (942.7 → 1,064.9), Fire Mage +4.2% (927.3 → 966.0), Retribution +2.6% (919.5 → 943.6) and Combat Rogue +1.2% (865.5 → 875.7). Hunter −1.4% (950.8 → 937.4) and Fury −2.1% (988.9 → 967.8). The pure average goes from 935.0 to 962.4, and Retribution from 98.3% to 98.1%. Retribution against Fury goes from 93.0% to 97.5%.
 - **Two causes (28 November).** With the sets of 18 November on commit dc09e002f0, Fury loses 5.7%, the Hunter 3.3% and Retribution 0.1%. The Demonology Warlock gains 2.6% and the Combat Rogue 0.7%. The Unbridled Wrath rule of 24 November and new item proc rates (for example Felstriker 0.5 procs each minute) cause most of the loss. The pure average is then 924.1, and Retribution 99.4%. The new sets, enchants and consumables give the rest: Demonology Warlock +10.1%, Fire Mage +4.0%, Fury +3.7%, Retribution +2.8%, Hunter +1.9%, Combat Rogue +0.5%. The values with the sets of 18 November: `ec_results_dc09e002f0_old_sets.json`.
 - **New items in the sets (28 November).** Retribution: Justice Spaulders, Justice Gauntlets and Justice Greaves (Justice Battlegear), and Chained Essence of Eranikus. Fury: Gauntlets and Greaves of Glory, Blackstone Ring, Highborne Research Tablet and Felstriker. Demonology Warlock: Demonheart Spaulders, Demonheart Leggings, Omnicast Boots and Elemental Mage Staff. Fire Mage: Manaflare Mantle, Manaflare Pants, Sorcerer's Gauntlets, Eye of Orgrimmar and Chained Essence of Eranikus. Combat Rogue: Chained Essence of Eranikus. The Hunter set does not change. The sets of 18 November are in `sets_ad6b13af8/`.
@@ -297,7 +299,7 @@ Later on 12 November, master commit 129fcd89e decreases the Hand of Justice and 
 - **Consumables increase the Retribution ratio by 3 points.** Retribution uses physical elixirs and spell elixirs. A pure class uses only one of the two groups.
 - **The two together give +1 point:** 98% of the pure average, and 97% of Fury.
 - **The wowsims presets are not the same for each class.** With each preset as it is, Retribution had 116% on 1 November (9 elixirs). The Rogue preset has no elixir. Thus, this run gives the same elixirs to all specs.
-- **The Rogue is low in this sim.** Without the Rogue, the pure average is 984, and Retribution is 95.9%. On 1 November, the six wowsims Rogue talent presets gave 315–657 DPS on the same set. The best one (Combat Backstab) gave only +2%. With a Rogue at the Fury level, Retribution is 96%.
+- **The Rogue is low in this sim.** Without the Rogue, the pure average is 985, and Retribution is 95.8%. On 1 November, the six wowsims Rogue talent presets gave 315–657 DPS on the same set. The best one (Combat Backstab) gave only +2%. With a Rogue at the Fury level, Retribution is 96%.
 
   The wowsims Rogue is not complete. Issue 13 has the stat values and the gear effects open. Issue 28 has 40 of 100 items open, among them Coup de Grace and Occult Poison. A rerun is due when issue 13 closes.
 - **Fight length (1 November).** At 3 min, Retribution was 114% of the pure average. At 5 min, it was 115%. The casters and the Rogue lose DPS in longer fights, and Retribution gains a little.

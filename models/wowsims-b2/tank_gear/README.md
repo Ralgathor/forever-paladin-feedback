@@ -1,4 +1,4 @@
-# Item pool tank sets (4 November 2026, new searches on 6, 8, 9, 11, 12, 13, 15, 16, 18 and 28 November, two on 12 November)
+# Item pool tank sets (4 November 2026, new searches on 6, 8, 9, 11, 12, 13, 15, 16, 18, 28 and 29 November, two on 12 November)
 
 The tank sets of Analysis, Threat, parts 5 to 9, and Protection: a threat set and a survival set for each class (see Survival sets). Each set obeys the item pool rules of the damage sets (`../matched_gear/opt.py`, `pre_raid`):
 
@@ -178,6 +178,19 @@ The values are threat / damage taken / TMI, full threat consumables (survival se
 - **Warrior threat set:** Shoulders, Gauntlets and Legplates of Glory (Battlegear of Glory), Sabatons of Glory, Shifting Cloak, Satyr's Bow and Intricately Runed Shield in place of Skullflame Shield (40 block value since this commit). The set search keeps this set.
 - **Warrior survival set:** Pauldrons, Handguards, Legguards and Sabatons of Glory (Battleplate of Glory) and Ezra's Seal of Authenticity.
 - **Druid sets:** four pieces of Grovekeeper Rage in both sets. The survival set also takes Evil Eye Pendant and Elven Chain Wristguards.
+
+**New search (29 November 2026).** Master commit `a0c26b1758` changes the proc rates of eleven weapons, and the mana and health before the pull. The search ran in delta mode (`../round/README.md`): only the items and enchants that this commit changes (`effects_a0c26b175.txt`). Only the Paladin threat set changes. It takes Bracers of Valor and Blackhand's Breadth in place of Gargantuan Wristguards and Frozen Heart of the Mountain: score 1.0018 → 1.0071 (+0.53%, 3,000 iterations). This is more than the 0.5% rule, thus the new set stays. The other five sets do not change.
+
+| Set | Sets of 28 November on a0c26b1758 | Final |
+| --- | --- | --- |
+| Paladin, threat | 1,454.5 / 285.2 / 38.2 | 1,453.2 / 282.2 / 37.5 |
+| Paladin, survival | 1,277.3 / 203.6 / 27.9 | 1,277.3 / 203.6 / 27.9 |
+| Warrior, threat | 1,920.6 / 298.3 / 30 | 1,920.6 / 298.3 / 30 |
+| Warrior, survival | 1,566.6 / 229.5 / 23 | 1,566.6 / 229.5 / 23 |
+| Druid, threat | 2,699.3 / 320.8 / 24.0 | 2,699.3 / 320.8 / 24.0 |
+| Druid, survival | 2,489.8 / 273.7 / 19.7 | 2,489.8 / 273.7 / 19.7 |
+
+The values are threat / damage taken / TMI, full threat consumables (survival sets: with Greater Stoneshield Potion), 3,000 iterations. The Warrior loses 1.6% threat on this commit (1,952.5 → 1,920.6). The Druid does not change.
 
 ## Method
 

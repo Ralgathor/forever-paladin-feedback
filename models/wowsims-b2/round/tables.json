@@ -173,7 +173,7 @@
   "n": 1,
   "section": "C-P13. Toughness removal",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/protection.md",
@@ -181,7 +181,7 @@
   "n": 1,
   "section": "C25. Righteous Fury: +90% to all threat (baseline spell)",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/protection.md",
@@ -189,7 +189,7 @@
   "n": 1,
   "section": "wowsims check",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/retribution.md",
@@ -211,7 +211,7 @@
   "n": 1,
   "section": "Retribution against the pure average",
   "source": "pure_average",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/retribution.md",
@@ -219,7 +219,7 @@
   "n": 1,
   "section": "Mana with Unsealed Wrath (W29)",
   "source": "seal_plans",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/retribution.md",
@@ -227,7 +227,7 @@
   "n": 1,
   "section": "Mana with Unsealed Wrath (W29)",
   "source": "seal_plans",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/retribution.md",
@@ -235,7 +235,7 @@
   "n": 1,
   "section": "Mana with Unsealed Wrath (W29)",
   "source": "seal_plans",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/retribution.md",
@@ -243,7 +243,7 @@
   "n": 1,
   "section": "wowsims check",
   "source": "checks",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/README.md",
@@ -300,7 +300,7 @@
   "n": 1,
   "section": "3. Results in wowsims",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/crushing-blows.md",
@@ -308,7 +308,7 @@
   "n": 2,
   "section": "3. Results in wowsims",
   "source": "checks_surv_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/crushing-blows.md",
@@ -316,7 +316,7 @@
   "n": 1,
   "section": "3. Results in wowsims",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/crushing-blows.md",
@@ -324,7 +324,7 @@
   "n": 1,
   "section": "3. Results in wowsims",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/crushing-blows.md",
@@ -346,7 +346,7 @@
   "n": 1,
   "section": "1. Against the pure average",
   "source": "pure_average",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/damage.md",
@@ -354,7 +354,7 @@
   "n": 1,
   "section": "1. Against the pure average",
   "source": "pure_average",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/damage.md",
@@ -397,7 +397,7 @@
   "n": 1,
   "section": "5. Mana and the Seal plans",
   "source": "seal_plans",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/damage.md",
@@ -412,7 +412,7 @@
   "n": 1,
   "section": "7. Check with wowsims",
   "source": "checks",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/damage.md",
@@ -420,7 +420,7 @@
   "n": 1,
   "section": "7. Check with wowsims",
   "source": "pure_average",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/damage.md",
@@ -666,7 +666,7 @@
   "n": 1,
   "section": "6. Check with wowsims",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -674,7 +674,7 @@
   "n": 2,
   "section": "6. Check with wowsims",
   "source": "checks_surv_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -682,7 +682,7 @@
   "n": 1,
   "section": "6. Check with wowsims",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -690,7 +690,7 @@
   "n": 1,
   "section": "6. Check with wowsims",
   "source": "seals_tank",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -698,7 +698,7 @@
   "n": 1,
   "section": "6. Check with wowsims",
   "source": "seals_weapons",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -713,7 +713,7 @@
   "n": 1,
   "section": "7. Groups of enemies",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -735,7 +735,7 @@
   "n": 1,
   "section": "8. Burst threat",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -743,7 +743,7 @@
   "n": 1,
   "section": "8. Burst threat",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -751,7 +751,7 @@
   "n": 1,
   "section": "8. Burst threat",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -759,7 +759,7 @@
   "n": 1,
   "section": "8. Burst threat",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -795,7 +795,7 @@
   "n": 2,
   "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -803,7 +803,7 @@
   "n": 2,
   "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -811,7 +811,7 @@
   "n": 2,
   "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -819,7 +819,7 @@
   "n": 2,
   "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/threat.md",
@@ -827,7 +827,7 @@
   "n": 2,
   "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
   "source": "checks_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "proposals/analysis/tree-balance.md",
@@ -884,7 +884,7 @@
   "n": 1,
   "section": "Main results",
   "source": "finals",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/holy.md",
@@ -913,7 +913,7 @@
   "n": 1,
   "section": "1. Point order",
   "source": "levelup",
-  "commit": "895cd67f9"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/level-up.md",
@@ -921,7 +921,7 @@
   "n": 1,
   "section": "2. Codes for each level",
   "source": "levelup",
-  "commit": "895cd67f9"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/level-up.md",
@@ -929,7 +929,7 @@
   "n": 1,
   "section": "3. Time for each kill",
   "source": "levelup",
-  "commit": "895cd67f9"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/protection.md",
@@ -937,7 +937,7 @@
   "n": 1,
   "section": "Summary",
   "source": "finals_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/protection.md",
@@ -945,7 +945,7 @@
   "n": 1,
   "section": "Summary",
   "source": "finals_surv_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/protection.md",
@@ -953,7 +953,7 @@
   "n": 1,
   "section": "3. Stat weights",
   "source": "finals_full",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/retribution.md",
@@ -961,7 +961,7 @@
   "n": 1,
   "section": "Summary",
   "source": "finals",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/retribution.md",
@@ -969,7 +969,7 @@
   "n": 1,
   "section": "Search builds",
   "source": "finals",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/retribution.md",
@@ -977,7 +977,7 @@
   "n": 1,
   "section": "3. Stat weights",
   "source": "finals",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/shockadin.md",
@@ -985,7 +985,7 @@
   "n": 1,
   "section": "Summary",
   "source": "finals_shock",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/shockadin.md",
@@ -993,7 +993,7 @@
   "n": 1,
   "section": "Other builds",
   "source": "finals_shock",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  },
  {
   "file": "builds/shockadin.md",
@@ -1001,6 +1001,6 @@
   "n": 1,
   "section": "3. Stat weights",
   "source": "finals_shock",
-  "commit": "dc09e002f"
+  "commit": "a0c26b175"
  }
 ]

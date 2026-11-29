@@ -53,6 +53,8 @@ The delta search does not find Helm of Awareness, Talisman of Evasion or Barrier
 
 The enchant searches of all slots found changes of 0.1% to 0.3%, below the rule of 0.5%.
 
+**Full round on commit a0c26b1758.** The delta search gives the Paladin threat set Bracers of Valor and Blackhand's Breadth (+0.53%, more than the rule of 0.5%). The other sets do not change. With the new set, all sim jobs and finals ran in 22.6 min on 4 cores. The pure_average step now writes the summary of `matched_gear/ec_results.json` with `ec_summary.py` (the old command wrote the raw list of solo.py). Then each table of check_tables.py got the values of the new logs, and the check gives "all tables up to date".
+
 ## Cache and restart
 
 run.py writes the output of each job to `$WORK/cache/<commit>/`. The key of a job is its binary, test, folder, settings and the spec files of the clone (APL files, gear sets). The jobs run with a clean environment. A failed or empty job does not go to the cache, and its group log goes to `<log>.failed`. After a stop, start the same command again: the jobs with a cache file do not run again. A new build of a binary gives new keys.
