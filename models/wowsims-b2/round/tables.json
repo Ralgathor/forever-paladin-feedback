@@ -1,0 +1,1006 @@
+[
+ {
+  "file": "proposals/README.md",
+  "header": "ID | Talent | Tree and row",
+  "n": 1,
+  "section": "Summary",
+  "source": "static"
+ },
+ {
+  "file": "proposals/README.md",
+  "header": "ID | Proposal | What the live version does",
+  "n": 1,
+  "section": "Summary",
+  "source": "static"
+ },
+ {
+  "file": "proposals/README.md",
+  "header": "Pattern | Other classes | Paladin, live",
+  "n": 1,
+  "section": "What the other classes have",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Change in the notes | Game files (1.60.1.70755) | Result",
+  "n": 1,
+  "section": "Development notes of 2 November 2026",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Tree | Changes",
+  "n": 1,
+  "section": "Beta trees of 30 October 2026",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Role | Beta of 18 October | Beta of 30 October",
+  "n": 1,
+  "section": "Model results on the beta of 30 October",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Talent | Result in the beta | Effect on the proposals",
+  "n": 1,
+  "section": "Holy talents",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Talent | Result in the beta | Effect on the proposals",
+  "n": 2,
+  "section": "Protection talents",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Talent | Result in the beta | Effect on the proposals",
+  "n": 3,
+  "section": "Retribution talents",
+  "source": "static"
+ },
+ {
+  "file": "proposals/beta-test-results.md",
+  "header": "Spell | Result in the beta | Source",
+  "n": 1,
+  "section": "Spells",
+  "source": "static"
+ },
+ {
+  "file": "proposals/holy.md",
+  "header": "Row (points necessary) | Talents | Points in the row",
+  "n": 1,
+  "section": "Holy layout",
+  "source": "static"
+ },
+ {
+  "file": "proposals/holy.md",
+  "header": "Critical heal | One tank, live | One tank, Reverence 50%",
+  "n": 1,
+  "section": "C-H1. Reverence: 25/50% (live: 15/30%)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/holy.md",
+  "header": "Critical heal | Case | Live",
+  "n": 1,
+  "section": "C-H7. Light's Vigil: a buff on Holy Shock (live: a cast on an ally)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/holy.md",
+  "header": "Critical heal | Oath of Light | Against the Druid",
+  "n": 1,
+  "section": "C-H8. Oath of Light: 30% (live: +400 / +115 / +229)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/judgements-and-blessings.md",
+  "header": "ID | Option | How it works",
+  "n": 1,
+  "section": "Alternatives to Personal Judgement of the Crusader (C2)",
+  "source": "static"
+ },
+ {
+  "file": "proposals/judgements-and-blessings.md",
+  "header": "Raid with two Paladins | Live | C2",
+  "n": 1,
+  "section": "Alternatives to Personal Judgement of the Crusader (C2)",
+  "source": "static"
+ },
+ {
+  "file": "proposals/judgements-and-blessings.md",
+  "header": "Use | Effect",
+  "n": 1,
+  "section": "Use",
+  "source": "static"
+ },
+ {
+  "file": "proposals/judgements-and-blessings.md",
+  "header": "Spell | Class | Value",
+  "n": 1,
+  "section": "Against the other classes",
+  "source": "static"
+ },
+ {
+  "file": "proposals/judgements-and-blessings.md",
+  "header": "Use | Effect",
+  "n": 2,
+  "section": "Use",
+  "source": "static"
+ },
+ {
+  "file": "proposals/open-items.md",
+  "header": "# | Risk | Action if it occurs",
+  "n": 1,
+  "section": "Watch list",
+  "source": "static"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "Row (points necessary) | Talents | Points in the row",
+  "n": 1,
+  "section": "Protection layout",
+  "source": "static"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "Spec (maximum mana, mana income) | Heal (maximum health, estimate) | Live: time until the mana is back",
+  "n": 1,
+  "section": "C-P11. Devoted Sacrifice (new talent): row 3, column 4",
+  "source": "model"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "Drain (% of the current mana) | Drain at full mana (Holy) | More efficient than the usual heals below",
+  "n": 1,
+  "section": "C-P11. Devoted Sacrifice (new talent): row 3, column 4",
+  "source": "model"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "ID | Option | How it works",
+  "n": 1,
+  "section": "C-P11. Devoted Sacrifice (new talent): row 3, column 4",
+  "source": "static"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "Case | Damage taken each sec | TMI",
+  "n": 1,
+  "section": "C-P13. Toughness removal",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "Case | Threat each sec | % of the Warrior",
+  "n": 1,
+  "section": "C25. Righteous Fury: +90% to all threat (baseline spell)",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/protection.md",
+  "header": "Case | Block | Crushing blows",
+  "n": 1,
+  "section": "wowsims check",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Row (points necessary) | Talents | Points in the row",
+  "n": 1,
+  "section": "Retribution layout",
+  "source": "static"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Rank | Live: average return, Seal of Fury | Sanctified Judgement (C-R3): return, Seal of Fury",
+  "n": 1,
+  "section": "C-R3. Sanctified Judgement: the return always occurs",
+  "source": "model"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Build | Fresh level 60 | Pre-raid",
+  "n": 1,
+  "section": "Retribution against the pure average",
+  "source": "pure_average",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Seal plan | wowsims: full buffs, 2 min | Model: damage",
+  "n": 1,
+  "section": "Mana with Unsealed Wrath (W29)",
+  "source": "seal_plans",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Second Seal | Full buffs, 2 min | No buffs and no consumables, 5 min",
+  "n": 1,
+  "section": "Mana with Unsealed Wrath (W29)",
+  "source": "seal_plans",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Plan | Full buffs, 2 min | No buffs and no consumables, 5 min",
+  "n": 1,
+  "section": "Mana with Unsealed Wrath (W29)",
+  "source": "seal_plans",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/retribution.md",
+  "header": "Fight | Live | Seal cost −20%",
+  "n": 1,
+  "section": "wowsims check",
+  "source": "checks",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/README.md",
+  "header": "Sub-tab | Question",
+  "n": 1,
+  "section": "Sub-tabs",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/README.md",
+  "header": "Word | Meaning",
+  "n": 1,
+  "section": "Words in these tabs",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/builds.md",
+  "header": "Build | Points and code | Healing each sec (raid / one tank, 5 min)",
+  "n": 1,
+  "section": "1. Holy",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/builds.md",
+  "header": "Build | Points and code | Threat each sec",
+  "n": 1,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/builds.md",
+  "header": "Build | Points and code | Raid DPS (with the withdrawn C1)",
+  "n": 1,
+  "section": "3. Retribution",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/builds.md",
+  "header": "Build | Filler points | Cause",
+  "n": 1,
+  "section": "4. Points that the rows force",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Tank | Method | Result",
+  "n": 1,
+  "section": "1. Why crushing blows occur",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Tank | Block | Crushing blows",
+  "n": 1,
+  "section": "3. Results in wowsims",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Tank | Block | Crushing blows",
+  "n": 2,
+  "section": "3. Results in wowsims",
+  "source": "checks_surv_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Boss | Warrior | Paladin, C-P1",
+  "n": 1,
+  "section": "3. Results in wowsims",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Boss | Damage taken each sec: Warrior | Paladin, C-P1",
+  "n": 1,
+  "section": "3. Results in wowsims",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Result | Sources | Total",
+  "n": 1,
+  "section": "4. Stat targets for the tank",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/crushing-blows.md",
+  "header": "Tank | Swings that the buffs cover | Crushing blow chance on the other swings",
+  "n": 1,
+  "section": "5. Paladin against Warrior",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Build | Fresh 60 | Pre-raid",
+  "n": 1,
+  "section": "1. Against the pure average",
+  "source": "pure_average",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Spec | Fresh 60 | Pre-raid",
+  "n": 1,
+  "section": "1. Against the pure average",
+  "source": "pure_average",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Source | Live | Share",
+  "n": 1,
+  "section": "2. Where the damage comes from",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Gear level | Retribution | Retribution, no more spell damage on plate",
+  "n": 1,
+  "section": "3. Increase with gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Gear level | Live | Live, no more spell damage on plate",
+  "n": 1,
+  "section": "3. Increase with gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Source | Increase to Naxxramas",
+  "n": 1,
+  "section": "3. Increase with gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Build | Fresh 60 | Naxxramas",
+  "n": 1,
+  "section": "4. Judgement of the Crusader",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Seal plan | wowsims: live, full buffs, 2 min | Model: damage",
+  "n": 1,
+  "section": "5. Mana and the Seal plans",
+  "source": "seal_plans",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Stat | DPS for each point",
+  "n": 1,
+  "section": "6. Stat values",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Case | 2 min | 5 min",
+  "n": 1,
+  "section": "7. Check with wowsims",
+  "source": "checks",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Spec | No enchants, no consumables | Enchants",
+  "n": 1,
+  "section": "7. Check with wowsims",
+  "source": "pure_average",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/damage.md",
+  "header": "Spec | DPS | % of the pure average",
+  "n": 1,
+  "section": "7. Check with wowsims",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Healer | 3 min | 5 min",
+  "n": 1,
+  "section": "1. Raid healing",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Healer | 3 min | 5 min",
+  "n": 2,
+  "section": "2. One tank",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Healer | 3 sec | 6 sec",
+  "n": 1,
+  "section": "3. Recovery after a large hit",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Healer | Mana pool | Spirit regeneration during casts (each sec)",
+  "n": 1,
+  "section": "4. Mana",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Healer | Cooldown heals | Other heals",
+  "n": 1,
+  "section": "5. Healing for each mana point",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Case | Raid against the Druid, 3 / 5 / 10 min | One tank against the Druid, 3 / 5 / 10 min",
+  "n": 1,
+  "section": "6. Holy Power: 175%, 200% or 225%",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Option | Raid against the Druid, 3 / 5 / 10 min | One tank against the Druid, 3 / 5 / 10 min",
+  "n": 1,
+  "section": "7. Options examined",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Option | Raid against the Shaman | Why not the proposal",
+  "n": 1,
+  "section": "7. Options examined",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Class | Healing power | Intellect",
+  "n": 1,
+  "section": "10. Gear from the item pool",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Slot | Paladin | Druid",
+  "n": 1,
+  "section": "10. Gear from the item pool",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Healer, item pool sets, 175% | Raid, 3 / 5 / 10 min | One tank, 3 / 5 / 10 min",
+  "n": 1,
+  "section": "10. Gear from the item pool",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/healing.md",
+  "header": "Paladin against the Druid, item pool sets | Raid, 3 / 5 / 10 min | One tank, 3 / 5 / 10 min",
+  "n": 1,
+  "section": "10. Gear from the item pool",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Source | Fresh 60, live | Fresh 60, Redoubt (C-P1)",
+  "n": 1,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Gear level (maximum mana) | Live | Redoubt (C-P1)",
+  "n": 1,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Case | Fresh 60, live | Fresh 60, Redoubt (C-P1)",
+  "n": 1,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Case | Fresh 60, live | Fresh 60, Redoubt (C-P1)",
+  "n": 2,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Rank | Live | With C-R3",
+  "n": 1,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Gear level (mana income) | Live: mana lost, time until it is back | Devoted Sacrifice (C-P11) 2/2: mana lost, time until it is back",
+  "n": 1,
+  "section": "2. Protection",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Plan | DPS (model) | Mana each sec",
+  "n": 1,
+  "section": "3. Retribution",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/mana.md",
+  "header": "Spell | Cost",
+  "n": 1,
+  "section": "5. Inputs",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/pvp-burst-check.md",
+  "header": "Build | Points | Main talents",
+  "n": 1,
+  "section": "1. Builds",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/pvp-burst-check.md",
+  "header": "Case | Reckoning bomb, no stored attacks | Reckoning bomb, 4 stored attacks",
+  "n": 1,
+  "section": "2. Burst in one stun",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/pvp-burst-check.md",
+  "header": "Case | Charges each min | Time to 4 charges",
+  "n": 1,
+  "section": "3. How fast Reckoning stores 4 attacks",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/pvp-burst-check.md",
+  "header": "Part of the burst | C-P6 | Beta, no stored attacks",
+  "n": 1,
+  "section": "5. Earlier check: Reckoning (C-P6), beta of 18 October",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/pvp-burst-check.md",
+  "header": "Case | Holy Shocks in one stun | Holy Shock damage",
+  "n": 1,
+  "section": "6. Light's Vigil (C-H7) on an enemy",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Boss hit before armor | Warrior | Druid",
+  "n": 1,
+  "section": "1. One boss, same gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Source | Live | Proposed",
+  "n": 1,
+  "section": "1. One boss, same gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Warrior | TPS | Druid",
+  "n": 1,
+  "section": "1. One boss, same gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Spell power | 100 | 150",
+  "n": 1,
+  "section": "1. One boss, same gear",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | Spell power | Attack Power",
+  "n": 1,
+  "section": "2. One boss, from fresh 60 to Naxxramas",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | Warrior | Druid",
+  "n": 1,
+  "section": "2. One boss, from fresh 60 to Naxxramas",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | Gear as in part 2 | Flatter gear, boss hits as in part 2",
+  "n": 1,
+  "section": "3. If the gear increases more slowly",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Attack | Total threat multiplier | Cooldown",
+  "n": 1,
+  "section": "4. Why the Paladin is different",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | TPS (% of the Warrior, % of the Druid) | Damage taken each sec",
+  "n": 1,
+  "section": "6. Check with wowsims",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | TPS (% of the Warrior, % of the Druid) | Damage taken each sec",
+  "n": 2,
+  "section": "6. Check with wowsims",
+  "source": "checks_surv_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Boss | Warrior | Paladin, live",
+  "n": 1,
+  "section": "6. Check with wowsims",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Build and Seal | Live: threat | Live: damage taken",
+  "n": 1,
+  "section": "6. Check with wowsims",
+  "source": "seals_tank",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Main hand | Speed | Live: Fury",
+  "n": 1,
+  "section": "6. Check with wowsims",
+  "source": "seals_weapons",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Class | Spell | What it does",
+  "n": 1,
+  "section": "7. Groups of enemies",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | 1 target | 3 targets",
+  "n": 1,
+  "section": "7. Groups of enemies",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | 3 targets: Warrior | Druid",
+  "n": 1,
+  "section": "7. Groups of enemies",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Opener | Before the pull | First casts",
+  "n": 1,
+  "section": "8. Burst threat",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | First 1.5 sec | First 3 sec",
+  "n": 1,
+  "section": "8. Burst threat",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | First 3 sec | First 6 sec",
+  "n": 1,
+  "section": "8. Burst threat",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | Best 3 sec | Best 6 sec",
+  "n": 1,
+  "section": "8. Burst threat",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Warrior | First 1.5 sec | First 3 sec",
+  "n": 1,
+  "section": "8. Burst threat",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Paladin | Live (+33%) | C25 (+90%)",
+  "n": 1,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | Warrior | Druid",
+  "n": 2,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | Warrior | Druid",
+  "n": 3,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Gear level | C25 (+90%) | C25a (+80%)",
+  "n": 1,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "model"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Paladin | Live (+33%) | C25 (+90%)",
+  "n": 2,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | 1 target | 3 targets",
+  "n": 2,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | First 1.5 sec | First 3 sec",
+  "n": 2,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | First 3 sec | First 6 sec",
+  "n": 2,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/threat.md",
+  "header": "Tank | Best 3 sec | Best 6 sec",
+  "n": 2,
+  "section": "9. Righteous Fury alone: +90% (C25) and +80% (C25a)",
+  "source": "checks_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "proposals/analysis/tree-balance.md",
+  "header": "Row | Usual content | Examples",
+  "n": 1,
+  "section": "1. How the other classes use rows 1–3",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/tree-balance.md",
+  "header": "Tree | What Retribution takes | What Protection takes",
+  "n": 1,
+  "section": "2. Rule 1: rows 1 and 2 give something to the other specs",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/tree-balance.md",
+  "header": "Tree | Row 3 talents | Who puts 10 points or more in the tree",
+  "n": 1,
+  "section": "3. Rule 2: row 3 is an investment",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/tree-balance.md",
+  "header": "Paladin talent | Talents of other classes | Result",
+  "n": 1,
+  "section": "4. Rule 3: parity with the other classes",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/tree-balance.md",
+  "header": "Class | Tree 1 | Tree 2",
+  "n": 1,
+  "section": "5. Points in each tree",
+  "source": "static"
+ },
+ {
+  "file": "proposals/analysis/tree-balance.md",
+  "header": "Tree | Rows 1–7 | Rows 1–3",
+  "n": 1,
+  "section": "5. Points in each tree",
+  "source": "static"
+ },
+ {
+  "file": "builds/README.md",
+  "header": "Spec | File | Best proposed build",
+  "n": 1,
+  "section": "Best builds and stat weights",
+  "source": "static"
+ },
+ {
+  "file": "builds/README.md",
+  "header": "Spec | Measure | Proposed",
+  "n": 1,
+  "section": "Main results",
+  "source": "finals",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/holy.md",
+  "header": "Trees | Build | Points",
+  "n": 1,
+  "section": "Summary",
+  "source": "model"
+ },
+ {
+  "file": "builds/holy.md",
+  "header": "Talent | Raid | One tank",
+  "n": 1,
+  "section": "2. Value of each talent",
+  "source": "model"
+ },
+ {
+  "file": "builds/holy.md",
+  "header": "Stat | Raid, 3 min | Raid, 5 min",
+  "n": 1,
+  "section": "3. Stat weights",
+  "source": "model"
+ },
+ {
+  "file": "builds/level-up.md",
+  "header": "Level | Talent | Rank",
+  "n": 1,
+  "section": "1. Point order",
+  "source": "levelup",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/level-up.md",
+  "header": "Level | Points | Code",
+  "n": 1,
+  "section": "2. Codes for each level",
+  "source": "levelup",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/level-up.md",
+  "header": "Level | Points | Time for each kill (average of the two cases)",
+  "n": 1,
+  "section": "3. Time for each kill",
+  "source": "levelup",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/protection.md",
+  "header": "Trees | Build | Points",
+  "n": 1,
+  "section": "Summary",
+  "source": "finals_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/protection.md",
+  "header": "Trees | Build | Threat each sec",
+  "n": 1,
+  "section": "Summary",
+  "source": "finals_surv_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/protection.md",
+  "header": "Stat | BS2 threat | BS2 damage taken",
+  "n": 1,
+  "section": "3. Stat weights",
+  "source": "finals_full",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/retribution.md",
+  "header": "Trees | Case | Build",
+  "n": 1,
+  "section": "Summary",
+  "source": "finals",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/retribution.md",
+  "header": "Build | Trees | Code",
+  "n": 1,
+  "section": "Search builds",
+  "source": "finals",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/retribution.md",
+  "header": "Stat | Live, raid | Proposed, raid",
+  "n": 1,
+  "section": "3. Stat weights",
+  "source": "finals",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/shockadin.md",
+  "header": "Trees | Case | Build",
+  "n": 1,
+  "section": "Summary",
+  "source": "finals_shock",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/shockadin.md",
+  "header": "Build | Trees | Code",
+  "n": 1,
+  "section": "Other builds",
+  "source": "finals_shock",
+  "commit": "a0c26b175"
+ },
+ {
+  "file": "builds/shockadin.md",
+  "header": "Stat | Live, raid | Proposed, raid",
+  "n": 1,
+  "section": "3. Stat weights",
+  "source": "finals_shock",
+  "commit": "a0c26b175"
+ }
+]

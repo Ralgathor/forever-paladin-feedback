@@ -1,6 +1,10 @@
 # Open tank search (16 November 2026): each slot tries the 12 pool items with the best tank stat sum, the pool items with an
 # implemented effect and, for the Paladin, the items with spell damage and Defense. Up to 3 passes over the 17 slots, from the set_<tank>[SUF].json set.
 # Usage: [TANK_SCORE=survival SUF=_surv] [EFFECTS=<zzeffects list>] python3 search_open.py <prot|war|bear> <dump> pool  (relax: looser rules, test only)
+# 28 November 2026, faster rounds (../round/README.md):
+#   DELTA=<file of item ids> (../round/delta.py): only the items of the list are candidates (new or changed items of the commit).
+#   SCREEN=<iterations> [SCREEN_TOP=<k>, default 5]: all candidates of a slot run with SCREEN iterations first, then only
+#   the k best run with 1,000 iterations. The choice of the slot uses the 1,000 iteration values only.
 import json, os, sys, time
 TG=os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TG+'/../matched_gear')
@@ -43,6 +47,15 @@ SUF=os.environ.get('SUF','')
 cur = json.load(open(TG+f'/set_{tank}{SUF}.json'))
 base = run([cur], 1000)[0]
 print('REF', json.dumps(ref)); print('BASE', round(score(base, ref),4), json.dumps(base), flush=True)
+DELTA = set(int(x) for x in open(os.environ['DELTA'])) if os.environ.get('DELTA') else None
+SCREEN, TOP = int(os.environ.get('SCREEN', '0')), int(os.environ.get('SCREEN_TOP', '5'))
+def runs(L, s):
+    sets = [[*cur[:s], it['id'], *cur[s+1:]] for it in L]
+    if SCREEN and len(L) > TOP:
+        pre = run(sets, SCREEN)
+        keep = sorted(range(len(L)), key=lambda k: -score(pre[k], ref))[:TOP]
+        L, sets = [L[k] for k in keep], [sets[k] for k in keep]
+    return L, run(sets, 1000)
 def spdef(it):
     x=st(it); return tank=='prot' and (x.get(5,0)+x.get(9,0))>0 and x.get(22,0)>0
 for ps in range(3):
@@ -54,8 +67,9 @@ for ps in range(3):
         L = sorted([it for it in pool if fits(it, s) and it['id'] not in used], key=lambda it: -val(it))[:12]
         L += [it for it in pool if fits(it, s) and it['id'] not in used and it['id'] in EFF and it.get('itemEffects') and it not in L]
         L += [it for it in pool if fits(it, s) and it['id'] not in used and spdef(it) and it not in L]
+        if DELTA is not None: L = [it for it in L if it['id'] in DELTA]
         if not L: continue
-        res = run([[*cur[:s], it['id'], *cur[s+1:]] for it in L], 1000)
+        L, res = runs(L, s)
         best = max(zip(L, res), key=lambda z: score(z[1], ref))
         if score(best[1], ref) > score(base, ref) * 1.002:
             print('SLOT', s, name(cur[s]), '->', best[0]['name'], best[0]['id'], ilvl(best[0]), why(best[0]), round(score(base, ref),4), '->', round(score(best[1], ref),4), flush=True)

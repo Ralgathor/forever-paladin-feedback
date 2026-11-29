@@ -1,2 +1,3 @@
 __pycache__/
 *.pyc
+models/wowsims-b2/round/delta_*.txt

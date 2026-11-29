@@ -11,12 +11,12 @@ All tanks in wowsims have the full threat consumables of 17 November (part 6). S
 ## Short answer
 
 - **No. After the development notes of 2 November 2026, the Paladin tank has less threat than the Warrior and the Druid.** The notes give the Warrior ×1.44 and the Druid ×1.43 more threat. This replaces Blessing of Salvation (1 ÷ 0.7 = ×1.43). The Paladin received ×1.33 from Righteous Fury in the beta of 30 October, and no more on 2 November.
-- **With the same gear, the live Paladin has 70% of the Warrior threat** in the model. In wowsims, it has 75% of the Warrior and 54% of the Druid (master dc09e002f0, item pool tank sets of 28 November, full threat consumables). Before the notes, it had 101% and 108% of the Warrior.
-- **The Druid has 138% of the Warrior threat on one boss in wowsims.** Master 52471a100 (12 November) gives Lacerate 10/3 threat for each point of damage: Druid +43%. Master 129fcd89e (12 November evening) decreases the Hand of Justice and Ironfoe procs: Warrior −3%, Druid −1%. On 13 November, the new Warrior set had 5% less threat and took 9% less damage. On 15 November, new rage rules give the Warrior +3% and the Druid +7%, and the new Warrior set has 7% more threat. On 16 November, an open item search gives the Warrior set 10% more threat. On 17 November, the full threat consumables give the Druid 6% and the Warrior 3% more threat (part 6). On 18 November, the Warrior gains 1% from a new rage rule, and the new Druid set has 1% less threat. On 18 November evening, the same enchant rules give the Druid 4% and the Warrior 1% more threat. On 28 November, master dc09e002f0 gives the Warrior 5% less threat (Unbridled Wrath rule of 24 November). The new sets then give the Warrior 6% and the Druid 3% more threat. wowsims measured this rule in the game only on rank 2, at levels 38 to 50. Its own note says that the later ranks fit it only in part (part 6). On 11 November, the Druid had 99% of the Warrior.
+- **With the same gear, the live Paladin has 70% of the Warrior threat** in the model. In wowsims, it has 76% of the Warrior and 54% of the Druid (master a0c26b1758, item pool tank sets of 29 November, full threat consumables). Before the notes, it had 101% and 108% of the Warrior.
+- **The Druid has 141% of the Warrior threat on one boss in wowsims.** Master 52471a100 (12 November) gives Lacerate 10/3 threat for each point of damage: Druid +43%. Master 129fcd89e (12 November evening) decreases the Hand of Justice and Ironfoe procs: Warrior −3%, Druid −1%. On 13 November, the new Warrior set had 5% less threat and took 9% less damage. On 15 November, new rage rules give the Warrior +3% and the Druid +7%, and the new Warrior set has 7% more threat. On 16 November, an open item search gives the Warrior set 10% more threat. On 17 November, the full threat consumables give the Druid 6% and the Warrior 3% more threat (part 6). On 18 November, the Warrior gains 1% from a new rage rule, and the new Druid set has 1% less threat. On 18 November evening, the same enchant rules give the Druid 4% and the Warrior 1% more threat. On 28 November, master dc09e002f0 gives the Warrior 5% less threat (Unbridled Wrath rule of 24 November). The new sets then give the Warrior 6% and the Druid 3% more threat. On 29 November, master a0c26b1758 gives the Warrior 1.6% less threat, and the Druid does not change. wowsims measured this rule in the game only on rank 2, at levels 38 to 50. Its own note says that the later ranks fit it only in part (part 6). On 11 November, the Druid had 99% of the Warrior.
 - **From fresh 60 to Naxxramas, the live Paladin has 71–82% of the Warrior threat.** With Consecration on cooldown, it has 83–98%, but the mana does not last (see Mana).
-- **With the proposals, the Paladin passes the Warrior.** Righteous Fury (C25) gives +90% to all threat (live: +33%). In wowsims, the proposed Paladin has 111% of the Warrior threat and 80% of the Druid (C25 alone: 107% and 78%). In the model, it has 114–135% of the Warrior from Naxxramas to fresh 60.
-- **With +80% (C25a), the live Paladin has 102% of the Warrior in wowsims** and 96–111% in the model. With Redoubt (C-P1), it has 105% of the Warrior and 76% of the Druid in wowsims.
-- **Righteous Fury (C25) closes the gap.** Redoubt (C-P1) gives more blocks, thus more Holy Shield damage: +3.5% in wowsims (78% of the Warrior). C25 multiplies all Paladin threat by 1.43.
+- **With the proposals, the Paladin passes the Warrior.** Righteous Fury (C25) gives +90% to all threat (live: +33%). In wowsims, the proposed Paladin has 111% of the Warrior threat and 79% of the Druid (C25 alone: 108% and 77%). In the model, it has 114–135% of the Warrior from Naxxramas to fresh 60.
+- **With +80% (C25a), the live Paladin has 102% of the Warrior in wowsims** and 96–111% in the model. With Redoubt (C-P1), it has 106% of the Warrior and 75% of the Druid in wowsims.
+- **Righteous Fury (C25) closes the gap.** Redoubt (C-P1) gives more blocks, thus more Holy Shield damage: +3.4% in wowsims (78% of the Warrior). C25 multiplies all Paladin threat by 1.43.
 - **Two threat proposals were withdrawn on 2 November 2026.** The Holy Strike Seal trigger (C1) and Reckoning (C-P12) each added +3% in wowsims of 1 November. They do not close the gap.
 - **Judgement of the Crusader is important.** It gives the tank about 72 TPS. In the live version, the raid can need the tank Judgement for Light or Wisdom. The tank then has about 70% of the Warrior threat. With Personal Judgement of the Crusader (C2), the tank keeps Crusader.
 - **At the pull, the proposed Paladin has the best burst threat, but only with a Fury opener** (part 8). The Paladin casts Seal of Fury and Holy Shield before the pull. Two Judgements of Fury and Holy Strike then hit at 0 sec. The live Paladin then has 183% of the Warrior threat after 1.5 sec, 99% after 3 sec and 79% after 10 sec. The proposed Paladin has 145% after 3 sec and 117% after 10 sec. With the wowsims default opener, the live Paladin has 50% after 3 sec.
@@ -151,7 +151,7 @@ The design goal is a Paladin tank with the threat of the Warrior. The beta of 30
 - **Why the gap.** Blessing of Salvation decreased the threat of the damage dealers by 30%. Blizzard removed it and gave the tanks about ×1.43 (1 ÷ 0.7). The Paladin received ×1.33 from Righteous Fury in the beta of 30 October. But the Paladin needed this ×1.33 to reach the Warrior before the notes.
 - **Redoubt (C-P1) adds 3% in wowsims.** With Redoubt only, the tank has 77% of the Warrior threat. The live tank blocks 42% of the swings, and 54% with Redoubt (part 6).
 - **The Holy Strike Seal trigger (C1) and Reckoning (C-P12) were withdrawn.** Each added only +3% in wowsims of 1 November. They do not close the gap.
-- **The fix: Righteous Fury (C25).** The Paladin needs about ×1.44 on all threat. C25 changes the first part of Righteous Fury from +33% to +90% to all threat: ×1.43. The model needs +62% at fresh 60 and +88% in Naxxramas. wowsims needs +78% to reach the Warrior with the item pool tank sets, the full threat consumables and the enchants, and +73% with Redoubt (C-P1). With Revelation (18 November evening), it needed +75% and +69%. Without the enchants, it needed +84% and +77%. With the consumables of 16 November, it needed +107% and +99%. With Redoubt (C-P1), C25 gives 110%. To reach the Druid, it needs +147%. This is a baseline spell, thus the talent rule (a % only) is not necessary.
+- **The fix: Righteous Fury (C25).** The Paladin needs about ×1.44 on all threat. C25 changes the first part of Righteous Fury from +33% to +90% to all threat: ×1.43. The model needs +62% at fresh 60 and +88% in Naxxramas. wowsims needs +76% to reach the Warrior with the item pool tank sets, the full threat consumables and the enchants, and +70% with Redoubt (C-P1) (master a0c26b1758). On master ad6b13af8, it needed +78% and +73%. With Revelation (18 November evening), it needed +75% and +69%. Without the enchants, it needed +84% and +77%. With the consumables of 16 November, it needed +107% and +99%. With Redoubt (C-P1), C25 gives 110%. To reach the Druid, it needs +147%. This is a baseline spell, thus the talent rule (a % only) is not necessary.
 - **With C25, the model gives 101–117% of the Warrior threat** from Naxxramas to fresh 60. Before the notes, the live Paladin had 101–118%. With all proposals, wowsims gives 110% of the Warrior and 79% of the Druid.
 - **The gear is not the same.** wowsims gives each class a tank set from the same item pool (part 6), but the items are different for each class. A Warrior with better gear can make the gap larger. Since 18 November evening, the three tanks have enchants with the same rules (part 6).
 - **Consumables are important.** The Paladin test of wowsims has only a Demonic Rune. With the full threat consumables, the live Paladin had +36% threat and −23% damage taken on 17 November (part 6). Most Paladin threat is Holy damage, thus spell power consumables give the most. Flask of Supreme Power alone gives +10%.
@@ -315,21 +315,23 @@ The item search, the enchant search and the set search then ran again for all ta
 
 The enchant search also ran again. The Paladin threat set takes Superior Deflection on the wrists and an armor kit on the hands, in place of Greater Spellpower and Holy Power. The Paladin survival set takes Fiery Weapon in place of Crusader. The Warrior and Druid enchants change on one to three slots. Logs: `tank_gear/log_*.txt`, `log_ench_*.txt` and `log_sets_*.txt`. The sets of 18 and 19 November are in the logs with the suffix `_ad6b13af8`.
 
-The tables below use the runs of 28 November.
+On 29 November, master a0c26b1758 changes the proc rates of eleven weapons, and the mana and health before the pull. With the sets of 28 November, the Warrior loses 1.6% threat (1,953 → 1,921), and the live Paladin 1.0% (1,470 → 1,454). The Druid does not change. The item search then ran again in delta mode (`models/wowsims-b2/round/README.md`). Only the Paladin threat set changes. It takes Bracers of Valor and Blackhand's Breadth in place of Gargantuan Wristguards and Frozen Heart of the Mountain. It has the same threat (1,454 → 1,453) and takes 1% less damage (285 → 282). The other sets and all enchants do not change.
+
+The tables below use the runs of 29 November (`logs/checks_a0c26b175_pool_full.log`, `logs/checks_a0c26b175_pool_surv_full.log`).
 
 
 | Tank | TPS (% of the Warrior, % of the Druid) | Damage taken each sec | TMI | Crushing blows |
 | --- | --- | --- | --- | --- |
-| Warrior | 1,953 (100%, 72%) | 299 | 30 | 1.0% |
-| Druid | 2,699 (138%, 100%) | 321 | 24.0 | 14.9% |
-| Paladin, live | 1,470 (75%, 54%) | 285 | 38.0 | 10.2% |
-| Paladin, Redoubt (C-P1) | 1,521 (78%, 56%) | 254 | 31.1 | 1.1% |
-| Paladin, Righteous Fury (C25) | 2,094 (107%, 78%) | 285 | 38.0 | 10.2% |
-| **Paladin, all kept proposals (C-P1, C-P13, C25)** | **2,168 (111%, 80%)** | **259** | **31.9** | **1.1%** |
+| Warrior | 1,921 (100%, 71%) | 298 | 30 | 1.0% |
+| Druid | 2,699 (141%, 100%) | 321 | 24.0 | 14.9% |
+| Paladin, live | 1,453 (76%, 54%) | 282 | 37.5 | 10.1% |
+| Paladin, Redoubt (C-P1) | 1,502 (78%, 56%) | 253 | 30.8 | 1.1% |
+| Paladin, Righteous Fury (C25) | 2,070 (108%, 77%) | 282 | 37.5 | 10.1% |
+| **Paladin, all kept proposals (C-P1, C-P13, C25)** | **2,140 (111%, 79%)** | **258** | **31.6** | **1.1%** |
 
-- **The live Paladin has 75% of the Warrior threat in wowsims.** The model gives 70%. The model has no consumables. Before the notes of 2 November, they gave 101% and 108%. On master dc09e002f0 with the sets of 18 and 19 November, wowsims gave 79%. The new Warrior set of 28 November has 6% more threat, thus the gap is again 75%. On master ad6b13af8 (19 November), wowsims gave 75%. With the consumables of 16 November, wowsims gave 64%. On 13 November, it gave 75%, and with the first sets of 15 November 69%. The full threat consumables give the Paladin +18% and the Warrior +3% (17 November: 74%). The enchants of 18 November evening give the Paladin +4% and the Warrior +1% (no enchants: 72%). With Revelation on the weapon (18 November evening), the Paladin had 76%.
-- **The Argent Defender error.** From 8 to 10 November, wowsims gave the live Paladin 55% block in place of 41%, and 5% more threat. It had 5.6% crushing blows in place of 12.0%. Now the live Paladin blocks 43% of the swings and takes 10.2% crushing blows (Analysis, Crushing blows). Since 13 November, its threat set has Draconian Deflector in place of Argent Defender. Hand of Edward the Odd gives 90 spell damage.
-- **The Druid has 138% of the Warrior threat.** Master 52471a100 gives Lacerate 10/3 threat for each point of damage, and the Druid gains 43% (99% → 140% of the Warrior). On master 129fcd89e, the Warrior loses more threat than the Druid from the Hand of Justice change (142%). On master 8c7b5a5f5, the new Warrior set has less threat (149%). On master 6084403a9, both classes gain threat (145%). The open search of 16 November gives the Warrior more threat (134%). The full threat consumables of 17 November give the Druid more threat than the Warrior (137%). On master ad6b13af8, the Warrior gains rage, and the new Druid set has less threat (134%). The enchants of 18 November evening give the Druid more threat than the Warrior (138%). On master dc09e002f0, the Warrior loses more threat than the Druid (143%). The new sets of 28 November then give the Warrior more threat (138%). wowsims measured this rule in the game only on rank 2 in Bear Form, at levels 38 to 50. Its note says that the later ranks in Dire Bear Form fit 10/3 only in part. A test at level 60 must confirm it (Open items).
+- **The live Paladin has 76% of the Warrior threat in wowsims.** The model gives 70%. The model has no consumables. Before the notes of 2 November, they gave 101% and 108%. On master dc09e002f0 with the sets of 18 and 19 November, wowsims gave 79%. The new Warrior set of 28 November has 6% more threat, thus the gap is again 75%. On master a0c26b1758, the Warrior loses 1.6% threat (76%). On master ad6b13af8 (19 November), wowsims gave 75%. With the consumables of 16 November, wowsims gave 64%. On 13 November, it gave 75%, and with the first sets of 15 November 69%. The full threat consumables give the Paladin +18% and the Warrior +3% (17 November: 74%). The enchants of 18 November evening give the Paladin +4% and the Warrior +1% (no enchants: 72%). With Revelation on the weapon (18 November evening), the Paladin had 76%.
+- **The Argent Defender error.** From 8 to 10 November, wowsims gave the live Paladin 55% block in place of 41%, and 5% more threat. It had 5.6% crushing blows in place of 12.0%. Now the live Paladin blocks 43% of the swings and takes 10.1% crushing blows (Analysis, Crushing blows). Since 13 November, its threat set has Draconian Deflector in place of Argent Defender. Hand of Edward the Odd gives 90 spell damage.
+- **The Druid has 141% of the Warrior threat.** Master 52471a100 gives Lacerate 10/3 threat for each point of damage, and the Druid gains 43% (99% → 140% of the Warrior). On master 129fcd89e, the Warrior loses more threat than the Druid from the Hand of Justice change (142%). On master 8c7b5a5f5, the new Warrior set has less threat (149%). On master 6084403a9, both classes gain threat (145%). The open search of 16 November gives the Warrior more threat (134%). The full threat consumables of 17 November give the Druid more threat than the Warrior (137%). On master ad6b13af8, the Warrior gains rage, and the new Druid set has less threat (134%). The enchants of 18 November evening give the Druid more threat than the Warrior (138%). On master dc09e002f0, the Warrior loses more threat than the Druid (143%). The new sets of 28 November then give the Warrior more threat (138%). On master a0c26b1758, only the Warrior loses threat (141%). wowsims measured this rule in the game only on rank 2 in Bear Form, at levels 38 to 50. Its note says that the later ranks in Dire Bear Form fit 10/3 only in part. A test at level 60 must confirm it (Open items).
 - **Where the Druid gain comes from.** On both commits, the Druid has the same set and rotation: 80 Lacerate casts in 3 min. The Lacerate hit goes from 175 to 585 threat each sec (×10/3). The Lacerate ticks go from 65 to 349 threat each sec. Since 12 November, a Lacerate dose keeps the tick timer of the bleed, thus the ticks do 62% more damage.
 
   Maul, Primal Bite and the melee hits do not change. Lacerate now gives 41% of the Druid threat (was 15%). Log: `logs/druid_threat_by_ability_52471a100.log`.
@@ -346,9 +348,9 @@ The tables below use the runs of 28 November.
 - **If the Lacerate rule is different at level 60 (commit 52471a100).** wowsims notes that rank 5 in Dire Bear Form fits 10/3 only in part. With ×2 in place of ×10/3, the Druid has 1,929 threat each sec (117% of the Warrior). With no Lacerate bonus, it has 1,649 (100%). The live Paladin then has 59% and 69% of the Druid. With C25 and C-P1, it has 89% and 104%.
 - **The Druid values before 12 November.** wowsims master 9a8624af9 gives Bear Form +115% and Maul ×1.75, Swipe ×1.75 and Primal Bite ×3. Master 9f254e8d8 decreases the Druid threat by 10% (118% → 105% of the Warrior). Master 3633d376a gives the Warrior Shield Slam flat threat (105% → 101%). Hand of Justice in the Warrior set gives 99%. The earlier runs gave Bear Form only, and the Druid had 77% of the Warrior.
 - **The consumables give the Paladin +36% threat and −23% damage taken.** Without them (Demonic Rune only), the live Paladin had 1,029 TPS and 384 damage taken each sec (set of 4 November). With the consumables of 4 to 16 November, it had +10% threat.
-- **With Redoubt (C-P1), the Paladin takes 15% less damage than the Warrior** (254 against 299 each sec). Its TMI is a little higher (31.1 against 30): the Warrior TMI decreases with the full consumables (37 → 31) and on master ad6b13af8 (30). The live Paladin takes 5% less damage than the Warrior. With all kept proposals, it takes 13% less damage than the Warrior (259 against 299). On master ad6b13af8 (19 November), these values were 15%, 5% and 13%. Without the enchants, these values were 11%, 1% and 10%. The open search sets of 16 November give the Paladin 5% less damage taken (317 → 300) and the Warrior 1% less (296 → 294).
-- **Redoubt adds less in wowsims:** +52 TPS (+3.5%) against +96 TPS (+15%) in the model. The model gives too many Holy Shield blocks. The live Paladin blocks 43% of the swings (Redoubt: 55%). Since 13 November, the live Redoubt rolls on more attacks, thus C-P1 adds less (+7% before).
-- **Righteous Fury (C25) multiplies all Paladin threat by 1.42 to 1.43.** With all kept proposals, the Paladin has 111% of the Warrior threat and 80% of the Druid. The model gives 115% of the Warrior (part 1).
+- **With Redoubt (C-P1), the Paladin takes 15% less damage than the Warrior** (253 against 298 each sec). Its TMI is a little higher (30.8 against 30): the Warrior TMI decreases with the full consumables (37 → 31) and on master ad6b13af8 (30). The live Paladin takes 5% less damage than the Warrior. With all kept proposals, it takes 13% less damage than the Warrior (258 against 298). On master ad6b13af8 (19 November), these values were 15%, 5% and 13%. Without the enchants, these values were 11%, 1% and 10%. The open search sets of 16 November give the Paladin 5% less damage taken (317 → 300) and the Warrior 1% less (296 → 294).
+- **Redoubt adds less in wowsims:** +49 TPS (+3.4%) against +96 TPS (+15%) in the model. The model gives too many Holy Shield blocks. The live Paladin blocks 43% of the swings (Redoubt: 55%). Since 13 November, the live Redoubt rolls on more attacks, thus C-P1 adds less (+7% before).
+- **Righteous Fury (C25) multiplies all Paladin threat by 1.42 to 1.43.** With all kept proposals, the Paladin has 111% of the Warrior threat and 79% of the Druid. The model gives 115% of the Warrior (part 1).
 - **Holy Shield rank 4 adds 6% in wowsims.** With the default set and rank 3 (wowsims of 1 November), the live Paladin had 928 TPS. With rank 4, it had 980 TPS.
 - **C1 (withdrawn) agrees:** +26 in wowsims of 1 November, +25 in the model. The C1 flag does not run on commit d97252f2a.
 - **Reckoning (C-P12), withdrawn.** With C1, it gave +27 more in wowsims of 1 November and +20 in the model.
@@ -358,67 +360,67 @@ The tables below use the runs of 28 November.
 
 | Tank | TPS (% of the Warrior, % of the Druid) | Damage taken each sec | TMI | Crushing blows |
 | --- | --- | --- | --- | --- |
-| Warrior | 1,597 (100%, 64%) | 229 | 23 | 0.9% |
-| Druid | 2,490 (156%, 100%) | 274 | 19.7 | 15.0% |
-| Paladin, live | 1,290 (81%, 52%) | 205 | 28.0 | 4.8% |
-| Paladin, Redoubt (C-P1) | 1,307 (82%, 52%) | 191 | 24.8 | 0.8% |
-| Paladin, Righteous Fury (C25) | 1,837 (115%, 74%) | 205 | 28.0 | 4.8% |
-| **Paladin, all kept proposals (C-P1, C-P13, C25)** | **1,862 (117%, 75%)** | **195** | **25.4** | **0.8%** |
+| Warrior | 1,567 (100%, 63%) | 230 | 23 | 1.0% |
+| Druid | 2,490 (159%, 100%) | 274 | 19.7 | 15.0% |
+| Paladin, live | 1,277 (82%, 51%) | 204 | 27.9 | 4.8% |
+| Paladin, Redoubt (C-P1) | 1,294 (83%, 52%) | 192 | 24.8 | 0.9% |
+| Paladin, Righteous Fury (C25) | 1,819 (116%, 73%) | 204 | 27.9 | 4.8% |
+| **Paladin, all kept proposals (C-P1, C-P13, C25)** | **1,843 (118%, 74%)** | **195** | **25.3** | **0.9%** |
 
-- **The threat order does not change.** The Paladin loses 12% threat with its survival set (1,470 → 1,290), the Warrior 18% (1,953 → 1,597) and the Druid 8% (2,699 → 2,490). Thus, with the survival sets the Paladin has 81% (live) and 117% (all kept proposals) of the Warrior.
-- **The TMI decreases for all three tanks:** Paladin 38.0 → 28.0 (live) and 31.9 → 25.4 (all kept proposals), Druid 24.0 → 19.7, Warrior 30 → 23.
-- **With Redoubt (C-P1), the Paladin takes 17% less damage than the Warrior** (191 against 229 each sec), but its TMI is a little higher (24.8 against 23). The live Paladin takes 11% less damage. On master ad6b13af8 (19 November), these values were 16% and 11%. Before 18 November evening, only the Druid had Greater Stoneshield Potion, and the Paladin with Redoubt took 2% more damage than the Warrior. With the first survival sets of 15 November, Redoubt gave 4% less damage than the Warrior.
-- **C25a (+80%)** gives 109% of the Warrior (live) and 110% with C-P1 (threat sets: 102% and 105%).
+- **The threat order does not change.** The Paladin loses 12% threat with its survival set (1,453 → 1,277), the Warrior 18% (1,921 → 1,567) and the Druid 8% (2,699 → 2,490). Thus, with the survival sets the Paladin has 82% (live) and 118% (all kept proposals) of the Warrior.
+- **The TMI decreases for all three tanks:** Paladin 37.5 → 27.9 (live) and 31.6 → 25.3 (all kept proposals), Druid 24.0 → 19.7, Warrior 30 → 23.
+- **With Redoubt (C-P1), the Paladin takes 17% less damage than the Warrior** (192 against 230 each sec), but its TMI is a little higher (24.8 against 23). The live Paladin takes 11% less damage. On master ad6b13af8 (19 November), these values were 16% and 11%. Before 18 November evening, only the Druid had Greater Stoneshield Potion, and the Paladin with Redoubt took 2% more damage than the Warrior. With the first survival sets of 15 November, Redoubt gave 4% less damage than the Warrior.
+- **C25a (+80%)** gives 110% of the Warrior (live) and 112% with C-P1 (threat sets: 102% and 106%).
 
-**Other fights (wowsims, 3 min, item pool threat sets, full threat consumables, enchants, master dc09e002f0).** TPS, % of the Warrior in brackets. "Fast" is a swing each 1.2 sec with 60% damage, thus the same damage each sec. "Two weapons" is a boss with a second weapon. The 5 min row has C-P1 only: Toughness removal (C-P13) does not change threat.
+**Other fights (wowsims, 3 min, item pool threat sets, full threat consumables, enchants, master a0c26b1758).** TPS, % of the Warrior in brackets. "Fast" is a swing each 1.2 sec with 60% damage, thus the same damage each sec. "Two weapons" is a boss with a second weapon. The 5 min row has C-P1 only: Toughness removal (C-P13) does not change threat.
 
 | Boss | Warrior | Paladin, live | Paladin, C-P1 and C-P13 | Paladin, all kept proposals (×1.43) |
 | --- | --- | --- | --- | --- |
-| Normal, 5 min | 1,932 | 1,469 (76%) | 1,518 (79%) | 2,169 (112%) |
-| Fast | 2,045 | 1,607 (79%) | 1,644 (80%) | 2,348 (115%) |
-| Two weapons | 2,074 | 1,662 (80%) | 1,685 (81%) | 2,407 (116%) |
-| Fast, two weapons | 2,188 | 1,768 (81%) | 1,768 (81%) | 2,526 (115%) |
+| Normal, 5 min | 1,902 | 1,449 (76%) | 1,498 (79%) | 2,140 (112%) |
+| Fast | 2,016 | 1,590 (79%) | 1,625 (81%) | 2,322 (115%) |
+| Two weapons | 2,046 | 1,642 (80%) | 1,666 (81%) | 2,380 (116%) |
+| Fast, two weapons | 2,164 | 1,748 (81%) | 1,749 (81%) | 2,498 (115%) |
 
 - **Faster boss attacks help the Warrior and the Paladin.** The Warrior receives more rage. The Paladin blocks more, thus Holy Shield hits more.
-- **Against a boss with two weapons, Redoubt adds little threat** (0% to +1.4%). The Holy Shield charges are empty too soon (Crushing blows, part 3).
+- **Against a boss with two weapons, Redoubt adds little threat** (0% to +1.5%). The Holy Shield charges are empty too soon (Crushing blows, part 3).
 
-**Other Seals (wowsims master dc09e002f0, 3 min, item pool threat set of 28 November, full threat consumables).** Threat each sec, damage taken each sec and TMI. Seal of Command needs a build with 13 Retribution points: [`b201005-05302102213301531-50223001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b201005-05302102213301531-50223001). It takes Conviction 2, Sanctified Judgement 3 and Seal of Command in place of Divine Strength 4 and Holy Conduit 2.
+**Other Seals (wowsims master a0c26b1758, 3 min, item pool threat set of 29 November, full threat consumables).** Threat each sec, damage taken each sec and TMI. Seal of Command needs a build with 13 Retribution points: [`b201005-05302102213301531-50223001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b201005-05302102213301531-50223001). It takes Conviction 2, Sanctified Judgement 3 and Seal of Command in place of Divine Strength 4 and Holy Conduit 2.
 
 | Build and Seal | Live: threat | Live: damage taken | Live: TMI | C25 and C-P1: threat |
 | --- | --- | --- | --- | --- |
-| Live build, Seal of Fury | 1,470 | 285 | 38.0 | 2,168 |
-| Live build, Seal of Righteousness | 1,453 (−1.2%) | 303 | 40.6 | 2,145 (−1.0%) |
-| Seal of Command build, Seal of Fury | 1,502 | 284 | 37.9 | 2,214 |
-| Seal of Command build, Seal of Righteousness | 1,484 (−1.2%) | 303 | 40.7 | 2,190 (−1.0%) |
-| Seal of Command build, Seal of Command | 1,363 (−9.3%) | 305 | 40.9 | 2,006 (−9.4%) |
+| Live build, Seal of Fury | 1,453 | 282 | 37.5 | 2,140 |
+| Live build, Seal of Righteousness | 1,437 (−1.1%) | 301 | 40.1 | 2,118 (−1.1%) |
+| Seal of Command build, Seal of Fury | 1,484 | 282 | 37.5 | 2,184 |
+| Seal of Command build, Seal of Righteousness | 1,467 (−1.1%) | 301 | 40.2 | 2,160 (−1.1%) |
+| Seal of Command build, Seal of Command | 1,348 (−9.2%) | 304 | 40.7 | 1,987 (−9.0%) |
 
-- **Seal of Fury stays the best tank Seal.** Seal of Righteousness gives 1.2% less threat, and Seal of Command 9.3% less (15 November: 1.3% and 7.5%). The proposals do not change this order.
-- **The other Seals also cost survival.** Without the Seal of Fury absorb shield, the Paladin takes 6–7% more damage, and the TMI increases by 2.5–3 points.
+- **Seal of Fury stays the best tank Seal.** Seal of Righteousness gives 1.1% less threat, and Seal of Command 9.2% less (28 November: 1.2% and 9.3%; 15 November: 1.3% and 7.5%). The proposals do not change this order.
+- **The other Seals also cost survival.** Without the Seal of Fury absorb shield, the Paladin takes 7–8% more damage, and the TMI increases by 2.5–3 points.
 - **Seal of Command procs only on a part of the swings.** Seal of Fury and Seal of Righteousness hit on each swing. Judgement of Command is a melee attack, and Judgement of Righteousness is a ranged attack. Since 15 November, the Windfury Totem strike also triggers the Seals in wowsims, thus Seal of Command gains 1.9% (other Seals: 1.0–1.2%).
-- **The Seal of Command build has more threat with Seal of Fury** (+2.2% against the live build, 1,502 against 1,470). Against BS2 (Builds, sets of 28 November: 1,488), it has +1.0% threat, but 2.2% more damage taken (284 against 278). Thus, BS2 stays the tank build.
-- **Files.** `models/wowsims-b2/apl/sor.apl.siml` and `soc.apl.siml` (flag `FEEDBACK_APL`), log `logs/seals_dc09e002f.log` (15 November: `logs/seals_6084403a9.log`, 13 November: `logs/seals_8c7b5a5f5.log`).
+- **The Seal of Command build has more threat with Seal of Fury** (+2.1% against the live build, 1,484 against 1,453). Against BS2 (Builds, sets of 29 November: 1,468), it has +1.1% threat, but 2.2% more damage taken (282 against 276). Thus, BS2 stays the tank build.
+- **Files.** `models/wowsims-b2/apl/sor.apl.siml` and `soc.apl.siml` (flag `FEEDBACK_APL`), log `logs/seals_a0c26b175.log` (28 November: `logs/seals_dc09e002f.log`, 15 November: `logs/seals_6084403a9.log`, 13 November: `logs/seals_8c7b5a5f5.log`).
 
-**Seals and weapon speed (same settings, threat set of 28 November, full threat consumables, main hand replaced).** Threat each sec. The percent is the difference against Seal of Fury with the same weapon and build.
+**Seals and weapon speed (same settings, threat set of 29 November, full threat consumables, main hand replaced).** Threat each sec. The percent is the difference against Seal of Fury with the same weapon and build.
 
 | Main hand | Speed | Live: Fury | Live: Righteousness | SoC build: Fury | SoC build: Righteousness | SoC build: Command |
 | --- | --- | --- | --- | --- | --- | --- |
-| Flurry Axe | 1.5 | 1,468 | 1,441 (−1.8%) | 1,500 | 1,473 (−1.8%) | 1,327 (−11.5%) |
-| Hand of Edward the Odd (set, +90 spell damage) | 1.6 | 1,470 | 1,453 (−1.2%) | 1,502 | 1,484 (−1.2%) | 1,363 (−9.3%) |
-| Masterwork Stormhammer | 1.6 | 1,419 | 1,403 (−1.1%) | 1,450 | 1,433 (−1.1%) | 1,332 (−8.1%) |
-| Phase Blade | 2.1 | 1,356 | 1,368 (+0.8%) | 1,384 | 1,396 (+0.9%) | 1,350 (−2.5%) |
-| Ironfoe | 2.4 | 1,379 | 1,399 (+1.4%) | 1,408 | 1,428 (+1.5%) | 1,418 (+0.7%) |
-| Mastersmith's Hammer (+68 spell damage) | 2.4 | 1,371 | 1,389 (+1.3%) | 1,399 | 1,418 (+1.4%) | 1,385 (−1.0%) |
-| Elderwild Construction Hammer (+68 spell damage) | 2.4 | 1,364 | 1,385 (+1.5%) | 1,393 | 1,414 (+1.5%) | 1,380 (−0.9%) |
-| Masterwork Crimson Hammer | 2.4 | 1,344 | 1,364 (+1.5%) | 1,372 | 1,393 (+1.5%) | 1,361 (−0.8%) |
-| Hammer of the Vesper | 2.5 | 1,338 | 1,362 (+1.7%) | 1,365 | 1,390 (+1.8%) | 1,383 (+1.3%) |
-| Frostguard | 2.8 | 1,327 | 1,358 (+2.3%) | 1,355 | 1,386 (+2.3%) | 1,406 (+3.8%) |
-| Sword of Zeal | 2.8 | 1,333 | 1,364 (+2.3%) | 1,360 | 1,393 (+2.4%) | 1,410 (+3.7%) |
+| Flurry Axe | 1.5 | 1,451 | 1,422 (−2.0%) | 1,482 | 1,452 (−2.0%) | 1,313 (−11.4%) |
+| Hand of Edward the Odd (set, +90 spell damage) | 1.6 | 1,453 | 1,437 (−1.1%) | 1,484 | 1,467 (−1.1%) | 1,348 (−9.2%) |
+| Masterwork Stormhammer | 1.6 | 1,401 | 1,384 (−1.2%) | 1,430 | 1,413 (−1.2%) | 1,316 (−8.0%) |
+| Phase Blade | 2.1 | 1,337 | 1,347 (+0.8%) | 1,364 | 1,375 (+0.8%) | 1,331 (−2.4%) |
+| Ironfoe | 2.4 | 1,356 | 1,377 (+1.5%) | 1,384 | 1,406 (+1.5%) | 1,397 (+0.9%) |
+| Mastersmith's Hammer (+68 spell damage) | 2.4 | 1,356 | 1,374 (+1.4%) | 1,383 | 1,403 (+1.4%) | 1,372 (−0.8%) |
+| Elderwild Construction Hammer (+68 spell damage) | 2.4 | 1,343 | 1,364 (+1.5%) | 1,371 | 1,392 (+1.6%) | 1,360 (−0.8%) |
+| Masterwork Crimson Hammer | 2.4 | 1,323 | 1,343 (+1.6%) | 1,350 | 1,371 (+1.6%) | 1,341 (−0.6%) |
+| Hammer of the Vesper | 2.5 | 1,318 | 1,340 (+1.6%) | 1,345 | 1,367 (+1.6%) | 1,365 (+1.5%) |
+| Frostguard | 2.8 | 1,305 | 1,332 (+2.1%) | 1,331 | 1,359 (+2.1%) | 1,382 (+3.8%) |
+| Sword of Zeal | 2.8 | 1,311 | 1,339 (+2.1%) | 1,338 | 1,367 (+2.2%) | 1,387 (+3.7%) |
 
-- **Seal of Righteousness and Seal of Command increase with a slow weapon.** With a 2.8 sec weapon, Seal of Righteousness gives +2.3% and Seal of Command +3.7% against Seal of Fury. With a 1.5–1.6 sec weapon, Seal of Righteousness gives −1.1 to −1.8%, and Seal of Command −8 to −12%.
+- **Seal of Righteousness and Seal of Command increase with a slow weapon.** With a 2.8 sec weapon, Seal of Righteousness gives +2.1% and Seal of Command +3.7% against Seal of Fury. With a 1.5–1.6 sec weapon, Seal of Righteousness gives −1.1 to −2.0%, and Seal of Command −8 to −11%.
 - **The change point is at approximately 2 sec for Seal of Righteousness and 2.4–2.5 sec for Seal of Command.** Above this speed, the Seal is better than Seal of Fury with the same weapon.
-- **The weapon is more important than the Seal.** Hand of Edward the Odd with Seal of Fury stays the best (1,502 in the Seal of Command build). Flurry Axe is almost equal (1,500). The best slow weapon with its best Seal (Sword of Zeal, Seal of Command) gives 1,410, 6% less. Hand of Edward the Odd has +90 spell damage, and the Holy spells give most of the tank threat.
-- **A fast weapon increases the damage taken.** With Hand of Edward the Odd, the boss swings 79.6 times in 3 min, against 77–79 with a 2.4–2.8 sec weapon. The damage taken is 1% more (285 against 281–283).
-- **Log.** `logs/seals_weapons_dc09e002f.log` (15 November: `logs/seals_weapons_6084403a9.log`, 13 November: `logs/seals_weapons_8c7b5a5f5.log`).
+- **The weapon is more important than the Seal.** Hand of Edward the Odd with Seal of Fury stays the best (1,484 in the Seal of Command build). Flurry Axe is almost equal (1,482). The best slow weapon with its best Seal (Sword of Zeal, Seal of Command) gives 1,387, 7% less. Hand of Edward the Odd has +90 spell damage, and the Holy spells give most of the tank threat.
+- **A fast weapon increases the damage taken.** With Hand of Edward the Odd, the boss swings 79.4 times in 3 min, against 77–78 with a 2.4–2.8 sec weapon. The damage taken is 1% more (282 against 279–280).
+- **Log.** `logs/seals_weapons_a0c26b175.log` (28 November: `logs/seals_weapons_dc09e002f.log`, 15 November: `logs/seals_weapons_6084403a9.log`, 13 November: `logs/seals_weapons_8c7b5a5f5.log`).
 
 ## 7. Groups of enemies
 
@@ -437,21 +439,21 @@ This part compares the tanks against 3 and 5 enemies.
 | Paladin | Consecration rank 5 | 96 Holy damage to all enemies. The first 4 enemies also take 216 + 33.6% of spell power. 565 mana each 8 sec |
 | Paladin | Holy Shield rank 4 | Damage to the attacker on each block. 4 charges each 10 sec. The Shieldsworn trigger hits the Holy Strike target |
 
-**wowsims result.** Item pool tank sets, the full threat consumables and the enchants (part 6). Each enemy is level 63 and hits for 1/3 of a boss hit. The Paladin uses its default rotation with Consecration. The values are TPS on each target, with the main target first. All values come from commit dc09e002f0 with the sets of 28 November (part 6), except the second Druid row (commit ad6b13af8).
+**wowsims result.** Item pool tank sets, the full threat consumables and the enchants (part 6). Each enemy is level 63 and hits for 1/3 of a boss hit. The Paladin uses its default rotation with Consecration. The values are TPS on each target, with the main target first. All values come from commit a0c26b1758 with the sets of 29 November (part 6), except the second Druid row (commit ad6b13af8).
 
 | Tank | 1 target | 3 targets | 5 targets |
 | --- | --- | --- | --- |
-| Paladin, live | 1,469 | 1,419 / 381 / 380 | 1,396 / 335 / 335 / 335 / 187 |
-| Paladin, proposed | 2,167 | 2,025 / 544 / 544 | 1,990 / 477 / 477 / 477 / 266 |
-| Warrior | 1,860 | 1,865 / 590 / 170 | 1,920 / 720 / 160 / 161 / 91 |
+| Paladin, live | 1,453 | 1,406 / 373 / 373 | 1,385 / 328 / 328 / 328 / 183 |
+| Paladin, proposed | 2,139 | 2,008 / 533 / 535 | 1,975 / 467 / 468 / 468 / 260 |
+| Warrior | 1,833 | 1,836 / 578 / 170 | 1,894 / 720 / 160 / 161 / 91 |
 | Druid, rotation of dc09e002f0 (Swipe only on a target that bleeds cannot affect) | 2,242 | 2,618 / 87 / 87 | 2,777 / 72 / 72 / 72 / 72 |
 | Druid, rotation of ad6b13af8 (with Swipe) | 2,215 | 1,641 / 547 / 536 | 2,084 / 398 / 391 / 80 / 80 |
 
 - **The new Bear rotation does not hold a group.** Since commit dc09e002f0, the wowsims Bear rotation uses Swipe only on a target that bleeds cannot affect. Thus, the Druid puts almost all of its threat on the main target (72–87 TPS on each other target). A player uses Swipe on a group. Thus, the comparisons with the Druid on the other targets use the rotation of ad6b13af8 (second Druid row).
-- **On the lowest target, the Paladin still leads the Warrior.** On 3 targets, the live Paladin has 2.2 times the Warrior threat, but only 71% of the Druid with Swipe. On 5 targets, it has 2.1 times the Warrior threat and 2.3 times the Druid threat with Swipe.
-- **The proposed Paladin leads by more.** On the lowest target, it has 3.2 times the Warrior threat on 3 targets and 2.9 times on 5 targets. It has 101% of the Druid with Swipe on 3 targets and 3.3 times on 5 targets.
-- **In total, the live Paladin is last.** On 3 targets: live Paladin 2,180, Warrior 2,626, Druid 2,793. On 5 targets: live Paladin 2,587, Warrior 3,054, Druid 3,066. With Swipe (ad6b13af8), the Druid had 2,725 and 3,033.
-- **The proposed Paladin has more than the Warrior and the Druid totals.** On 3 targets: 3,113 (119% of the Warrior, 111% of the Druid). On 5 targets: 3,687 (121% of the Warrior, 120% of the Druid). On commit ad6b13af8, the values were 119% and 122% of the Warrior. The open search sets of 16 November give the Warrior 18% more total threat on 3 targets (2,034 → 2,391), mostly on the second target.
+- **On the lowest target, the Paladin still leads the Warrior.** On 3 targets, the live Paladin has 2.2 times the Warrior threat, but only 70% of the Druid with Swipe. On 5 targets, it has 2.0 times the Warrior threat and 2.3 times the Druid threat with Swipe.
+- **The proposed Paladin leads by more.** On the lowest target, it has 3.1 times the Warrior threat on 3 targets and 2.9 times on 5 targets. It has 99% of the Druid with Swipe on 3 targets and 3.3 times on 5 targets.
+- **In total, the live Paladin is last.** On 3 targets: live Paladin 2,153, Warrior 2,584, Druid 2,793. On 5 targets: live Paladin 2,553, Warrior 3,026, Druid 3,066. With Swipe (ad6b13af8), the Druid had 2,725 and 3,033.
+- **The proposed Paladin has more than the Warrior and the Druid totals.** On 3 targets: 3,076 (119% of the Warrior, 110% of the Druid). On 5 targets: 3,639 (120% of the Warrior, 119% of the Druid). On commit dc09e002f0, the values were 119% and 121% of the Warrior. On commit ad6b13af8, the values were 119% and 122% of the Warrior. The open search sets of 16 November give the Warrior 18% more total threat on 3 targets (2,034 → 2,391), mostly on the second target.
 - **Redoubt changes almost nothing on groups:** less than 1%. On extra targets, all Holy Shield charges are already used in the live version. The gain comes from Righteous Fury (C25).
 - **The fifth enemy has less Paladin threat** because Consecration gives its full damage to 4 enemies only.
 - **The Warrior** holds only 2 targets well: Cleave hits 2 targets. **The Druid** holds only 3: Swipe hits 3 targets. Since 15 November, the Druid puts more threat on the second and third targets, and less on the main target. On 3 targets, the other targets went from 277–280 to 477–486 (511–519 with the full threat consumables on master ad6b13af8, 536–547 with the enchants). Since commit dc09e002f0, the new rotation gives them 87 each (above).
@@ -468,13 +470,13 @@ This part compares the tanks against 3 and 5 enemies.
 
 Values are TPS on all targets. Without Consecration, the proposed Paladin has 119–146% of the stronger tank on 3 targets, and 101–117% on 5 targets.
 
-**Conclusion.** Against 3 or more enemies, the Paladin holds the extra enemies better than the Warrior. On 5 targets, it holds them better than the Druid too. The live total threat is the lowest of the three tanks. The problem is the main target (parts 1 and 6). With Righteous Fury (C25), the Paladin has more than the Warrior total (119–121%) and the Druid total (111–120%). On the main target, it has 109% of the Warrior on 3 targets and 104% on 5 targets.
+**Conclusion.** Against 3 or more enemies, the Paladin holds the extra enemies better than the Warrior. On 5 targets, it holds them better than the Druid too. The live total threat is the lowest of the three tanks. The problem is the main target (parts 1 and 6). With Righteous Fury (C25), the Paladin has more than the Warrior total (119–120%) and the Druid total (110–119%). On the main target, it has 109% of the Warrior on 3 targets and 104% on 5 targets.
 
 ## 8. Burst threat
 
 This part compares the threat in the first seconds of a pull and in the best short windows of a fight. A damage dealer pulls the boss when it has more threat than the tank. At the start of a pull, and after a large threat spike, this can occur before the sustained values of part 6 apply.
 
-**Setup.** wowsims, as in part 6: item pool tank sets, the full threat consumables, the enchants, full buffs, one level 63 boss from the front, 3 min fight, 3,000 iterations. A recorder adds the threat on the boss in steps of 0.1 sec. All values come from commit dc09e002f0 with the tank sets, enchants and consumables of 28 November, except the Warrior variants of commit 6ee3c30f35 (default sets).
+**Setup.** wowsims, as in part 6: item pool tank sets, the full threat consumables, the enchants, full buffs, one level 63 boss from the front, 3 min fight, 3,000 iterations. A recorder adds the threat on the boss in steps of 0.1 sec. All values come from commit a0c26b1758 with the tank sets of 29 November and the enchants and consumables of 28 November, except the Warrior variants of commit 6ee3c30f35 (default sets).
 
 - **Warrior.** Default rotation, 0 rage at the pull. Bloodrage at −1.5 sec.
 - **Druid.** Default rotation, 25 rage at the pull.
@@ -488,73 +490,73 @@ This part compares the threat in the first seconds of a pull and in the best sho
 | wowsims default | Seal of the Crusader at −1.5 sec | 0 sec: Judgement of the Crusader, then Seal of Fury. 1.5 sec: Swift Judgement (Judgement of Fury), Consecration. 3 sec: Holy Shield. 4.5 sec: Holy Strike |
 | Fury opener | Seal of Fury at −3 sec, Holy Shield at −1.5 sec | 0 sec: Judgement of Fury, Swift Judgement, Holy Strike (with the Shieldsworn Holy Shield hit). 1.5 sec: Consecration. Then the default order |
 
-Judgement and Swift Judgement are not on the global cooldown, thus both hit at 0 sec. The Fury opener does not use Judgement of the Crusader. The raid debuffs of the sim already have it. With the item pool set, the 3 min threat of the Fury opener is 2% higher.
+Judgement and Swift Judgement are not on the global cooldown, thus both hit at 0 sec. The Fury opener does not use Judgement of the Crusader. The raid debuffs of the sim already have it. With the item pool set, the 3 min threat of the Fury opener is 1.4% higher.
 
 **Threat in the first seconds** (threat on the boss, % of the Warrior)
 
 | Tank | First 1.5 sec | First 3 sec | First 6 sec | First 10 sec | First 20 sec | 3 min (TPS) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Warrior | 4,151 (100%) | 9,200 (100%) | 14,254 (100%) | 24,773 (100%) | 45,506 (100%) | 1,951 (100%) |
-| Druid | 5,866 (141%) | 9,088 (99%) | 14,154 (99%) | 23,994 (97%) | 52,998 (116%) | 2,693 (138%) |
-| Paladin, live, wowsims opener | 1,666 (40%) | 4,491 (49%) | 9,467 (66%) | 14,972 (60%) | 30,211 (66%) | 1,469 (75%) |
-| Paladin, live, Fury opener | 7,632 (184%) | 9,057 (98%) | 11,782 (83%) | 19,502 (79%) | 34,297 (75%) | 1,494 (77%) |
-| Paladin, proposed, wowsims opener | 2,372 (57%) | 6,388 (69%) | 13,772 (97%) | 21,976 (89%) | 44,473 (98%) | 2,166 (111%) |
-| Paladin, proposed, Fury opener | 11,029 (266%) | 13,255 (144%) | 17,456 (122%) | 28,804 (116%) | 50,447 (111%) | 2,203 (113%) |
+| Warrior | 4,114 (100%) | 9,102 (100%) | 14,088 (100%) | 24,329 (100%) | 44,699 (100%) | 1,918 (100%) |
+| Druid | 5,866 (143%) | 9,088 (100%) | 14,154 (100%) | 23,994 (99%) | 52,999 (119%) | 2,693 (140%) |
+| Paladin, live, wowsims opener | 1,692 (41%) | 4,632 (51%) | 9,622 (68%) | 15,312 (63%) | 30,749 (69%) | 1,453 (76%) |
+| Paladin, live, Fury opener | 7,784 (189%) | 9,246 (102%) | 12,035 (85%) | 19,847 (82%) | 34,776 (78%) | 1,474 (77%) |
+| Paladin, proposed, wowsims opener | 2,409 (59%) | 6,590 (72%) | 14,002 (99%) | 22,500 (92%) | 45,239 (101%) | 2,140 (112%) |
+| Paladin, proposed, Fury opener | 11,255 (274%) | 13,535 (149%) | 17,819 (126%) | 29,319 (121%) | 51,189 (115%) | 2,177 (113%) |
 
 - **With the wowsims default opener, the Paladin starts slowly.** The first global cooldown goes to Judgement of the Crusader. Holy Shield starts at 3 sec, and Holy Strike at 4.5 sec.
 - **With the Fury opener, the Paladin has the best start of the three tanks in the first 1.5 sec.** Two Judgements of Fury, Holy Strike, the Shieldsworn Holy Shield hit and the explosives hit the boss at the pull.
-- **The live lead does not last.** After 3 sec, the live Fury opener has 98% of the Warrior, and after 10 sec 79%. After 20 sec, it has 75%, near the sustained gap of part 6.
-- **The proposed Paladin keeps the lead.** With the Fury opener, it has 144% of the Warrior after 3 sec, 116% after 10 sec and 111% after 20 sec. In the first 3 sec, all of the gain comes from Righteous Fury (C25). Redoubt starts after the first blocks.
-- **The Druid starts fast, and it is first after 20 sec.** It uses its 25 rage at once: it has 141% of the Warrior in the first 1.5 sec, then 97–99% from 3 to 10 sec. After 20 sec, it has 116% of the Warrior, and the proposed Paladin with the Fury opener 111%. Without the enchants, the Druid had 99% in the first 1.5 sec. The Lacerate threat of 12 November gives the Druid this gain (part 6).
-- **The Warrior set of 28 November starts faster.** After 3 sec, the Warrior has 9,200 threat (18 November: 9,043; no enchants: 8,981; 17 November: 8,936; consumables of 16 November: 8,640; first set of 15 November: 6,677). Ironfoe and the new set give more hits and more rage at the pull.
+- **The live lead does not last.** After 3 sec, the live Fury opener has 102% of the Warrior, and after 10 sec 82%. After 20 sec, it has 78%, near the sustained gap of part 6.
+- **The proposed Paladin keeps the lead.** With the Fury opener, it has 149% of the Warrior after 3 sec, 121% after 10 sec and 115% after 20 sec. In the first 3 sec, all of the gain comes from Righteous Fury (C25). Redoubt starts after the first blocks.
+- **The Druid starts fast, and it is first after 20 sec.** It uses its 25 rage at once: it has 143% of the Warrior in the first 1.5 sec, then 99–100% from 3 to 10 sec. After 20 sec, it has 119% of the Warrior, and the proposed Paladin with the Fury opener 115%. Without the enchants, the Druid had 99% in the first 1.5 sec. The Lacerate threat of 12 November gives the Druid this gain (part 6).
+- **The Warrior set of 28 November starts faster.** After 3 sec, the Warrior has 9,102 threat on master a0c26b1758 (28 November: 9,200; 18 November: 9,043; no enchants: 8,981; 17 November: 8,936; consumables of 16 November: 8,640; first set of 15 November: 6,677). Ironfoe and the new set give more hits and more rage at the pull.
 - **The Warrior needs rage first.** It starts with 0 rage. Its threat increases fast from 2 sec, when the boss hits give rage.
 - **Boss armor helps the Paladin.** In the first 6 sec, the boss has less than 5 Sunder Armor stacks. This decreases Warrior and Druid physical damage. Most Paladin threat is Holy damage, thus boss armor does not decrease it.
-- **With one Judgement at 0 sec,** Swift Judgement hits at 1.5 sec. Only the first 1.5 sec change: 5,907 threat (142%) in place of 7,632. From 3 sec, the two openers have the same threat.
+- **With one Judgement at 0 sec,** Swift Judgement hits at 1.5 sec. Only the first 1.5 sec change: 5,983 threat (145%) in place of 7,784. From 3 sec, the two openers have the same threat.
 
 **Bad pulls** (threat on the 10% worst fights, % of the Warrior on its 10% worst fights)
 
 | Tank | First 3 sec | First 6 sec | First 10 sec |
 | --- | --- | --- | --- |
-| Warrior | 5,108 (100%) | 9,659 (100%) | 18,040 (100%) |
-| Druid | 5,233 (102%) | 9,434 (98%) | 17,169 (95%) |
-| Paladin, live, wowsims opener | 3,371 (66%) | 7,405 (77%) | 12,321 (68%) |
-| Paladin, live, Fury opener | 7,124 (139%) | 9,401 (97%) | 16,369 (91%) |
-| Paladin, proposed, Fury opener | 10,421 (204%) | 14,008 (145%) | 24,070 (133%) |
+| Warrior | 5,089 (100%) | 9,644 (100%) | 17,982 (100%) |
+| Druid | 5,233 (103%) | 9,434 (98%) | 17,169 (95%) |
+| Paladin, live, wowsims opener | 3,367 (66%) | 7,469 (77%) | 12,615 (70%) |
+| Paladin, live, Fury opener | 7,127 (140%) | 9,564 (99%) | 16,500 (92%) |
+| Paladin, proposed, Fury opener | 10,471 (206%) | 14,221 (147%) | 24,400 (136%) |
 
-- **A bad pull costs the Warrior and the Druid the most.** When their first attacks miss or the boss attacks miss them, they have no rage. The Warrior threat after 3 sec decreases to 56% of its mean. The Druid keeps 58%, and the live Paladin 75–79%.
+- **A bad pull costs the Warrior and the Druid the most.** When their first attacks miss or the boss attacks miss them, they have no rage. The Warrior threat after 3 sec decreases to 56% of its mean. The Druid keeps 58%, and the live Paladin 73–77%.
 - **A bad pull costs the Paladin less.** Judgement of Fury cannot be dodged or parried. Holy Shield and Seal of Fury cannot miss.
 
 **Best short windows** (the highest threat in a window at any time in the 3 min fight, % of the Warrior)
 
 | Tank | Best 3 sec | Best 6 sec | Best 10 sec | Best 3 sec ÷ mean 3 sec |
 | --- | --- | --- | --- | --- |
-| Warrior | 16,343 (100%) | 23,019 (100%) | 32,136 (100%) | ×2.8 |
-| Druid | 19,258 (118%) | 28,929 (126%) | 42,174 (131%) | ×2.4 |
-| Paladin, live, wowsims opener | 10,271 (63%) | 14,655 (64%) | 22,320 (69%) | ×2.3 |
-| Paladin, live, Fury opener | 10,974 (67%) | 14,812 (64%) | 22,785 (71%) | ×2.5 |
-| Paladin, proposed, wowsims opener | 14,905 (91%) | 21,353 (93%) | 32,501 (101%) | ×2.3 |
-| Paladin, proposed, Fury opener | 15,897 (97%) | 21,580 (94%) | 33,240 (103%) | ×2.4 |
+| Warrior | 15,990 (100%) | 22,732 (100%) | 31,557 (100%) | ×2.8 |
+| Druid | 19,258 (120%) | 28,929 (127%) | 42,174 (134%) | ×2.4 |
+| Paladin, live, wowsims opener | 10,137 (63%) | 14,536 (64%) | 22,096 (70%) | ×2.3 |
+| Paladin, live, Fury opener | 10,885 (68%) | 14,661 (64%) | 22,596 (72%) | ×2.5 |
+| Paladin, proposed, wowsims opener | 14,724 (92%) | 21,245 (93%) | 32,286 (102%) | ×2.3 |
+| Paladin, proposed, Fury opener | 15,871 (99%) | 21,530 (95%) | 33,172 (105%) | ×2.5 |
 
-- **The Paladin has no threat cooldown.** Its best windows come from Holy Strike, Judgement and Holy Shield in the same 3 sec, with critical hits. The Warrior adds Shield Slam, Revenge and Heroic Strike critical hits to the rage from boss hits. The Druid has larger windows than the Warrior (118–131%), from Maul, Primal Bite and Lacerate.
-- **The best-window gap is larger than the sustained gap.** Live: 63–71% against 75–77%. Proposed: 91–103% against 111–113%. Thus the Paladin has a smaller margin against a large threat spike from a damage dealer.
+- **The Paladin has no threat cooldown.** Its best windows come from Holy Strike, Judgement and Holy Shield in the same 3 sec, with critical hits. The Warrior adds Shield Slam, Revenge and Heroic Strike critical hits to the rage from boss hits. The Druid has larger windows than the Warrior (120–134%), from Maul, Primal Bite and Lacerate.
+- **The best-window gap is larger than the sustained gap.** Live: 63–72% against 76–77%. Proposed: 92–105% against 112–113%. Thus the Paladin has a smaller margin against a large threat spike from a damage dealer.
 
 **Warrior variants**
 
 | Warrior | First 1.5 sec | First 3 sec | First 6 sec | First 10 sec |
 | --- | --- | --- | --- | --- |
-| Default, with Goblin Sapper Charge (above) | 4,151 | 9,200 | 14,254 | 24,773 |
-| No Engineering items | 4,785 (+15%) | 8,722 (−5%) | 13,421 (−6%) | 23,820 (−4%) |
+| Default, with Goblin Sapper Charge (above) | 4,114 | 9,102 | 14,088 | 24,329 |
+| No Engineering items | 4,642 (+13%) | 8,529 (−6%) | 13,306 (−6%) | 23,719 (−3%) |
 | Default set, no engineering items, commit 6ee3c30f35 | 1,968 | 4,609 | 6,962 | 12,881 |
 | Default set, Charge at −0.5 sec, 20 yards (Vanguard), commit 6ee3c30f35 | 1,711 (−13%) | 4,213 (−9%) | 7,223 (+4%) | 13,354 (+4%) |
 
-- **Charge does not increase the Warrior burst.** Charge gives 15 rage, but this rage gives no threat. The Charge stun also delays the first boss swings, thus the Warrior receives less rage from boss hits. The Charge rotation does not run on commits 8298ab833, 9a8624af9, ae9b8c23a, 9f254e8d8, 3633d376a, 52471a100, 129fcd89e, 8c7b5a5f5, 6084403a9, ad6b13af8 and dc09e002f0. The Warrior does almost no attacks. Thus, the Charge row comes from commit 6ee3c30f35 with the default Warrior set, and its % compare it with the default rotation of that commit. The two rows of commit 6ee3c30f35 are wowsims values × 1.445 (the Warrior multipliers of the notes of 2 November).
+- **Charge does not increase the Warrior burst.** Charge gives 15 rage, but this rage gives no threat. The Charge stun also delays the first boss swings, thus the Warrior receives less rage from boss hits. The Charge rotation does not run on commits 8298ab833, 9a8624af9, ae9b8c23a, 9f254e8d8, 3633d376a, 52471a100, 129fcd89e, 8c7b5a5f5, 6084403a9, ad6b13af8, dc09e002f0 and a0c26b1758. The Warrior does almost no attacks. Thus, the Charge row comes from commit 6ee3c30f35 with the default Warrior set, and its % compare it with the default rotation of that commit. The two rows of commit 6ee3c30f35 are wowsims values × 1.445 (the Warrior multipliers of the notes of 2 November).
 - **Charge in combat.** With Vanguard, the Warrior can charge in Defensive Stance. The Vanguard Charge row in the game files still has the "not in combat" attribute. Thus the Warrior can charge only at the pull. A test in the game must confirm this.
 
 **Tank swaps.** Shoulder the Burden (C-P5) moves 50% of the threat of an ally to the Paladin. After 30 sec, the Warrior has about 65,000 threat. Shoulder the Burden on the Warrior then gives the Paladin about 33,000 threat at once. This is 3 times the best 3 sec live Paladin window. It does not help at the pull, because no ally has threat yet.
 
-**Conclusion.** With a Fury opener, the proposed Paladin holds the boss at the pull better than the Warrior and the Druid. The live Paladin leads only in the first 1.5 sec. The default opener of wowsims gives it 49% of the Warrior threat in the first 3 sec. After 10 sec, the sustained gap of part 6 returns.
+**Conclusion.** With a Fury opener, the proposed Paladin holds the boss at the pull better than the Warrior and the Druid. The live Paladin leads only in the first 1.5 sec. The default opener of wowsims gives it 51% of the Warrior threat in the first 3 sec. After 10 sec, the sustained gap of part 6 returns.
 
-In short windows later in the fight, the live Paladin has 63–71% of the Warrior. The proposed Paladin keeps the lead on the Warrior over the pull, and has 91–103% of the Warrior in short windows. The Druid passes the Warrior after 10 to 20 sec, and its short windows are larger than the Warrior windows.
+In short windows later in the fight, the live Paladin has 63–72% of the Warrior. The proposed Paladin keeps the lead on the Warrior over the pull, and has 92–105% of the Warrior in short windows. The Druid passes the Warrior after 10 to 20 sec, and its short windows are larger than the Warrior windows.
 
 ## 9. Righteous Fury alone: +90% (C25) and +80% (C25a)
 
@@ -562,7 +564,7 @@ This part gives parts 1 to 8 again with Righteous Fury (C25) alone, and with the
 
 - **Righteous Fury multiplies all Paladin threat.** Thus, C25 multiplies each Paladin value of the model by 1.43 (1.9 ÷ 1.33), and C25a by 1.35 (1.8 ÷ 1.33).
 - **The wowsims values come from new runs.** C25 multiplies the wowsims threat by 1.43, and C25a by 1.35.
-- **The Warrior and Druid values do not change.** They use the notes of 2 November, as in parts 1 to 8. The wowsims values are native values of commit dc09e002f0.
+- **The Warrior and Druid values do not change.** They use the notes of 2 November, as in parts 1 to 8. The wowsims values are native values of commit a0c26b1758.
 
 **One boss, same gear (model, part 1).** Boss hit of 4,500 before armor. The cells give TPS, then % of the Warrior and of the Druid. The last column gives % of the Warrior at 3,000 and 6,000 hits.
 
@@ -617,61 +619,61 @@ This part gives parts 1 to 8 again with Righteous Fury (C25) alone, and with the
 
 | Paladin | Live (+33%) | C25 (+90%) | C25a (+80%) |
 | --- | --- | --- | --- |
-| Live | 1,470 (75%, 54%) | 2,094 (107%, 78%) | 1,984 (102%, 74%) |
-| Redoubt (C-P1) | 1,521 (78%, 56%) | 2,168 (111%, 80%) | 2,054 (105%, 76%) |
-| All kept proposals (with C-P13) | 1,521 (78%, 56%) | 2,168 (111%, 80%) | 2,054 (105%, 76%) |
+| Live | 1,453 (76%, 54%) | 2,070 (108%, 77%) | 1,962 (102%, 73%) |
+| Redoubt (C-P1) | 1,502 (78%, 56%) | 2,140 (111%, 79%) | 2,028 (106%, 75%) |
+| All kept proposals (with C-P13) | 1,502 (78%, 56%) | 2,140 (111%, 79%) | 2,028 (106%, 75%) |
 
-The Warrior has 1,953 and the Druid 2,699 (commit dc09e002f0, tank sets, enchants and full threat consumables of 28 November).
+The Warrior has 1,921 and the Druid 2,699 (commit a0c26b1758, tank sets of 29 November, enchants and full threat consumables of 28 November).
 
-- **C25: the live Paladin has 107% of the Warrior threat** in wowsims, and 111% with Redoubt (C-P1). The model gives 100%. Against the Druid, it has 78% and 80% (part 6). On commit ad6b13af8 (sets of 18 and 19 November), wowsims gave 106% and 110%. With the consumables of 16 November, wowsims gave 91% and 95%. The full threat consumables give the Paladin 18% more threat and the Warrior 3% more. Without the enchants, wowsims gave 103% and 107%. With Revelation on the weapon (18 November evening), it gave 108% and 112%.
-- **C25a: the live Paladin has 102%,** and 105% with Redoubt (C-P1). The model gives 95%. The Paladin has 74% and 76% of the Druid. On commit ad6b13af8, C25a gave 101% and 104%. With the consumables of 16 November, C25a gave 87% and 90%. Without the enchants, it gave 98% and 101%. With Revelation, it gave 103% and 106%.
+- **C25: the live Paladin has 108% of the Warrior threat** in wowsims, and 111% with Redoubt (C-P1). The model gives 100%. Against the Druid, it has 77% and 79% (part 6). On commit dc09e002f0 (sets of 28 November), wowsims gave 107% and 111%. On commit ad6b13af8 (sets of 18 and 19 November), wowsims gave 106% and 110%. With the consumables of 16 November, wowsims gave 91% and 95%. The full threat consumables give the Paladin 18% more threat and the Warrior 3% more. Without the enchants, wowsims gave 103% and 107%. With Revelation on the weapon (18 November evening), it gave 108% and 112%.
+- **C25a: the live Paladin has 102%,** and 106% with Redoubt (C-P1). The model gives 95%. The Paladin has 73% and 75% of the Druid. On commit dc09e002f0, C25a gave 102% and 105%. On commit ad6b13af8, C25a gave 101% and 104%. With the consumables of 16 November, C25a gave 87% and 90%. Without the enchants, it gave 98% and 101%. With Revelation, it gave 103% and 106%.
 - **Toughness removal (C-P13)** still does not change threat.
 
 **wowsims, groups (part 7).** TPS on each target, main target first, and the total.
 
 | Tank | 1 target | 3 targets | 5 targets |
 | --- | --- | --- | --- |
-| Paladin, live, C25 (+90%) | 2,093 | 2,024 / 542 / 541 (total 3,108) | 1,992 / 477 / 476 / 476 / 265 (total 3,688) |
-| Paladin, Redoubt (C-P1), C25 (+90%) | 2,167 | 2,025 / 544 / 544 (total 3,113) | 1,990 / 477 / 477 / 477 / 266 (total 3,687) |
-| Paladin, live, C25a (+80%) | 1,984 | 1,918 / 514 / 513 (total 2,945) | 1,888 / 452 / 452 / 452 / 251 (total 3,495) |
-| Paladin, Redoubt (C-P1), C25a (+80%) | 2,054 | 1,919 / 516 / 515 (total 2,950) | 1,885 / 452 / 452 / 452 / 252 (total 3,494) |
-| Warrior | 1,860 | 1,865 / 590 / 170 (total 2,626) | 1,920 / 720 / 160 / 161 / 91 (total 3,054) |
+| Paladin, live, C25 (+90%) | 2,069 | 2,007 / 530 / 531 (total 3,069) | 1,977 / 467 / 468 / 467 / 259 (total 3,639) |
+| Paladin, Redoubt (C-P1), C25 (+90%) | 2,139 | 2,008 / 533 / 535 (total 3,076) | 1,975 / 467 / 468 / 468 / 260 (total 3,639) |
+| Paladin, live, C25a (+80%) | 1,961 | 1,901 / 503 / 503 (total 2,908) | 1,873 / 443 / 443 / 443 / 246 (total 3,449) |
+| Paladin, Redoubt (C-P1), C25a (+80%) | 2,027 | 1,903 / 505 / 507 (total 2,915) | 1,871 / 443 / 444 / 444 / 247 (total 3,449) |
+| Warrior | 1,833 | 1,836 / 578 / 170 (total 2,584) | 1,894 / 720 / 160 / 161 / 91 (total 3,026) |
 | Druid, rotation of dc09e002f0 | 2,242 | 2,618 / 87 / 87 (total 2,793) | 2,777 / 72 / 72 / 72 / 72 (total 3,066) |
 | Druid, rotation of ad6b13af8 (with Swipe) | 2,215 | 1,641 / 547 / 536 (total 2,725) | 2,084 / 398 / 391 / 80 / 80 (total 3,033) |
 
-- **On 1 target, the Paladin with C25 holds the enemy better than the Warrior.** With C25, it has 113% of the Warrior and 93% of the Druid. With C25a, it has 107% and 88%. On 3 and 5 targets, the Druid has the most threat on the main target. Its new rotation puts almost all of its threat there (part 7).
-- **In total, the Paladin with C25 has more threat than the Warrior and the Druid.** With C25: 118% and 121% of the Warrior on 3 and 5 targets (Druid: 111% and 120%). With C25a: 112% and 114% of the Warrior.
-- **On the lowest target, the lead on the Warrior becomes larger.** With C25, the Paladin has 3.2 times the Warrior threat on 3 targets and 2.9 times on 5 targets. On 3 targets, it has 101% of the Druid with Swipe.
+- **On 1 target, the Paladin with C25 holds the enemy better than the Warrior.** With C25, it has 113% of the Warrior and 92% of the Druid. With C25a, it has 107% and 87%. On 3 and 5 targets, the Druid has the most threat on the main target. Its new rotation puts almost all of its threat there (part 7).
+- **In total, the Paladin with C25 has more threat than the Warrior and the Druid.** With C25: 119% and 120% of the Warrior on 3 and 5 targets (Druid: 110% and 119%). With C25a: 113% and 114% of the Warrior.
+- **On the lowest target, the lead on the Warrior becomes larger.** With C25, the Paladin has 3.1 times the Warrior threat on 3 targets and 2.9 times on 5 targets. On 3 targets, it has 99% of the Druid with Swipe.
 - **The model gives a larger lead** (part 7). With C25, the proposed Paladin has 172–213% of the stronger tank on 3 targets, and 165–195% on 5 targets.
 
 **Burst threat (part 8).** Threat on the boss after the first seconds, % of the Warrior.
 
 | Tank | First 1.5 sec | First 3 sec | First 6 sec | First 10 sec | First 20 sec | First 30 sec |
 | --- | --- | --- | --- | --- | --- | --- |
-| Warrior | 4,151 | 9,200 | 14,254 | 24,773 | 45,506 | 65,429 |
-| Druid | 5,866 (141%) | 9,088 (99%) | 14,154 (99%) | 23,994 (97%) | 52,998 (116%) | 79,254 (121%) |
-| Paladin, live, wowsims opener, C25 (+90%) | 2,372 (57%) | 6,388 (69%) | 13,476 (95%) | 21,308 (86%) | 43,013 (95%) | 62,024 (95%) |
-| Paladin, Redoubt (C-P1), wowsims opener, C25 (+90%) | 2,372 (57%) | 6,388 (69%) | 13,772 (97%) | 21,976 (89%) | 44,473 (98%) | 64,410 (98%) |
-| Paladin, live, Fury opener, C25 (+90%) | 10,877 (262%) | 12,898 (140%) | 16,777 (118%) | 27,778 (112%) | 48,865 (107%) | 67,382 (103%) |
-| Paladin, Redoubt (C-P1), Fury opener, C25 (+90%) | 11,029 (266%) | 13,255 (144%) | 17,456 (122%) | 28,804 (116%) | 50,447 (111%) | 69,693 (107%) |
-| Paladin, live, wowsims opener, C25a (+80%) | 2,248 (54%) | 6,055 (66%) | 12,772 (90%) | 20,196 (82%) | 40,767 (90%) | 58,785 (90%) |
-| Paladin, Redoubt (C-P1), wowsims opener, C25a (+80%) | 2,248 (54%) | 6,055 (66%) | 13,053 (92%) | 20,829 (84%) | 42,150 (93%) | 61,046 (93%) |
-| Paladin, live, Fury opener, C25a (+80%) | 10,308 (248%) | 12,224 (133%) | 15,900 (112%) | 26,326 (106%) | 46,309 (102%) | 63,859 (98%) |
-| Paladin, Redoubt (C-P1), Fury opener, C25a (+80%) | 10,451 (252%) | 12,562 (137%) | 16,544 (116%) | 27,298 (110%) | 47,808 (105%) | 66,049 (101%) |
+| Warrior | 4,114 | 9,102 | 14,088 | 24,329 | 44,699 | 64,278 |
+| Druid | 5,866 (143%) | 9,088 (100%) | 14,154 (100%) | 23,994 (99%) | 52,999 (119%) | 79,254 (123%) |
+| Paladin, live, wowsims opener, C25 (+90%) | 2,409 (59%) | 6,590 (72%) | 13,698 (97%) | 21,793 (90%) | 43,783 (98%) | 62,656 (97%) |
+| Paladin, Redoubt (C-P1), wowsims opener, C25 (+90%) | 2,409 (59%) | 6,590 (72%) | 14,002 (99%) | 22,500 (92%) | 45,239 (101%) | 64,890 (101%) |
+| Paladin, live, Fury opener, C25 (+90%) | 11,095 (270%) | 13,169 (145%) | 17,138 (122%) | 28,273 (116%) | 49,552 (111%) | 67,683 (105%) |
+| Paladin, Redoubt (C-P1), Fury opener, C25 (+90%) | 11,255 (274%) | 13,535 (149%) | 17,819 (126%) | 29,319 (121%) | 51,189 (115%) | 70,083 (109%) |
+| Paladin, live, wowsims opener, C25a (+80%) | 2,284 (56%) | 6,246 (69%) | 12,983 (92%) | 20,656 (85%) | 41,497 (93%) | 59,384 (92%) |
+| Paladin, Redoubt (C-P1), wowsims opener, C25a (+80%) | 2,284 (56%) | 6,246 (69%) | 13,271 (94%) | 21,326 (88%) | 42,876 (96%) | 61,500 (96%) |
+| Paladin, live, Fury opener, C25a (+80%) | 10,514 (256%) | 12,481 (137%) | 16,243 (115%) | 26,795 (110%) | 46,960 (105%) | 64,145 (100%) |
+| Paladin, Redoubt (C-P1), Fury opener, C25a (+80%) | 10,666 (259%) | 12,827 (141%) | 16,888 (120%) | 27,786 (114%) | 48,510 (109%) | 66,418 (103%) |
 
-- **With the Fury opener, the Paladin has the best start.** With C25, it has 140% of the Warrior after 3 sec and 112% after 10 sec. With C25a, it has 133% and 106%.
-- **With the Fury opener, the Paladin with C25 stays above the Warrior for 30 sec.** After 30 sec, the live Paladin with C25 has 103% of the Warrior, and C25a 98%. With Redoubt (C-P1), C25 gives 107%. After 30 sec, the Druid has 121% of the Warrior.
-- **With the wowsims default opener, the start is still slow:** 69% after 3 sec with C25, 66% with C25a. After 6 sec, the Paladin has 90–97%.
+- **With the Fury opener, the Paladin has the best start.** With C25, it has 145% of the Warrior after 3 sec and 116% after 10 sec. With C25a, it has 137% and 110%.
+- **With the Fury opener, the Paladin with C25 stays above the Warrior for 30 sec.** After 30 sec, the live Paladin with C25 has 105% of the Warrior, and C25a 100%. With Redoubt (C-P1), C25 gives 109%. After 30 sec, the Druid has 123% of the Warrior.
+- **With the wowsims default opener, the start is still slow:** 72% after 3 sec with C25, 69% with C25a. After 6 sec, the Paladin has 92–99%.
 
 **Bad pulls (part 8).** Threat on the 10% worst fights, % of the Warrior on its 10% worst fights.
 
 | Tank | First 3 sec | First 6 sec | First 10 sec |
 | --- | --- | --- | --- |
-| Warrior | 5,108 | 9,659 | 18,040 |
-| Paladin, live, Fury opener, C25 (+90%) | 10,122 (198%) | 13,385 (139%) | 23,295 (129%) |
-| Paladin, Redoubt (C-P1), Fury opener, C25 (+90%) | 10,421 (204%) | 14,008 (145%) | 24,070 (133%) |
-| Paladin, live, Fury opener, C25a (+80%) | 9,598 (188%) | 12,687 (131%) | 22,077 (122%) |
-| Paladin, Redoubt (C-P1), Fury opener, C25a (+80%) | 9,879 (193%) | 13,274 (137%) | 22,810 (126%) |
+| Warrior | 5,089 | 9,644 | 17,982 |
+| Paladin, live, Fury opener, C25 (+90%) | 10,151 (199%) | 13,623 (141%) | 23,504 (131%) |
+| Paladin, Redoubt (C-P1), Fury opener, C25 (+90%) | 10,471 (206%) | 14,221 (147%) | 24,400 (136%) |
+| Paladin, live, Fury opener, C25a (+80%) | 9,619 (189%) | 12,913 (134%) | 22,273 (124%) |
+| Paladin, Redoubt (C-P1), Fury opener, C25a (+80%) | 9,926 (195%) | 13,480 (140%) | 23,126 (129%) |
 
 - **A bad pull costs the Paladin less than the Warrior,** as in part 8. With C25, the Paladin has 2 times the Warrior threat after 3 sec.
 
@@ -679,19 +681,19 @@ The Warrior has 1,953 and the Druid 2,699 (commit dc09e002f0, tank sets, enchant
 
 | Tank | Best 3 sec | Best 6 sec | Best 10 sec |
 | --- | --- | --- | --- |
-| Warrior | 16,343 | 23,019 | 32,136 |
-| Druid | 19,258 (118%) | 28,929 (126%) | 42,174 (131%) |
-| Paladin, live, Fury opener, C25 (+90%) | 15,644 (96%) | 21,110 (92%) | 32,472 (101%) |
-| Paladin, Redoubt (C-P1), Fury opener, C25 (+90%) | 15,897 (97%) | 21,580 (94%) | 33,240 (103%) |
-| Paladin, live, Fury opener, C25a (+80%) | 14,825 (91%) | 20,005 (87%) | 30,773 (96%) |
-| Paladin, Redoubt (C-P1), Fury opener, C25a (+80%) | 15,064 (92%) | 20,450 (89%) | 31,500 (98%) |
+| Warrior | 15,990 | 22,732 | 31,557 |
+| Druid | 19,258 (120%) | 28,929 (127%) | 42,174 (134%) |
+| Paladin, live, Fury opener, C25 (+90%) | 15,517 (97%) | 20,896 (92%) | 32,204 (102%) |
+| Paladin, Redoubt (C-P1), Fury opener, C25 (+90%) | 15,871 (99%) | 21,530 (95%) | 33,172 (105%) |
+| Paladin, live, Fury opener, C25a (+80%) | 14,705 (92%) | 19,802 (87%) | 30,518 (97%) |
+| Paladin, Redoubt (C-P1), Fury opener, C25a (+80%) | 15,040 (94%) | 20,403 (90%) | 31,435 (100%) |
 
-- **The best windows stay near the Warrior level.** With C25, the live Paladin has 92–101% of the Warrior. The Druid has 118–131%. With C25a, the Paladin has 87–96%.
+- **The best windows stay near the Warrior level.** With C25, the live Paladin has 92–102% of the Warrior. The Druid has 120–134%. With C25a, the Paladin has 87–97%.
 - **The Paladin still has no threat cooldown.** The Warrior and the Druid keep the largest spikes.
 
-**Conclusion.** C25 (+90%) gives the live Paladin the Warrior threat again in the model (100%). In wowsims of 27 November (master dc09e002f0), with the sets, consumables and enchants of 28 November, it gives 107%, and 111% with Redoubt (C-P1). Thus, C25 closes the gap. To reach the Warrior in wowsims with Redoubt (C-P1), Righteous Fury needs about +71% (ad6b13af8: +73%). The Paladin with C25 has 78% of the Druid threat, and 80% with Redoubt (C-P1). This Druid value comes from a Lacerate rule that has no level 60 test yet (part 6).
+**Conclusion.** C25 (+90%) gives the live Paladin the Warrior threat again in the model (100%). In wowsims of 29 November (master a0c26b1758), with the sets of 29 November and the consumables and enchants of 28 November, it gives 108%, and 111% with Redoubt (C-P1). Thus, C25 closes the gap. To reach the Warrior in wowsims with Redoubt (C-P1), Righteous Fury needs about +70% (dc09e002f0: +71%, ad6b13af8: +73%). The Paladin with C25 has 77% of the Druid threat, and 79% with Redoubt (C-P1). This Druid value comes from a Lacerate rule that has no level 60 test yet (part 6).
 
-C25a (+80%) gives 96–98% of the Warrior on one boss in the late raids in the model, and 102% in wowsims (105% with Redoubt). The recommendation stays C25. The C25 value stays +90% until the next review of the numbers.
+C25a (+80%) gives 96–98% of the Warrior on one boss in the late raids in the model, and 102% in wowsims (106% with Redoubt). The recommendation stays C25. The C25 value stays +90% until the next review of the numbers.
 
 ## 10. Inputs of the model
 

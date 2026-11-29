@@ -1,6 +1,8 @@
 """builds/: the 3,000 iteration check of the search builds, and the stat weights (same random seed for all runs).
 Run: python3 finals.py > logs/finals.log. With codes as arguments, only those builds run (append to logs/finals.log). Needs /tmp/bin/rettest and /tmp/bin/prottest (see run.sh).
-The shock builds (wowsims Holy Shock set and rotation): python3 finals.py shock > logs/finals_shock.log."""
+The shock builds (wowsims Holy Shock set and rotation): python3 finals.py shock > logs/finals_shock.log.
+The Protection builds only (finals_full.log, finals_surv_full.log): python3 finals.py prot. round/run.py runs all four.
+The extra builds (EXTRA) run after the stat weights, thus their BUILD lines come last."""
 import os
 from concurrent.futures import ThreadPoolExecutor
 import search as S
@@ -36,27 +38,42 @@ PROT_STATS = [(0, "Strength", 20), (1, "Agility", 20), (2, "Stamina", 20), (3, "
 WEIGHTS = [("ret", "raid", "beta", RB1), ("ret", "raid", "prop", RB1), ("ret", "fresh", "beta", RB1),
            ("prot", "raid", "beta", "050050002-05302102213301531-502"), ("prot", "raid", "beta", BS2), ("prot", "raid", "prop", "-3530110213501531-54233")]
 
+# Extra builds of builds/ (28 November 2026): PI1, B2T, RB2, RB3 and the other proposed builds of the Builds tab.
+EXTRA = [("ret", "raid", "prop", "-50322130101000002-05233001211301351"), ("ret", "raid", "prop", "-50322130101005002-052330012213013"),
+         ("ret", "raid", "prop", "050250002-5-05233301101301351"), ("prot", "raid", "prop", "05005-3530110213201531-5023"),
+         ("prot", "raid", "prop", "-3530110213501531-45233"), ("prot", "raid", "beta", "-25301102513501531-05233")]
+EXTRA_PROT = [("prot", "raid", "prop", "05005-3530110213201531-5023")]
+N = int(os.environ.get("FINALS_JOBS", os.cpu_count() or 4))
+
 def go(spec, case, mode, code, bonus=None):
     return S.run(spec, case, S.decode(code, mode), mode, it=3000, extra={"FEEDBACK_BONUS": bonus} if bonus else None)
 
 if __name__ == "__main__":
     import sys
     if sys.argv[1:] == ["shock"]:
-        BUILDS, WEIGHTS = SHOCK_BUILDS, SHOCK_WEIGHTS
+        BUILDS, WEIGHTS, EXTRA = SHOCK_BUILDS, SHOCK_WEIGHTS, []
+    elif sys.argv[1:] == ["prot"]:
+        BUILDS, WEIGHTS, EXTRA = [b for b in BUILDS if b[0] == "prot"], [b for b in WEIGHTS if b[0] == "prot"], EXTRA_PROT
     elif sys.argv[1:]:
-        BUILDS = [b for b in BUILDS if b[3] in sys.argv[1:]]
+        BUILDS = [b for b in BUILDS + EXTRA if b[3] in sys.argv[1:]]
         WEIGHTS = [b for b in WEIGHTS if b[3] in sys.argv[1:]]
-    with ThreadPoolExecutor(4) as ex:
+        EXTRA = []
+    with ThreadPoolExecutor(N) as ex:
         res = list(ex.map(lambda b: go(*b), BUILDS))
     for b, r in zip(BUILDS, res):
         print("BUILD", *b, {k: r[k] for k in ("dps", "tps", "dtps", "tmi", "oom", "crush", "std") if k in r}, flush=True)
     for spec, case, mode, code in WEIGHTS:
         st = PROT_STATS if spec == "prot" else RET_STATS
         jobs = [None] + [f"{i}:{n}" for i, _, n in st]
-        with ThreadPoolExecutor(4) as ex:
+        with ThreadPoolExecutor(N) as ex:
             rr = list(ex.map(lambda j: go(spec, case, mode, code, j), jobs))
         base = rr[0]
         print(f"WEIGHTS {spec} {case} {mode} {code} base={ {k: base[k] for k in ('dps', 'tps', 'dtps', 'tmi', 'oom') if k in base} }")
         for (i, name, n), r in zip(st, rr[1:]):
             d = {k: (r[k] - base[k]) / n for k in ("dps", "tps", "dtps", "tmi") if k in base}
             print(f"  {name}: " + " ".join(f"{k}={v:+.3f}" for k, v in d.items()) + (f" oom={r['oom']:.1f}" if 'oom' in r else ""), flush=True)
+    if EXTRA:
+        with ThreadPoolExecutor(N) as ex:
+            res = list(ex.map(lambda b: go(*b), EXTRA))
+        for b, r in zip(EXTRA, res):
+            print("BUILD", *b, {k: r[k] for k in ("dps", "tps", "dtps", "tmi", "oom", "crush", "std") if k in r}, flush=True)
