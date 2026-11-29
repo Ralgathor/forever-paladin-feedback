@@ -61,8 +61,8 @@ build_test sim/paladin/protection prottest
 build_test sim/warrior/protection wartest
 build_test sim/druid/feralbear beartest
 build_test sim/warrior/dps wardps
-for n in zzbatch zzlink zztank zzeffects zzsets; do go build -tags with_db -o "$B/$n" ./cmd/$n && echo "built $n"; done
-echo "$C9" > "$WORK/commit"
+for n in zzbatch zzlink zztank zzeffects zzsets; do go build -tags with_db -o "$B/$n" ./cmd/$n || exit 1; echo "built $n"; done
+rm -f "$WORK/commit"   # the ready mark of run.py and searches.sh: written at the end, after all steps
 
 # Old paths of the scripts
 # A real file or folder at an old path holds old binaries or an old database: stop, so that no script uses them.
@@ -73,7 +73,7 @@ mkdir -p "$WORK/ms"; lnk "$WORK/ms" /tmp/ms; ln -sfn "$B/zzbatch" "$WORK/ms/zzba
 [ "$W" = /tmp/wowsims-forever ] || lnk "$W" /tmp/wowsims-forever
 
 # Effect list of the searches
-"$B/zzeffects" > "$D/tank_gear/effects_$C9.txt"; echo "effects: $(wc -l < "$D/tank_gear/effects_$C9.txt") items"
+"$B/zzeffects" > "$D/tank_gear/effects_$C9.txt.tmp"; mv "$D/tank_gear/effects_$C9.txt.tmp" "$D/tank_gear/effects_$C9.txt"; echo "effects: $(wc -l < "$D/tank_gear/effects_$C9.txt") items"
 
 # Dumps. Spec tests: /tmp/zzdump/Test<Spec>-Average-Default.json (matched_gear). The golden values of the
 # wowsims tests can fail: only the dumps count.
@@ -88,5 +88,7 @@ echo "spec dumps: $(ls /tmp/zzdump | grep -c Average-Default)"
 (cd sim/warrior/protection && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_DUMP="$WORK/dumps/war.json" "$B/wartest" -test.run TestFeedbackRun > /dev/null)
 (cd sim/druid/feralbear && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_DUMP="$WORK/dumps/bear.json" "$B/beartest" -test.run TestFeedbackBear > /dev/null)
 (cd sim/paladin/retribution && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_BUFFS=full FEEDBACK_SHOCK=1 FEEDBACK_DUMP="$WORK/dumps/shock.json" "$B/rettest" -test.run TestFeedbackRun > /dev/null)
+for x in prot war bear shock; do [ -s "$WORK/dumps/$x.json" ] || { echo "ERROR: no tank dump $x.json"; exit 1; }; done
 ls "$WORK/dumps"
+echo "$C9" > "$WORK/commit"
 echo "setup done: wowsims $C9, binaries in $B"

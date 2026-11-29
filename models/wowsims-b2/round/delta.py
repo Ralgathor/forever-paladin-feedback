@@ -6,9 +6,10 @@ and prints a summary. The searches take the item file as DELTA=<file> (see READM
 
 An item is in the list if:
   - it is new in assets/database/db.json, or a field that the sim uses changed (stats, weapon values, effects,
-    proc rate, class, set). A change of the sources counts only if the item pool rule (opt.pre_raid) changes;
+    proc rate, class, set). A change of the sources, of the atlasloot sources (assets/db_inputs/atlasloot_db.json)
+    or of the name counts only if the item pool rule (opt.pre_raid, with the atlasloot file of each commit) changes;
   - its effect is new or removed in the sim (core.HasItemEffect: the effect lists ../tank_gear/effects_<commit>.txt);
-  - its id is in a changed line of the item and set code of the sim (sim/common, sim/core/items*, item_sets*.go).
+  - its id is in a changed line of the item and set code of the sim (sim/common, sim/core/item*, item_sets*.go).
     A proc rate change in the Go code then also opens the item. For a set bonus, the set id or the set name in a
     changed line opens all pieces of the set;
 An enchant is in the list if it is new or one of its fields changed, or its effect id is in a changed line of the
@@ -33,20 +34,26 @@ def main():
     ia = {i['id']: i for i in A['items']}; ib = {i['id']: i for i in B['items']}
     added = {i for i in ib if i not in ia}
     sys.path.insert(0, os.path.join(R, '..', 'matched_gear'))
-    from opt import pre_raid  # the item pool rule (the database of the clone)
+    import opt  # the item pool rule (pre_raid)
+    # pre_raid reads the atlasloot sources: use the file of each commit, not the file of the clone
+    atl_at = lambda c: {i['id']: i.get('sources', []) for i in json.loads(git(W, 'show', f'{c}:assets/db_inputs/atlasloot_db.json'))['items']}
+    def pool(items, c):
+        opt.atl = atl_at(c)
+        return {i for i, it in items.items() if opt.pre_raid(it)}
+    pa, pb = pool(ia, o9), pool(ib, n9)
     IGNORE = {'sources', 'areaTypes', 'name', 'limitCategory'}
     def diff_keys(a, b): return {k for k in set(a) | set(b) if a.get(k) != b.get(k)}
     changed = set()
     for i in ib:
-        if i in ia and ia[i] != ib[i]:
-            k = diff_keys(ia[i], ib[i])
-            if k - IGNORE or ('sources' in k and pre_raid(ia[i]) != pre_raid(ib[i])): changed.add(i)
+        if i not in ia: continue
+        # A change of the sources, the atlasloot sources or the name (PvP titles) counts only if the pool rule changes
+        if (i in pa) != (i in pb) or (ia[i] != ib[i] and diff_keys(ia[i], ib[i]) - IGNORE): changed.add(i)
     # effect lists (setup.sh writes the list of each commit)
     eff = lambda c: {int(x) for x in open(os.path.join(TG, f'effects_{c}.txt'))} if os.path.exists(os.path.join(TG, f'effects_{c}.txt')) else None
     ea, eb = eff(o9), eff(n9)
     effect = (ea ^ eb) if ea is not None and eb is not None else set()
     # ids in changed lines of the item code
-    paths = ['sim/common', 'sim/core/items', 'sim/core/item_swap.go'] + \
+    paths = ['sim/common', ':(glob)sim/core/item*'] + \
             [p for p in git(W, 'diff', '--name-only', o9, n9).split() if re.search(r'item_sets?|items?_|trinket|enchant', p)]
     diff = git(W, 'diff', '-U0', o9, n9, '--', *paths)
     nums = {int(x) for l in diff.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) for x in re.findall(r'\b(\d{3,6})\b', l)}

@@ -70,7 +70,7 @@ The item, enchant and set searches then ran again for all tank and damage sets (
 
 The folders: `patches/` (the wowsims patches), `go/` (the sim flags and the test files), `apl/` (the rotations), `logs/` (the run logs). The logs of commit 6ee3c30f35 are `checks_6ee3c30f35.log` and `finals.log` (the same values as on commit d97252f2a). `checks_d97252f2a.log` has the runs of 3 November. `finals_895cd67f9.log` has the runs of commit 895cd67f9. The scripts stay in this folder.
 
-**A round on a new commit (28 November 2026).** The folder `round/` holds one setup (`setup.sh`), one driver for all sim jobs of the tables (`run.py`, 4 jobs at a time, with a cache), a list of the 137 tables and their sources (`tables.json`, `check_tables.py`) and the gear searches in order (`searches.sh`, full or delta). The old scripts (`run.sh`, `tank_gear/run_pool.sh`, `run_seal_plans.sh`, `run_seals_tank.sh`) stay for the history. See `round/README.md`.
+**A round on a new commit (28 November 2026).** The folder `round/` holds one setup (`setup.sh`), one driver for all sim jobs of the tables (`run.py`, one job for each core, with a cache), a list of the 137 tables and their sources (`tables.json`, `check_tables.py`) and the gear searches in order (`searches.sh`, full or delta). The old scripts (`run.sh`, `tank_gear/run_pool.sh`, `run_seal_plans.sh`, `run_seals_tank.sh`) stay for the history. See `round/README.md`.
 
 | File | What it does |
 | --- | --- |

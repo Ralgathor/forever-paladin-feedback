@@ -1,7 +1,9 @@
 #!/bin/bash
 # The gear searches of a round, in order (28 November 2026). Run setup.sh first.
 # Usage: ./searches.sh <wowsims clone> <commit of the last search> [delta|full] [steps]
-#   delta (default): only the new or changed items and enchants of the commit are candidates (delta.py).
+#   delta (default): only the new or changed items of the commit are candidates (delta.py). The enchant searches
+#         test all slots, from the current enchants (a pass with no change ends them). delta_enchants_<commit>.txt
+#         lists the new or changed enchants: set ENCH_SLOTS to search only their slots.
 #   full: all candidates, as in the rounds before 28 November, with the screen pass (SCREEN=250). Run a full search when the old sets move by more than
 #         1% on the new commit, when the item pool rules change, or each fourth round.
 #   steps (default all): any of tank, sets, tank_ench, shock, dps, dps_ench, separated by commas.

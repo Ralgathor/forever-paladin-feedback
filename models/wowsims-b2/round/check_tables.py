@@ -46,12 +46,12 @@ def tables():
                 if t and not prev:
                     key = ' | '.join(c.strip() for c in l.strip('|').split('|')[:3])
                     seen[key] = seen.get(key, 0) + 1
-                    h0 = max([h for h in heads if h < i], default=0)
+                    up = [h for h in heads if h < i]; h0 = max(up, default=0)
                     h1 = min([h for h in heads if h > i], default=len(lines))
-                    sec = lines[h0].strip('# ') if heads and h0 < i else ''
+                    sec = lines[h0].lstrip('#').strip() if up else ''
                     seen_s[(sec, key)] = seen_s.get((sec, key), 0) + 1
                     out.append({'file': rel, 'header': key, 'n': seen[key], 'm': seen_s[(sec, key)], 'line': i + 1,
-                                'section': lines[h0].strip('# ') if heads and h0 < i else '', 'text': '\n'.join(lines[h0:h1]),
+                                'section': sec, 'text': '\n'.join(lines[h0:h1]),
                                 'all': '\n'.join(lines)})
                 prev = t
     return out

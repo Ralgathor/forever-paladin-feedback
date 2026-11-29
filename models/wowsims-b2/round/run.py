@@ -226,7 +226,8 @@ def main():
     t0 = time.time(); res = {}; done = [0]; hits = [0]
     def one(item):
         g, i, j = item
-        out, hit = run_job(W, cache, j)
+        try: out, hit = run_job(W, cache, j)
+        except Exception as e: out, hit = f'ERROR exit code: {type(e).__name__}: {e}\n', 0  # the group goes to <log>.failed
         res[(g, i)] = out; done[0] += 1; hits[0] += hit
         if done[0] % 10 == 0 or done[0] == len(flat):
             print(f'  {done[0]}/{len(flat)} jobs ({hits[0]} from the cache), {time.time() - t0:.0f} s', flush=True)

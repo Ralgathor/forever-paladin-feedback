@@ -18,7 +18,7 @@ This folder gives one setup, one driver for all sim jobs, a list of all tables a
 1. **Setup** (about 4 min): `./setup.sh <wowsims clone> <commit>`. The binaries go to `$WORK/bin` (default `~/wowsims-work`). The old paths of the scripts (`/tmp/bin`, `/tmp/prottest`, `/tmp/ms/zzbatch` …) point to them, thus the old scripts also run. The script lists the patches that apply.
 2. **Old sets on the new commit:** `python3 run.py <clone> checks_full checks_surv_full` with the sets of the last round. Compare the tank threat and the Retribution DPS with the last logs.
 3. **Searches** (only if necessary, see the rule below): `./searches.sh <clone> <commit of the last search> [delta|full]`. Take a new set only with the rules of ../tank_gear/README.md.
-4. **All sim jobs:** `python3 run.py <clone>`. It runs 332 jobs of 7 groups, 4 at a time on 4 cores (22.6 min on commit dc09e002f0). Then it runs the finals and the pure damage average. `--list` shows the groups and their logs.
+4. **All sim jobs:** `python3 run.py <clone>`. It runs 332 jobs of 7 groups, one job for each core (`--jobs N` sets the number; 22.6 min on 4 cores, on commit dc09e002f0). Then it runs the finals and the pure damage average. `--list` shows the groups and their logs.
 5. **Tables:** `python3 check_tables.py <commit>` lists the tables of each group. Update each table, then `python3 check_tables.py <commit> --mark <group>`. At the end, the check must give "all tables up to date".
 6. **Doc and calculator:** update the doc tabs and the calculator from the repository files, as before.
 
