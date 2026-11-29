@@ -99,7 +99,12 @@ def score(r, ref):
     return 0.4 * r['tps'] / ref['tps'] + 0.2 * r['dps'] / ref['dps'] + 0.2 * ref['dtps'] / r['dtps'] + 0.2 * ref['tmi'] / r['tmi']
 
 E_ALL = [e for e in db['enchants'] if legal(e) and useful(e)]
-name = {e['effectId']: e['name'] for e in db['enchants']}
+# Several enchants share one effect id (for example 904: Necklace, Bracer and Boots - Agility): name them by the item type of the slot
+_names = {}
+for e in db['enchants']: _names.setdefault(e['effectId'], {}).setdefault(e.get('type'), e['name'])
+def nm(e, s):
+    n = _names.get(e)
+    return n.get(SLOT_TYPE[s], next(iter(n.values()))) if n else 'none'
 # 28 November 2026: wowsims dc09e002f0 has no Warrior prebis file (now prebis_balanced and prebis_offensive). ENCH_START
 # gives the start enchants as a JSON list, for example the START line of the earlier log.
 CURF = os.path.join(D, f"enchants_{tank}{'_surv' if surv else ''}.json")
@@ -128,11 +133,11 @@ for p in range(2):
         bc, br = rank[0]
         cr = dict(zip(cands, res))[cur[s]]
         if bc != cur[s] and score(br, ref) > score(cr, ref) * 1.002:
-            print('  ->', name.get(cur[s], 'none'), '=>', name.get(bc), flush=True)
+            print('  ->', nm(cur[s], s), '=>', nm(bc, s), flush=True)
             cur[s], changed = bc, True
     if not changed: break
 fin_old, fin_new = run(start, 3000), run(cur, 3000)
 print('FINAL start', json.dumps(start), json.dumps(fin_old))
 print('FINAL new', json.dumps(cur), json.dumps(fin_new), 'score', round(score(fin_new, fin_old), 4))
-print('ENCHANTS', ' | '.join(f"{s}:{name.get(e)}" for s, e in enumerate(cur) if e))
+print('ENCHANTS', ' | '.join(f"{s}:{nm(e, s)}" for s, e in enumerate(cur) if e))
 json.dump(cur, open(os.path.join(D, f"enchants_{tank}{'_surv' if surv else ''}.json"), 'w'))

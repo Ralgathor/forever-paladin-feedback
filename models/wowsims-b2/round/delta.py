@@ -12,8 +12,8 @@ An item is in the list if:
   - its id is in a changed line of the item and set code of the sim (sim/common, sim/core/item*, item_sets*.go).
     A proc rate change in the Go code then also opens the item. For a set bonus, the set id or the set name in a
     changed line opens all pieces of the set;
-An enchant is in the list if it is new or one of its fields changed, or its effect id is in a changed line of the
-enchant code (sim/common/**/enchant*.go).
+An enchant is in the list if it is new or a field that the sim uses changed (not name, icon, applySpellIds), or its effect id is in a changed line of the
+enchant code of the sim (sim/**/*enchant*.go, not the tests).
 """
 import json, os, re, subprocess, sys
 
@@ -69,8 +69,18 @@ def main():
         return it and it['scalingOptions']['0'].get('ilvl', 0) >= 45 and it.get('quality', 0) >= 2
     added, changed, effect, code = ({i for i in x if can(i)} for x in (added, changed, effect, code))
     items = added | changed | effect | code
-    ea_, eb_ = {e['effectId']: e for e in A['enchants']}, {e['effectId']: e for e in B['enchants']}
-    ench = {e for e in eb_ if e not in ea_ or ea_[e] != eb_[e]} | (nums & set(eb_))
+    # Several enchants share one effect id (one for each item type): compare each (effect id, item id). The UI fields
+    # (name, icon, applySpellIds: the spell that puts the enchant on the item) do not change the sim.
+    EIGN = {'name', 'icon', 'applySpellIds'}
+    ka = {(e['effectId'], e['itemId']): e for e in A['enchants']}
+    eb_ = {e['effectId'] for e in B['enchants']}
+    # Enchant ids only from changed lines of the enchant code of the sim (not the tests): the item code has many
+    # numbers that are also enchant effect ids
+    ep = [p for p in git(W, 'diff', '--name-only', o9, n9, '--', 'sim').split() if 'enchant' in p and not p.endswith('_test.go')]
+    ed = git(W, 'diff', '-U0', o9, n9, '--', *ep) if ep else ''
+    enums = {int(x) for l in ed.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) for x in re.findall(r'\b(\d{3,6})\b', l)}
+    ench = {e['effectId'] for e in B['enchants'] if (e['effectId'], e['itemId']) not in ka
+            or diff_keys(ka[(e['effectId'], e['itemId'])], e) - EIGN} | (enums & eb_)
     open(os.path.join(R, f'delta_{n9}.txt'), 'w').write(''.join(f'{i}\n' for i in sorted(items)))
     open(os.path.join(R, f'delta_enchants_{n9}.txt'), 'w').write(''.join(f'{i}\n' for i in sorted(ench)))
     print(f'{o9} -> {n9}: {len(items)} items ({len(added)} new, {len(changed)} changed in the database, '

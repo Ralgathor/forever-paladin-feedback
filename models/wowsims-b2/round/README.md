@@ -40,6 +40,19 @@ The delta search does not find Helm of Awareness, Talisman of Evasion or Barrier
 
 **Enchants.** The enchant searches now start from the current enchants. On 28 November, the Paladin searches started with no enchants and needed two passes. With the current enchants, a pass with no change ends the search.
 
+**Enchants in delta mode.** delta.py lists the enchants with a new or changed field of the sim. The UI fields (name, icon, applySpellIds) do not count. In delta mode, the enchant searches test only the slots of these enchants (`ENCH_SLOTS`). With no such enchant, they do not run.
+
+**Test on commit a0c26b1758** (29 November, 30 commits after dc09e002f0, with the sets of 28 November):
+
+| Step | Time | Result |
+| --- | --- | --- |
+| Setup | 2.4 min | All patches as before, 404 effect items |
+| Old sets on the new commit | 6.0 min | Tank threat −0.9% (median), −1.9% at most |
+| All sim jobs and finals | 27.5 min | 332 jobs (138 from the cache of the step before) and 5 commands |
+| Delta search, 284 items | 84 min | 60 min of it for the enchant searches of all slots. With the rule above: no enchant search, about 24 min |
+
+The enchant searches of all slots found changes of 0.1% to 0.3%, below the rule of 0.5%.
+
 ## Cache and restart
 
 run.py writes the output of each job to `$WORK/cache/<commit>/`. The key of a job is its binary, test, folder, settings and the spec files of the clone (APL files, gear sets). The jobs run with a clean environment. A failed or empty job does not go to the cache, and its group log goes to `<log>.failed`. After a stop, start the same command again: the jobs with a cache file do not run again. A new build of a binary gives new keys.

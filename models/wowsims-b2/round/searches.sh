@@ -2,8 +2,8 @@
 # The gear searches of a round, in order (28 November 2026). Run setup.sh first.
 # Usage: ./searches.sh <wowsims clone> <commit of the last search> [delta|full] [steps]
 #   delta (default): only the new or changed items of the commit are candidates (delta.py). The enchant searches
-#         test all slots, from the current enchants (a pass with no change ends them). delta_enchants_<commit>.txt
-#         lists the new or changed enchants: set ENCH_SLOTS to search only their slots.
+#         test only the slots of the new or changed enchants (delta_enchants_<commit>.txt), and do not run when
+#         there is none. ENCH_SLOTS=<slots> sets the slots by hand.
 #   full: all candidates, as in the rounds before 28 November, with the screen pass (SCREEN=250). Run a full search when the old sets move by more than
 #         1% on the new commit, when the item pool rules change, or each fourth round.
 #   steps (default all): any of tank, sets, tank_ench, shock, dps, dps_ench, separated by commas.
@@ -25,6 +25,15 @@ unset DELTA
 if [ "$MODE" = delta ]; then
   python3 "$R/delta.py" "$W" "$OLD" | tee "$O/delta.txt"
   export DELTA="$R/delta_$C9.txt"
+  # The slots of the new or changed enchants (the item type of each enchant with the effect id)
+  [ -n "$ENCH_SLOTS" ] || ENCH_SLOTS=$(python3 -c "
+import json, sys
+ids = {int(x) for x in open(sys.argv[2])}
+T = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 11, 12, 12, 13, 13, 14]
+ty = {t for e in json.load(open(sys.argv[1]))['enchants'] if e['effectId'] in ids for t in [e.get('type')] + e.get('extraTypes', [])}
+print(','.join(str(s) for s in range(17) if T[s] in ty))" "$W/assets/database/db.json" "$R/delta_enchants_$C9.txt")
+  echo "enchant slots: ${ENCH_SLOTS:-none (no enchant search)}"
+  [ -n "$ENCH_SLOTS" ] && export ENCH_SLOTS || STEPS=$(echo ",$STEPS," | sed 's/,tank_ench,/,/; s/,dps_ench,/,/; s/^,//; s/,$//')
 fi
 ids() { python3 -c "import json,sys;d=json.load(open(sys.argv[1]));d=[x.get('id',0) for x in d['items']] if isinstance(d,dict) else d;print(','.join(map(str,(d+[0]*17)[:17])))" "$1"; }
 # Dumps of the current tank sets (items, enchants, full threat consumables): the start and the reference of the searches

@@ -22,7 +22,13 @@ W, spec = sys.argv[1], sys.argv[2]
 D = os.path.dirname(os.path.abspath(__file__))
 db = json.load(open(os.path.join(W, 'assets/database/db.json')))
 items = {i['id']: i for i in db['items']}
-name = {e['effectId']: e['name'] for e in db['enchants']}
+# Several enchants share one effect id (for example 904: Necklace, Bracer and Boots - Agility): name them by the item type of the slot
+_TYPE = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 11, 12, 12, 13, 13, 14]
+_names = {}
+for e in db['enchants']: _names.setdefault(e['effectId'], {}).setdefault(e.get('type'), e['name'])
+def nm(e, s):
+    n = _names.get(e)
+    return n.get(_TYPE[s], next(iter(n.values()))) if n else 'none'
 RAID = {1977, 2717, 2677, 2159, 3428, 3429, 3456}
 SLOT_TYPE = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 11, 12, 12, 13, 13, 14]
 CASTER = spec in ('Fire', 'DemonologyFireBrand')
@@ -59,13 +65,13 @@ if E0 is None: E0 = json.load(open(os.path.join(D, 'enchants.json')))[spec]
 SLOTS = {int(x) for x in os.environ['ENCH_SLOTS'].split(',')} if os.environ.get('ENCH_SLOTS') else None
 cur = [int(E0.get(str(s), 0)) if SET[s].get('id') else 0 for s in range(17)]
 ok = {e['effectId'] for e in db['enchants'] if legal(e)}
-byid = {e['effectId']: e for e in db['enchants']}
 for s in range(17):
     if cur[s] and cur[s] not in ok:
-        print('REMOVE', s, name.get(cur[s]), flush=True); cur[s] = 0
+        print('REMOVE', s, nm(cur[s], s), flush=True); cur[s] = 0
     # 28 November 2026: a start enchant that does not fit the item of the slot (a new item) is removed too
-    if cur[s] and not any(fits(e, s, items[SET[s]['id']]) for e in [byid[cur[s]]] if cur[s] in byid):
-        print('REMOVE (does not fit)', s, name.get(cur[s]), flush=True); cur[s] = 0
+    # Several enchants share one effect id (one for each item type): the start enchant fits if one of them fits
+    if cur[s] and not any(e['effectId'] == cur[s] and legal(e) and fits(e, s, items[SET[s]['id']]) for e in db['enchants']):
+        print('REMOVE (does not fit)', s, nm(cur[s], s), flush=True); cur[s] = 0
 os.makedirs('/tmp/ms/solo', exist_ok=True)
 def run(ench, iters, tag):
     it = [dict(x, **({'enchant': e} if e and x.get('id') else {})) for x, e in zip(SET, ench)]
@@ -90,10 +96,10 @@ for p in range(2):
         print('SLOT', s, items[SET[s]['id']]['name'], ' '.join(f'{c}:{round(v, 1)}' for c, v in rank[:5]), flush=True)
         bc, bv = rank[0]; cv = dict(zip(cands, res))[cur[s]]
         if bc != cur[s] and bv > cv * 1.002:
-            print('  ->', name.get(cur[s], 'none'), '=>', name.get(bc), flush=True); cur[s], changed = bc, True
+            print('  ->', nm(cur[s], s), '=>', nm(bc, s), flush=True); cur[s], changed = bc, True
     if not changed: break
 print('FINAL', json.dumps(cur))
-print('ENCHANTS', ' | '.join(f'{s}:{name.get(e)}' for s, e in enumerate(cur) if e))
+print('ENCHANTS', ' | '.join(f'{s}:{nm(e, s)}' for s, e in enumerate(cur) if e))
 out = os.path.join(D, 'enchants_fair.json')
 allf = json.load(open(out)) if os.path.exists(out) else {}
 allf[spec] = {str(s): e for s, e in enumerate(cur) if e}
