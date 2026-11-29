@@ -16,8 +16,8 @@ Warrior set with 9 enchants. This search gives the three tanks the same enchant 
 - Consumables: FEEDBACK_CONSUMES=full (threat sets) or fullsurv (survival sets, with Greater Stoneshield Potion).
 
 28 November 2026 (../round/README.md): the search starts from the current enchants (enchants_<tank>[_surv].json) when
-the file exists. Then the first pass mostly finds no change, and the search ends after one pass. ENCH_START='[]' or
-ENCH_COLD=1 starts from the default set as before. ENCH_SLOTS=<slots> (for example 5,14) tries only these slots:
+the file exists. Then the first pass mostly finds no change, and the search ends after one pass. ENCH_COLD=1 starts
+from the default set as before (Warrior: prebis_balanced since dc09e002f0). ENCH_START='[...]' gives the start enchants. ENCH_SLOTS=<slots> (for example 5,14) tries only these slots:
 the slots with a new item, or with a new or changed enchant (../round/delta.py).
 
 Usage: [ENCH_START='[...]'] python3 search_enchants.py <wowsims clone> <prot|war|bear> [surv]. Needs the test binaries of run_pool.sh in /tmp/bin.
@@ -70,7 +70,10 @@ def fits(e, slot, item):
 
 def default_enchants():
     gs = os.path.join(W, 'ui/specs', spec, 'gear_sets')
-    f = [x for x in os.listdir(gs) if x.startswith(gear + '.gear')][0]
+    f = [x for x in os.listdir(gs) if x.startswith(gear + '.gear')]
+    if not f and gear == 'prebis':  # dc09e002f0 replaces prebis with prebis_balanced and prebis_offensive
+        f = [x for x in os.listdir(gs) if x.startswith('prebis_balanced.gear')]
+    f = f[0]
     if f.endswith('.json'):
         return [x.get('enchant', 0) for x in json.load(open(os.path.join(gs, f)))['items']] + [0] * 17
     return None  # the siml default sets of the Paladin and the Druid have no enchants (checked)

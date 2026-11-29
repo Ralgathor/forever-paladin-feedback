@@ -68,7 +68,7 @@ echo "$C9" > "$WORK/commit"
 # A real file or folder at an old path holds old binaries or an old database: stop, so that no script uses them.
 lnk() { if [ -e "$2" ] && [ ! -L "$2" ]; then echo "ERROR: $2 is not a link. Move it away, then run setup.sh again."; exit 1; else ln -sfn "$1" "$2"; fi; }
 lnk "$B" /tmp/bin
-for x in prottest wartest beartest wardps zztank; do lnk "$B/$x" /tmp/$x; done
+for x in rettest prottest wartest beartest wardps zztank; do lnk "$B/$x" /tmp/$x; done
 mkdir -p "$WORK/ms"; lnk "$WORK/ms" /tmp/ms; ln -sfn "$B/zzbatch" "$WORK/ms/zzbatch"
 [ "$W" = /tmp/wowsims-forever ] || lnk "$W" /tmp/wowsims-forever
 
@@ -77,8 +77,11 @@ mkdir -p "$WORK/ms"; lnk "$WORK/ms" /tmp/ms; ln -sfn "$B/zzbatch" "$WORK/ms/zzba
 
 # Dumps. Spec tests: /tmp/zzdump/Test<Spec>-Average-Default.json (matched_gear). The golden values of the
 # wowsims tests can fail: only the dumps count.
-mkdir -p /tmp/zzdump
+rm -rf /tmp/zzdump; mkdir -p /tmp/zzdump   # no dump of an earlier commit stays
 (ZZDUMP=/tmp/zzdump go test -tags with_db ./sim/... -run '^Test(Retribution|DpsWarrior|Hunter|Rogue|Fire|Demonology[A-Za-z]*)$' -count=1 > /dev/null 2>&1 || true)
+for s in Retribution DpsWarrior Hunter Rogue Fire DemonologyFireBrand; do
+  [ -s /tmp/zzdump/Test$s-Average-Default.json ] || { echo "ERROR: no spec dump for $s (its wowsims test does not run on this commit)"; exit 1; }
+done
 echo "spec dumps: $(ls /tmp/zzdump | grep -c Average-Default)"
 # Tank dumps: the default sets (no FEEDBACK_ITEMS), as the searches of ../tank_gear need them.
 (cd sim/paladin/protection && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_DUMP="$WORK/dumps/prot.json" "$B/prottest" -test.run TestFeedbackRun > /dev/null)

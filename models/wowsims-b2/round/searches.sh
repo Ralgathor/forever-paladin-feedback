@@ -12,6 +12,7 @@
 set -e -o pipefail
 W="$(cd "${1:?wowsims clone}" && pwd)"; OLD="${2:?commit of the last search}"; MODE="${3:-delta}"; STEPS="${4:-tank,sets,tank_ench,shock,dps,dps_ench}"
 R="$(cd "$(dirname "$0")" && pwd)"; D="$(dirname "$R")"; WORK="${WORK:-$HOME/wowsims-work}"; B="$WORK/bin"
+case "$MODE" in delta|full) ;; *) echo "mode must be delta or full, not '$MODE' (usage: $0 <clone> <commit> [delta|full] [steps])"; exit 1;; esac
 C9=$(git -C "$W" rev-parse --short=9 HEAD)
 [ "$(cat "$WORK/commit")" = "$C9" ] || { echo "the binaries are not for $C9: run setup.sh"; exit 1; }
 O="$WORK/search/$C9"; mkdir -p "$O"

@@ -42,7 +42,7 @@ The delta search does not find Helm of Awareness, Talisman of Evasion or Barrier
 
 ## Cache and restart
 
-run.py writes the output of each job to `$WORK/cache/<commit>/`. The key of a job is its binary, test, folder and settings. After a stop, start the same command again: the jobs with a cache file do not run again. A new build of a binary gives new keys.
+run.py writes the output of each job to `$WORK/cache/<commit>/`. The key of a job is its binary, test, folder, settings and the spec files of the clone (APL files, gear sets). The jobs run with a clean environment. A failed or empty job does not go to the cache, and its group log goes to `<log>.failed`. After a stop, start the same command again: the jobs with a cache file do not run again. A new build of a binary gives new keys.
 
 ## Same values as the old scripts
 

@@ -234,28 +234,32 @@ def main():
     with ThreadPoolExecutor(n) as ex:
         list(ex.map(one, sorted(flat, key=lambda x: -len(groups[x[0]]['jobs']))))
     for g, x in groups.items():
-        p = os.path.join(D, 'logs', x['log'].format(c=c))
+        bad = sum('panic' in res[(g, i)] for i in range(len(x['jobs'])))
+        empty = sum(not res[(g, i)].strip() or 'ERROR exit code' in res[(g, i)] for i in range(len(x['jobs'])))
+        # A group with a failed or empty job does not replace the log of the last round: it goes to <log>.failed,
+        # with no DONE line, and check_tables.py --mark refuses the group.
+        p = os.path.join(D, 'logs', x['log'].format(c=c) + ('.failed' if empty else ''))
         with open(p, 'w') as o:
             o.write(x['header'].format(c=c) + '\n')
             for i, j in enumerate(x['jobs']):
                 o.write(j[0] + '\n' + res[(g, i)])
-            if x.get('done'): o.write('DONE\n')
-        bad = sum('panic' in res[(g, i)] for i in range(len(x['jobs'])))
-        empty = sum(not res[(g, i)].strip() or 'ERROR exit code' in res[(g, i)] for i in range(len(x['jobs'])))
+            if x.get('done') and not empty: o.write('DONE\n')
         print(f'{g}: logs/{os.path.basename(p)}' + (f'  WARNING: {bad} jobs panic' if bad else '') + (f'  WARNING: {empty} jobs give no line or fail (not in the cache: start again)' if empty else ''))
     date = subprocess.run(['git', '-C', W, 'log', '-1', '--format=%cs'], capture_output=True, text=True).stdout.strip()
     for g in sel:
         if g not in COMMANDS: continue
         log, env, cmd, what = COMMANDS[g]
         print(f'{g}: {cmd} ...', flush=True); t1 = time.time()
-        e = dict(os.environ, WOWSIMS=W, RETTEST=os.path.join(BIN, 'rettest'), PROTTEST=os.path.join(BIN, 'prottest')); e.update(dict(env))
+        # The same clean environment as the jobs: a FEEDBACK_*, PROPOSE or TANK_SET variable of the shell does not reach finals.py
+        e = dict(BASE_ENV, WOWSIMS=W, RETTEST=os.path.join(BIN, 'rettest'), PROTTEST=os.path.join(BIN, 'prottest'), WORK=WORK); e.update(dict(env))
         out = subprocess.run(cmd, shell=True, cwd=D, env=e, capture_output=True, text=True)
+        p = None
         if log:
             # A failed command does not replace the log of the last round: its output goes to <log>.failed
             p = os.path.join(D, 'logs', log + ('' if out.returncode == 0 else '.failed'))
             with open(p, 'w') as o:
                 o.write(f'# wowsims Forever master {c} ({date}), {what}\n' + out.stdout)
-        print(f'{g}: {"logs/" + log if log else "done"}, {time.time() - t1:.0f} s' + (f'  WARNING: {out.stderr.strip()[-300:]}' if out.returncode else ''))
+        print(f'{g}: {"logs/" + os.path.basename(p) if p else "done"}, {time.time() - t1:.0f} s' + (f'  WARNING: {out.stderr.strip()[-300:]}' if out.returncode else ''))
     print(f'all done, {time.time() - t0:.0f} s. Next: python3 {os.path.relpath(os.path.join(R, "check_tables.py"))} {c}')
 
 if __name__ == '__main__':

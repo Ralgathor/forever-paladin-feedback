@@ -3,7 +3,8 @@
 tables.json gives the source of each table: a group of run.py ('checks_full', 'seal_plans' ...), a manual sim step
 ('pure_average', 'levelup', 'links'), 'model' (a Python model with no wowsims run) or 'static' (text only).
 A table is found by its file, the first cells of its header row and its number among the tables with the same header.
-Each sim table also has "commit": the wowsims commit of its values.
+Each sim table also has "commit": the wowsims commit of its values. A table from two groups has "commits", one for
+each group, and is up to date only when all its groups have the commit.
 
 Usage:
   python3 check_tables.py <commit>                 the check (exit code 1 if a problem)
@@ -38,7 +39,7 @@ def tables():
             if rel in SKIP: continue
             lines = open(f).read().split('\n')
             heads = [i for i, l in enumerate(lines) if l.startswith('#')]
-            seen = {}
+            seen = {}; seen_s = {}
             prev = False
             for i, l in enumerate(lines):
                 t = l.startswith('|')
@@ -47,7 +48,9 @@ def tables():
                     seen[key] = seen.get(key, 0) + 1
                     h0 = max([h for h in heads if h < i], default=0)
                     h1 = min([h for h in heads if h > i], default=len(lines))
-                    out.append({'file': rel, 'header': key, 'n': seen[key], 'line': i + 1,
+                    sec = lines[h0].strip('# ') if heads and h0 < i else ''
+                    seen_s[(sec, key)] = seen_s.get((sec, key), 0) + 1
+                    out.append({'file': rel, 'header': key, 'n': seen[key], 'm': seen_s[(sec, key)], 'line': i + 1,
                                 'section': lines[h0].strip('# ') if heads and h0 < i else '', 'text': '\n'.join(lines[h0:h1]),
                                 'all': '\n'.join(lines)})
                 prev = t
@@ -59,19 +62,42 @@ def logs_of(group, c):
     if group in COMMANDS and COMMANDS[group][0]: return [COMMANDS[group][0]]
     return []
 
+def match(found, old):
+    """The entry of each table: first by file, section, header and number in the section, then by file, header and
+    number in the file. Thus a new table with the same header does not move the entries of the other sections."""
+    used, res = set(), {}
+    by_s = {}
+    for k, e in enumerate(old):
+        by_s.setdefault((e['file'], e.get('section', ''), e['header']), []).append(k)
+    for j, t in enumerate(found):
+        L = by_s.get((t['file'], t['section'], t['header']), [])
+        if len(L) >= t['m'] and L[t['m'] - 1] not in used:
+            res[j] = L[t['m'] - 1]; used.add(res[j])
+    by_n = {(e['file'], e['header'], e['n']): k for k, e in enumerate(old)}
+    for j, t in enumerate(found):
+        if j not in res:
+            k = by_n.get((t['file'], t['header'], t['n']))
+            if k is not None and k not in used: res[j] = k; used.add(k)
+    return {j: old[k] for j, k in res.items()}, [e for k, e in enumerate(old) if k not in used]
+
+def commit_of(e, g):
+    """A table from two groups keeps a commit for each group (commits); a table from one group has commit."""
+    return (e.get('commits') or {}).get(g) or e.get('commit', '')
+
 def main():
     a = sys.argv[1:]
     found = tables()
     old = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else []
-    idx = {(e['file'], e['header'], e['n']): e for e in old}
+    hit, gone = match(found, old)
     def save(entries):
         json.dump(entries, open(MANIFEST, 'w'), indent=1, ensure_ascii=False); open(MANIFEST, 'a').write('\n')
     if a and a[0] == '--init':
         new = []
-        for t in found:
-            e = idx.get((t['file'], t['header'], t['n']), {})
+        for j, t in enumerate(found):
+            e = hit.get(j, {})
             x = {'file': t['file'], 'header': t['header'], 'n': t['n'], 'section': t['section'], 'source': e.get('source', 'NEW')}
             if e.get('commit'): x['commit'] = e['commit']
+            if e.get('commits'): x['commits'] = e['commits']
             new.append(x)
         save(new); print(f'{len(new)} tables, {sum(e["source"] == "NEW" for e in new)} with no source'); return
     if not a: print(__doc__); sys.exit(1)
@@ -86,12 +112,15 @@ def main():
         if old_logs: sys.exit(f'the first line of {old_logs} does not name {c}: run the group on this commit first')
         n = 0
         for e in old:
-            if g in e['source'].split(','): e['commit'] = c; n += 1
+            gs = e['source'].split(',')
+            if g in gs:
+                if len(gs) > 1: e.setdefault('commits', {})[g] = c
+                else: e['commit'] = c
+                n += 1
         save(old); print(f'{n} tables of {g} now have commit {c}'); return
     keys = set(); bad = 0; by = {}
-    for t in found:
-        k = (t['file'], t['header'], t['n']); keys.add(k)
-        e = idx.get(k)
+    for j, t in enumerate(found):
+        e = hit.get(j)
         where = f"{t['file']}:{t['line']} [{t['section'][:50]}] | {t['header'][:60]}"
         if not e or e['source'] == 'NEW':
             print('NEW    ', where); bad += 1; continue
@@ -103,11 +132,13 @@ def main():
             for log in logs_of(g, c):
                 if not os.path.exists(os.path.join(R, '..', 'logs', log)):
                     print('NO LOG ', where, '->', log); bad += 1
-        if e.get('commit', '')[:9] != c:
-            if manual: print('MANUAL ', where, f"(source {s}, commit {e.get('commit', '?')})")
-            else: print('OLD    ', where, f"(source {s}, commit {e.get('commit', '?')})"); bad += 1
-    for k in idx:
-        if k not in keys: print('GONE   ', k); bad += 1
+        olds = [g for g in s.split(',') if commit_of(e, g)[:9] != c]
+        if olds:
+            info = f"(source {s}, " + ', '.join(f"{g} {commit_of(e, g) or '?'}" for g in olds) + ')'
+            if manual: print('MANUAL ', where, info)
+            else: print('OLD    ', where, info); bad += 1
+    for e in gone:
+        print('GONE   ', e['file'], e.get('section', ''), '|', e['header']); bad += 1
     print()
     for g in sorted(by):
         print(f'{g}{" (manual step)" if g in MANUAL else ""}: {len(by[g])} tables')

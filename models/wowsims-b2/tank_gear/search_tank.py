@@ -62,7 +62,7 @@ for s in ([] if os.environ.get('START') else bad):
     used = set(cur)
     L = sorted([it for it in pool if fits(it, s) and it['id'] not in used], key=lambda it: -val(it))[:12]
     L += [it for it in pool if fits(it, s) and it['id'] not in used and it['id'] in EFF and it.get('itemEffects') and it not in L]
-    L = dl(L)
+    L = dl(L) or L  # an item outside the pool must go: with no delta item for the slot, all candidates run
     if not L: continue
     sets = []
     for it in L:
