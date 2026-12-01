@@ -252,7 +252,8 @@ Holy Power (C-H9) and Sealed Strike (C-H11) both increase the one-tank value. To
 | 900 and 550 | Oath of Light 25% and Seal of Wisdom 50% | −4% / +8% / +13% | +13% / +17% / +15% |
 
 - **As proposed, the one-tank lead is 17–21% at 715 healing power and 21–27% at 900.** This is at the limit and then above it.
-- **The lever is Oath of Light (C-H8).** With 20%, the lead is 12–17% at 900 healing power. With 25%, it is 13–16% at 715 and 17–22% at 900.
+- **The lever, if the lead is too large, is Oath of Light (C-H8).** With 20%, the lead is 12–17% at 900 healing power. With 25%, it is 13–16% at 715 and 17–22% at 900.
 - **Raids.** With all six proposals, the Paladin is at the Druid level or above it in fights of 5 and 10 min (+4% / +8%). With Seal of Light in place of Seal of Wisdom, the raid values are −7% / +5% / +7% and the one-tank lead is 5–9%.
-- **This needs a decision.** The values of C-H8, C-H9 and C-H11 are each correct alone. If all three stay, decrease one of them (W31).
+- **Decision of 1 December 2026: Oath of Light stays at 30%.** The lead above 20% comes from Sealed Strike with Seal of Wisdom. This is mana, thus a sustain value in long fights. Sustain is a strength of the Classic Paladin.
+- **The real lead can be smaller.** The model uses 50% of the possible Holy Strikes, in melee range. A tank healer often stays at range. W31 monitors the lead.
 
