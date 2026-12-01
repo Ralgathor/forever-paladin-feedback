@@ -1,24 +1,27 @@
 # Holy
 
-The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. At a 175% critical heal, the Druid has this place (W14). In raids, the Paladin stays below the other healers (see Beta test results). Holy is not a raid healer first, but the live Light's Vigil does not work as a group heal. Three Holy proposals stay: Reverence 25/50% (C-H1), a new Light's Vigil (C-H7) and Oath of Light 30% (C-H8). The spell changes (C2, C4, C5) also apply to Holy.
+The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. At a 175% critical heal, the Druid has this place (W14). In raids, the Paladin stays below the other healers (see Beta test results). Holy is not a raid healer first, but the live Light's Vigil does not work as a group heal. Holy has six proposals: Reverence 25/50% (C-H1), a new Light's Vigil (C-H7), Oath of Light 30% (C-H8), a critical chance stack on Holy Power (C-H9), a stronger dispel on Purifying Power (C-H10) and the new talent Sealed Strike (C-H11). The spell changes (C2, C4, C5) also apply to Holy.
 
 - More mana in long fights: Reverence keeps 50% of the mana regeneration during casts, as the healer talents of the other classes (Reverence, C-H1).
 - A capstone that Holy uses: Light's Vigil becomes a buff on Holy Shock. Each 6 sec, one Holy Shock also heals the party of the target (Light's Vigil, C-H7).
 - The best healer on one tank: Oath of Light gives 30% more healing on its target, in place of flat values (Oath of Light, C-H8).
+- Fewer long series with no critical heal: each heal that is not a critical heal increases the critical chance of the next heal (Holy Power, C-H9).
+- A stronger dispel: Cleanse and Purify remove one more effect, in place of a small mana cost decrease (Purifying Power, C-H10).
+- A use for Holy Strike and the Seals in a healer build: a party heal with Seal of Light, mana with Seal of Wisdom, and a Seal hit with the damage Seals (Sealed Strike, C-H11).
 
 ## Holy layout
 
 | Row (points necessary) | Talents | Points in the row |
 | --- | --- | --- |
 | 1 (0) | Spiritual Focus, Divine Strength | 10 |
-| 2 (5) | Healing Light, Reverence (C-H1), Improved Seals, Purifying Power | 12 |
+| 2 (5) | Healing Light, Reverence (C-H1), Improved Seals, Purifying Power (C-H10) | 12 |
 | 3 (10) | Divine Favor, Illumination, Holy Conduit | 8 |
 | 4 (15) | Divine Precision, Infusion of Light, Oath of Light (C-H8) | 5 |
-| 5 (20) | Consecrated Ground, Holy Shock, Boundless Light | 5 |
-| 6 (25) | Holy Power | 5 |
+| 5 (20) | Consecrated Ground, Holy Shock, Boundless Light, Sealed Strike (C-H11, new) | 7 |
+| 6 (25) | Holy Power (C-H9) | 5 |
 | 7 (30) | Light's Vigil (C-H7) | 1 |
 
-- Holy has 46 points, as in the live trees.
+- Holy has 48 points (live: 46). Sealed Strike (C-H11) adds 2 ranks in row 5, column 4.
 - All other talents keep their places and values of the live trees.
 
 ## C-H1. Reverence: 25/50% (live: 15/30%)
@@ -89,6 +92,7 @@ The Druid values use the development notes of 2 November 2026 (Bloom, Genesis 10
 - **Healing for each mana point.** A Holy Shock with Light's Vigil heals about 3,940 (raid, before overhealing): 985 on the target and 5 × 590 on the party. This is 11.3 healing for each mana point after overhealing. The party heal has 50% overhealing, as Wild Growth: it heals all 5 players, also the players at full health. Prayer of Mending gives 15.7.
 - **Group burst.** With 3 stacks, four Holy Shocks with Light's Vigil heal about 15,800 in 6 sec, for about 820 mana. In 10 sec, with Flash of Light or a plain Holy Shock after them, they heal about 20,700 at all ranges. With 1 stack, about 9,700 in 6 sec. Priest: about 15,000 in 10 sec (Prayer of Mending and two Prayer of Healing). Druid: about 11,100 (two Wild Growth). Shaman: about 10,000 (four Chain Heal). The live talent with a Vigil on 4 parties: about 22,900 in 6 sec, for 4,190 mana.
 - **Divine Favor.** With Divine Favor, the first Holy Shock is a sure critical heal, and its party heal also. The burst in 6 sec is then about 16,700 (+6%). In a fight, Divine Favor on Holy Light gives more healing: about 1,070 after overhealing, against 570 on a Holy Shock with Light's Vigil. Thus the model keeps Divine Favor on Holy Light.
+- **The stacks need the correct moment.** A party simulation gives the value of the party heal in two cases. The party has 5 members and takes hits of 1,000 to 2,500 each 8 to 30 sec. Other healers also heal the party. Case 1: the Paladin casts one Holy Shock each 6 sec, with no regard to the damage. The party heal then gives 103 healing each sec (74–82% overhealing). Case 2: the Paladin keeps the stacks and uses them after each hit. The party heal then gives 255 (25–57% overhealing). The healing model uses 251. Thus the raid values of this tab are the values of a Paladin that uses the stacks after the damage. Model: `models/beta-30-oct/light_vigil_timing_ch7.py`.
 - **Stacks before a fight.** Holy Shock out of combat gives stacks. A stack lasts 30 sec, thus the Paladin can start a fight with at most 3 stacks.
 - **Damage.** The talent has no enemy effect of its own. On an enemy, Light's Vigil only removes the Holy Shock cooldown. In a 6 sec window, three or four Holy Shocks do 1,640 to 2,880 damage (400 to 715 spell damage). Without the talent, one Holy Shock does 550 to 720. Holy Power does not change damage. See Analysis, PvP burst check, part 6, and W30.
 - **Hybrid builds.** With 31 Holy points, Holy Shock on an enemy each 6 sec gives +36 to +48 damage each sec (live: each 10 sec). In wowsims, this is +9.4% for the build in a raid (731 DPS). The build has no Unsealed Wrath and no Champion of the Light. Thus it stays below the Shockadin build with 23 Holy points (816) and Retribution (RB1: 830) in raids. See Analysis, Builds.
@@ -129,3 +133,125 @@ Model: `models/beta-30-oct/light_vigil_ch7.py`.
 - **Builds.** On one tank, HB2 heals 771 / 674 / 594 (live Oath of Light: 704 / 616 / 542). Oath of Light gives 23% of the HB2 healing on one tank (live: 16% of HB1).
 
 Model: `models/beta-30-oct/oath_light_ch8.py`.
+
+## C-H9. Holy Power: a critical chance stack (live: the critical heal bonus only)
+
+- **Live text.** "Increases the critical strike healing bonus of your Holy spells by 10/20/30/40/50%." 5 ranks, row 6.
+- **Proposed text.** "Increases the critical strike healing bonus of your Holy spells by 50%. Each time one of your healing spells does not critically strike, the critical strike chance of your next healing spell is increased by 5%. Stacks up to 5 times. Lasts until one of your healing spells critically strikes." Ranks: 10/20/30/40/50% and 1/2/3/4/5%.
+- **Problem.** Holy needs critical heals. Illumination returns mana only after a critical heal, and Infusion of Light starts only from one. With low gear, the critical chance is low. At 10%, 59% of the series of 5 heals have no critical heal. The Paladin then has no mana return for a long time. This occurs most below level 60 and at fresh level 60.
+- **Model.** The first part is the live talent. The stack part has no model talent in another class. It uses the stack pattern of Vengeance (Retribution): a buff that the results of your own spells build.
+- **Why this talent.** Holy Power is the critical heal talent of Holy, and all Holy healers take it. The critical heal stays at 175%. The stacks help most when the critical chance is low, thus the gain decreases with gear.
+
+**Average critical chance with Holy Power 5/5 (C-H9)**
+
+| Critical chance without the stacks | 10% | 15% | 20% | 25% | 30% | 40% |
+| --- | --- | --- | --- | --- | --- | --- |
+| Average critical chance with the stacks | 21.5% | 25.1% | 28.9% | 32.8% | 36.8% | 45.1% |
+| Series of 5 heals with no critical heal (live → C-H9) | 59% → 32% | | 33% → 16% | | 17% → 8% | |
+
+**Healing model, against the Druid, with Reverence 50% (C-H1), Light's Vigil (C-H7) and Oath of Light 30% (C-H8), 175%, 3 / 5 / 10 min**
+
+| Healing power | Holy Power | Raid | One tank |
+| --- | --- | --- | --- |
+| 715 | Live | −18% / −8% / −7% | +2% / +4% / +0% |
+| 715 | 1% for each stack (rank 1) | −16% / −6% / −5% | +4% / +7% / +3% |
+| 715 | 3% for each stack (rank 3) | −13% / −2% / −1% | +8% / +11% / +8% |
+| **715** | **5% for each stack (C-H9, rank 5)** | **−11% / −0% / +2%** | **+11% / +14% / +11%** |
+| 900 | Live | −13% / −2% / −1% | +4% / +8% / +5% |
+| 900 | 5% for each stack (C-H9, rank 5) | −6% / +7% / +8% | +14% / +18% / +15% |
+
+- **The model critical chance is 17.8%.** With the stacks, the average is 27.2% (+9.4 points).
+- **Raids.** The Paladin goes from 7–8% below the Druid to the Druid level in fights of 5 and 10 min. In fights of 3 min, it stays 11% below.
+- **One tank.** The Paladin is 11–14% above the Druid, and 14–18% at 900 healing power. This is below the 20% limit (W14), but near it. Sealed Strike (C-H11) adds to this value: see the part "All Holy proposals together".
+- **Smaller values.** 4% for each stack, or 5% with only 3 stacks, give −12% / −1% / +0% in raids and +10% / +13% / +9% on one tank.
+- **Damage.** No change. The stacks count only heals.
+- **Limits.** The model adds the average gain to all heals. It does not give the value of fewer long series with no mana return.
+
+Model: `models/beta-30-oct/holy_power_ch9.py`.
+
+## C-H10. Purifying Power: one more effect (live: a mana cost decrease)
+
+- **Live text.** "Reduces the mana cost of your Cleanse and Purify spells by 10/20% and reduces the cooldown of your Exorcism and Holy Wrath spells by 17/33%." 2 ranks, row 2.
+- **Proposed text.** "Your Cleanse and Purify spells have a 50/100% chance to remove 1 additional effect, and the cooldown of your Exorcism and Holy Wrath spells is reduced by 17/33%."
+- **Problem.** Cleanse and Purify cost 8% of the base mana (121 mana at level 60). The live talent saves 24 mana for each cast. This is a small value for 2 points, and it does not make the Paladin a better dispeller.
+- **Model.** No model talent in another class yet. The talent keeps its live place, its 2 ranks and its Exorcism and Holy Wrath part.
+- **Why this talent.** Purifying Power is the dispel talent of Holy. With 2/2, one cast removes 2 effects. The mana for each removed effect is then 61 (live talent: 97), and the time for each effect is half. The Paladin does not need the mana cost decrease after this change.
+- **Not modeled.** The healing model has no dispel. The talent gives no healing value.
+- **PvP.** One Cleanse removes 2 effects from an ally. Monitor it against classes with many Magic effects.
+
+## C-H11. Sealed Strike (new): Holy Strike with a Seal
+
+- **Live text.** No talent. Row 5 has three talents. In the live version, Holy Strike can trigger Seal of Light, Seal of Wisdom and Seal of Justice with their usual chance. It does not trigger the damage Seals.
+- **Proposed text.** New talent, 2 ranks, row 5, column 4: "Your Holy Strike can trigger the effect of your active Seal. In addition, while Seal of Light is active your Holy Strike heals all party members for an amount equal to 50/100% of your Intellect, and while Seal of Wisdom is active your Holy Strike restores mana equal to 38/75% of your Intellect."
+- **Problem.** A Holy Paladin casts heals, thus it has few weapon attacks. An active Seal gives it almost no value. Holy Strike (20 mana, 10 sec cooldown) has no value for a healer.
+- **Model.** Champion of the Light (Retribution) gives spell damage from a % of Intellect. Sealed Strike uses the same stat for a heal and for mana, thus the values increase with gear.
+- **Why this talent.** It gives the healer a choice in melee range, with one button. With Seal of Light, Holy Strike is a small instant party heal. With Seal of Wisdom, it is a mana button. With a damage Seal, it is one sure Seal attack roll each 10 sec, with no weapon attack.
+
+**How it works**
+
+- **Seal of Light.** Each Holy Strike heals the 5 party members for 100% of your Intellect: 438 each at 438 Intellect. One Flash of Light heals about 830 on one target. Thus Holy Strike is the better button when 2 or more party members have damage.
+- **Seal of Wisdom.** Each Holy Strike restores 75% of your Intellect: 329 mana at 438 Intellect. With the Seal effect and Judgement of Wisdom on the target, it is about 400 mana. This is the cost of about 3 casts of Flash of Light, for one global cooldown with no heal.
+- **Seal part.** Holy Strike uses the usual chance of each Seal. Seal of Righteousness triggers on each Holy Strike. Seal of Command has its chance for each attack (about 23% with a 2.0 speed weapon, 44% with a 3.8 speed weapon).
+- **Seal of Justice does not change.** Holy Strike already has the usual stun chance in the live version.
+- **The heal and the mana do not depend on the weapon.** They come on each Holy Strike that lands, while the Seal is active.
+
+**Healing model, against the Druid, with C-H1, C-H7 and C-H8, 715 healing power, 438 Intellect, 175%, 3 / 5 / 10 min**
+
+| Holy Strikes that the Paladin uses | Seal | Raid | One tank |
+| --- | --- | --- | --- |
+| None (no Sealed Strike) | — | −18% / −8% / −7% | +2% / +4% / +0% |
+| 30% | Seal of Light | −15% / −5% / −3% | No gain |
+| 30% | Seal of Wisdom | −16% / −6% / −2% | +5% / +8% / +6% |
+| **50%** | **Seal of Light** | **−13% / −2% / −1%** | No gain |
+| **50%** | **Seal of Wisdom** | **−16% / −4% / −0%** | **+6% / +11% / +8%** |
+| 100% (maximum) | Seal of Light | −10% / +2% / +5% | No gain |
+| 100% (maximum) | Seal of Wisdom | −16% / −3% / +3% | +7% / +14% / +14% |
+
+- **The values use 30–50% of the possible Holy Strikes.** A healer uses Holy Strike only in melee range, when the party has damage or when the mana is low. 100% is the maximum, not a real case.
+- **Raids.** Seal of Light gives 3–6 points. Seal of Wisdom gives 2–7 points, most in long fights.
+- **One tank.** Seal of Wisdom gives 3–8 points. Seal of Light gives no gain there: the tank receives only 1/5 of the party heal.
+- **Fresh level 60 (300 Intellect), 50%.** Seal of Light: −16% / −6% / −4% in raids. Seal of Wisdom: −17% / −7% / −3% in raids and +4% / +7% / +5% on one tank. The talent has a small value with low gear, and no loss.
+- **900 healing power and 550 Intellect, 50%.** Seal of Light: −7% / +5% / +7% in raids (without the talent: −13% / −2% / −1%). Seal of Wisdom: +10% / +16% / +14% on one tank.
+- **Overhealing.** The Seal of Light values use 25% overhealing, because the Paladin uses it after party damage. With 50% overhealing, Seal of Light gives −16% / −6% / −5% at 50%.
+- **Other values.** Seal of Light at 125% of Intellect gives −11% / +0% / +2% in raids at 50%: this is at the Druid level, thus 100% is the limit. Seal of Wisdom at 50% of Intellect gives −17% / −7% / −3% in raids and +4% / +7% / +4% on one tank.
+- **Model inputs.** Seal of Wisdom costs 200 mana and Seal of Light 210 mana for 30 sec. The Paladin keeps the Seal active only while it uses Holy Strike. Seal of Wisdom restores 90 mana (50% chance with a 2.0 speed weapon). Judgement of Wisdom gives 59 mana with a 50% chance. Judgement does not remove the Seal.
+
+**Retribution and Protection (wowsims)**
+
+| Build | Damage each sec | Against the Retribution build |
+| --- | --- | --- |
+| Retribution, 14/6/31 with Unsealed Wrath | 968 | — |
+| 22/0/29, no Sealed Strike | 817 | −16% |
+| 22/0/29 with Sealed Strike 2/2 | 870 | −10% |
+| 22/0/29, if Holy Strike always triggers Seal of Command | 946 | −2% |
+
+- **A Retribution build with Sealed Strike has 10% less damage** than the Retribution build. Sealed Strike gives it +6.5%. But it needs 22 Holy points, thus the build has no Unsealed Wrath (+13%) and no Precision.
+- **The usual Seal chance is the safe rule.** If Holy Strike always triggers the Seal, the same build is only 2% below Retribution. Seal of Justice also becomes a sure stun each 10 sec.
+- **Row 5 or row 6.** With the talent in row 6 (27 Holy points), the values are the same (878 against 870). Row 5 puts it near Holy Shock.
+- **Protection** is not in this check. A tank with 22 Holy points has no Holy Shield or no Reckoning.
+- **Sim.** wowsims Forever commit 9e2e0ef, default Retribution set and rotation, full buffs, one level 63 boss, 3 min, 500 fights. Patch: `models/wowsims-b2/patches/sealed_strike_ch11.patch` (flag `ZZSEAL=2`).
+
+Model: `models/beta-30-oct/sealed_strike_ch11.py`.
+
+## All Holy proposals together
+
+Holy Power (C-H9) and Sealed Strike (C-H11) both increase the one-tank value. Together with Oath of Light 30% (C-H8), they pass the 20% limit (W14).
+
+**Healing model, against the Druid, all six proposals, Seal of Wisdom on 50% of the Holy Strikes, 175%, 3 / 5 / 10 min**
+
+| Healing power and Intellect | Values | Raid | One tank |
+| --- | --- | --- | --- |
+| 715 and 438 | As proposed | −8% / +4% / +8% | +17% / +21% / +18% |
+| 715 and 438 | Oath of Light 25% | −8% / +4% / +8% | +13% / +16% / +14% |
+| 715 and 438 | Seal of Wisdom 50% of Intellect | −10% / +1% / +5% | +14% / +17% / +14% |
+| 715 and 438 | Oath of Light 25% and Seal of Wisdom 50% | −10% / +1% / +5% | +10% / +12% / +10% |
+| 900 and 550 | As proposed | −3% / +11% / +17% | +21% / +27% / +25% |
+| 900 and 550 | Oath of Light 25% | −3% / +11% / +17% | +17% / +22% / +20% |
+| 900 and 550 | Oath of Light 20% | −3% / +11% / +17% | +12% / +17% / +15% |
+| 900 and 550 | Oath of Light 25% and Seal of Wisdom 50% | −4% / +8% / +13% | +13% / +17% / +15% |
+
+- **As proposed, the one-tank lead is 17–21% at 715 healing power and 21–27% at 900.** This is at the limit and then above it.
+- **The lever is Oath of Light (C-H8).** With 20%, the lead is 12–17% at 900 healing power. With 25%, it is 13–16% at 715 and 17–22% at 900.
+- **Raids.** With all six proposals, the Paladin is at the Druid level or above it in fights of 5 and 10 min (+4% / +8%). With Seal of Light in place of Seal of Wisdom, the raid values are −7% / +5% / +7% and the one-tank lead is 5–9%.
+- **This needs a decision.** The values of C-H8, C-H9 and C-H11 are each correct alone. If all three stay, decrease one of them (W31).
+

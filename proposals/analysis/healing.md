@@ -2,7 +2,7 @@
 
 **Question.** How well does the Holy Paladin heal against the other healers of Forever: Priest, Druid and Shaman?
 
-The design goal of Holy is a healer for long fights and the best healer on one target. It does not need to be the best raid healer. Three Holy talent proposals stay: Reverence 25/50% (C-H1), Light's Vigil (C-H7) and Oath of Light 30% (C-H8). The other values are for the live Holy Paladin.
+The design goal of Holy is a healer for long fights and the best healer on one target. It does not need to be the best raid healer. This tab has the values of three Holy talent proposals: Reverence 25/50% (C-H1), Light's Vigil (C-H7) and Oath of Light 30% (C-H8). The Holy tab has the values of Holy Power (C-H9) and Sealed Strike (C-H11), on these three. The other values are for the live Holy Paladin.
 
 All values are healing each sec after overhealing, at 715 healing power, from the healing model. A critical heal heals for 175% (Holy Power 5/5, main hypothesis since 3 November). All healers have the same gear. Part 10 gives each healer a set from the level 60 item pool.
 
