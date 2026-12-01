@@ -1,6 +1,6 @@
 # Holy
 
-The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. At a 175% critical heal, the Druid has this place (W14). In raids, the Paladin stays below the other healers (see Beta test results). Holy is not a raid healer first, but the live Light's Vigil does not work as a group heal. Holy has six proposals: Reverence 25/50% (C-H1), a new Light's Vigil (C-H7), Oath of Light 30% (C-H8), a critical chance stack on Holy Power (C-H9), a stronger dispel on Purifying Power (C-H10) and the new talent Sealed Strike (C-H11). The spell changes (C2, C4, C5) also apply to Holy.
+The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. At a 175% critical heal, the Druid has this place (W14). In raids, the Paladin stays below the other healers (see Beta test results). Holy is not a raid healer first, but the live Light's Vigil does not work as a group heal. Holy has six proposals. Three have a healing value alone: Reverence 25/50% (C-H1), a new Light's Vigil (C-H7) and Oath of Light 30% (C-H8). Three are from 1 December 2026: a critical chance stack on Holy Power (C-H9), a stronger dispel on Purifying Power (C-H10) and the new talent Sealed Strike (C-H11). The spell changes (C2, C4, C5) also apply to Holy.
 
 - More mana in long fights: Reverence keeps 50% of the mana regeneration during casts, as the healer talents of the other classes (Reverence, C-H1).
 - A capstone that Holy uses: Light's Vigil becomes a buff on Holy Shock. Each 6 sec, one Holy Shock also heals the party of the target (Light's Vigil, C-H7).
@@ -163,9 +163,10 @@ Model: `models/beta-30-oct/oath_light_ch8.py`.
 - **The model critical chance is 17.8%.** With the stacks, the average is 27.2% (+9.4 points).
 - **Raids.** The Paladin goes from 7–8% below the Druid to the Druid level in fights of 5 and 10 min. In fights of 3 min, it stays 11% below.
 - **One tank.** The Paladin is 11–14% above the Druid, and 14–18% at 900 healing power. This is below the 20% limit (W14), but near it. Sealed Strike (C-H11) adds to this value: see the part "All Holy proposals together".
-- **Smaller values.** 4% for each stack, or 5% with only 3 stacks, give −12% / −1% / +0% in raids and +10% / +13% / +9% on one tank.
+- **Smaller values.** 4% for each stack gives −12% / −1% / +0% in raids and +10% / +13% / +9% on one tank. 5% with only 3 stacks gives the same values.
 - **Damage.** No change. The stacks count only heals.
 - **Limits.** The model adds the average gain to all heals. It does not give the value of fewer long series with no mana return.
+- **Risk.** The stacks have no time limit. A Paladin can cast 5 low-rank heals before a pull or a PvP fight, and then start with +25% critical chance. If this is a problem, a 30 sec limit on the stacks removes it.
 
 Model: `models/beta-30-oct/holy_power_ch9.py`.
 
@@ -228,7 +229,7 @@ Model: `models/beta-30-oct/holy_power_ch9.py`.
 - **A Retribution build with Sealed Strike has 10% less damage** than the Retribution build. Sealed Strike gives it +6.5%. But it needs 22 Holy points, thus the build has no Unsealed Wrath (+13%) and no Precision.
 - **The usual Seal chance is the safe rule.** If Holy Strike always triggers the Seal, the same build is only 2% below Retribution. Seal of Justice also becomes a sure stun each 10 sec.
 - **Row 5 or row 6.** With the talent in row 6 (27 Holy points), the values are the same (878 against 870). Row 5 puts it near Holy Shock.
-- **Protection** is not in this check. A tank with 22 Holy points has no Holy Shield or no Reckoning.
+- **Protection** is not in this check. A tank with 22 Holy points has 29 Protection points. It keeps Holy Shield and Reckoning, but it has no Shieldsworn (31 points).
 - **Sim.** wowsims Forever commit 9e2e0ef, default Retribution set and rotation, full buffs, one level 63 boss, 3 min, 500 fights. Patch: `models/wowsims-b2/patches/sealed_strike_ch11.patch` (flag `ZZSEAL=2`).
 
 Model: `models/beta-30-oct/sealed_strike_ch11.py`.
