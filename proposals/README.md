@@ -44,7 +44,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 17 chan
 | C-H8 | Oath of Light | Holy, row 4 | On one ally: Holy Light +400, Flash of Light +115, Holy Shock +229 | On one ally: Holy Light, Flash of Light and Holy Shock +30%. With a 225% critical heal: +20% |
 | C-H9 | Holy Power | Holy, row 6 | Critical heal bonus +10/20/30/40/50% | The same. Also, each heal that is not a critical heal gives the next heal +1/2/3/4/5% critical chance, up to 5 stacks, until a critical heal |
 | C-H10 | Purifying Power | Holy, row 2 | Cleanse and Purify cost 10/20% less. Exorcism and Holy Wrath cooldown −17/33% | Cleanse and Purify have a 50/100% chance to remove 1 more effect. Exorcism and Holy Wrath cooldown −17/33% |
-| C-H11 | Sealed Strike (new) | Holy, row 5 | — | 2 ranks: Holy Strike can trigger your active Seal. With Seal of Light, it also heals the party for 50/100% of your Intellect. With Seal of Wisdom, it also restores mana equal to 38/75% of your Intellect |
+| C-H11 | Sealed Strike (new) | Holy, row 5 | — | 2 ranks: Holy Strike gains an effect from your active Seal. Seal of Light: party heal of 50/100% of your Intellect. Seal of Wisdom: mana equal to 25/50% of your Intellect. Seal of Righteousness, Command or Fury: Holy damage equal to 25/50% of your Intellect |
 | C-P1 | Redoubt | Protection, row 1 | 10% chance on each melee attack against you: +6–30% block | The same. Each Holy Shield cast also starts it |
 | C-P5 | Shoulder the Burden (new) | Baseline spell | — | 50% of the threat of an ally moves to you, 5 min cooldown |
 | C-P7 | Reach of Law (new) | Protection, row 5 | — | 2 ranks, requires Swift Judgement: Judgement and Swift Judgement range +5/10 yards while Seal of Fury is active |

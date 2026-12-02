@@ -2,9 +2,11 @@
 Run: python3 sealed_strike_ch11.py
 
 Proposed text (rank 2):
-  Your Holy Strike can trigger the effect of your active Seal. In addition, while Seal of Light is active your Holy
-  Strike heals all party members for an amount equal to 100% of your Intellect, and while Seal of Wisdom is active
-  your Holy Strike restores mana equal to 75% of your Intellect.
+  Your Holy Strike gains an effect from your active Seal:
+  Seal of Light: heals all party members for 100% of your Intellect.
+  Seal of Wisdom: restores mana equal to 50% of your Intellect.
+  Seal of Righteousness, Command or Fury: deals Holy damage equal to 50% of your Intellect.
+  Seal of the Crusader and Seal of Justice: no effect.
 
 Game data (wowsims Forever, build 1.60.1.70959): Holy Strike rank 8: 20 mana, 10 sec cooldown, melee range.
 Seal of Wisdom rank 3: 200 mana, 30 sec, 15 procs each min, 90 mana. Seal of Light rank 4: 210 mana, 94 healing on
@@ -14,11 +16,11 @@ Model:
 - Holy Strike: one global cooldown (1.5 sec), 20 mana, no heal of its own, at most one each 10 sec.
 - USE: the part of the possible Holy Strikes that the Paladin uses (melee range, the party has damage or the mana
   is low). The Paladin keeps the Seal active only for this part of the fight: one Seal cast (1.5 sec) each 30 sec.
-- Seal of Wisdom: each Holy Strike restores WIS x Intellect, + 45 (the Seal effect, 50% chance with a 2.0 speed
+- Seal of Wisdom: each Holy Strike restores WIS x Intellect, + 45 (the live Seal effect, 50% chance with a 2.0 speed
   weapon) + 29.5 (Judgement of Wisdom on the target).
 - Seal of Light: each Holy Strike heals 5 party members for LIGHT x Intellect each, + 47 on the Paladin.
   Overhealing OH: 25% (the Paladin uses it after party damage). On one tank, the tank receives 1/5.
-- Damage Seals and Seal of Justice: no healing value. See the wowsims check in the Holy tab.
+- Damage Seals: no healing value. See the wowsims check in the Holy tab (patch flag ZZINT=50).
 """
 import sys, os
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(D, "..", "healing")); sys.path.insert(0, D)
@@ -27,7 +29,7 @@ import holy_power_ch9 as P
 from healing_model import Spell, solve
 
 TS = (180, 300, 600)
-LIGHT, WIS, OH = 1.00, 0.75, 0.25
+LIGHT, WIS, OH = 1.00, 0.50, 0.25
 
 def hps(tank, T, seal=None, intel=438, use=0.5, light=LIGHT, wis=WIS, oh=OH, ch9=False, hp=715, oath=0.30):
     k = P.package(tank, P.STEP if ch9 else 0.0, hp=hp, oath=oath)
@@ -60,11 +62,10 @@ if __name__ == "__main__":
     print("\nOther values, 438 Intellect, 50% of the Holy Strikes, 715 healing power")
     Dr = {(T, t): B.others(715, T, t)["Druid"] for T in TS for t in (False, True)}
     for lab, kw in (("Seal of Light 125%", dict(seal="light", light=1.25)), ("Seal of Light 100%, 50% overhealing", dict(seal="light", oh=0.5)),
-                    ("Seal of Wisdom 50%", dict(seal="wisdom", wis=0.5)), ("Seal of Wisdom 100%", dict(seal="wisdom", wis=1.0))):
+                    ("Seal of Wisdom 75%", dict(seal="wisdom", wis=0.75)), ("Seal of Wisdom 100%", dict(seal="wisdom", wis=1.0))):
         print(f"| {lab} | " + " | ".join(" / ".join(pc(hps(t, T, **kw)/Dr[(T, t)] - 1) for T in TS) for t in (False, True)) + " |")
     print("\nAll Holy proposals together (C-H9 and C-H11 with Seal of Wisdom, 50% of the Holy Strikes): options for the one-tank limit")
     for hp, intel in ((715, 438), (900, 550)):
         Dr = {(T, t): B.others(hp, T, t)["Druid"] for T in TS for t in (False, True)}
-        for lab, kw in (("as proposed", {}), ("Oath of Light 25%", dict(oath=0.25)), ("Oath of Light 20%", dict(oath=0.20)), ("Seal of Wisdom 50%", dict(wis=0.5)),
-                        ("Oath of Light 25%, Seal of Wisdom 50%", dict(oath=0.25, wis=0.5))):
+        for lab, kw in (("as proposed", {}), ("Oath of Light 25%", dict(oath=0.25)), ("Oath of Light 20%", dict(oath=0.20)), ("Seal of Wisdom 75%", dict(wis=0.75))):
             print(f"| {hp} healing power, {lab} | " + " | ".join(" / ".join(pc(hps(t, T, seal="wisdom", intel=intel, ch9=True, hp=hp, **kw)/Dr[(T, t)] - 1) for T in TS) for t in (False, True)) + " |")

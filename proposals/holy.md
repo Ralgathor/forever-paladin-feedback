@@ -7,7 +7,7 @@ The live version changes most of the Holy tree. Oath of Light, Boundless Light a
 - The best healer on one tank: Oath of Light gives 30% more healing on its target, in place of flat values (Oath of Light, C-H8).
 - Fewer long series with no critical heal: each heal that is not a critical heal increases the critical chance of the next heal (Holy Power, C-H9).
 - A stronger dispel: Cleanse and Purify remove one more effect, in place of a small mana cost decrease (Purifying Power, C-H10).
-- A use for Holy Strike and the Seals in a healer build: a party heal with Seal of Light, mana with Seal of Wisdom, and a Seal hit with the damage Seals (Sealed Strike, C-H11).
+- A use for Holy Strike and the Seals in a healer build: a party heal with Seal of Light, mana with Seal of Wisdom, and a Holy hit with the damage Seals (Sealed Strike, C-H11).
 
 ## Holy layout
 
@@ -183,19 +183,20 @@ Model: `models/beta-30-oct/holy_power_ch9.py`.
 
 ## C-H11. Sealed Strike (new): Holy Strike with a Seal
 
-- **Live text.** No talent. Row 5 has three talents. In the live version, Holy Strike can trigger Seal of Light, Seal of Wisdom and Seal of Justice with their usual chance. It does not trigger the damage Seals.
-- **Proposed text.** New talent, 2 ranks, row 5, column 4: "Your Holy Strike can trigger the effect of your active Seal. In addition, while Seal of Light is active your Holy Strike heals all party members for an amount equal to 50/100% of your Intellect, and while Seal of Wisdom is active your Holy Strike restores mana equal to 38/75% of your Intellect."
+- **Live text.** No talent. Row 5 has three talents. In the live version, Holy Strike can trigger Seal of Light, Seal of Wisdom and Seal of Justice with their usual chance. It does not trigger the damage Seals. Sealed Strike does not change this rule.
+- **Proposed text.** New talent, 2 ranks, row 5, column 4: "Your Holy Strike gains an effect from your active Seal: Seal of Light: heals all party members for 50/100% of your Intellect. Seal of Wisdom: restores mana equal to 25/50% of your Intellect. Seal of Righteousness, Command or Fury: deals Holy damage equal to 25/50% of your Intellect."
 - **Problem.** A Holy Paladin casts heals, thus it has few weapon attacks. An active Seal gives it almost no value. Holy Strike (20 mana, 10 sec cooldown) has no value for a healer.
-- **Model.** Champion of the Light (Retribution) gives spell damage from a % of Intellect. Sealed Strike uses the same stat for a heal and for mana, thus the values increase with gear.
-- **Why this talent.** It gives the healer a choice in melee range, with one button. With Seal of Light, Holy Strike is a small instant party heal. With Seal of Wisdom, it is a mana button. With a damage Seal, it is one sure Seal attack roll each 10 sec, with no weapon attack.
+- **Model.** Champion of the Light (Retribution) gives spell damage from a % of Intellect. Sealed Strike uses the same stat for a heal, for mana and for damage, thus the values increase with gear.
+- **Why this talent.** It gives the healer a choice in melee range, with one button. With Seal of Light, Holy Strike is a small instant party heal. With Seal of Wisdom, it is a mana button. With a damage Seal, it is a small Holy hit.
+- **Decision of 2 December 2026: one effect for each Seal, from Intellect.** The talent does not trigger the Seal or the Judgement. Seal of the Crusader and Seal of Justice have no effect. This keeps the balance simple: each effect has one value.
 
 **How it works**
 
 - **Seal of Light.** Each Holy Strike heals the 5 party members for 100% of your Intellect: 438 each at 438 Intellect. One Flash of Light heals about 830 on one target. Thus Holy Strike is the better button when 2 or more party members have damage.
-- **Seal of Wisdom.** Each Holy Strike restores 75% of your Intellect: 329 mana at 438 Intellect. With the Seal effect and Judgement of Wisdom on the target, it is about 400 mana. This is the cost of about 3 casts of Flash of Light, for one global cooldown with no heal.
-- **Seal part.** Holy Strike uses the usual chance of each Seal. Seal of Righteousness triggers on each Holy Strike. Seal of Command has its chance for each attack (about 23% with a 2.0 speed weapon, 44% with a 3.8 speed weapon).
-- **Seal of Justice does not change.** Holy Strike already has the usual stun chance in the live version.
-- **The heal and the mana do not depend on the weapon.** They come on each Holy Strike that lands, while the Seal is active.
+- **Seal of Wisdom.** Each Holy Strike restores 50% of your Intellect: 219 mana at 438 Intellect. With the live Seal effect and Judgement of Wisdom on the target, it is about 290 mana. This is the cost of about 2 casts of Flash of Light, for one global cooldown with no heal.
+- **Damage Seals.** Each Holy Strike deals Holy damage equal to 50% of your Intellect: 128 at 255 Intellect (a Retribution character). This is a spell hit. It can miss and it can be a critical hit.
+- **The effect does not depend on the weapon or on the Seal rank.** It comes on each Holy Strike that lands, while the Seal is active.
+- **Rank 1 Seals.** The Paladin can use rank 1 of a Seal for a lower mana cost, with the full talent effect. Seal of Wisdom rank 1 costs 135 mana (rank 3: 200). For a healer, this gives 0–1 point. The rank 1 Seal effect is also smaller, thus the gain is small.
 
 **Healing model, against the Druid, with C-H1, C-H7 and C-H8, 715 healing power, 438 Intellect, 175%, 3 / 5 / 10 min**
 
@@ -203,20 +204,20 @@ Model: `models/beta-30-oct/holy_power_ch9.py`.
 | --- | --- | --- | --- |
 | None (no Sealed Strike) | — | −18% / −8% / −7% | +2% / +4% / +0% |
 | 30% | Seal of Light | −15% / −5% / −3% | No gain |
-| 30% | Seal of Wisdom | −16% / −6% / −2% | +5% / +8% / +6% |
+| 30% | Seal of Wisdom | −17% / −7% / −4% | +3% / +6% / +3% |
 | **50%** | **Seal of Light** | **−13% / −2% / −1%** | No gain |
-| **50%** | **Seal of Wisdom** | **−16% / −4% / −0%** | **+6% / +11% / +8%** |
+| **50%** | **Seal of Wisdom** | **−17% / −7% / −3%** | **+4% / +7% / +4%** |
 | 100% (maximum) | Seal of Light | −10% / +2% / +5% | No gain |
-| 100% (maximum) | Seal of Wisdom | −16% / −3% / +3% | +7% / +14% / +14% |
+| 100% (maximum) | Seal of Wisdom | −18% / −6% / −2% | +3% / +9% / +6% |
 
 - **The values use 30–50% of the possible Holy Strikes.** A healer uses Holy Strike only in melee range, when the party has damage or when the mana is low. 100% is the maximum, not a real case.
-- **Raids.** Seal of Light gives 3–6 points. Seal of Wisdom gives 2–7 points, most in long fights.
-- **One tank.** Seal of Wisdom gives 3–8 points. Seal of Light gives no gain there: the tank receives only 1/5 of the party heal.
-- **Fresh level 60 (300 Intellect), 50%.** Seal of Light: −16% / −6% / −4% in raids. Seal of Wisdom: −17% / −7% / −3% in raids and +4% / +7% / +5% on one tank. The talent has a small value with low gear, and no loss.
-- **900 healing power and 550 Intellect, 50%.** Seal of Light: −7% / +5% / +7% in raids (without the talent: −13% / −2% / −1%). Seal of Wisdom: +10% / +16% / +14% on one tank.
+- **Raids.** Seal of Light gives 3–6 points. Seal of Wisdom gives 1–4 points, most in long fights.
+- **One tank.** Seal of Wisdom gives 1–4 points. Seal of Light gives no gain there: the tank receives only 1/5 of the party heal.
+- **Fresh level 60 (300 Intellect), 50%.** Seal of Light: −16% / −6% / −4% in raids. Seal of Wisdom: −18% / −8% / −5% in raids and +2% / +5% / +2% on one tank. The talent has a small value with low gear, and no loss.
+- **900 healing power and 550 Intellect, 50%.** Seal of Light: −7% / +5% / +7% in raids (without the talent: −13% / −2% / −1%). Seal of Wisdom: +7% / +11% / +10% on one tank (without the talent: +4% / +8% / +5%).
 - **Overhealing.** The Seal of Light values use 25% overhealing, because the Paladin uses it after party damage. With 50% overhealing, Seal of Light gives −16% / −6% / −5% at 50%.
-- **Other values.** Seal of Light at 125% of Intellect gives −11% / +0% / +2% in raids at 50%: this is at the Druid level, thus 100% is the limit. Seal of Wisdom at 50% of Intellect gives −17% / −7% / −3% in raids and +4% / +7% / +4% on one tank.
-- **Model inputs.** Seal of Wisdom costs 200 mana and Seal of Light 210 mana for 30 sec. The Paladin keeps the Seal active only while it uses Holy Strike. Seal of Wisdom restores 90 mana (50% chance with a 2.0 speed weapon). Judgement of Wisdom gives 59 mana with a 50% chance. Judgement does not remove the Seal.
+- **Other values.** Seal of Light at 125% of Intellect gives −11% / +0% / +2% in raids at 50%: this is at the Druid level, thus 100% is the limit. Seal of Wisdom at 75% of Intellect gives +6% / +11% / +8% on one tank, and at 100%, +9% / +14% / +12%. With all Holy proposals, 75% puts the one-tank lead above the 20% limit. Thus Seal of Wisdom has 50%.
+- **Model inputs.** Seal of Wisdom costs 200 mana and Seal of Light 210 mana for 30 sec. The Paladin keeps the Seal active only while it uses Holy Strike. The live Seal of Wisdom effect restores 90 mana (50% chance with a 2.0 speed weapon). Judgement of Wisdom gives 59 mana with a 50% chance. Judgement does not remove the Seal.
 
 **Retribution and Protection (wowsims)**
 
@@ -224,37 +225,36 @@ Model: `models/beta-30-oct/holy_power_ch9.py`.
 | --- | --- | --- |
 | Retribution, 14/6/31 with Unsealed Wrath | 968 | — |
 | 22/0/29, no Sealed Strike | 817 | −16% |
-| 22/0/29 with Sealed Strike 2/2 | 870 | −10% |
-| 22/0/29, if Holy Strike always triggers Seal of Command | 946 | −2% |
+| 22/0/29 with Sealed Strike 2/2 | 841 | −13% |
+| 27/0/24 (talent in row 6), no Sealed Strike | 823 | −15% |
+| 27/0/24 with Sealed Strike 2/2 | 848 | −12% |
 
-- **A Retribution build with Sealed Strike has 10% less damage** than the Retribution build. Sealed Strike gives it +6.5%. But it needs 22 Holy points, thus the build has no Unsealed Wrath (+13%) and no Precision.
-- **The usual Seal chance is the safe rule.** If Holy Strike always triggers the Seal, the same build is only 2% below Retribution. Seal of Justice also becomes a sure stun each 10 sec.
-- **Row 5 or row 6.** With the talent in row 6 (27 Holy points), the values are the same (878 against 870). Row 5 puts it near Holy Shock.
+- **A Retribution build with Sealed Strike has 13% less damage** than the Retribution build. Sealed Strike gives it +3%. But it needs 22 Holy points, thus the build has no Unsealed Wrath (+13%) and no Precision.
+- **Row 5 or row 6.** With the talent in row 6 (27 Holy points), the values are almost the same. Row 5 puts it near Holy Shock.
 - **Protection** is not in this check. A tank with 22 Holy points has 29 Protection points. It keeps Holy Shield and Reckoning, but it has no Shieldsworn (31 points).
-- **Sim.** wowsims Forever commit 9e2e0ef, default Retribution set and rotation, full buffs, one level 63 boss, 3 min, 500 fights. Patch: `models/wowsims-b2/patches/sealed_strike_ch11.patch` (flag `ZZSEAL=2`).
+- **Sim.** wowsims Forever commit 9e2e0ef, default Retribution set and rotation, full buffs, one level 63 boss, 3 min, 500 fights. Patch: `models/wowsims-b2/patches/sealed_strike_ch11.patch` (flag `ZZINT=50`).
 
 Model: `models/beta-30-oct/sealed_strike_ch11.py`.
 
 ## All Holy proposals together
 
-Holy Power (C-H9) and Sealed Strike (C-H11) both increase the one-tank value. Together with Oath of Light 30% (C-H8), they pass the 20% limit (W14).
+Holy Power (C-H9) and Sealed Strike (C-H11) both increase the one-tank value. Together with Oath of Light 30% (C-H8), they are near the 20% limit (W14).
 
 **Healing model, against the Druid, all six proposals, Seal of Wisdom on 50% of the Holy Strikes, 175%, 3 / 5 / 10 min**
 
 | Healing power and Intellect | Values | Raid | One tank |
 | --- | --- | --- | --- |
-| 715 and 438 | As proposed | −8% / +4% / +8% | +17% / +21% / +18% |
-| 715 and 438 | Oath of Light 25% | −8% / +4% / +8% | +13% / +16% / +14% |
-| 715 and 438 | Seal of Wisdom 50% of Intellect | −10% / +1% / +5% | +14% / +17% / +14% |
-| 715 and 438 | Oath of Light 25% and Seal of Wisdom 50% | −10% / +1% / +5% | +10% / +12% / +10% |
-| 900 and 550 | As proposed | −3% / +11% / +17% | +21% / +27% / +25% |
-| 900 and 550 | Oath of Light 25% | −3% / +11% / +17% | +17% / +22% / +20% |
-| 900 and 550 | Oath of Light 20% | −3% / +11% / +17% | +12% / +17% / +15% |
-| 900 and 550 | Oath of Light 25% and Seal of Wisdom 50% | −4% / +8% / +13% | +13% / +17% / +15% |
+| 715 and 438 | As proposed | −10% / +1% / +5% | +14% / +17% / +14% |
+| 715 and 438 | Oath of Light 25% | −10% / +1% / +5% | +10% / +12% / +10% |
+| 715 and 438 | Seal of Wisdom 75% of Intellect | −8% / +4% / +8% | +17% / +21% / +18% |
+| 900 and 550 | As proposed | −4% / +8% / +13% | +18% / +22% / +20% |
+| 900 and 550 | Oath of Light 25% | −4% / +8% / +13% | +13% / +17% / +15% |
+| 900 and 550 | Oath of Light 20% | −4% / +8% / +13% | +8% / +12% / +10% |
+| 900 and 550 | Seal of Wisdom 75% of Intellect | −3% / +11% / +17% | +21% / +27% / +25% |
 
-- **As proposed, the one-tank lead is 17–21% at 715 healing power and 21–27% at 900.** This is at the limit and then above it.
-- **The lever, if the lead is too large, is Oath of Light (C-H8).** With 20%, the lead is 12–17% at 900 healing power. With 25%, it is 13–16% at 715 and 17–22% at 900.
-- **Raids.** With all six proposals, the Paladin is at the Druid level or above it in fights of 5 and 10 min (+4% / +8%). With Seal of Light in place of Seal of Wisdom, the raid values are −7% / +5% / +7% and the one-tank lead is 5–9%.
-- **Decision of 1 December 2026: Oath of Light stays at 30%.** The lead above 20% comes from Sealed Strike with Seal of Wisdom. This is mana, thus a sustain value in long fights. Sustain is a strength of the Classic Paladin.
+- **As proposed, the one-tank lead is 14–17% at 715 healing power and 18–22% at 900.** This is below the limit at 715 and at the limit at 900.
+- **The lever, if the lead is too large, is Oath of Light (C-H8).** With 25%, the lead is 10–12% at 715 healing power and 13–17% at 900.
+- **Raids.** With all six proposals, the Paladin is at the Druid level or above it in fights of 5 and 10 min (+1% / +5%). With Seal of Light in place of Seal of Wisdom, the raid values are −7% / +5% / +7% and the one-tank lead is 5–9%.
+- **Decision of 1 December 2026: Oath of Light stays at 30%.** The lead comes in part from Sealed Strike with Seal of Wisdom. This is mana, thus a sustain value in long fights. Sustain is a strength of the Classic Paladin.
 - **The real lead can be smaller.** The model uses 50% of the possible Holy Strikes, in melee range. A tank healer often stays at range. W31 monitors the lead.
 

@@ -1,82 +1,43 @@
 diff --git a/sim/paladin/holy_strike.go b/sim/paladin/holy_strike.go
-index 5420beb..c207f2e 100644
+index 5420beb722..0776b21e20 100644
 --- a/sim/paladin/holy_strike.go
 +++ b/sim/paladin/holy_strike.go
-@@ -1,6 +1,7 @@
+@@ -1,6 +1,9 @@
  package paladin
  
  import (
 +	"os"
++	"strconv"
++	"github.com/wowsims/forever/sim/core/stats"
  	"github.com/wowsims/forever/sim/core"
  	"github.com/wowsims/forever/sim/core/spelldata"
  )
-@@ -32,7 +33,12 @@ func (paladin *Paladin) registerHolyStrike(_ int32, rank *spelldata.Spell) {
+@@ -29,10 +32,27 @@ func (paladin *Paladin) registerHolyStrike(_ int32, rank *spelldata.Spell) {
+ 	config.ClassSpellMask = SpellMaskHolyStrike
+ 	config.TakenBonusCoefficient = coefficient
+ 
++	var zzInt *core.Spell
++	zzPct, _ := strconv.ParseFloat(os.Getenv("ZZINT"), 64)
++	if zzPct > 0 {
++		row := spellData.ShieldswornTriggered.ByID(shieldswornStrikeID)
++		zc := spelldata.SpellConfig(&paladin.Unit, row, spelldata.Magic(core.ProcMaskSpellDamage), spelldata.Proc())
++		zc.ActionID = core.ActionID{SpellID: rank.ID}.WithTag(77)
++		zc.ClassSpellMask = 0
++		zc.ApplyEffects = func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
++			spell.CalcAndDealDamage(sim, target, zzPct/100*paladin.GetStat(stats.Intellect), spell.OutcomeMagicHitAndCrit)
++		}
++		zzInt = paladin.RegisterSpell(zc)
++	}
  	config.ApplyEffects = func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
  		weaponDamage := spell.Unit.MHNormalizedWeaponDamage(sim, spell.MeleeAttackPower(target))
  		baseDamage := rank.WeaponStrike(sim, spell, weaponDamage, coefficient*spell.SpellDamage(target))
 -		spell.CalcAndDealDamage(sim, target, baseDamage, spell.OutcomeMeleeSpecialHitAndCrit)
 +		result := spell.CalcAndDealDamage(sim, target, baseDamage, spell.OutcomeMeleeSpecialHitAndCrit)
-+		if os.Getenv("ZZSEAL") != "" && result.Landed() {
-+			if seal := paladin.activeSeal(); seal != nil && seal.strike != nil {
-+				seal.strike(sim, target)
++		if zzInt != nil && result.Landed() {
++			if seal := paladin.activeSeal(); seal != nil && seal.classMask&(SpellMaskSealOfRighteousness|SpellMaskSealOfCommand|SpellMaskSealOfFury) != 0 {
++				zzInt.Cast(sim, target)
 +			}
 +		}
  	}
  
  	paladin.RegisterSpell(config)
-diff --git a/sim/paladin/seal_of_command.go b/sim/paladin/seal_of_command.go
-index 9b60218..4e6df42 100644
---- a/sim/paladin/seal_of_command.go
-+++ b/sim/paladin/seal_of_command.go
-@@ -1,6 +1,7 @@
- package paladin
- 
- import (
-+	"os"
- 	"time"
- 
- 	"github.com/wowsims/forever/sim/core"
-@@ -125,6 +126,7 @@ func (paladin *Paladin) registerSealOfCommand(_ int32, rank *spelldata.Spell) {
- 		aura:      aura,
- 		judgement: judgement,
- 		echoID:    echoOfCommandID,
-+		strike: func(sim *core.Simulation, target *core.Unit) { if os.Getenv("ZZSEAL") == "2" && !rollProc(sim) { return }; procSpell.Cast(sim, target) },
- 		echo: func(sim *core.Simulation, target *core.Unit) {
- 			if rollProc(sim) {
- 				echoSpell.Cast(sim, target)
-diff --git a/sim/paladin/seal_of_fury.go b/sim/paladin/seal_of_fury.go
-index e1f21fa..99501e1 100644
---- a/sim/paladin/seal_of_fury.go
-+++ b/sim/paladin/seal_of_fury.go
-@@ -123,6 +123,7 @@ func (paladin *Paladin) registerSealOfFury(_ int32, rank *spelldata.Spell) {
- 		aura:      aura,
- 		judgement: judgement,
- 		echoID:    echoOfFuryID,
-+		strike: func(sim *core.Simulation, target *core.Unit) { procSpell.Cast(sim, target) },
- 		echo: func(sim *core.Simulation, target *core.Unit) {
- 			echoSpell.Cast(sim, target)
- 		},
-diff --git a/sim/paladin/seal_of_righteousness.go b/sim/paladin/seal_of_righteousness.go
-index 80ab180..20c3625 100644
---- a/sim/paladin/seal_of_righteousness.go
-+++ b/sim/paladin/seal_of_righteousness.go
-@@ -109,6 +109,7 @@ func (paladin *Paladin) registerSealOfRighteousness(_ int32, rank *spelldata.Spe
- 		aura:      aura,
- 		judgement: judgement,
- 		echoID:    echoOfRighteousnessID,
-+		strike: func(sim *core.Simulation, target *core.Unit) { procSpell.Cast(sim, target) },
- 		echo: func(sim *core.Simulation, target *core.Unit) {
- 			echoSpell.Cast(sim, target)
- 		},
-diff --git a/sim/paladin/seals.go b/sim/paladin/seals.go
-index 0eddd9a..220d297 100644
---- a/sim/paladin/seals.go
-+++ b/sim/paladin/seals.go
-@@ -34,6 +34,7 @@ type sealConfig struct {
- 	// seal's effect has no place in the sim).
- 	echoID int32
- 	echo   func(sim *core.Simulation, target *core.Unit)
-+	strike func(sim *core.Simulation, target *core.Unit)
- }
- 
- // The Echoes Unsealed Wrath stores, one per seal.
