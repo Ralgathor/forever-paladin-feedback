@@ -228,8 +228,11 @@ Model: `models/beta-30-oct/holy_power_ch9.py`.
 | 22/0/29 with Sealed Strike 2/2 | 841 | −13% |
 | 27/0/24 (talent in row 6), no Sealed Strike | 823 | −15% |
 | 27/0/24 with Sealed Strike 2/2 | 848 | −12% |
+| 24/0/27 with Consecrated Ground 2/2 (Champion of the Light 2/4), no Sealed Strike | 844 | −13% |
+| 24/0/27 with Consecrated Ground 2/2 and Sealed Strike 2/2 | 869 | −10% |
 
-- **A Retribution build with Sealed Strike has 13% less damage** than the Retribution build. Sealed Strike gives it +3%. But it needs 22 Holy points, thus the build has no Unsealed Wrath (+13%) and no Precision.
+- **A Retribution build with Sealed Strike has 10–13% less damage** than the Retribution build. Sealed Strike gives it +3%. But it needs 22 Holy points, thus the build has no Unsealed Wrath (+13%) and no Precision.
+- **Consecrated Ground.** It is in Holy row 5, the same row as Sealed Strike. With 2 more Holy points (24/0/27), the build takes it and keeps only 2/4 Champion of the Light. Consecrated Ground gives +5% to this build, and the default rotation casts Consecration. This is the best hybrid build: 869, 10% below Retribution.
 - **Row 5 or row 6.** With the talent in row 6 (27 Holy points), the values are almost the same. Row 5 puts it near Holy Shock.
 - **Protection** is not in this check. A tank with 22 Holy points has 29 Protection points. It keeps Holy Shield and Reckoning, but it has no Shieldsworn (31 points).
 - **Sim.** wowsims Forever commit 9e2e0ef, default Retribution set and rotation, full buffs, one level 63 boss, 3 min, 500 fights. Patch: `models/wowsims-b2/patches/sealed_strike_ch11.patch` (flag `ZZINT=50`).
