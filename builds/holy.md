@@ -2,18 +2,16 @@
 
 This file gives the best healing build on the live trees, the value of each healing talent and the stat weights. All values come from the healing model of the live trees (`models/beta-30-oct/healing_b2.py`). The script is `models/beta-30-oct/holy_builds_b2.py`.
 
-**Note of 2 December 2026.** Light's Vigil (C-H7) now keeps the live design with a 50% mana cost. The proposed-tree values with C-H7 in this file use the earlier C-H7 (a buff on Holy Shock, withdrawn). They are not run again yet.
-
 ## Summary
 
 | Trees | Build | Points | Code | Raid, 3 / 5 / 10 min | One tank, 3 / 5 / 10 min |
 | --- | --- | --- | --- | --- | --- |
-| Proposed | HB2 | 31/12/8 | [`v6p50320115202101251-50122000000000002-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p50320115202101251-50122000000000002-0503) | 826 / 745 / 666 | 771 / 674 / 594 |
+| Proposed | HB2 | 31/12/8 | [`v6p50320115202101251-50122000000000002-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p50320115202101251-50122000000000002-0503) | 846 / 732 / 627 | 771 / 674 / 594 |
 | Live | HB1 | 38/5/8 | [`b250325115202121251-5-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b250325115202121251-5-0503) | 571 / 487 / 416 | 666 / 578 / 494 |
 
 - Healing each sec after overhealing, 715 healing power, 175% critical heals (Holy Power 5/5, main hypothesis since 3 November).
 - In both trees, all healing talents fit in 51 points. Thus, the best healing build takes all of them. The other points give only utility.
-- HB2 heals 45–60% more than HB1 in raids, with Light's Vigil (C-H7) and Reverence 50% (C-H1). On one tank, it heals 16–20% more, with Oath of Light 30% (C-H8) and Reverence 50%. The gain increases with the fight length. HB2 also takes Devoted Sacrifice (C-P11) and Protection saves in place of Improved Seals and Consecrated Ground.
+- HB2 heals 48–51% more than HB1 in raids, with Light's Vigil (C-H7) and Reverence 50% (C-H1). On one tank, it heals 16–20% more, with Oath of Light 30% (C-H8) and Reverence 50%. The gain increases with the fight length. HB2 also takes Devoted Sacrifice (C-P11) and Protection saves in place of Improved Seals and Consecrated Ground.
 - **Stat weights.** MP5 is the best stat for each point in all fight lengths (2.3–3.1 healing power). Intellect is 0.6–1.3 healing power, crit rating 1.0–1.4 (part 3).
 
 ## 1. Builds
@@ -57,7 +55,7 @@ The healing without the talent, 5 min fight, against HB1. Reverence 50% and Oath
 
 - **Oath of Light gives the most on one tank,** and nothing in raids. It helps only one ally (model: `models/beta-30-oct/oath_light_ch8.py`).
 - **Mana talents give the most.** Reverence and Illumination together give 21% of the healing. Holy Power gives 6% (15% at 225%).
-- **Holy Shock, Boundless Light and Light's Vigil give 0%.** The best spell plan does not cast them: they heal the least for each mana point. Holy Shock has value when you move. In the proposed trees, Light's Vigil (C-H7) gives HB1 +44% in raids at 5 min (487 → 703).
+- **Holy Shock, Boundless Light and Light's Vigil give 0%.** The best spell plan does not cast them: they heal the least for each mana point. Holy Shock has value when you move. In the proposed trees, Light's Vigil (C-H7, 50% mana cost) gives HB1 +42% in raids at 5 min (487 → 691).
 - **Benediction gives 0%** because the plan casts no instant spell. It has value with Holy Shock and Seals.
 
 ## 3. Stat weights
