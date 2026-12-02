@@ -61,7 +61,15 @@ The Druid values use the development notes of 2 November 2026 (Bloom, Genesis 10
 ## C-H7. Light's Vigil: 50% mana cost (live: 1,340 mana at rank 3)
 
 - **Live text.** "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 326 to 344. Only one Vigil per Paladin may be active in each party." Rank 1: 730 mana, 40 yd range, 1.5 sec cast, 6 sec cooldown. Rank 3 (level 60): 704 to 744 for each party member, 14.3% of healing power, 1,340 mana.
-- **Proposed text.** The live text and effect. All ranks cost 50% less mana. Rank 1: 365 mana (live: 730). Rank 3: 670 mana (live: 1,340).
+- **Proposed text.** The live text and effect. All ranks cost 50% less mana. The cast time, range, cooldown and heal do not change.
+
+| Rank | Level | Live mana cost | Proposed mana cost |
+| --- | --- | --- | --- |
+| 1 | 40 | 730 | 365 |
+| 2 | 50 | 1,000 | 500 |
+| 3 | 60 | 1,340 | 670 |
+
+- **Source of the costs.** Game data of wowsims Forever (25 November and 1 December 2026): spells 1310911, 1311590 and 1311595.
 - **Problem.** Rank 3 costs 1,340 mana, 89% of the base mana. It needs two casts (3 sec) for one party heal. With Illumination, it heals 4.2 for each mana point after overhealing (Flash of Light: 5.6). In the model, the Paladin casts it only in fights of 3 min. In raids, the Paladin is 40–43% below the Druid and 18–19% below the Shaman.
 - **Model.** Prayer of Healing (Priest) and Chain Heal (Shaman) are group heals with a good value for each mana point. With 670 mana, Light's Vigil has this role.
 - **Why this design.** Decision of 2 December 2026: Holy keeps the live design. Light's Vigil is a raid tool. The healer casts it on a party before a damage phase. Sealed Strike (C-H11) with Seal of Light gives a fast and cheap party heal for 5-man groups. Only one value changes, thus the change is simple for the developers.

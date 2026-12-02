@@ -40,7 +40,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 17 chan
 | C5 | Hands: Sacrifice, Protection and Freedom | Baseline spells | Blessings of Sacrifice, Protection and Freedom use a Blessing slot | The spells take the name Hand of. No Blessing slot. One Hand from each Paladin on a target |
 | C25 | Righteous Fury | Baseline spell | All threat +33%, Holy threat +90% more | All threat +90%, Holy threat +90% more. Alternative C25a: all threat +80% |
 | C-H1 | Reverence | Holy, row 2 | 15/30% of the mana regeneration continues during casts | 25/50% |
-| C-H7 | Light's Vigil | Holy, row 7 | A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party | The same spell. All ranks cost 50% less mana: rank 3 costs 670 mana |
+| C-H7 | Light's Vigil | Holy, row 7 | A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party | The same spell. All ranks cost 50% less mana: 365 / 500 / 670 (live: 730 / 1,000 / 1,340) |
 | C-H8 | Oath of Light | Holy, row 4 | On one ally: Holy Light +400, Flash of Light +115, Holy Shock +229 | On one ally: Holy Light, Flash of Light and Holy Shock +30%. With a 225% critical heal: +20% |
 | C-H9 | Holy Power | Holy, row 6 | Critical heal bonus +10/20/30/40/50% | The same. Also, each heal that is not a critical heal gives the next heal +1/2/3/4/5% critical chance, up to 5 stacks, until a critical heal |
 | C-H10 | Purifying Power | Holy, row 2 | Cleanse and Purify cost 10/20% less. Exorcism and Holy Wrath cooldown −17/33% | Cleanse and Purify have a 50/100% chance to remove 1 more effect. Exorcism and Holy Wrath cooldown −17/33% |

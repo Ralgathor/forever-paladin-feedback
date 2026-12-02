@@ -1,7 +1,7 @@
 """Light's Vigil (C-H7): the live talent with a 50% mana cost decrease (decision of 2 December 2026).
 Run: python3 light_vigil_ch7.py
 
-Proposed text: the live text. All ranks cost 50% less mana. Rank 3: 670 mana (live: 1,340).
+Proposed text: the live text. All ranks cost 50% less mana: 365 / 500 / 670 (live: 730 / 1,000 / 1,340).
   "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no
   cooldown and heals the target and their party for 704 to 744. Only one Vigil per Paladin may be active in each
   party."

@@ -349,7 +349,7 @@ const PROPOSED_NEW=[
 // Rows for the proposals table: [id, talent key in proposed trees, talent, tree, today, proposed]
 const PROPOSALS=[
  ["C-H1", "rev", "Reverence", "Holy, row 2", "15/30% of the mana regeneration continues during casts", "25/50%"],
- ["C-H7", "lv", "Light's Vigil", "Holy, row 7", "A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party", "The same spell. All ranks cost 50% less mana: rank 3 costs 670 mana"],
+ ["C-H7", "lv", "Light's Vigil", "Holy, row 7", "A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party", "The same spell. All ranks cost 50% less mana: 365 / 500 / 670 (live: 730 / 1,000 / 1,340)"],
  ["C-H8", "ool", "Oath of Light", "Holy, row 4", "On one ally: Holy Light +400, Flash of Light +115, Holy Shock +229", "On one ally: Holy Light, Flash of Light and Holy Shock +30%. With a 225% critical heal: +20%"],
  ["C-H9", "hp", "Holy Power", "Holy, row 6", "Critical heal bonus +10/20/30/40/50%", "The same. Also, each heal that is not a critical heal gives the next heal +1/2/3/4/5% critical chance, up to 5 stacks, until a critical heal"],
  ["C-H10", "pp", "Purifying Power", "Holy, row 2", "Cleanse and Purify cost 10/20% less. Exorcism and Holy Wrath cooldown −17/33%", "Cleanse and Purify have a 50/100% chance to remove 1 more effect. Exorcism and Holy Wrath cooldown −17/33%"],
@@ -599,7 +599,7 @@ ${dn("The old talent saved little mana. Now one Cleanse can remove two effects, 
 ${dn("A Holy Paladin casts heals and rarely attacks, thus its Seal gives almost no value. Now Holy Strike is a useful button in melee range. It gives a party heal with Seal of Light, mana with Seal of Wisdom, or a Holy hit with Seal of Righteousness, Command or Fury. Each effect uses Intellect, thus it increases with gear. Seal of the Crusader and Seal of Justice give no effect. A Retribution build with this talent does less damage than the usual Retribution build.")}</li>
 <li>${t("hp","Holy Power")} (Row 6): Each time one of your healing spells does not critically strike, the critical strike chance of your next healing spell is now increased by 1/2/3/4/5%. Stacks up to 5 times. Lasts until one of your healing spells critically strikes. The critical strike healing bonus does not change. ${g("C-H9")}
 ${dn("Holy needs critical heals: Illumination returns mana, and Infusion of Light makes Holy Light faster. With low gear, a long series of heals can have no critical heal and no mana return. Now each heal that is not critical makes the next heal more likely to be critical. The gain is largest with low gear.")}</li>
-<li>${t("lv","Light's Vigil")} (Row 7): All ranks cost 50% less mana. Rank 1: 365 mana (was 730). Rank 3: 670 mana (was 1,340). The effect does not change. ${g("C-H7")}
+<li>${t("lv","Light's Vigil")} (Row 7): All ranks cost 50% less mana: rank 1 365 (was 730), rank 2 500 (was 1,000), rank 3 670 (was 1,340). The effect does not change. ${g("C-H7")}
 ${dn("The live spell costs much mana and needs two casts for one party heal, thus Holy almost never uses it. At half the cost, it is a good raid heal. Cast it on a party before the damage, then cast Holy Shock on the same ally.")}</li>
 </ul>
 
