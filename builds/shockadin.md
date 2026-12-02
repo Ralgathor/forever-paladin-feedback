@@ -2,6 +2,8 @@
 
 This file gives the Holy Shock damage build ("Shockadin") on one target. It uses the live trees and the proposed trees of calculator version 6. It also gives the stat weights. All values come from wowsims Forever (see [README](README.md)).
 
+**Note of 2 December 2026.** Light's Vigil (C-H7) now keeps the live design with a 50% mana cost. The proposed-tree values with C-H7 in this file use the earlier C-H7 (a buff on Holy Shock, withdrawn). They are not run again yet.
+
 ## Summary
 
 | Trees | Case | Build | Points | Code | DPS | % of RB1 |

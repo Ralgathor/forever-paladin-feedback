@@ -2,6 +2,8 @@
 
 This file gives the best healing build on the live trees, the value of each healing talent and the stat weights. All values come from the healing model of the live trees (`models/beta-30-oct/healing_b2.py`). The script is `models/beta-30-oct/holy_builds_b2.py`.
 
+**Note of 2 December 2026.** Light's Vigil (C-H7) now keeps the live design with a 50% mana cost. The proposed-tree values with C-H7 in this file use the earlier C-H7 (a buff on Holy Shock, withdrawn). They are not run again yet.
+
 ## Summary
 
 | Trees | Build | Points | Code | Raid, 3 / 5 / 10 min | One tank, 3 / 5 / 10 min |

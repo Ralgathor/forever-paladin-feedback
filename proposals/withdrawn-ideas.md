@@ -4,7 +4,7 @@ The analysis examined these ideas and rejected them. They are not proposals.
 
 ## Light's Vigil options, 3 November 2026
 
-Light's Vigil (C-H7) is the proposal. The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.
+Since 2 December 2026, the proposal is the live Light's Vigil with a 50% mana cost (C-H7). The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.
 
 | Idea | Why it was withdrawn |
 | --- | --- |
@@ -16,6 +16,7 @@ Light's Vigil (C-H7) is the proposal. The analysis examined these other designs 
 | Holy Shock critical heals also give a charge | A loop: one charge gives about 2 Holy Shocks. Holy Shock replaces Flash of Light, and the burst size is random |
 | Your Holy damage heals the party of the Light's Vigil target | The value depends on spell damage from items. Close to a later-expansion healer |
 | On an enemy, Holy Shock with Light's Vigil deals 10% more damage and refunds 75% of its mana cost (first beta text) | Three or four Holy Shocks one after the other already give a large burst (PvP burst check, part 6). The 10% adds PvP burst, and the refund adds a damage use to a healer talent |
+| Light's Vigil as a buff on Holy Shock: Holy Shock, Judgement and Holy Strike give a stack (30 sec, once each 6 sec, up to 3). Holy Shock uses one stack, has no cooldown and heals the party for 60% of the heal (C-H7 of 3 November) | Withdrawn by decision of 2 December 2026. Holy keeps the live design: a raid tool that the healer casts before damage. The buff gave 3 or 4 Holy Shocks in one stun on enemies (W30). With Reverence 50%, it gave −18% / −8% / −7% against the Druid in raids. The live talent at 50% cost gives −16% / −10% / −12% |
 | Standard of the Light, Swear a New Oath, Cleansing Light, Overflowing Light, Last Rites, Kneel in Vigil | Not modeled. Light's Vigil (C-H7) keeps the live talent and its name. Last Rites and Kneel in Vigil are close to Guardian Spirit and Tranquility |
 
 ## Withdrawn on 2 November 2026
@@ -60,7 +61,6 @@ The live version (4 November 2026) changes the three trees. These proposals are 
 
 | Idea | Why it was rejected |
 | --- | --- |
-| Light's Vigil costs less (for example 50% less, or rank 1 from 730 to about 500 mana) | At 50% of its cost, the Paladin is 11–16% above the Priest and 51–72% above the Shaman in raids (beta of 18 October, see the history of Analysis, Healing) |
 | One-Handed Weapon Specialization increases all damage while you have a shield | The live talent already increases all damage, but not Consecration and Retribution Aura |
 | Unyielding Faith decreases spell threat | Not necessary: Salvation does not use a Blessing slot now. A threat decrease must not affect Protection |
 | Holy Shield +35% or +40% block | With the Redoubt trigger, +30% already gives the same result as the Warrior. +35% is better than the Warrior. +40% also removes critical hits below 440 Defense |

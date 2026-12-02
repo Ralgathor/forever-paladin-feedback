@@ -19,7 +19,7 @@ The Druid, Shaman and Priest values use the development notes of 2 November 2026
 - **Why the Druid gains.** Bloom heals for 100% of Spirit each time a Rejuvenation or Regrowth ends, and Genesis now gives +10%. These gains are larger than the loss of Gift of the Earthmother.
 - **The Paladin has the least mana.** Reverence keeps only 30% of the Spirit regeneration during casts. The other healers keep 50%. Reverence 50% (C-H1) gives the same 50%.
 - **The results use the 175% hypothesis.** Holy Power can change them. At 225%, the Paladin is 0–7% below the Druid on one tank. A live test must give the real value (Open items).
-- **Light's Vigil (C-H7) is the raid proposal (3 November).** A Holy Shock with the buff also heals the party for 60% of the heal, once each 6 sec. Raid: +22 to +30 points. With Reverence 50% (C-H1), the Paladin is 7–8% below the Druid in raids of 5 and 10 min. No change on one tank.
+- **Light's Vigil (C-H7) is the raid proposal (2 December).** The live spell with a 50% mana cost: rank 3 costs 670 mana. Raid: +24 to +25 points. With Reverence 50% (C-H1), the Paladin is 10–16% below the Druid in raids. No change on one tank. From 3 November to 2 December, C-H7 was a buff on Holy Shock (withdrawn, see Withdrawn ideas).
 - **Reverence 50% (C-H1) is the Holy proposal for mana (2 November).** It gives +4 to +6 points in raids. On one tank, the Paladin is then 5–8% below the Druid. It has no link to critical heals. Lingering Light (C-H2) is withdrawn.
 - **Oath of Light 30% (C-H8) is the one-tank proposal (3 November).** It gives 30% to Holy Light, Flash of Light and Holy Shock on the Oath target, in place of the flat values. With Reverence 50% and Light's Vigil, the Paladin is 0–4% above the Druid on one tank. No change in raids. At 225%, the value is 20%.
 - **The same gear is not neutral (part 10).** In sets from the level 60 item pool, the Druid has 905 Spirit. The Druid uses Spirit for regeneration, Innervate and Bloom. The Paladin is limited by cast time, not by mana. Then the live Paladin is 59–62% below the Druid in raids and 28–34% below on one tank. With the three Holy proposals: 36–42% and 14–20% below.
@@ -146,11 +146,11 @@ Reverence 50% (C-H1), Light's Vigil (C-H7) and Oath of Light 30% (C-H8) are prop
 | --- | --- | --- |
 | Live version | −43% / −40% / −42% | −12% / −10% / −16% |
 | **Reverence 50% (C-H1, proposal)** | **−39% / −35% / −36%** | **−7% / −5% / −8%** |
-| **Light's Vigil (C-H7, proposal)** | **−21% / −13% / −12%** | **−12% / −10% / −16%** |
-| **Reverence 50% and Light's Vigil (C-H1 and C-H7)** | **−18% / −8% / −7%** | **−7% / −5% / −8%** |
+| **Light's Vigil 50% cost (C-H7, proposal)** | **−19% / −15% / −18%** | **−12% / −10% / −16%** |
+| **Reverence 50% and Light's Vigil (C-H1 and C-H7)** | **−16% / −10% / −12%** | **−7% / −5% / −8%** |
 | **Oath of Light 30% (C-H8, proposal)** | **−43% / −40% / −42%** | **−4% / −2% / −9%** |
-| **All three Holy proposals (C-H1, C-H7 and C-H8)** | **−18% / −8% / −7%** | **+2% / +4% / +0%** |
-| Oath of Light 20% / 25% / 35%, with C-H1 and C-H7 | −18% / −8% / −7% | −6% / −4% / −7%, −2% / +0% / −3%, +6% / +8% / +4% |
+| **All three Holy proposals (C-H1, C-H7 and C-H8)** | **−16% / −10% / −12%** | **+2% / +4% / +0%** |
+| Oath of Light 20% / 25% / 35%, with C-H1 and C-H7 | −16% / −10% / −12% | −6% / −4% / −7%, −2% / +0% / −3%, +6% / +8% / +4% |
 | Lingering Light 2/2 (C-H2) | −40% / −36% / −39% | −7% / −6% / −12% |
 | Reverence 50% and Lingering Light 2/2 | −36% / −32% / −33% | −2% / +1% / −3% |
 | Boundless Light also +15% critical chance for Flash of Light | −37% / −32% / −32% | −12% / −10% / −16% |
@@ -161,9 +161,9 @@ Reverence 50% (C-H1), Light's Vigil (C-H7) and Oath of Light 30% (C-H8) are prop
 - **Lingering Light alone** gives about the same raid gain, but its value grows with the critical heal size. At 225% and at 175%, it gives +6–7 and +4–5 points on one tank. Reverence gives +5–9 and +5–8 points. Reverence has no link to critical heals, thus it is the proposal (decision of 2 November).
 - **Boundless Light for Flash of Light** changes only the raid values, because the tank has Oath of Light.
 - **Infusion of Light on all hits (C-H3)** adds nothing in the model, because the Paladin casts almost only Flash of Light.
-- **Light's Vigil (C-H7)** gives +22 to +30 points in raids and no change on one tank. With Reverence 50%, the Paladin is 7–8% below the Druid in raids of 5 and 10 min, and 18% below in fights of 3 min. The party heal has 50% overhealing, as Wild Growth. With 3 stacks, the group burst is about 15,800 in 6 sec and 20,700 in 10 sec. Divine Favor on the first Holy Shock adds about 6%.
+- **Light's Vigil (C-H7)** gives +24 to +25 points in raids and no change on one tank. With Reverence 50%, the Paladin is 10–16% below the Druid in raids. The party heal has 25% overhealing, because the healer casts it after party damage. With 50% overhealing, the Paladin is 33–35% below the Druid.
 - **Oath of Light 30% (C-H8)** is the smallest value of the model that puts the Paladin at or above the Druid on one tank in all fight lengths at 175%. At 900 healing power, it gives +4% / +8% / +5%. At 225%, it gives +12% to +16% (900: +16% to +20%), at the 20% limit. Thus at 225%, the value is 20%: +3% to +7% (900: +7% to +11%). Oath of Light helps only one ally, thus the raid values do not change. Model: `models/beta-30-oct/oath_light_ch8.py`.
-- **The party heal of 60% depends on 175%.** At 225%, a 60% party heal with Reverence 50% puts the Paladin 7–8% above the Druid in raids of 5 and 10 min. Then 35% gives 9% below the Druid. Model: `models/beta-30-oct/light_vigil_ch7.py`.
+- **The cost of 50% uses 175%.** At 225%, C-H7 with Reverence 50% gives −5% / +2% / −1% against the Druid in raids. No change is necessary. Model: `models/beta-30-oct/light_vigil_ch7.py`.
 
 **Light's Vigil: options examined (3 November)**
 
@@ -171,7 +171,7 @@ The values are raid healing against the Shaman, 3 / 5 / 10 min, without Reverenc
 
 | Option | Raid against the Shaman | Why not the proposal |
 | --- | --- | --- |
-| **Buff on Holy Shock, 6 sec, 3 stacks, party heal 60% (C-H7)** | **+13% / +19% / +23%** | Proposal |
+| Buff on Holy Shock, 6 sec, 3 stacks, party heal 60% (C-H7 of 3 November) | +13% / +19% / +23% | Proposal from 3 November to 2 December. Withdrawn: Holy keeps the live design |
 | The same, party heal 35% / 50% | −2% / +1% / +3% and +7% / +12% / +15% | Smaller raid value. Decision of 3 November: 60% at 175% |
 | The same, party heal 70% | +19% / +26% / +31% | With Reverence 50%, the Paladin is equal to the Druid in fights of 5 and 10 min (−3% / −1%) |
 | The same, 8 sec cooldown, party heal 70% | +10% / +15% / +19% | Fewer and larger heals. Smaller value in fights of 3 min |
@@ -211,7 +211,7 @@ The values are raid healing against the Shaman, 3 / 5 / 10 min, without Reverenc
 - **Cast plan.** A linear program finds the best mix of casts for the mana and the fight length.
 - **Critical ticks.** In Forever, each tick of a heal over time can be a critical heal. The model gives each tick the critical chance of the class.
 - **Raid and one tank.** "Raid" counts all heals. "One tank" counts only the heals on the tank.
-- **Overhealing.** Flash of Light 15%, Holy Light 20%, Holy Shock 15%, Light's Vigil 25%, Light's Vigil (C-H7) party heal 50%, Prayer of Mending 15%, Renew, Greater Heal and Binding Heal 25%, Regrowth and Rejuvenation 25%, Swiftmend 20%, Tranquility 40%, Wild Growth 50%, Riptide and Chain Heal 25%, Healing Wave 20%, Healing Stream Totem 50%.
+- **Overhealing.** Flash of Light 15%, Holy Light 20%, Holy Shock 15%, Light's Vigil 25% (also with C-H7), Prayer of Mending 15%, Renew, Greater Heal and Binding Heal 25%, Regrowth and Rejuvenation 25%, Swiftmend 20%, Tranquility 40%, Wild Growth 50%, Riptide and Chain Heal 25%, Healing Wave 20%, Healing Stream Totem 50%.
 - **Not in the model.** Power Word: Shield, Divine Aegis, Inspiration, Ancestral Healing, Lay on Hands and Nature's Swiftness.
 
 ## 9. Method and limits
@@ -277,22 +277,22 @@ This part gives each healer a set from the level 60 item pool, with the same rul
 | Priest | 991 / 906 / 842 | 663 / 583 / 525 |
 | Shaman | 695 / 607 / 543 | 616 / 536 / 476 |
 | **Paladin, live version** | **545 / 470 / 405** | **639 / 556 / 479** |
-| Paladin, Light's Vigil (C-H7) | 778 / 689 / 621 | 639 / 556 / 479 |
-| Paladin, C-H7 and Reverence 50% (C-H1) | 810 / 730 / 659 | 678 / 599 / 528 |
-| Paladin, C-H7, C-H1 and Oath of Light 30% (C-H8) | 810 / 730 / 659 | 745 / 659 / 581 |
+| Paladin, Light's Vigil (C-H7) | 765 / 644 / 556 | 639 / 556 / 479 |
+| Paladin, C-H7 and Reverence 50% (C-H1) | 798 / 684 / 593 | 678 / 599 / 528 |
+| Paladin, C-H7, C-H1 and Oath of Light 30% (C-H8) | 798 / 684 / 593 | 745 / 659 / 581 |
 
 | Paladin against the Druid, item pool sets | Raid, 3 / 5 / 10 min | One tank, 3 / 5 / 10 min |
 | --- | --- | --- |
 | **Live version, 175%** | **−61% / −59% / −62%** | **−28% / −28% / −34%** |
-| C-H7, 175% | −44% / −40% / −42% | −28% / −28% / −34% |
-| C-H7 and C-H1, 175% | −42% / −36% / −38% | −24% / −22% / −28% |
-| C-H7, C-H1 and C-H8, 175% | −42% / −36% / −38% | −16% / −14% / −20% |
+| C-H7, 175% | −45% / −44% / −48% | −28% / −28% / −34% |
+| C-H7 and C-H1, 175% | −43% / −40% / −45% | −24% / −22% / −28% |
+| C-H7, C-H1 and C-H8, 175% | −43% / −40% / −45% | −16% / −14% / −20% |
 | Live version, 225% | −57% / −55% / −58% | −21% / −20% / −28% |
-| C-H7 and C-H1, 225% | −34% / −27% / −29% | −16% / −14% / −20% |
+| C-H7 and C-H1, 225% | −36% / −33% / −38% | −16% / −14% / −20% |
 
-- **With gear from the item pool, the Druid is far ahead.** The live Paladin is 59–62% below in raids and 28–34% below on one tank. With the three Holy proposals: 36–42% below in raids and 14–20% below on one tank.
+- **With gear from the item pool, the Druid is far ahead.** The live Paladin is 59–62% below in raids and 28–34% below on one tank. With the three Holy proposals: 40–45% below in raids and 14–20% below on one tank.
 - **Insight.** The weapon enchant Insight (vendor) gives Spirit +100% for 10 sec. A spell cast has a 35% chance to start it, with a 45 sec cooldown. The model uses the mean uptime of 20%: Spirit ×1.20. The Druid, the Priest and the Shaman take it in place of a +healing weapon enchant. The Paladin keeps the +healing enchant.
 - **The gap is 1–4 points smaller than with the DoubleZug profiles** (`class_gear_b2.py`: 61–64% below in raids, 31–38% on one tank). The Druid has almost the same Spirit (905, DoubleZug: 878). The Paladin set has more healing power (762, DoubleZug: 623).
-- **The Paladin passes the Shaman** with Light's Vigil (C-H7) in raids: +12% to +15%. On one tank, the live Paladin is 4–9% below the Priest and 1–4% above the Shaman.
+- **The Paladin passes the Shaman** with Light's Vigil (C-H7) in raids: +2% to +10%. On one tank, the live Paladin is 4–9% below the Priest and 1–4% above the Shaman.
 - **The Druid is limited by mana.** In raids of 5 min, it casts only Regrowth and does not cast for 106 sec. The Paladin does not cast for 11 sec. More healing power or more critical chance helps the Paladin. More Spirit helps the Druid.
 - **Limits.** Other procs, use effects and relic effects on spells (librams, totems) are not counted. Some items are world drops (Jeweled Amulet of Cainwyn, Sash of Mercy, Ankh of Life). The database has no source for Ring of Nature's Cycles. The Insight uptime is lower with fewer casts. A set for raids only can be different.

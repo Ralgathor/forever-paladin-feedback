@@ -6,7 +6,7 @@ This project gives player feedback for the Paladin in **World of Warcraft: Forev
 
 1. **Righteous Fury +90% to all threat (C25).** After the development notes of 2 November and the hotfixes of 4 November, the model gives the live Paladin tank 70% of the Warrior threat. In wowsims (master commit a0c26b1758 of 29 November, item pool tank sets of 29 November, enchants and set bonuses of 28 November, full threat consumables with one elixir for each group, Crusader on the Paladin weapon), it has 76% of the Warrior. With C25 and Redoubt (C-P1), it has 111% of the Warrior (C25 alone: 108%). The notes give the Warrior and the Druid ×1.43 to replace Blessing of Salvation (1 ÷ 0.7). C25 gives the Paladin the same ×1.43. wowsims of 12 November gives the Druid +43% from a Lacerate rule with no level 60 test yet. Against this Druid, the Paladin has 54% (live) and 79% (C25 and C-P1).
 2. **Redoubt on each Holy Shield cast (C-P1).** Crushing blows go from 10.1% to 1.1% of the boss attacks (wowsims, Warrior 1.0%). With the same consumable rules, the Paladin then takes 15% less damage than the Warrior (live: 5% less).
-3. **Reverence 25/50% (C-H1) and a Light's Vigil buff (C-H7).** On one tank, the Paladin goes from 10–16% to 5–8% below the Druid. In raids of 5 and 10 min, from 40–42% to 7–8% below.
+3. **Reverence 25/50% (C-H1) and a cheaper Light's Vigil (C-H7, 50% mana cost).** On one tank, the Paladin goes from 10–16% to 5–8% below the Druid. In raids of 5 and 10 min, from 40–42% to 10–12% below.
 
 ## Contents
 

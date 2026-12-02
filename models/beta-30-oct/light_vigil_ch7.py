@@ -1,24 +1,18 @@
-"""Light's Vigil redesign (C-H7) on the beta of 30 October, with the development notes of 2 November.
+"""Light's Vigil (C-H7): the live talent with a 50% mana cost decrease (decision of 2 December 2026).
 Run: python3 light_vigil_ch7.py
 
-Proposed text:
-  Your Holy Shock, Judgement and Holy Strike grant Light's Vigil for 30 sec, stacking up to 3 times. May only occur
-  once every 6 sec. Casting Holy Shock consumes one stack, causing that Holy Shock to incur no cooldown and, when cast
-  on an ally, to heal each member of the target's party for 60% of the amount healed.
+Proposed text: the live text. All ranks cost 50% less mana. Rank 3: 670 mana (live: 1,340).
+  "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no
+  cooldown and heals the target and their party for 704 to 744. Only one Vigil per Paladin may be active in each
+  party."
 
 Model:
-- A Holy Shock with the buff also triggers the buff again when the 6 sec cooldown is over. Thus the Paladin can use
-  one empowered Holy Shock each 6 sec with no other trigger (melee and ranged are the same). Limit: T/6 + 1.
-- While the buff is active, each Holy Shock is empowered: the plain Holy Shock is not in the cast plan.
-- Party heal: X (60%) of the Holy Shock heal on each of the 5 party members (the target included). It uses the
-  Holy Shock crit chance (Boundless Light on a target with no Oath of Light). Overhealing 50%, as Wild Growth. No Illumination on
-  the party part.
-- On an enemy, the buff only removes the Holy Shock cooldown. This has no healing value.
-- Stacks do not change the fight values (still one stack each 6 sec). burst() gives the group burst with full
-  stacks: Flash of Light or a plain Holy Shock fills the other global cooldowns.
-- Divine Favor: the model keeps it on Holy Light (more effective healing: the party heal has 50% overhealing).
-  burst(df=True) gives the opening burst with Divine Favor on the first empowered Holy Shock.
-- Live: Light's Vigil rank 3 + Holy Shock, as in healing_b2.py.
+- Live: Light's Vigil rank 3 + Holy Shock, as in healing_b2.py (1.5 sec cast + Holy Shock, 6 sec cooldown, party
+  heal 704 + 14.3% of healing power on 5 members, 25% overhealing, Illumination on the Vigil cost).
+- ch7(): the same spell with COST x the live mana cost (Illumination returns a % of the lower cost).
+- oh: overhealing of the party heal. 25% (the Paladin casts it after party damage). The run also shows 50%.
+- buff(): the earlier C-H7 (a stack buff on Holy Shock), withdrawn on 2 December 2026. Kept for the Withdrawn
+  ideas values.
 """
 import sys
 import os; D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(D, "..", "healing")); sys.path.insert(0, D)
@@ -27,9 +21,23 @@ from healing_model import Spell, solve
 import healing_b2 as B
 
 TS = (180, 300, 600)
-X = 0.60   # party heal, % of the Holy Shock heal
+X = 0.60   # buff(): party heal, % of the Holy Shock heal
+COST = 0.50   # C-H7: part of the live mana cost
 
-def ch7(hp=715, tank=False, x=None, icd=6, oh=0.50, bonus=0.75, rev=0.30, **gear):
+def ch7(hp=715, tank=False, cost=None, oh=None, bonus=0.75, rev=0.30, **gear):
+    """C-H7: the live Light's Vigil with cost x the live mana cost. oh: overhealing of the party heal (None: 25%)."""
+    cost = COST if cost is None else cost
+    k = B.paladin_b2(hp, tank, bonus=bonus, rev=rev, lv=True, **gear)
+    sp = {s.name: s for s in k["spells"]}; s, hs = sp["Light's Vigil + Holy Shock"], sp["Holy Shock"]
+    illum = gear.get("illum", 0.50)
+    p_any = 1 - (1 - k["crit"])**5
+    s.cost -= (1 - cost)*1340*(1 - illum*p_any)
+    if oh is not None:
+        party = s.raw - hs.raw
+        s.eff = hs.eff + party*(1 - oh)
+    return k
+
+def buff(hp=715, tank=False, x=None, icd=6, oh=0.50, bonus=0.75, rev=0.30, **gear):
     x = X if x is None else x
     k = B.paladin_b2(hp, tank, bonus=bonus, rev=rev, lv=False, **gear)
     hs = [s for s in k["spells"] if s.name == "Holy Shock"][0]
@@ -52,7 +60,7 @@ def vs(f, tank, key):
 def burst(stacks=3, W=10, melee=True, bonus=0.75, cj=0.06*1512, df=False, hp=715):
     """Healing (raw) and mana in W sec, with full stacks at the start. Judgement has no global cooldown.
     df: Divine Favor (no global cooldown) on the first empowered Holy Shock: a sure critical heal, also on the party heal."""
-    k = ch7(bonus=bonus); sp = {s.name: s for s in k["spells"]}
+    k = buff(bonus=bonus); sp = {s.name: s for s in k["spells"]}
     e, f = sp["Holy Shock + Light's Vigil"], sp["Flash of Light"]
     hse, chs, hsp, fol, cfol = e.raw, e.cost, e.raw/(1 + 5*X), f.raw, f.cost
     t, st, icd, hscd, jcd, heal, mana = 0.0, stacks, 0.0, 0.0, 0.0, 0, 0
@@ -76,24 +84,20 @@ def burst(stacks=3, W=10, melee=True, bonus=0.75, cj=0.06*1512, df=False, hp=715
 if __name__ == "__main__":
     for key in ("Druid", "Shaman"):
         print(f"\nAgainst the {key}, 715 healing power, 3 / 5 / 10 min")
-        print("| Critical heal | Case | Live | Light's Vigil (C-H7) | C-H7 + Reverence 50% (C-H1) |")
+        print("| Critical heal | Case | Live | Light's Vigil 50% cost (C-H7) | C-H7 + Reverence 50% (C-H1) |")
         for b, n in ((0.75, "175%"), (1.0, "200%"), (1.25, "225%")):
             for tank in (False, True):
                 print(f"| {n} | {'One tank' if tank else 'Raid'} | {vs(lambda: live(tank=tank, bonus=b), tank, key)} | "
                       f"{vs(lambda: ch7(tank=tank, bonus=b), tank, key)} | {vs(lambda: ch7(tank=tank, bonus=b, rev=0.5), tank, key)} |")
-    print("\nParty heal % and cooldown, raid with Reverence 50%, against the Druid | the Shaman, 175%")
-    for icd, x in ((6, 0.35), (6, 0.50), (6, 0.60), (6, 0.70), (8, 0.60), (8, 0.70)):
-        print(f"  {icd} sec, {x:.0%}: {vs(lambda: ch7(x=x, icd=icd, rev=0.5), False, 'Druid')} | {vs(lambda: ch7(x=x, icd=icd, rev=0.5), False, 'Shaman')}")
-    k = ch7(); s = [s for s in k["spells"] if s.name.startswith("Holy Shock")][0]
-    base = s.raw/(1 + 5*X)
-    print(f"\nEmpowered Holy Shock, raid: {s.raw:.0f} raw ({base:.0f} Holy Shock + 5 x {X*base:.0f}), "
-          f"{s.eff/s.cost:.1f} effective healing for each mana point")
-    print("Group burst with full stacks (raw / mana):")
-    for n in (1, 2, 3, 4):
-        print(f"  {n} stacks: 6 sec {burst(n, 6)[0]:.0f}; 10 sec melee {burst(n, 10)[0]:.0f}, ranged {burst(n, 10, False)[0]:.0f} "
-              f"({burst(n, 10)[1]:.0f} mana)")
-    print("Divine Favor on the first empowered Holy Shock, 3 stacks:")
-    for b, n in ((0.75, "175%"), (1.25, "225%")):
-        a, d = burst(3, 6, bonus=b)[0], burst(3, 6, bonus=b, df=True)[0]
-        print(f"  {n}: 6 sec {a:.0f} -> {d:.0f} ({d/a-1:+.0%}); 10 sec {burst(3, 10, bonus=b)[0]:.0f} -> {burst(3, 10, bonus=b, df=True)[0]:.0f}")
-    print("Casts in 5 min, raid:", {a: round(float(v), 1) for a, v in solve(k, 300, False)['casts'].items()})
+    print("\nCost and overhealing, raid with Reverence 50%, against the Druid, 175%")
+    for c in (1.0, 0.75, 0.6, 0.5, 0.4):
+        print(f"  cost {c:.0%}: oh 25% {vs(lambda: ch7(cost=c, rev=0.5), False, 'Druid')} | oh 50% {vs(lambda: ch7(cost=c, oh=0.5, rev=0.5), False, 'Druid')}")
+    print("  earlier buff (withdrawn):", vs(lambda: buff(rev=0.5), False, 'Druid'))
+    k = ch7(rev=0.5); s = [s for s in k["spells"] if s.name.startswith("Light's Vigil")][0]
+    print(f"\nLight's Vigil + Holy Shock, raid: {s.raw:.0f} raw, {s.cost:.0f} mana (with Illumination), {s.eff/s.cost:.1f} effective healing for each mana point")
+    kl = live(rev=0.5); sl = [s for s in kl["spells"] if s.name.startswith("Light's Vigil")][0]
+    print(f"Live: {sl.cost:.0f} mana, {sl.eff/sl.cost:.1f} effective healing for each mana point")
+    fo = [s for s in k["spells"] if s.name == "Flash of Light"][0]; print(f"Flash of Light: {fo.eff/fo.cost:.1f}")
+    for T in TS:
+        print(f"Casts in {T//60} min, raid:", {a: round(float(v), 1) for a, v in solve(k, T, False)['casts'].items() if v > 0.05},
+              "| live:", {a: round(float(v), 1) for a, v in solve(kl, T, False)['casts'].items() if v > 0.05})
