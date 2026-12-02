@@ -1,0 +1,43 @@
+diff --git a/sim/paladin/holy_strike.go b/sim/paladin/holy_strike.go
+index 5420beb722..0776b21e20 100644
+--- a/sim/paladin/holy_strike.go
++++ b/sim/paladin/holy_strike.go
+@@ -1,6 +1,9 @@
+ package paladin
+ 
+ import (
++	"os"
++	"strconv"
++	"github.com/wowsims/forever/sim/core/stats"
+ 	"github.com/wowsims/forever/sim/core"
+ 	"github.com/wowsims/forever/sim/core/spelldata"
+ )
+@@ -29,10 +32,27 @@ func (paladin *Paladin) registerHolyStrike(_ int32, rank *spelldata.Spell) {
+ 	config.ClassSpellMask = SpellMaskHolyStrike
+ 	config.TakenBonusCoefficient = coefficient
+ 
++	var zzInt *core.Spell
++	zzPct, _ := strconv.ParseFloat(os.Getenv("ZZINT"), 64)
++	if zzPct > 0 {
++		row := spellData.ShieldswornTriggered.ByID(shieldswornStrikeID)
++		zc := spelldata.SpellConfig(&paladin.Unit, row, spelldata.Magic(core.ProcMaskSpellDamage), spelldata.Proc())
++		zc.ActionID = core.ActionID{SpellID: rank.ID}.WithTag(77)
++		zc.ClassSpellMask = 0
++		zc.ApplyEffects = func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
++			spell.CalcAndDealDamage(sim, target, zzPct/100*paladin.GetStat(stats.Intellect), spell.OutcomeMagicHitAndCrit)
++		}
++		zzInt = paladin.RegisterSpell(zc)
++	}
+ 	config.ApplyEffects = func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
+ 		weaponDamage := spell.Unit.MHNormalizedWeaponDamage(sim, spell.MeleeAttackPower(target))
+ 		baseDamage := rank.WeaponStrike(sim, spell, weaponDamage, coefficient*spell.SpellDamage(target))
+-		spell.CalcAndDealDamage(sim, target, baseDamage, spell.OutcomeMeleeSpecialHitAndCrit)
++		result := spell.CalcAndDealDamage(sim, target, baseDamage, spell.OutcomeMeleeSpecialHitAndCrit)
++		if zzInt != nil && result.Landed() {
++			if seal := paladin.activeSeal(); seal != nil && seal.classMask&(SpellMaskSealOfRighteousness|SpellMaskSealOfCommand|SpellMaskSealOfFury) != 0 {
++				zzInt.Cast(sim, target)
++			}
++		}
+ 	}
+ 
+ 	paladin.RegisterSpell(config)

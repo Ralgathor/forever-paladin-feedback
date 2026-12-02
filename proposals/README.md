@@ -1,12 +1,12 @@
 # Forever Paladin Talent Proposals
 
-This document gives talent proposals for the WoW Forever Paladin. It has 14 changes and 1 move. The proposals use the live trees of 4 November 2026. The live version adopts 6 earlier proposals, and makes 20 others unnecessary. The proposals follow the rules that Forever uses for the other classes. Each proposal uses a talent from another class in the same game build as a model.
+This document gives talent proposals for the WoW Forever Paladin. It has 17 changes and 1 move. The proposals use the live trees of 4 November 2026. The live version adopts 6 earlier proposals, and makes 20 others unnecessary. The proposals follow the rules that Forever uses for the other classes. Each proposal uses a talent from another class in the same game build as a model.
 
 **The three main asks**
 
 1. **Righteous Fury +90% to all threat (C25).** After the development notes of 2 November and the hotfixes of 4 November, the model gives the live Paladin tank 70% of the Warrior threat. In wowsims (master commit a0c26b1758 of 29 November, item pool tank sets of 29 November, enchants and set bonuses of 28 November, full threat consumables with one elixir for each group, Crusader on the Paladin weapon), it has 76% of the Warrior. With C25 and Redoubt (C-P1), it has 111% of the Warrior (C25 alone: 108%). The notes give the Warrior and the Druid ×1.43 to replace Blessing of Salvation (1 ÷ 0.7). C25 gives the Paladin the same ×1.43. wowsims of 12 November gives the Druid +43% from a Lacerate rule with no level 60 test yet. Against this Druid, the Paladin has 54% (live) and 79% (C25 and C-P1).
 2. **Redoubt on each Holy Shield cast (C-P1).** Crushing blows go from 10.1% to 1.1% of the boss attacks (wowsims, Warrior 1.0%). With the same consumable rules, the Paladin then takes 15% less damage than the Warrior (live: 5% less).
-3. **Reverence 25/50% (C-H1) and a Light's Vigil buff (C-H7).** On one tank, the Paladin goes from 10–16% to 5–8% below the Druid. In raids of 5 and 10 min, from 40–42% to 7–8% below.
+3. **Reverence 25/50% (C-H1) and a cheaper Light's Vigil (C-H7, 50% mana cost).** On one tank, the Paladin goes from 10–16% to 5–8% below the Druid. In raids of 5 and 10 min, from 40–42% to 10–12% below.
 
 **Contents**
 
@@ -40,8 +40,11 @@ This document gives talent proposals for the WoW Forever Paladin. It has 14 chan
 | C5 | Hands: Sacrifice, Protection and Freedom | Baseline spells | Blessings of Sacrifice, Protection and Freedom use a Blessing slot | The spells take the name Hand of. No Blessing slot. One Hand from each Paladin on a target |
 | C25 | Righteous Fury | Baseline spell | All threat +33%, Holy threat +90% more | All threat +90%, Holy threat +90% more. Alternative C25a: all threat +80% |
 | C-H1 | Reverence | Holy, row 2 | 15/30% of the mana regeneration continues during casts | 25/50% |
-| C-H7 | Light's Vigil | Holy, row 7 | A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party | Holy Shock, Judgement and Holy Strike give a stack of a buff for 30 sec, once each 6 sec, up to 3 stacks. With the buff, the next Holy Shock has no cooldown and uses one stack. On an ally, it also heals each party member for 60% of the heal |
+| C-H7 | Light's Vigil | Holy, row 7 | A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party | The same spell. All ranks cost 50% less mana: 365 / 500 / 670 (live: 730 / 1,000 / 1,340) |
 | C-H8 | Oath of Light | Holy, row 4 | On one ally: Holy Light +400, Flash of Light +115, Holy Shock +229 | On one ally: Holy Light, Flash of Light and Holy Shock +30%. With a 225% critical heal: +20% |
+| C-H9 | Holy Power | Holy, row 6 | Critical heal bonus +10/20/30/40/50% | The same. Also, each heal that is not a critical heal gives the next heal +1/2/3/4/5% critical chance, up to 5 stacks, until a critical heal |
+| C-H10 | Purifying Power | Holy, row 2 | Cleanse and Purify cost 10/20% less. Exorcism and Holy Wrath cooldown −17/33% | Cleanse and Purify have a 50/100% chance to remove 1 more effect. Exorcism and Holy Wrath cooldown −17/33% |
+| C-H11 | Sealed Strike (new) | Holy, row 5 | — | 2 ranks: Holy Strike gains an effect from your active Seal. Seal of Light: party heal of 50/100% of your Intellect. Seal of Wisdom: mana equal to 25/50% of your Intellect. Seal of Righteousness, Command or Fury: Holy damage equal to 25/50% of your Intellect |
 | C-P1 | Redoubt | Protection, row 1 | 10% chance on each melee attack against you: +6–30% block | The same. Each Holy Shield cast also starts it |
 | C-P5 | Shoulder the Burden (new) | Baseline spell | — | 50% of the threat of an ally moves to you, 5 min cooldown |
 | C-P7 | Reach of Law (new) | Protection, row 5 | — | 2 ranks, requires Swift Judgement: Judgement and Swift Judgement range +5/10 yards while Seal of Fury is active |

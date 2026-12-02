@@ -10,7 +10,7 @@
 - **The largest burst** is the "Reckoning bomb" with a two-hand weapon: about 3,630 damage in the live version.
 - **Reckoning (C-P12) was withdrawn on 2 November 2026.** It did not change the two-hand bomb. With a shield, it gave the 4 charges 1–3 sec sooner (part 3).
 - **No change to the proposals is necessary.** Watch the bomb in the live version (W6, W26).
-- **Light's Vigil (C-H7) adds a Holy Shock burst.** With 3 stacks, three Holy Shocks hit in one stun: 1,640–2,160 damage. A fourth one at the end of the stun gives 2,180–2,880. Live: one Holy Shock, 550–720. The burst is ready each 18 sec, with no setup. This is accepted for now: watch it in PvP (W30, part 6).
+- **Light's Vigil (C-H7) adds no burst since 2 December.** C-H7 keeps the live design with a 50% mana cost. Part 6 gives the values of the buff design of 3 November (withdrawn). W30 is closed.
 
 ## 1. Builds
 
@@ -73,7 +73,9 @@ This check was for the withdrawn proposal C-P6. C-P6 released the stored attacks
 - The error of this estimate is about ±25%: 2,270–3,780.
 - Swift Judgement gave about 18% of the burst. When it was on cooldown, the C-P6 total was about 2,490.
 
-## 6. Light's Vigil (C-H7) on an enemy
+## 6. Light's Vigil (C-H7 of 3 November) on an enemy
+
+**Decision of 2 December 2026.** The buff design is withdrawn. C-H7 keeps the live design with a 50% mana cost, thus the burst is the live burst. The values below are for the record.
 
 On an enemy, Light's Vigil removes the Holy Shock cooldown. It does not change the Holy Shock damage. Thus each stack gives one more Holy Shock in a burst.
 

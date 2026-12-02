@@ -4,7 +4,7 @@ The analysis examined these ideas and rejected them. They are not proposals.
 
 ## Light's Vigil options, 3 November 2026
 
-Light's Vigil (C-H7) is the proposal. The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.
+Since 2 December 2026, the proposal is the live Light's Vigil with a 50% mana cost (C-H7). The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.
 
 | Idea | Why it was withdrawn |
 | --- | --- |
@@ -16,13 +16,14 @@ Light's Vigil (C-H7) is the proposal. The analysis examined these other designs 
 | Holy Shock critical heals also give a charge | A loop: one charge gives about 2 Holy Shocks. Holy Shock replaces Flash of Light, and the burst size is random |
 | Your Holy damage heals the party of the Light's Vigil target | The value depends on spell damage from items. Close to a later-expansion healer |
 | On an enemy, Holy Shock with Light's Vigil deals 10% more damage and refunds 75% of its mana cost (first beta text) | Three or four Holy Shocks one after the other already give a large burst (PvP burst check, part 6). The 10% adds PvP burst, and the refund adds a damage use to a healer talent |
+| Light's Vigil as a buff on Holy Shock: Holy Shock, Judgement and Holy Strike give a stack (30 sec, once each 6 sec, up to 3). Holy Shock uses one stack, has no cooldown and heals the party for 60% of the heal (C-H7 of 3 November) | Withdrawn by decision of 2 December 2026. Holy keeps the live design: a raid tool that the healer casts before damage. The buff gave 3 or 4 Holy Shocks in one stun on enemies (W30). With Reverence 50%, it gave −18% / −8% / −7% against the Druid in raids. The live talent at 50% cost gives −16% / −10% / −12% |
 | Standard of the Light, Swear a New Oath, Cleansing Light, Overflowing Light, Last Rites, Kneel in Vigil | Not modeled. Light's Vigil (C-H7) keeps the live talent and its name. Last Rites and Kneel in Vigil are close to Guardian Spirit and Tranquility |
 
 ## Withdrawn on 2 November 2026
 
 | Earlier proposal (ID) | Why it was withdrawn |
 | --- | --- |
-| Holy Strike triggers your active Seal the same as a melee attack (C1, spell change) | Withdrawn by decision of 2 November 2026. It gave +5.3–5.7% Retribution damage (wowsims and model) and +2.6% tank threat. The live Retribution is already above the pure average: 112% at fresh level 60 (wowsims, same item pool, enchants and consumables for each spec). With C1, Retribution had 118% at fresh level 60 and 113% in Naxxramas. Sacred Arbiter +10% removed only 0.7 points of the gain. The tank does not need the threat: without C1, PS1 has 1,007 threat each sec (Warrior: 926). The live Seal rule for Holy Strike is in Open items, as a problem to report. On 9 November, the Windfury Totem rule puts the live Retribution at 97% at fresh level 60 and 93% in Naxxramas (wowsims and model). With C1, it has 99–103%. The decision of 9 November keeps C1 withdrawn. On 11 November, the new pure damage sets (wowsims master commit 3633d376a) put the live Retribution at 94% at fresh level 60 and 90% in Naxxramas. With C1, it has 95–99% |
+| Holy Strike triggers your active Seal the same as a melee attack (C1, spell change) | Withdrawn by decision of 2 November 2026. It gave +5.3–5.7% Retribution damage (wowsims and model) and +2.6% tank threat. The live Retribution is already above the pure average: 112% at fresh level 60 (wowsims, same item pool, enchants and consumables for each spec). With C1, Retribution had 118% at fresh level 60 and 113% in Naxxramas. Sacred Arbiter +10% removed only 0.7 points of the gain. The tank does not need the threat: without C1, PS1 has 1,007 threat each sec (Warrior: 926). The live Seal rule for Holy Strike is in Open items, as a problem to report. On 9 November, the Windfury Totem rule puts the live Retribution at 97% at fresh level 60 and 93% in Naxxramas (wowsims and model). With C1, it has 99–103%. The decision of 9 November keeps C1 withdrawn. On 11 November, the new pure damage sets (wowsims master commit 3633d376a) put the live Retribution at 94% at fresh level 60 and 90% in Naxxramas. With C1, it has 95–99%. On 2 December, Sealed Strike (C-H11) does not use this Seal rule. It gives Holy Strike one effect for each Seal, from Intellect (see Holy) |
 | Reckoning: 20–100% chance after a block, once each 4 sec (C-P12) | It gave only threat: +3% in wowsims. With Redoubt (C-P1) and the Holy Strike Seal trigger (C1, now withdrawn), the proposed tank had 109% of the Warrior threat. With C-P12, it had 112%. In raids, the live block trigger (8–40%, once each 1.5 sec) gives about 5 extra attacks each min. This is enough |
 | Lingering Light: critical heals also heal 10/20% of the amount over 6 sec (C-H2) | Replaced by Reverence 50% (C-H1). Lingering Light adds a heal to each critical heal, and Holy Power already increases the critical heals. Thus, its value depends on the Holy Power test. Reverence 50% gives the same raid gain (+4 to +7 points) and has no link to critical heals. With both, the tank lead is 20–25% above the Druid, past the limit |
 
@@ -60,7 +61,6 @@ The live version (4 November 2026) changes the three trees. These proposals are 
 
 | Idea | Why it was rejected |
 | --- | --- |
-| Light's Vigil costs less (for example 50% less, or rank 1 from 730 to about 500 mana) | At 50% of its cost, the Paladin is 11–16% above the Priest and 51–72% above the Shaman in raids (beta of 18 October, see the history of Analysis, Healing) |
 | One-Handed Weapon Specialization increases all damage while you have a shield | The live talent already increases all damage, but not Consecration and Retribution Aura |
 | Unyielding Faith decreases spell threat | Not necessary: Salvation does not use a Blessing slot now. A threat decrease must not affect Protection |
 | Holy Shield +35% or +40% block | With the Redoubt trigger, +30% already gives the same result as the Warrior. +35% is better than the Warrior. +40% also removes critical hits below 440 Defense |

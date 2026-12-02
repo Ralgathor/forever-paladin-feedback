@@ -14,7 +14,7 @@ This folder gives the best build and the stat weights of each spec. It uses the 
 
 | Spec | Measure | Proposed | Live | Proposed against live |
 | --- | --- | --- | --- | --- |
-| Holy | Healing each sec, raid, 5 min | 745 | 487 | +53% |
+| Holy | Healing each sec, raid, 5 min | 732 | 487 | +50% |
 | Holy | Healing each sec, one tank, 5 min | 674 | 578 | +17% |
 | Protection | Threat each sec | 1,514 | 1,468 | +3.1% |
 | Protection | Damage taken each sec | 255 | 276 | −8% |
@@ -24,7 +24,7 @@ This folder gives the best build and the stat weights of each spec. It uses the 
 | Shockadin | DPS, raid | 854 | 854 | 0% |
 | Shockadin | DPS, fresh 60 | 300 | 278 | +7.8% |
 
-- **Holy.** Light's Vigil (C-H7) gives the raid healing. Oath of Light 30% (C-H8) gives the one-tank healing. Reverence 50% (C-H1) gives +5–9% healing, more in long fights. HB2 takes Devoted Sacrifice (C-P11) with the free points.
+- **Holy.** Light's Vigil (C-H7) gives the raid healing: the live spell for 50% of the mana cost. Oath of Light 30% (C-H8) gives the one-tank healing. Reverence 50% (C-H1) gives +4–10% healing, more in long fights. HB2 takes Devoted Sacrifice (C-P11) with the free points.
 - **Protection.** Redoubt (C-P1) removes almost all crushing blows and adds threat with more Holy Shield blocks. Since commit 3633d376a (11 November), wowsims applies the block proc of Argent Defender only on a proc. Thus, the live builds have less block than on 9 November, and the gain is larger. Righteous Fury (C25) multiplies all threat by 1.42.
 - **Retribution.** Reverence 50% (C-H1) gives +5.3% at fresh 60 with the item pool set of 28 November on commits dc09e002f0 and a0c26b1758 (5 min fight: +4.8%). Earlier values: ad6b13af8 +3.9% (without the enchants of 18 November evening: +4.0%), 6084403a9 −0.1%, 8c7b5a5f5 −0.5%, all three judgements ranged −0.2%, 129fcd89e +0.1%, set of 12 November on 52471a100 +1.0%, set of 11 November −0.9%. In a raid, the proposed and live trees give the same damage. The 942 DPS use 3 min fights. Analysis, Damage gives 939 DPS with the 2 min wowsims test run.
 
@@ -43,7 +43,7 @@ This folder gives the best build and the stat weights of each spec. It uses the 
 ## Sources
 
 - Damage and tank: talent search in wowsims Forever (commit 895cd67f9, default sets). Builds and stat weights again on commit a0c26b1758 with the item pool sets (earlier runs: `logs/finals_*_dc09e002f.log` and `logs/finals_*_ad6b13af8.log`). Scripts and logs in `models/wowsims-b2` (`search.py`, `finals.py`, `logs/finals.log`).
-- Shockadin: talent search in wowsims Forever (commit 6ee3c30f35, wowsims Holy Shock set). The builds and stat weights ran again on commit a0c26b1758, with the item pool set of 28 November and the Light's Vigil flag CH7 (`search.py`, `finals.py shock`, `logs/finals_shock.log`).
+- Shockadin: talent search in wowsims Forever (commit 6ee3c30f35, wowsims Holy Shock set). The builds and stat weights ran again on commit a0c26b1758, with the item pool set of 28 November (`search.py`, `finals.py shock`, `logs/finals_shock.log`).
 - Healer: healing model and stat weights (`models/beta-30-oct/holy_builds_b2.py`).
 - Level-up: wowsims Forever (commit 895cd67f9), live talents (`models/wowsims-b2/levelup.py`).
 - The earlier files (trees of 18 October, calculator version 5) are in the history of the repository.

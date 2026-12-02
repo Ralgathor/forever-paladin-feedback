@@ -23,7 +23,7 @@ VALUE = {
     "prot": ("ds is rev hc di red pre sd tb ss sj irf ant hsh rec ic shs dsac def ben ij con sanj vin soc sa ths "
              "ven").split(),
 }
-PROP_FLAGS = {"ret": "REV50", "prot": "CP1,NOTOUGH", "shock": "REV50,CH7"}  # withdrawn on 2 November 2026: Reckoning (C-P12: RK100,RKICD4) and the Holy Strike Seal trigger (C1)
+PROP_FLAGS = {"ret": "REV50", "prot": "CP1,NOTOUGH", "shock": "REV50"}  # C-H7 has no damage effect since 2 December 2026 (live Light's Vigil, 50% mana cost). Withdrawn on 2 November 2026: Reckoning (C-P12: RK100,RKICD4) and the Holy Strike Seal trigger (C1)
 NOISE = {"ret": 2.0, "prot": 0.004, "shock": 2.0}
 STEP_ITER = int(os.environ.get("SEARCH_ITER", "1000"))  # iterations of each climb step
 
