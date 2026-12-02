@@ -5,9 +5,9 @@ The live version changes most of the Holy tree. Oath of Light, Boundless Light a
 - More mana in long fights: Reverence keeps 50% of the mana regeneration during casts, as the healer talents of the other classes (Reverence, C-H1).
 - A capstone that Holy uses: Light's Vigil keeps its live design and costs 50% less mana (Light's Vigil, C-H7).
 - The best healer on one tank: Oath of Light gives 30% more healing on its target, in place of flat values (Oath of Light, C-H8).
-- Fewer long series with no critical heal: each heal that is not a critical heal increases the critical chance of the next heal (Holy Power, C-H9).
+- Fewer long series with no critical heal (Holy Power, C-H9). Each heal that is not a critical heal increases the critical chance of the next heal.
 - A stronger dispel: Cleanse and Purify remove one more effect, in place of a small mana cost decrease (Purifying Power, C-H10).
-- A use for Holy Strike and the Seals in a healer build: a party heal with Seal of Light, mana with Seal of Wisdom, and a Holy hit with the damage Seals (Sealed Strike, C-H11).
+- A use for Holy Strike and the Seals in a healer build (Sealed Strike, C-H11). Seal of Light gives a party heal, Seal of Wisdom gives mana, and the damage Seals give a Holy hit.
 
 ## Holy layout
 
