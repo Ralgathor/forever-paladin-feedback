@@ -2,7 +2,7 @@
 
 ## Class tuning of 4 and 7 December 2026
 
-Blizzard published a class tuning post on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more tuning comes when players have better gear. On 4 December, wowsims master `1c56a3951` has only the Hunter changes. Thus, a patch adds the Paladin and Druid changes to wowsims for the tank values below (`models/wowsims-b2/patches/hotfix-dec4.patch`). The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
+Blizzard published a class tuning post on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more tuning comes when players have better gear. On 4 December, wowsims master `f6a0cf831` has only the Hunter changes. Thus, a patch adds the Paladin and Druid changes to wowsims for the tank values below (`models/wowsims-b2/patches/hotfix-dec4.patch`). The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
 
 | Change | Before | Result |
 | --- | --- | --- |

@@ -4,7 +4,8 @@ Run: python3 tuning_dec4.py
 Healing (the scripts of this folder with TUNING=dec4, see healing_b2.py):
 - Holy Shock base heal +20%. The model applies the +20% to the base value only (320 -> 384), not to the healing power part.
 - Oath of Light about +50%: Holy Light +600, Flash of Light +172.5, Holy Shock +343.5 (was +400 / +115 / +229).
-Threat (estimate on the wowsims logs of models/wowsims-b2; wowsims master has no port of these changes yet):
+Threat (first estimate on the wowsims logs of 29 November, models/wowsims-b2). The wowsims runs with
+patches/hotfix-dec4.patch (master f6a0cf831) replace it: see models/wowsims-b2/README.md and Analysis, Threat, part 12.
 - Righteous Fury: all threat +80% (was +33%). The +90% for Holy threat does not change.
 - Seal of Fury, Judgement of Fury and Holy Shield damage -18%. In wowsims (logs/threat_sources_6084403a9.log),
   these three give 53.4% of the threat of the live tank.
@@ -144,6 +145,6 @@ if __name__ == "__main__":
           f"Flash of Light +{B.OATH_FOL/(308 + 1.5/3.5*715):.0%}, Holy Shock +{B.OATH_HS/(B.HS_BASE + 1.5/3.5*715):.0%}")
     print(f"900 healing power: Holy Light +{B.OATH_HL/(1580 + 2.5/3.5*900):.0%}, "
           f"Flash of Light +{B.OATH_FOL/(308 + 1.5/3.5*900):.0%}, Holy Shock +{B.OATH_HS/(B.HS_BASE + 1.5/3.5*900):.0%}")
-    print("\n## Threat (estimate)")
+    print("\n## Threat (first estimate, replaced by the wowsims runs with patches/hotfix-dec4.patch)")
     threat()
     damage_taken()
