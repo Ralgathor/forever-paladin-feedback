@@ -2,6 +2,13 @@
 
 The analysis examined these ideas and rejected them. They are not proposals.
 
+## Withdrawn on 4 December 2026: the class tuning of 4 December
+
+| Earlier proposal (ID) | Why it was withdrawn |
+| --- | --- |
+| Righteous Fury: +90% to all threat (C25, spell change) | The hotfixes of 4 December 2026 give Righteous Fury +80%, the value of the alternative C25a. Thus, the live version adopts C25a. With the −18% damage on Seal of Fury, Judgement of Fury and Holy Shield, the estimate gives the live tank 92% of the Warrior threat. C25 gives 97%. The Druid also loses about 22% threat. See Analysis, Threat, part 12 |
+| Oath of Light: 30% on Holy Light, Flash of Light and Holy Shock, in place of the flat values (C-H8) | The hotfixes of 4 December 2026 give Oath of Light about 50% more: +600 / +173 / +344. At 715 healing power, this is Holy Light +29%, Flash of Light +28% and Holy Shock +50%. 30% gives about the same healing on Holy Light and Flash of Light, and less on Holy Shock. With Reverence 50% (C-H1), the live Oath already puts the Paladin at the Druid level on one tank: 1% below to 3% above. With C-H8, it was 0–4% above. The flat value stays a watch item (W27). See Analysis, Healing, part 11 |
+
 ## Light's Vigil options, 3 November 2026
 
 Since 2 December 2026, the proposal is the live Light's Vigil with a 50% mana cost (C-H7). The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.

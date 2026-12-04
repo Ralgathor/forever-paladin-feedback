@@ -11,9 +11,9 @@ def pal(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0.30, li
     c = CRIT_BASE + PAL_CRIT + conv
     c_hs = c + (0 if oath else boundless)
     o = (lambda v: v) if oath else (lambda v: 0)
-    fol = (308 + o(115) + 1.5/3.5*hp) * light
-    hl = (1580 + o(400) + 2.5/3.5*hp) * light
-    hs = (320 + o(229) + 1.5/3.5*hp) * light
+    fol = (308 + o(B.OATH_FOL) + 1.5/3.5*hp) * light
+    hl = (1580 + o(B.OATH_HL) + 2.5/3.5*hp) * light
+    hs = (B.HS_BASE + o(B.OATH_HS) + 1.5/3.5*hp) * light
     kt = (1 + bonus*c) if HOT_CRIT else 1.0
     def direct(h, cc, oh):
         ll = ling * h*(1+bonus) * cc * kt      # 10/20% of the full critical heal, ticks can crit

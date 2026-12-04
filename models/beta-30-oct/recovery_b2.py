@@ -6,12 +6,16 @@ import os; D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else os.path.join(D, "..", "healing"))
 import recovery as R
 from recovery import B, GCD, best, HPG, CRIT_BASE, PAL_CRIT
+# TUNING=dec4: the hotfixes of 4 December 2026 (see healing_b2.py).
+DEC4 = os.environ.get("TUNING") == "dec4"
+HS_BASE = 320 * (1.2 if DEC4 else 1.0)
+OATH_HL, OATH_FOL, OATH_HS = (x * (1.5 if DEC4 else 1.0) for x in (400, 115, 229))
 
 def paladin_burst_b2(hp=HPG, bonus=0.75, conv=0.06, light=1.12):
     c = CRIT_BASE + PAL_CRIT + conv
-    fol = (308 + 115 + 1.5/3.5*hp) * light
-    hl = (1580 + 400 + 2.5/3.5*hp) * light
-    hs = (320 + 229 + 1.5/3.5*hp) * light
+    fol = (308 + OATH_FOL + 1.5/3.5*hp) * light
+    hl = (1580 + OATH_HL + 2.5/3.5*hp) * light
+    hs = (HS_BASE + OATH_HS + 1.5/3.5*hp) * light
     k = 1 + bonus*c
     sp = [B("Flash of Light", 1.5, fol*k, tags=("trigger",), cc=c),
           B("Holy Light", 2.5, hl*k, tags=("infusable",), cc=c),
