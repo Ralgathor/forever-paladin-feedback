@@ -8,7 +8,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 15 chan
 2. **Reverence 25/50% (C-H1) and a cheaper Light's Vigil (C-H7, 50% mana cost).** On one tank, the Paladin goes from 3–10% below the Druid to the Druid level (1% below to 3% above). In raids of 5 and 10 min, from 40–42% to 8–11% below.
 3. **Holy Power stacks (C-H9) and Sealed Strike (C-H11).** With all Holy proposals, the Paladin is at the Druid level in raids of 5 and 10 min, and 12–15% above it on one tank. This is below the 20% limit (W14).
 
-**Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. The estimate gives the live tank 92% of the Warrior threat (before: 76%) and 84% of the Druid threat (before: 54%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. Thus, the live Paladin is 3–10% below the Druid on one tank (before: 10–16%). See Beta test results.
+**Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims with a patch for the hotfixes, the live tank has 90% of the Warrior threat (before: 73%) and 87% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. Thus, the live Paladin is 3–10% below the Druid on one tank (before: 10–16%). See Beta test results.
 
 **Contents**
 

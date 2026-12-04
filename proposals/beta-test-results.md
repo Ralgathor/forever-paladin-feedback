@@ -2,39 +2,39 @@
 
 ## Class tuning of 4 and 7 December 2026
 
-Blizzard published a class tuning post on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more tuning comes when players have better gear. On 4 December, wowsims master `1c56a3951` has only the Hunter changes. Thus, the Paladin and Druid values below are estimates (`models/beta-30-oct/tuning_dec4.py`).
+Blizzard published a class tuning post on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more tuning comes when players have better gear. On 4 December, wowsims master `1c56a3951` has only the Hunter changes. Thus, a patch adds the Paladin and Druid changes to wowsims for the tank values below (`models/wowsims-b2/patches/hotfix-dec4.patch`). The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
 
 | Change | Before | Result |
 | --- | --- | --- |
 | Paladin: Righteous Fury +80% to all threat | +33% | The value of the alternative C25a. The live version adopts it. Holy threat keeps its additional 90% |
-| Paladin: Seal of Fury, Judgement of Fury and Holy Shield damage −18% (about) | — | These three give 53% of the threat of the tank (wowsims). Threat ×0.90 |
-| Paladin: Seal of Fury converts 100% of its damage into an absorb | 50% | The absorb is 64% larger (41 → 68 each sec on a boss) |
+| Paladin: Seal of Fury, Judgement of Fury and Holy Shield damage −18% (about) | — | These three give 53% of the threat of the tank (wowsims) |
+| Paladin: Seal of Fury converts 100% of its damage into an absorb | 50% | The live tank takes 8% less damage, with Improved Righteous Fury (wowsims) |
 | Paladin: Improved Righteous Fury 4/8/12% | 3/6/9% | With Iron Creed: about −17% damage taken (was −14.5%, W7) |
 | Holy: Holy Shock base healing +20% | — | The model applies it to the base heal only (rank 1: 132 to 142, was 110 to 118) |
 | Holy: Oath of Light benefits +50% (about) | +400 / +115 / +229 | +600 / +173 / +344. At 715 healing power: Holy Light +29%, Flash of Light +28%, Holy Shock +50% on the Oath target |
-| Druid: Maul threat ×1.2, Lacerate ×1.5 (weapon damage) and ×2.3 (bleed), Primal Bite ×2.1 | ×1.75, ×10/3, ×10/3, ×3 | The Druid loses about 22% threat (wowsims sources of 15 November). Lacerate also deals 20% weapon damage for each stack (was 10%) |
-| Druid: Natural Reaction dodge 2–10%, Thick Hide 1/2/3 armor for each level | 1–5%, 0.66/1.33/2 | The Druid tank takes less damage. Not modeled |
-| Hunter: Arcane Shot −30%, Hunter's Mark 90, Trueshot Aura 90, Lone Wolf 15%, Volley 30 sec cooldown, Summon Hawk −25% | — | The pure average decreases. In wowsims since master `d84705537` |
+| Druid: Maul threat ×1.2, Lacerate ×1.5 (weapon damage) and ×2.3 (bleed), Primal Bite ×2.1 | ×1.75, ×10/3, ×10/3, ×3 | The Druid loses 22% threat (wowsims). Lacerate also deals 20% weapon damage for each stack (was 10%) |
+| Druid: Natural Reaction dodge 2–10%, Thick Hide 1/2/3 armor for each level | 1–5%, 0.66/1.33/2 | No change in wowsims: its game data already has the Thick Hide values, and the Druid sets have no Natural Reaction |
+| Hunter: Arcane Shot −30%, Hunter's Mark 90, Trueshot Aura 90, Lone Wolf 15%, Volley 30 sec cooldown, Summon Hawk −25% | — | The Hunter loses 8% in wowsims (937 → 861). In wowsims since master `d84705537` |
 | Rogue: Eviscerate +11%, poisons +20–35%, Rupture +18%, Mutilate, Aggression, Hemorrhage | — | The pure average increases. Not in wowsims yet |
 | Shadow Priest, Elemental and Enhancement Shaman: more damage | — | Not in the pure average of this document |
 | Warrior | — | No change |
 
 ### Model results after the tuning of 4 December
 
-| Case | Before 4 December | After 4 December (estimate) |
+| Case | Before 4 December | After 4 December |
 | --- | --- | --- |
-| Protection, threat against the Warrior | 76% | 92% (Redoubt, C-P1: 95%) |
-| Protection, threat against the Druid | 54% | 84% (Redoubt, C-P1: 87%) |
-| Protection, damage taken each sec (live tank) | 282 | 245 (−13%) |
+| Protection, threat against the Warrior (wowsims) | 73% | 90% (Redoubt, C-P1: 93%) |
+| Protection, threat against the Druid (wowsims) | 55% | 87% (Redoubt, C-P1: 89%) |
+| Protection, damage taken each sec, live tank (wowsims) | 282 | 260 (−8%) |
 | Holy, one tank, against the Druid (175%) | 10–16% below | 3–10% below (Reverence 50%, C-H1: 1% below to 3% above) |
 | Holy, raid, against the Druid (175%) | 40–43% below | 40–43% below (C-H1 and C-H7: 8–14% below) |
 | Holy, recovery after a large hit, 3 sec (175%) | 8% below the Druid | 2% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,368 | 1,478 (Druid: 1,312) |
-| Retribution, against the pure average | 98% | Not known. The Hunter decreases and the Rogue increases. A new wowsims run is necessary (W15) |
+| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 101% (945 against 935). wowsims has the Hunter changes, not the Rogue changes (W15) |
 
-- **Protection.** The tank gap (W28) decreases from 24 to 8 points against the Warrior. The Druid now has 110% of the Warrior threat.
+- **Protection.** The tank gap (W28) decreases from 27 to 10 points against the Warrior. The Druid now has 104% of the Warrior threat. The wowsims master of 4 December also has a new Warrior rotation: +3.7% before the hotfixes.
 - **Holy.** At 715 healing power, the live Oath of Light now gives about +30% on Holy Light and Flash of Light, and +50% on Holy Shock.
-- **The values come from the post.** "About 50%" and "about 18%" are not exact values. The game files give the real values when wowsims has them (Open items).
+- **The values come from the post.** "About 50%" and "about 18%" are not exact values. The patch uses 18%. The game files give the real values when wowsims has them (Open items).
 
 ## Development notes of 2 November 2026
 

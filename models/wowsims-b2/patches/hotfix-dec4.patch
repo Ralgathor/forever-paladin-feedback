@@ -1,0 +1,124 @@
+diff --git a/sim/druid/hotfix_dec4.go b/sim/druid/hotfix_dec4.go
+new file mode 100644
+index 0000000000..6c49befe99
+--- /dev/null
++++ b/sim/druid/hotfix_dec4.go
+@@ -0,0 +1,16 @@
++package druid
++
++import "os"
++
++// Hotfixes of 4 December 2026 (HOTFIX_DEC4=1), from the Blizzard class tuning post, until wowsims has them:
++// Maul threat x1.2 (was 1.75), Lacerate hit threat x1.5 and bleed threat x2.3 (was 10/3), Lacerate weapon
++// damage 20% for each stack (was 10%), Primal Bite threat x2.1 (was 3), Natural Reaction dodge 2-10% (was 1-5%),
++// Thick Hide 1/2/3 armor for each level (was 0.66/1.33/2).
++func hotfixDec4() bool { return os.Getenv("HOTFIX_DEC4") == "1" }
++
++func hotfixDec4Float(after, before float64) float64 {
++	if hotfixDec4() {
++		return after
++	}
++	return before
++}
+diff --git a/sim/druid/lacerate.go b/sim/druid/lacerate.go
+index 2fb48108cd..c86681adbf 100644
+--- a/sim/druid/lacerate.go
++++ b/sim/druid/lacerate.go
+@@ -18,9 +18,9 @@ func (druid *Druid) registerLacerateSpell() {
+ 	}
+ 	rank := spellData.Lacerate.Highest()
+ 	tick := rank.PeriodicDamageEffect()
+-	perStack := rank.EffectN(2).Percent()
++	perStack := rank.EffectN(2).Percent() * hotfixDec4Float(2, 1)
+ 	config := spelldata.SpellConfig(&druid.Unit, rank, spelldata.Melee(core.ProcMaskMeleeMHSpecial))
+-	config.ThreatMultiplier = lacerateThreatMultiplier
++	config.ThreatMultiplier = hotfixDec4Float(2.3, lacerateThreatMultiplier)
+ 	config.Dot = spelldata.DotConfig(rank, tick)
+ 	// Each application stacks the bleed, so a tick is the spell's amount per stack.
+ 	// The bleed gains no attack power (EV-0040).
+@@ -32,7 +32,7 @@ func (druid *Druid) registerLacerateSpell() {
+ 	// percent is not what lands; the rank's $s2 is.
+ 	hitConfig := spelldata.SpellConfig(&druid.Unit, spelldata.MustFind(lacerateHitSpellID),
+ 		spelldata.Melee(core.ProcMaskMeleeMHSpecial), spelldata.Proc())
+-	hitConfig.ThreatMultiplier = lacerateThreatMultiplier
++	hitConfig.ThreatMultiplier = hotfixDec4Float(1.5, lacerateThreatMultiplier)
+ 	hit := druid.RegisterSpell(hitConfig)
+ 	config.ApplyEffects = func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
+ 		// The rank's cast is what misses, is dodged, parried or immune (EV-0033). The hit rolls block and
+diff --git a/sim/druid/maul.go b/sim/druid/maul.go
+index f5ef2d8d84..e16ef1fd05 100644
+--- a/sim/druid/maul.go
++++ b/sim/druid/maul.go
+@@ -21,7 +21,7 @@ func (druid *Druid) registerMaulSpell() {
+ 		result := spell.CalcAndDealDamage(sim, target, druid.weaponSpecialDamage(sim, spell, target, rank), spell.OutcomeMeleeWeaponSpecialHitAndCrit)
+ 		druid.refundOnMiss(sim, spell, result)
+ 	}
+-	config.ThreatMultiplier = 1.75
++	config.ThreatMultiplier = hotfixDec4Float(1.2, 1.75)
+ 	damage := druid.RegisterSpell(config)
+ 	druid.Maul = druid.makeMaulQueueSpellAndAura(damage)
+ 	druid.AutoAttacks.SetQueuedSwingCanceler(druid.cancelMaulQueue)
+diff --git a/sim/druid/primal_bite.go b/sim/druid/primal_bite.go
+index cb873d4b20..b38725658f 100644
+--- a/sim/druid/primal_bite.go
++++ b/sim/druid/primal_bite.go
+@@ -11,7 +11,7 @@ func (druid *Druid) registerPrimalBiteSpell() {
+ 	}
+ 	rank := spellData.PrimalBite.Highest()
+ 	config := spelldata.SpellConfig(&druid.Unit, rank, spelldata.Melee(core.ProcMaskMeleeMHSpecial))
+-	config.ThreatMultiplier = 3
++	config.ThreatMultiplier = hotfixDec4Float(2.1, 3)
+ 	// The tooltip's "generating a high amount of threat", which the game files state no effect for.
+ 	// Threat multiplier in EV-0034.
+ 	config.ApplyEffects = func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
+diff --git a/sim/druid/talents_feral_combat.go b/sim/druid/talents_feral_combat.go
+index d66c2d7c90..8e3b472e12 100644
+--- a/sim/druid/talents_feral_combat.go
++++ b/sim/druid/talents_feral_combat.go
+@@ -66,7 +66,7 @@ func (druid *Druid) applyThickHide() {
+ 	// defense the gear and buffs add (one rating is one skill point). Both are base armor, which the bear
+ 	// forms scale.
+ 	// Level armor in EV-0039.
+-	bonus := float64(druid.level()) * row.EffectN(2).BaseValue()
++	bonus := float64(druid.level()) * hotfixDec4Float(float64(druid.Talents.ThickHide), row.EffectN(2).BaseValue())
+ 	perDefense := row.EffectN(1).BaseValue() / 100 / core.DefenseRatingPerDefenseLevel
+ 	for _, form := range []struct {
+ 		aura       *core.Aura
+@@ -152,6 +152,9 @@ func (druid *Druid) applyBloodFrenzy() {
+ 
+ func (druid *Druid) applyNaturalReaction() {
+ 	druid.parseTalent(druid.Talents.NaturalReaction, spellData.NaturalReaction)
++	if hotfixDec4() {
++		druid.parseTalent(druid.Talents.NaturalReaction, spellData.NaturalReaction)
++	}
+ 	if druid.Talents.NaturalReaction == 0 {
+ 		return
+ 	}
+diff --git a/sim/paladin/seal_of_fury.go b/sim/paladin/seal_of_fury.go
+index 952b60f5f2..6017aac92c 100644
+--- a/sim/paladin/seal_of_fury.go
++++ b/sim/paladin/seal_of_fury.go
+@@ -60,6 +60,9 @@ func (paladin *Paladin) registerSealOfFury(_ int32, rank *spelldata.Spell) {
+ 	// Shield share and dungeon scaling in EV-0022. The sim's targets carry no base level, so every target
+ 	// gets the open world's flat share.
+ 	shieldShare := rank.EffectN(2).Percent()
++	if hotfixDec4() {
++		shieldShare = 1 // hotfixes of 4 December 2026: 100% (was 50%)
++	}
+ 	var pendingShield float64
+ 	shield := paladin.NewDamageAbsorptionAura(core.AbsorptionAuraConfig{
+ 		Aura: core.Aura{
+diff --git a/sim/paladin/talents_protection.go b/sim/paladin/talents_protection.go
+index 2015fe30da..2cb9ecc35d 100644
+--- a/sim/paladin/talents_protection.go
++++ b/sim/paladin/talents_protection.go
+@@ -124,6 +124,9 @@ func (paladin *Paladin) applyImprovedRighteousFury() {
+ 	multiplier := spellData.ImprovedRighteousFury.
+ 		Effect(dbcenums.A_ADD_FLAT_MODIFIER, int32(dbcenums.SPELLMOD_EFFECT2)).
+ 		MultiplierAt(paladin.Talents.ImprovedRighteousFury)
++	if hotfixDec4() {
++		multiplier = 1 - 0.04*float64(paladin.Talents.ImprovedRighteousFury) // hotfixes of 4 December 2026: 4/8/12%
++	}
+ 
+ 	paladin.OnSpellRegistered(func(spell *core.Spell) {
+ 		if spell.Matches(SpellMaskRighteousFury) {

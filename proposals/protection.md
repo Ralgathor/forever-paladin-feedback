@@ -2,7 +2,7 @@
 
 The live version changes most of the Protection tree. Shieldsworn gives a Holy Strike each 6 sec that triggers Holy Shield and Shield Specialization. Thus, mana is no longer a main problem (see Beta test results). The development notes of 2 November gave the Warrior and the Druid about 44% more threat, and the Paladin no change.
 
-The hotfixes of 4 December 2026 increase Righteous Fury to +80% to all threat (was +33%). This is the value of the earlier alternative C25a, thus the live version adopts it. The same hotfixes decrease the damage of Seal of Fury, Judgement of Fury and Holy Shield by about 18%, and decrease the Druid threat. The estimate gives the live tank 92% of the Warrior threat and 84% of the Druid threat (Analysis, Threat, part 12). Seal of Fury now converts 100% of its damage into an absorb (was 50%), and Improved Righteous Fury gives 4/8/12% (was 3/6/9%). The Protection proposals now give:
+The hotfixes of 4 December 2026 increase Righteous Fury to +80% to all threat (was +33%). This is the value of the earlier alternative C25a, thus the live version adopts it. The same hotfixes decrease the damage of Seal of Fury, Judgement of Fury and Holy Shield by about 18%, and decrease the Druid threat. In wowsims with a patch for the hotfixes, the live tank has 90% of the Warrior threat and 87% of the Druid threat (Analysis, Threat, part 12). Seal of Fury now converts 100% of its damage into an absorb (was 50%), and Improved Righteous Fury gives 4/8/12% (was 3/6/9%). The Protection proposals now give:
 
 - A fix for crushing blows (Redoubt, C-P1). This is the largest difference between the Paladin and the Warrior.
 - A threat transfer for tank swaps and groups (Shoulder the Burden, C-P5, a baseline spell).
@@ -164,7 +164,7 @@ At 900 healing power and 19% critical heals, Flash of Light and Holy Light give 
 | Paladin, C-P1 with 4–20% | 54.6% | 1.1% | 253 (−10%) | 1,502 (+3%) |
 | Warrior | 57.0% | 1.0% | 298 | 1,921 |
 
-The table uses the values before the hotfixes of 4 December 2026. wowsims has no port of these hotfixes yet. The estimate for the live Paladin of 4 December is 245 damage taken each sec (−13%): the Seal of Fury absorb increases from 41 to 68 each sec, and Improved Righteous Fury gives 12%. The estimate for its threat is 1,773 each sec, and 1,833 with Redoubt (C-P1). The hotfixes do not change the crushing blows (Analysis, Threat, part 12).
+The table uses the values before the hotfixes of 4 December 2026. In wowsims with a patch for these hotfixes, the live Paladin takes 260 damage each sec (−8%), and 231 with Redoubt (C-P1). Its threat is 1,789 each sec, and 1,845 with Redoubt. The hotfixes do not change the crushing blows (Analysis, Threat, part 12).
 
 - **Result.** With Redoubt (C-P1), the Paladin has the crushing blows of the Warrior and takes 15% less damage than the Warrior. The live Paladin takes 5% less damage. With 4–20%, the crushing blows and the damage taken are the same as with C-P1 on a normal boss (1.1%, 253). Against fast bosses and bosses with two weapons, 4–20% gives up to 1% more damage taken than C-P1. Thus, keep Redoubt at 6–30% with the trigger.
 - **Consumables.** Without Paladin consumables (Demonic Rune only), the Paladin with C-P1 took 13% more damage than the Warrior (live: 28% more).
