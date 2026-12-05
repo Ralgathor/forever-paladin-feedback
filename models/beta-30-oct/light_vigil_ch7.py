@@ -69,7 +69,7 @@ def burst(stacks=3, W=10, melee=True, bonus=0.75, cj=0.06*1512, df=False, hp=715
             st += 1; icd = t + 6; jcd = t + 10; mana += cj
         if st > 0:
             st -= 1; mana += chs
-            if df: heal += (320 + 1.5/3.5*hp)*1.12*(1 + bonus)*(1 + 5*X); mana += 0.04*1512; df = False
+            if df: heal += (B.HS_BASE + 1.5/3.5*hp)*1.12*(1 + bonus)*(1 + 5*X); mana += 0.04*1512; df = False
             else: heal += hse
             if icd <= t: st += 1; icd = t + 6
         elif hscd <= t:

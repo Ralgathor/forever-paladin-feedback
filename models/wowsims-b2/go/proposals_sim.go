@@ -20,7 +20,24 @@ func proposeFlag(f string) bool {
 	return false
 }
 
+// Hotfixes of 4 December 2026 (HOTFIX_DEC4=1), from the Blizzard class tuning post, until wowsims has them.
+// Righteous Fury +80% (was +33%), Seal of Fury, Judgement of Fury and Holy Shield damage -18%. The Seal of Fury
+// absorb (100%) and Improved Righteous Fury (4/8/12%) are in patches/hotfix-dec4.patch, with the Druid changes.
+func hotfixDec4() bool { return os.Getenv("HOTFIX_DEC4") == "1" }
+
 func (paladin *Paladin) applySimProposals() {
+	// The Righteous Fury threat of the game data: 33% before build 71309 (wowsims master a04bfc5175, 5 December
+	// 2026), 80% since. HOTFIX_DEC4 adds the +80% only on a commit that still has 33%.
+	rfBase := 1 + spellData.RighteousFury.Highest().EffectN(5).BasePoints/100
+	if hotfixDec4() && rfBase < 1.5 {
+		rfBase = 1.80
+		paladin.PseudoStats.ThreatMultiplier *= 1.80 / 1.33
+		paladin.AddStaticMod(core.SpellModConfig{
+			Kind:       core.SpellMod_DamageDone_Pct,
+			ClassMask:  SpellMaskSealOfFuryProc | SpellMaskJudgementOfFury | SpellMaskHolyShieldProc,
+			FloatValue: -0.18,
+		})
+	}
 	// C25 Righteous Fury: all threat +90% (RF_ALL, default 1.90) in place of +33%. The Holy part (+90% more) does not change.
 	// The sim tank always has Righteous Fury, thus a static multiplier gives the same result.
 	if proposeFlag("C25") {
@@ -28,7 +45,7 @@ func (paladin *Paladin) applySimProposals() {
 		if v, err := strconv.ParseFloat(os.Getenv("RF_ALL"), 64); err == nil {
 			rf = v
 		}
-		paladin.PseudoStats.ThreatMultiplier *= rf / 1.33
+		paladin.PseudoStats.ThreatMultiplier *= rf / rfBase
 	}
 
 	// W15 balance lever: Sacred Arbiter Holy Strike bonus +10% (SA10) or +0% (SA0) in place of +20%.

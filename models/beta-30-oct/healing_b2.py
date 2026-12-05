@@ -19,6 +19,12 @@ sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else os.path.join(D, "..", "
 import healing_model as H
 from healing_model import Spell, cd_limit, regen_full, solve, priest, druid, shaman, budget, max_hps, HPG, CRIT_BASE, PAL_CRIT
 
+# Hotfixes of 4 December 2026 (TUNING=dec4): Holy Shock base heal +20% (base value only, not the healing power part),
+# Oath of Light +50% (Holy Light +600, Flash of Light +172.5, Holy Shock +343.5). Default: the values before the hotfixes.
+DEC4 = os.environ.get("TUNING") == "dec4"
+HS_BASE = 320 * (1.2 if DEC4 else 1.0)
+OATH_HL, OATH_FOL, OATH_HS = (x * (1.5 if DEC4 else 1.0) for x in (400, 115, 229))
+
 def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0.30, light=1.12, rev=0.30,
                illum=0.50, bened=0.10, lv=True, df_cd=120, bl_fol=0.0, spi=336, intel=438, crit=None):
     """oath: Oath of Light on the healed target (default: True on one tank, False in the raid).
@@ -28,9 +34,9 @@ def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0
     c_hs = c + (0 if oath else boundless)
     o = (lambda v: v) if oath else (lambda v: 0)
     c_fol = c + (0 if oath else bl_fol)   # Boundless Light for Flash of Light (withdrawn idea)
-    fol = (308 + o(115) + 1.5/3.5*hp) * light
-    hl = (1580 + o(400) + 2.5/3.5*hp) * light
-    hs = (320 + o(229) + 1.5/3.5*hp) * light
+    fol = (308 + o(OATH_FOL) + 1.5/3.5*hp) * light
+    hl = (1580 + o(OATH_HL) + 2.5/3.5*hp) * light
+    hs = (HS_BASE + o(OATH_HS) + 1.5/3.5*hp) * light
     def direct(h, cc, oh):
         r = h*(1 + bonus*cc)
         return r, r*(1-oh)

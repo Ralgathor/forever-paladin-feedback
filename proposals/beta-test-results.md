@@ -1,5 +1,41 @@
 # Beta test results
 
+## Class changes of 4 and 7 December 2026
+
+Blizzard published a post with class changes on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more changes come when players have better gear. On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with these hotfixes. The tank and damage values below come from this commit. The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
+
+| Change | Before | Result |
+| --- | --- | --- |
+| Paladin: Righteous Fury +80% to all threat | +33% | The value of the alternative C25a. The live version adopts it. Holy threat keeps its additional 90% |
+| Paladin: Seal of Fury, Judgement of Fury and Holy Shield damage −18% | — | Seal of Fury: 29 damage + 8.2% of spell power (was 35 + 10%). Holy Shield rank 4: 181 damage (was 221). These three give about half of the threat of the tank (wowsims) |
+| Paladin: Seal of Fury converts 100% of its damage into an absorb | 50% | The live tank takes 8% less damage, with Improved Righteous Fury (wowsims) |
+| Paladin: Improved Righteous Fury 4/8/12% | 3/6/9% | With Iron Creed: about −17% damage taken (was −14.5%, W7) |
+| Holy: Holy Shock base healing +20% | — | The game data applies it to the base heal only. The healing power part does not change (rank 1: 132 to 142, was 110 to 118) |
+| Holy: Oath of Light benefits +50% | +400 / +115 / +229 | +600 / +175 / +345. At 715 healing power: Holy Light +29%, Flash of Light +28%, Holy Shock +50% on the Oath target |
+| Druid: Maul threat ×1.2, Lacerate ×1.5 (weapon damage) and ×2.3 (bleed), Primal Bite ×2.1 | ×1.75, ×10/3, ×10/3, ×3 | The Druid loses 22% threat (wowsims). Lacerate also deals 20% weapon damage for each stack (was 10%) |
+| Druid: Natural Reaction dodge 2–10%, Thick Hide 1/2/3 armor for each level | 1–5%, 0.66/1.33/2 | The Druid takes 2% less damage in wowsims (318 → 312) |
+| Hunter: Arcane Shot −30%, Hunter's Mark 90, Trueshot Aura 90, Lone Wolf 15%, Volley 30 sec cooldown, Summon Hawk −25% | — | The Hunter loses 8% in wowsims (937 → 861). In wowsims since master `d84705537` |
+| Rogue: Eviscerate +11%, poisons +20–35%, Rupture +18%, Mutilate, Aggression, Hemorrhage | — | The Rogue gains 22% in wowsims (876 → 1,072). In wowsims since master `acf2abe6d0` |
+| Shadow Priest, Elemental and Enhancement Shaman: more damage | — | Not in the pure average of this document |
+| Warrior | — | No change |
+
+### Model results after the hotfixes of 4 December
+
+| Case | Before 4 December | After 4 December |
+| --- | --- | --- |
+| Protection, threat against the Warrior (wowsims) | 73% | 89% (Redoubt, C-P1: 92%) |
+| Protection, threat against the Druid (wowsims) | 55% | 86% (Redoubt, C-P1: 88%) |
+| Protection, damage taken each sec, live tank (wowsims) | 282 | 260 (−8%) |
+| Holy, one tank, against the Druid (175%) | 10–16% below | 3–10% below (Reverence 50%, C-H1: 1% below to 3% above) |
+| Holy, raid, against the Druid (175%) | 40–43% below | 40–43% below (C-H1 and C-H7: 8–14% below) |
+| Holy, recovery after a large hit, 3 sec (175%) | 8% below the Druid | 2% above the Druid |
+| Holy, maximum raw healing each sec on one tank | 1,368 | 1,478 (Druid: 1,312) |
+| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 97% (942 against 973). wowsims has the Hunter and Rogue changes (W15) |
+
+- **Protection.** The tank gap (W28) decreases from 27 to 11 points against the Warrior. The Druid now has 104% of the Warrior threat. The wowsims master of 4 December also has a new Warrior rotation: +3.7% before the hotfixes.
+- **Holy.** At 715 healing power, the live Oath of Light now gives about +30% on Holy Light and Flash of Light, and +50% on Holy Shock.
+- **Exact values.** The game data of build 71309 gives the exact values. Seal of Fury, Judgement of Fury and Holy Shield do 18–19% less damage. Oath of Light gives +600 / +175 / +345. The healing model uses +172.5 / +343.5: the difference is less than 1 point. The first patch of 4 December used −18% and gave the live tank 1% more threat (1,789).
+
 ## Development notes of 2 November 2026
 
 Blizzard published the development notes on 3 November 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9)). They give all changes since 15 October. Most Paladin changes are the beta trees of 30 October (next section). Client build 1.60.1.70755 (hotfix push 113578, 3 November 2026) has the two Retribution changes. The other changes in this table are not in its game files yet. A test on the live realms must confirm them.

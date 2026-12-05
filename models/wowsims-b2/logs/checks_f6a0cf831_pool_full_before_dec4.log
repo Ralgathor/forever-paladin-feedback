@@ -1,0 +1,450 @@
+# wowsims Forever master f6a0cf831, item pool sets (FEEDBACK_ITEMS), full threat consumables for the three tanks (FEEDBACK_CONSUMES=full). Jobs of checks_8298ab833.log.
+### P | FEEDBACK_DUR=180 PROPOSE=
+PERTARGET [1452.887496409824]
+TMI avg=22.73 std=2.88
+RESULT dur=180 propose="" tps=1453.2 dps=587.2 dtps=282.2 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | FEEDBACK_DUR=180 PROPOSE=C1
+        panic({0x104fcf8?, 0x16537c0?})
+        	/root/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.27.3.linux-amd64/src/runtime/panic.go:859 +0x125
+### P | FEEDBACK_DUR=180 PROPOSE=CP1
+PERTARGET [1501.7612941160608]
+TMI avg=18.68 std=1.94
+RESULT dur=180 propose="CP1" tps=1502.1 dps=605.4 dtps=253.1 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | FEEDBACK_DUR=180 PROPOSE=CP1,NOTOUGH
+PERTARGET [1501.7612941160608]
+TMI avg=19.18 std=1.98
+RESULT dur=180 propose="CP1,NOTOUGH" tps=1502.1 dps=605.4 dtps=258.2 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | FEEDBACK_DUR=180 PROPOSE=CP1,RD20
+PERTARGET [1501.3487349495958]
+TMI avg=18.69 std=1.98
+RESULT dur=180 propose="CP1,RD20" tps=1501.6 dps=605.3 dtps=253.3 swings=79.6 hit=2.2% miss=10.9% dodge=17.4% parry=13.8% block=54.6% crit=0.1% crush=1.1%
+### P | FEEDBACK_DUR=180 PROPOSE=RD20
+PERTARGET [1453.1006020565114]
+TMI avg=22.74 std=2.87
+RESULT dur=180 propose="RD20" tps=1453.4 dps=587.3 dtps=282.2 swings=79.4 hit=3.8% miss=10.9% dodge=17.4% parry=13.9% block=43.2% crit=0.7% crush=10.1%
+### P | FEEDBACK_DUR=180 PROPOSE=NOTOUGH
+PERTARGET [1452.8875356253245]
+TMI avg=23.33 std=2.96
+RESULT dur=180 propose="NOTOUGH" tps=1453.2 dps=587.2 dtps=287.6 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | FEEDBACK_DUR=180 PROPOSE=C1,CP1,RK100,RKICD4
+        panic({0x104fcf8?, 0x16537c0?})
+        	/root/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.27.3.linux-amd64/src/runtime/panic.go:859 +0x125
+### P | FEEDBACK_DUR=300 PROPOSE=
+PERTARGET [1448.6243462365505]
+TMI avg=22.83 std=2.29
+RESULT dur=300 propose="" tps=1448.8 dps=583.6 dtps=280.2 swings=132.4 hit=3.9% miss=10.9% dodge=17.4% parry=13.8% block=43.1% crit=0.8% crush=10.2%
+### P | FEEDBACK_DUR=300 PROPOSE=CP1
+PERTARGET [1497.53221413447]
+TMI avg=18.72 std=1.54
+RESULT dur=300 propose="CP1" tps=1497.7 dps=601.9 dtps=251.7 swings=132.6 hit=2.2% miss=10.8% dodge=17.4% parry=13.7% block=54.6% crit=0.1% crush=1.2%
+### P | FEEDBACK_DUR=300 PROPOSE=CP1,RD20
+PERTARGET [1497.2007091940038]
+TMI avg=18.74 std=1.59
+RESULT dur=300 propose="CP1,RD20" tps=1497.4 dps=601.7 dtps=251.7 swings=132.6 hit=2.5% miss=10.9% dodge=17.4% parry=13.7% block=54.3% crit=0.1% crush=1.2%
+### P | RF_ALL=1.90 FEEDBACK_DUR=180 PROPOSE=C25
+PERTARGET [2069.639933050514]
+TMI avg=22.73 std=2.88
+RESULT dur=180 propose="C25" tps=2070.0 dps=587.2 dtps=282.2 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | RF_ALL=1.90 FEEDBACK_DUR=180 PROPOSE=CP1,C25
+PERTARGET [2139.6317466737096]
+TMI avg=18.68 std=1.94
+RESULT dur=180 propose="CP1,C25" tps=2140.1 dps=605.4 dtps=253.1 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | RF_ALL=1.90 FEEDBACK_DUR=180 PROPOSE=CP1,NOTOUGH,C25
+PERTARGET [2139.6317466737096]
+TMI avg=19.18 std=1.98
+RESULT dur=180 propose="CP1,NOTOUGH,C25" tps=2140.1 dps=605.4 dtps=258.2 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | RF_ALL=1.80 FEEDBACK_DUR=180 PROPOSE=C25
+PERTARGET [1961.437751183728]
+TMI avg=22.73 std=2.88
+RESULT dur=180 propose="C25" tps=1961.8 dps=587.2 dtps=282.2 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | RF_ALL=1.80 FEEDBACK_DUR=180 PROPOSE=CP1,C25
+PERTARGET [2027.7246497337678]
+TMI avg=18.68 std=1.94
+RESULT dur=180 propose="CP1,C25" tps=2028.1 dps=605.4 dtps=253.1 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | RF_ALL=1.80 FEEDBACK_DUR=180 PROPOSE=CP1,NOTOUGH,C25
+PERTARGET [2027.724649733768]
+TMI avg=19.18 std=1.98
+RESULT dur=180 propose="CP1,NOTOUGH,C25" tps=2028.1 dps=605.4 dtps=258.2 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | FEEDBACK_BOSS=fast FEEDBACK_DUR=180 PROPOSE=
+PERTARGET [1589.265531616844]
+TMI avg=17.42 std=1.90
+RESULT dur=180 propose="" tps=1589.6 dps=639.8 dtps=252.7 swings=129.6 hit=4.1% miss=10.8% dodge=17.5% parry=13.7% block=44.3% crit=0.7% crush=8.9%
+### P | FEEDBACK_BOSS=fast FEEDBACK_DUR=180 PROPOSE=CP1,NOTOUGH
+PERTARGET [1624.7587448296954]
+TMI avg=15.65 std=1.68
+RESULT dur=180 propose="CP1,NOTOUGH" tps=1625.1 dps=653.1 dtps=236.3 swings=129.6 hit=2.6% miss=10.9% dodge=17.5% parry=13.7% block=52.3% crit=0.2% crush=2.8%
+### P | FEEDBACK_BOSS=fast FEEDBACK_DUR=180 PROPOSE=CP1,RD20,NOTOUGH
+PERTARGET [1621.9783638381987]
+TMI avg=15.77 std=1.69
+RESULT dur=180 propose="CP1,RD20,NOTOUGH" tps=1622.3 dps=651.7 dtps=237.4 swings=129.7 hit=3.9% miss=10.9% dodge=17.5% parry=13.6% block=51.0% crit=0.2% crush=2.9%
+### W | FEEDBACK_BOSS=fast FEEDBACK_DUR=180
+PERTARGET [2098.5834368681117]
+TMI avg=18
+RESULT dur=180 propose="" tps=2099.2 dps=635.1 dtps=292.4 swings=131.1 hit=8.8% miss=8.4% dodge=19.3% parry=11.3% block=47.2% crit=1.0% crush=4.0%
+### P | FEEDBACK_BOSS=dw FEEDBACK_DUR=180 PROPOSE=
+PERTARGET [1641.4843694339384]
+TMI avg=32.04 std=3.41
+RESULT dur=180 propose="" tps=1641.8 dps=661.4 dtps=401.2 swings=154.3 hit=4.7% miss=10.8% dodge=17.6% parry=13.7% block=43.8% crit=0.6% crush=8.7%
+### P | FEEDBACK_BOSS=dw FEEDBACK_DUR=180 PROPOSE=CP1,NOTOUGH
+PERTARGET [1665.868219066206]
+TMI avg=30.07 std=3.11
+RESULT dur=180 propose="CP1,NOTOUGH" tps=1666.2 dps=671.0 dtps=386.0 swings=154.4 hit=3.4% miss=10.8% dodge=17.6% parry=13.7% block=50.1% crit=0.3% crush=4.2%
+### P | FEEDBACK_BOSS=dw FEEDBACK_DUR=180 PROPOSE=CP1,RD20,NOTOUGH
+PERTARGET [1662.6618404600392]
+TMI avg=30.29 std=3.27
+RESULT dur=180 propose="CP1,RD20,NOTOUGH" tps=1663.0 dps=669.3 dtps=387.1 swings=154.4 hit=5.2% miss=10.9% dodge=17.5% parry=13.7% block=48.3% crit=0.3% crush=4.1%
+### W | FEEDBACK_BOSS=dw FEEDBACK_DUR=180
+PERTARGET [2164.9439272738905]
+TMI avg=32
+RESULT dur=180 propose="" tps=2165.4 dps=655.7 dtps=457.9 swings=155.8 hit=10.3% miss=8.4% dodge=19.5% parry=11.2% block=44.7% crit=1.1% crush=4.8%
+### P | FEEDBACK_BOSS=fast,dw FEEDBACK_DUR=180 PROPOSE=
+PERTARGET [1747.7112232763209]
+TMI avg=26.53 std=2.36
+RESULT dur=180 propose="" tps=1748.1 dps=707.9 dtps=373.7 swings=254.5 hit=7.4% miss=10.9% dodge=17.6% parry=13.7% block=39.6% crit=0.7% crush=10.0%
+### P | FEEDBACK_BOSS=fast,dw FEEDBACK_DUR=180 PROPOSE=CP1,NOTOUGH
+PERTARGET [1748.4522578016213]
+TMI avg=26.17 std=2.31
+RESULT dur=180 propose="CP1,NOTOUGH" tps=1748.8 dps=708.9 dtps=371.1 swings=254.6 hit=6.6% miss=10.9% dodge=17.5% parry=13.8% block=42.7% crit=0.6% crush=8.0%
+### P | FEEDBACK_BOSS=fast,dw FEEDBACK_DUR=180 PROPOSE=CP1,RD20,NOTOUGH
+PERTARGET [1741.1036186951264]
+TMI avg=26.54 std=2.27
+RESULT dur=180 propose="CP1,RD20,NOTOUGH" tps=1741.5 dps=705.1 dtps=375.1 swings=254.5 hit=9.9% miss=10.8% dodge=17.5% parry=13.7% block=39.5% crit=0.6% crush=8.0%
+### W | FEEDBACK_BOSS=fast,dw FEEDBACK_DUR=180
+PERTARGET [2284.7490966945725]
+TMI avg=29
+RESULT dur=180 propose="" tps=2285.3 dps=698.6 dtps=456.0 swings=255.8 hit=17.2% miss=8.4% dodge=19.3% parry=11.3% block=33.5% crit=2.0% crush=8.3%
+### P | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=
+PERTARGET [1452.7549263253322]
+TMI avg=3.07 std=0.68
+RESULT dur=180 propose="" tps=1453.0 dps=587.2 dtps=72.2 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=C25
+PERTARGET [2069.4505472155256]
+TMI avg=3.07 std=0.68
+RESULT dur=180 propose="C25" tps=2069.8 dps=587.2 dtps=72.2 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=CP1,C25
+PERTARGET [2139.3069859383972]
+TMI avg=1.99 std=0.47
+RESULT dur=180 propose="CP1,C25" tps=2139.7 dps=605.4 dtps=59.7 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### P | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180 RF_ALL=1.80 PROPOSE=C25
+PERTARGET [1961.2583330242642]
+TMI avg=3.07 std=0.68
+RESULT dur=180 propose="C25" tps=1961.6 dps=587.2 dtps=72.2 swings=79.4 hit=3.7% miss=10.9% dodge=17.4% parry=13.9% block=43.3% crit=0.7% crush=10.1%
+### P | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180 RF_ALL=1.80 PROPOSE=CP1,C25
+PERTARGET [2027.4169816687354]
+TMI avg=1.99 std=0.47
+RESULT dur=180 propose="CP1,C25" tps=2027.8 dps=605.4 dtps=59.7 swings=79.6 hit=2.0% miss=10.9% dodge=17.4% parry=13.7% block=54.8% crit=0.1% crush=1.1%
+### W | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180
+PERTARGET [1870.241263130039]
+TMI avg=3
+RESULT dur=180 propose="" tps=1870.6 dps=571.5 dtps=84.9 swings=80.9 hit=4.6% miss=8.5% dodge=19.3% parry=11.4% block=53.8% crit=0.5% crush=2.0%
+### D | FEEDBACK_TARGETS=1 FEEDBACK_DUR=180
+PERTARGET [2080.0640155273986]
+RESULT druid dur=180 tps=2080.5 dtps=108.5 tmi=2.99 crush=15.0%
+### P | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=
+PERTARGET [1406.2549393345453 372.8915377085926 373.04566786263973]
+TMI avg=14.30 std=1.44
+RESULT dur=180 propose="" tps=2152.7 dps=889.3 dtps=227.2 swings=80.1 hit=6.8% miss=10.8% dodge=17.6% parry=13.8% block=40.6% crit=0.7% crush=9.7%
+### P | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=C25
+PERTARGET [2006.7317016264649 530.4982707322447 530.7184566665983]
+TMI avg=14.30 std=1.44
+RESULT dur=180 propose="C25" tps=3068.6 dps=889.3 dtps=227.2 swings=80.1 hit=6.8% miss=10.8% dodge=17.6% parry=13.8% block=40.6% crit=0.7% crush=9.7%
+### P | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=CP1,C25
+PERTARGET [2008.20515324919 532.7350714452122 534.5100459212492]
+TMI avg=13.48 std=1.37
+RESULT dur=180 propose="CP1,C25" tps=3076.2 dps=892.9 dtps=217.6 swings=80.1 hit=5.9% miss=10.9% dodge=17.6% parry=13.6% block=44.2% crit=0.6% crush=7.3%
+### P | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180 RF_ALL=1.80 PROPOSE=C25
+PERTARGET [1901.3849012243704 502.847966693006 503.05656389397313]
+TMI avg=14.30 std=1.44
+RESULT dur=180 propose="C25" tps=2907.9 dps=889.3 dtps=227.2 swings=80.1 hit=6.8% miss=10.8% dodge=17.6% parry=13.8% block=40.6% crit=0.7% crush=9.7%
+### P | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180 RF_ALL=1.80 PROPOSE=CP1,C25
+PERTARGET [1902.7797132689034 504.9659515598745 506.64750632664607]
+TMI avg=13.48 std=1.37
+RESULT dur=180 propose="CP1,C25" tps=2915.1 dps=892.9 dtps=217.6 swings=80.1 hit=5.9% miss=10.9% dodge=17.6% parry=13.6% block=44.2% crit=0.6% crush=7.3%
+### W | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180
+PERTARGET [1895.8459969134617 537.6559450051094 168.7789674115814]
+TMI avg=16
+RESULT dur=180 propose="" tps=2602.9 dps=893.1 dtps=288.3 swings=80.7 hit=16.2% miss=8.4% dodge=19.3% parry=11.3% block=35.2% crit=1.8% crush=7.7%
+### D | FEEDBACK_TARGETS=3 FEEDBACK_DUR=180
+PERTARGET [2552.6467420999097 89.3563273034183 89.56011417589464]
+RESULT druid dur=180 tps=2732.2 dtps=302.3 tmi=12.07 crush=15.1%
+### P | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=
+PERTARGET [1384.8277672676809 328.22122459068316 328.53070012109197 328.1456872206556 182.49957389100325]
+TMI avg=27.44 std=2.06
+RESULT dur=180 propose="" tps=2552.8 dps=1081.9 dtps=403.9 swings=80.4 hit=9.1% miss=10.9% dodge=17.5% parry=13.8% block=36.3% crit=0.8% crush=11.5%
+### P | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=C25
+PERTARGET [1976.7755535615142 467.3376354515189 467.7797433521035 467.22972492290864 259.16384873769096]
+TMI avg=27.44 std=2.06
+RESULT dur=180 propose="C25" tps=3639.1 dps=1081.9 dtps=403.9 swings=80.4 hit=9.1% miss=10.9% dodge=17.5% parry=13.8% block=36.3% crit=0.8% crush=11.5%
+### P | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180 RF_ALL=1.90 PROPOSE=CP1,C25
+PERTARGET [1974.8300538849646 467.22177523494594 468.05247696278064 468.2009966728355 260.4335997136919]
+TMI avg=26.69 std=1.96
+RESULT dur=180 propose="CP1,C25" tps=3639.5 dps=1083.0 dtps=395.0 swings=80.5 hit=8.4% miss=11.0% dodge=17.5% parry=13.7% block=38.4% crit=0.7% crush=10.3%
+### P | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180 RF_ALL=1.80 PROPOSE=C25
+PERTARGET [1872.9250647380322 442.93124758119654 443.35008664490715 442.82901655409165 245.71397595756974]
+TMI avg=27.44 std=2.06
+RESULT dur=180 propose="C25" tps=3448.5 dps=1081.9 dtps=403.9 swings=80.4 hit=9.1% miss=10.9% dodge=17.5% parry=13.8% block=36.3% crit=0.8% crush=11.5%
+### P | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180 RF_ALL=1.80 PROPOSE=CP1,C25
+PERTARGET [1871.081532693803 442.82105818325886 443.6080387675234 443.7487416507333 246.9164708473344]
+TMI avg=26.69 std=1.96
+RESULT dur=180 propose="CP1,C25" tps=3448.9 dps=1083.0 dtps=395.0 swings=80.5 hit=8.4% miss=11.0% dodge=17.5% parry=13.7% block=38.4% crit=0.7% crush=10.3%
+### W | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180
+PERTARGET [1966.679270562213 717.5003244868896 160.7309365530505 160.7985728720601 91.34933912418548]
+TMI avg=30
+RESULT dur=180 propose="" tps=3097.8 dps=1095.0 dtps=509.4 swings=80.8 hit=21.4% miss=8.5% dodge=19.5% parry=11.2% block=26.8% crit=2.5% crush=10.2%
+### D | FEEDBACK_TARGETS=5 FEEDBACK_DUR=180
+PERTARGET [2776.005899888743 75.17165063003448 74.94242846276916 75.13183919672804 75.20265017032573]
+RESULT druid dur=180 tps=3077.2 dtps=496.5 tmi=21.96 crush=14.9%
+### P | FEEDBACK_APL=default FEEDBACK_DUR=180 FEEDBACK_BURST=pal_default_live PROPOSE=
+BURST pal_default_live open 1.5 mean 1691.7 p10 900.6 p90 2537.6
+BURST pal_default_live open 3.0 mean 4631.9 p10 3366.9 p90 6059.7
+BURST pal_default_live open 4.5 mean 5881.0 p10 4394.2 p90 7463.0
+BURST pal_default_live open 6.0 mean 9622.0 p10 7468.6 p90 11805.2
+BURST pal_default_live open 8.0 mean 11334.8 p10 8968.7 p90 13826.1
+BURST pal_default_live open 10.0 mean 15312.1 p10 12618.8 p90 18158.1
+BURST pal_default_live open 15.0 mean 22185.3 p10 18737.8 p90 25677.6
+BURST pal_default_live open 20.0 mean 30745.7 p10 26592.7 p90 34963.1
+BURST pal_default_live open 30.0 mean 43994.9 p10 39055.4 p90 48931.8
+BURST pal_default_live window 3 peak 10134.4 p10peak 9071.6 steady 4336.4
+BURST pal_default_live window 6 peak 14532.7 p10peak 13236.6 steady 8672.8
+BURST pal_default_live window 10 peak 22092.9 p10peak 20397.8 steady 14454.7
+PERTARGET [1452.4117777842582]
+TMI avg=22.75 std=2.91
+RESULT dur=180 propose="" tps=1452.4 dps=586.9 dtps=282.8 swings=79.5 hit=3.6% miss=10.8% dodge=17.6% parry=13.8% block=43.2% crit=0.8% crush=10.2%
+### P | FEEDBACK_APL=furyopen FEEDBACK_DUR=180 FEEDBACK_BURST=pal_furyopen_live PROPOSE=
+BURST pal_furyopen_live open 1.5 mean 7784.0 p10 5892.9 p90 9677.0
+BURST pal_furyopen_live open 3.0 mean 9245.7 p10 7127.0 p90 11352.4
+BURST pal_furyopen_live open 4.5 mean 10559.7 p10 8272.3 p90 12853.7
+BURST pal_furyopen_live open 6.0 mean 12034.6 p10 9563.8 p90 14573.8
+BURST pal_furyopen_live open 8.0 mean 15914.1 p10 12872.4 p90 18923.5
+BURST pal_furyopen_live open 10.0 mean 19846.4 p10 16500.0 p90 23147.1
+BURST pal_furyopen_live open 15.0 mean 26536.4 p10 22444.4 p90 30557.5
+BURST pal_furyopen_live open 20.0 mean 34774.1 p10 30238.0 p90 39337.6
+BURST pal_furyopen_live open 30.0 mean 47510.5 p10 42278.7 p90 52805.5
+BURST pal_furyopen_live window 3 peak 10884.9 p10peak 9585.8 steady 4364.6
+BURST pal_furyopen_live window 6 peak 14661.1 p10peak 13378.7 steady 8729.1
+BURST pal_furyopen_live window 10 peak 22597.4 p10peak 20713.4 steady 14548.6
+PERTARGET [1474.1660950446023]
+TMI avg=22.83 std=2.94
+RESULT dur=180 propose="" tps=1474.2 dps=594.6 dtps=283.2 swings=79.5 hit=3.0% miss=11.0% dodge=17.4% parry=13.8% block=43.8% crit=0.8% crush=10.3%
+### P | FEEDBACK_APL=furyopen1 FEEDBACK_DUR=180 FEEDBACK_BURST=pal_furyopen1_live PROPOSE=
+BURST pal_furyopen1_live open 1.5 mean 5983.4 p10 4165.3 p90 7820.3
+BURST pal_furyopen1_live open 3.0 mean 9258.1 p10 7084.5 p90 11504.9
+BURST pal_furyopen1_live open 4.5 mean 10573.9 p10 8186.0 p90 13007.1
+BURST pal_furyopen1_live open 6.0 mean 12048.6 p10 9565.8 p90 14628.5
+BURST pal_furyopen1_live open 8.0 mean 15977.9 p10 12975.8 p90 18961.4
+BURST pal_furyopen1_live open 10.0 mean 19953.0 p10 16639.7 p90 23249.2
+BURST pal_furyopen1_live open 15.0 mean 26610.1 p10 22776.1 p90 30532.2
+BURST pal_furyopen1_live open 20.0 mean 34924.6 p10 30542.9 p90 39268.2
+BURST pal_furyopen1_live open 30.0 mean 47745.5 p10 42490.5 p90 52986.0
+BURST pal_furyopen1_live window 3 peak 10772.5 p10peak 9504.7 steady 4365.4
+BURST pal_furyopen1_live window 6 peak 14699.3 p10peak 13348.1 steady 8730.8
+BURST pal_furyopen1_live window 10 peak 22620.7 p10peak 20775.5 steady 14551.3
+PERTARGET [1476.3540697488968]
+TMI avg=22.70 std=2.94
+RESULT dur=180 propose="" tps=1476.4 dps=595.2 dtps=282.0 swings=79.5 hit=2.9% miss=10.9% dodge=17.6% parry=13.7% block=44.0% crit=0.7% crush=10.1%
+### P | RF_ALL=1.90 FEEDBACK_APL=default FEEDBACK_DUR=180 FEEDBACK_BURST=pal_default_1.90_C25 PROPOSE=C25
+BURST pal_default_1.90_C25 open 1.5 mean 2409.4 p10 1285.1 p90 3617.3
+BURST pal_default_1.90_C25 open 3.0 mean 6589.6 p10 4786.8 p90 8621.6
+BURST pal_default_1.90_C25 open 4.5 mean 8367.0 p10 6249.7 p90 10616.2
+BURST pal_default_1.90_C25 open 6.0 mean 13698.1 p10 10624.2 p90 16821.1
+BURST pal_default_1.90_C25 open 8.0 mean 16136.8 p10 12761.9 p90 19698.9
+BURST pal_default_1.90_C25 open 10.0 mean 21793.9 p10 17951.0 p90 25858.3
+BURST pal_default_1.90_C25 open 15.0 mean 31585.5 p10 26664.5 p90 36578.5
+BURST pal_default_1.90_C25 open 20.0 mean 43778.0 p10 37830.2 p90 49788.7
+BURST pal_default_1.90_C25 open 30.0 mean 62644.9 p10 55578.5 p90 69621.4
+BURST pal_default_1.90_C25 window 3 peak 14448.9 p10peak 12941.4 steady 6177.4
+BURST pal_default_1.90_C25 window 6 peak 20712.3 p10peak 18862.5 steady 12354.8
+BURST pal_default_1.90_C25 window 10 peak 31485.7 p10peak 29071.1 steady 20591.3
+PERTARGET [2068.9613491648497]
+TMI avg=22.75 std=2.91
+RESULT dur=180 propose="C25" tps=2069.0 dps=586.9 dtps=282.8 swings=79.5 hit=3.6% miss=10.8% dodge=17.6% parry=13.8% block=43.2% crit=0.8% crush=10.2%
+### P | RF_ALL=1.90 FEEDBACK_APL=furyopen FEEDBACK_DUR=180 FEEDBACK_BURST=pal_furyopen_1.90_C25 PROPOSE=C25
+BURST pal_furyopen_1.90_C25 open 1.5 mean 11094.9 p10 8404.1 p90 13793.3
+BURST pal_furyopen_1.90_C25 open 3.0 mean 13168.9 p10 10150.6 p90 16167.2
+BURST pal_furyopen_1.90_C25 open 4.5 mean 15038.6 p10 11775.3 p90 18316.6
+BURST pal_furyopen_1.90_C25 open 6.0 mean 17138.4 p10 13622.5 p90 20753.9
+BURST pal_furyopen_1.90_C25 open 8.0 mean 22672.1 p10 18324.5 p90 26963.7
+BURST pal_furyopen_1.90_C25 open 10.0 mean 28272.2 p10 23503.9 p90 32976.4
+BURST pal_furyopen_1.90_C25 open 15.0 mean 37798.9 p10 31956.2 p90 43554.4
+BURST pal_furyopen_1.90_C25 open 20.0 mean 49548.9 p10 43060.3 p90 56070.5
+BURST pal_furyopen_1.90_C25 open 30.0 mean 67680.7 p10 60214.7 p90 75236.4
+BURST pal_furyopen_1.90_C25 window 3 peak 15517.1 p10peak 13663.4 steady 6217.4
+BURST pal_furyopen_1.90_C25 window 6 peak 20895.7 p10peak 19064.5 steady 12434.8
+BURST pal_furyopen_1.90_C25 window 10 peak 32206.1 p10peak 29528.5 steady 20724.7
+PERTARGET [2100.1002849335828]
+TMI avg=22.83 std=2.94
+RESULT dur=180 propose="C25" tps=2100.1 dps=594.6 dtps=283.2 swings=79.5 hit=3.0% miss=11.0% dodge=17.4% parry=13.8% block=43.8% crit=0.8% crush=10.3%
+### P | RF_ALL=1.90 FEEDBACK_APL=default FEEDBACK_DUR=180 FEEDBACK_BURST=pal_default_1.90_CP1,C25 PROPOSE=CP1,C25
+BURST pal_default_1.90_CP1,C25 open 1.5 mean 2409.4 p10 1285.1 p90 3617.3
+BURST pal_default_1.90_CP1,C25 open 3.0 mean 6589.6 p10 4786.8 p90 8621.6
+BURST pal_default_1.90_CP1,C25 open 4.5 mean 8485.6 p10 6339.2 p90 10771.7
+BURST pal_default_1.90_CP1,C25 open 6.0 mean 14002.0 p10 10893.1 p90 17089.6
+BURST pal_default_1.90_CP1,C25 open 8.0 mean 16612.5 p10 13230.5 p90 20078.4
+BURST pal_default_1.90_CP1,C25 open 10.0 mean 22499.6 p10 18475.1 p90 26626.5
+BURST pal_default_1.90_CP1,C25 open 15.0 mean 32620.2 p10 27607.4 p90 37597.6
+BURST pal_default_1.90_CP1,C25 open 20.0 mean 45240.2 p10 39196.4 p90 51078.1
+BURST pal_default_1.90_CP1,C25 open 30.0 mean 64889.8 p10 57824.5 p90 72170.5
+BURST pal_default_1.90_CP1,C25 window 3 peak 14724.8 p10peak 13221.8 steady 6390.1
+BURST pal_default_1.90_CP1,C25 window 6 peak 21244.9 p10peak 19349.1 steady 12780.2
+BURST pal_default_1.90_CP1,C25 window 10 peak 32286.7 p10peak 29732.6 steady 21300.4
+PERTARGET [2139.5303032393754]
+TMI avg=18.71 std=2.01
+RESULT dur=180 propose="CP1,C25" tps=2139.5 dps=605.2 dtps=253.8 swings=79.6 hit=2.0% miss=10.8% dodge=17.6% parry=13.6% block=54.8% crit=0.1% crush=1.1%
+### P | RF_ALL=1.90 FEEDBACK_APL=furyopen FEEDBACK_DUR=180 FEEDBACK_BURST=pal_furyopen_1.90_CP1,C25 PROPOSE=CP1,C25
+BURST pal_furyopen_1.90_CP1,C25 open 1.5 mean 11255.2 p10 8538.4 p90 14015.5
+BURST pal_furyopen_1.90_CP1,C25 open 3.0 mean 13534.8 p10 10471.3 p90 16619.2
+BURST pal_furyopen_1.90_CP1,C25 open 4.5 mean 15584.4 p10 12259.9 p90 18959.5
+BURST pal_furyopen_1.90_CP1,C25 open 6.0 mean 17818.9 p10 14220.6 p90 21410.4
+BURST pal_furyopen_1.90_CP1,C25 open 8.0 mean 23539.7 p10 19046.5 p90 27906.7
+BURST pal_furyopen_1.90_CP1,C25 open 10.0 mean 29319.0 p10 24400.1 p90 34003.0
+BURST pal_furyopen_1.90_CP1,C25 open 15.0 mean 39217.6 p10 33472.7 p90 44878.7
+BURST pal_furyopen_1.90_CP1,C25 open 20.0 mean 51188.9 p10 44722.1 p90 57564.4
+BURST pal_furyopen_1.90_CP1,C25 open 30.0 mean 70083.4 p10 62452.9 p90 77365.4
+BURST pal_furyopen_1.90_CP1,C25 window 3 peak 15871.2 p10peak 14011.4 steady 6444.5
+BURST pal_furyopen_1.90_CP1,C25 window 6 peak 21530.1 p10peak 19605.0 steady 12889.0
+BURST pal_furyopen_1.90_CP1,C25 window 10 peak 33171.8 p10peak 30521.3 steady 21481.7
+PERTARGET [2176.8911334479376]
+TMI avg=18.55 std=1.95
+RESULT dur=180 propose="CP1,C25" tps=2176.9 dps=614.4 dtps=252.4 swings=79.7 hit=1.3% miss=10.9% dodge=17.5% parry=13.8% block=55.7% crit=0.1% crush=0.7%
+### P | RF_ALL=1.80 FEEDBACK_APL=default FEEDBACK_DUR=180 FEEDBACK_BURST=pal_default_1.80_C25 PROPOSE=C25
+BURST pal_default_1.80_C25 open 1.5 mean 2283.5 p10 1217.5 p90 3428.4
+BURST pal_default_1.80_C25 open 3.0 mean 6246.2 p10 4539.6 p90 8174.1
+BURST pal_default_1.80_C25 open 4.5 mean 7930.8 p10 5924.9 p90 10062.1
+BURST pal_default_1.80_C25 open 6.0 mean 12983.0 p10 10069.7 p90 15942.4
+BURST pal_default_1.80_C25 open 8.0 mean 15294.3 p10 12096.4 p90 18668.3
+BURST pal_default_1.80_C25 open 10.0 mean 20656.7 p10 17014.6 p90 24513.8
+BURST pal_default_1.80_C25 open 15.0 mean 29936.4 p10 25273.5 p90 34665.7
+BURST pal_default_1.80_C25 open 20.0 mean 41491.6 p10 35859.3 p90 47187.7
+BURST pal_default_1.80_C25 open 30.0 mean 59372.9 p10 52679.7 p90 65991.7
+BURST pal_default_1.80_C25 window 3 peak 13691.9 p10peak 12266.2 steady 5854.4
+BURST pal_default_1.80_C25 window 6 peak 19628.2 p10peak 17876.4 steady 11708.8
+BURST pal_default_1.80_C25 window 10 peak 29837.8 p10peak 27547.9 steady 19514.7
+PERTARGET [1960.7947576945703]
+TMI avg=22.75 std=2.91
+RESULT dur=180 propose="C25" tps=1960.8 dps=586.9 dtps=282.8 swings=79.5 hit=3.6% miss=10.8% dodge=17.6% parry=13.8% block=43.2% crit=0.8% crush=10.2%
+### P | RF_ALL=1.80 FEEDBACK_APL=furyopen FEEDBACK_DUR=180 FEEDBACK_BURST=pal_furyopen_1.80_C25 PROPOSE=C25
+BURST pal_furyopen_1.80_C25 open 1.5 mean 10514.1 p10 7964.9 p90 13072.0
+BURST pal_furyopen_1.80_C25 open 3.0 mean 12480.7 p10 9619.4 p90 15322.5
+BURST pal_furyopen_1.80_C25 open 4.5 mean 14252.8 p10 11163.3 p90 17357.2
+BURST pal_furyopen_1.80_C25 open 6.0 mean 16243.0 p10 12913.3 p90 19670.4
+BURST pal_furyopen_1.80_C25 open 8.0 mean 21486.5 p10 17371.0 p90 25552.3
+BURST pal_furyopen_1.80_C25 open 10.0 mean 26794.0 p10 22273.1 p90 31253.2
+BURST pal_furyopen_1.80_C25 open 15.0 mean 35823.0 p10 30292.6 p90 41276.3
+BURST pal_furyopen_1.80_C25 open 20.0 mean 46956.8 p10 40812.9 p90 53134.9
+BURST pal_furyopen_1.80_C25 open 30.0 mean 64142.1 p10 57066.6 p90 71297.0
+BURST pal_furyopen_1.80_C25 window 3 peak 14704.4 p10peak 12948.1 steady 5892.3
+BURST pal_furyopen_1.80_C25 window 6 peak 19801.8 p10peak 18066.4 steady 11784.7
+BURST pal_furyopen_1.80_C25 window 10 peak 30520.3 p10peak 27983.6 steady 19641.1
+PERTARGET [1990.2872691635866]
+TMI avg=22.83 std=2.94
+RESULT dur=180 propose="C25" tps=1990.3 dps=594.6 dtps=283.2 swings=79.5 hit=3.0% miss=11.0% dodge=17.4% parry=13.8% block=43.8% crit=0.8% crush=10.3%
+### P | RF_ALL=1.80 FEEDBACK_APL=default FEEDBACK_DUR=180 FEEDBACK_BURST=pal_default_1.80_CP1,C25 PROPOSE=CP1,C25
+BURST pal_default_1.80_CP1,C25 open 1.5 mean 2283.5 p10 1217.5 p90 3428.4
+BURST pal_default_1.80_CP1,C25 open 3.0 mean 6246.2 p10 4539.6 p90 8174.1
+BURST pal_default_1.80_CP1,C25 open 4.5 mean 8043.2 p10 6010.2 p90 10211.6
+BURST pal_default_1.80_CP1,C25 open 6.0 mean 13270.9 p10 10327.6 p90 16196.3
+BURST pal_default_1.80_CP1,C25 open 8.0 mean 15745.1 p10 12538.9 p90 19034.2
+BURST pal_default_1.80_CP1,C25 open 10.0 mean 21325.4 p10 17509.6 p90 25239.1
+BURST pal_default_1.80_CP1,C25 open 15.0 mean 30916.7 p10 26162.1 p90 35629.7
+BURST pal_default_1.80_CP1,C25 open 20.0 mean 42876.8 p10 37154.8 p90 48408.4
+BURST pal_default_1.80_CP1,C25 open 30.0 mean 61499.5 p10 54807.8 p90 68398.4
+BURST pal_default_1.80_CP1,C25 window 3 peak 13953.2 p10peak 12530.5 steady 6055.9
+BURST pal_default_1.80_CP1,C25 window 6 peak 20132.5 p10peak 18339.6 steady 12111.7
+BURST pal_default_1.80_CP1,C25 window 10 peak 30596.5 p10peak 28177.5 steady 20186.2
+PERTARGET [2027.6269615709202]
+TMI avg=18.71 std=2.01
+RESULT dur=180 propose="CP1,C25" tps=2027.6 dps=605.2 dtps=253.8 swings=79.6 hit=2.0% miss=10.8% dodge=17.6% parry=13.6% block=54.8% crit=0.1% crush=1.1%
+### P | RF_ALL=1.80 FEEDBACK_APL=furyopen FEEDBACK_DUR=180 FEEDBACK_BURST=pal_furyopen_1.80_CP1,C25 PROPOSE=CP1,C25
+BURST pal_furyopen_1.80_CP1,C25 open 1.5 mean 10665.9 p10 8092.6 p90 13280.1
+BURST pal_furyopen_1.80_CP1,C25 open 3.0 mean 12827.4 p10 9925.7 p90 15748.7
+BURST pal_furyopen_1.80_CP1,C25 open 4.5 mean 14770.0 p10 11619.3 p90 17964.7
+BURST pal_furyopen_1.80_CP1,C25 open 6.0 mean 16887.8 p10 13479.5 p90 20288.9
+BURST pal_furyopen_1.80_CP1,C25 open 8.0 mean 22308.4 p10 18053.9 p90 26445.7
+BURST pal_furyopen_1.80_CP1,C25 open 10.0 mean 27785.7 p10 23125.5 p90 32227.3
+BURST pal_furyopen_1.80_CP1,C25 open 15.0 mean 37166.9 p10 31724.4 p90 42528.7
+BURST pal_furyopen_1.80_CP1,C25 open 20.0 mean 48510.2 p10 42382.2 p90 54551.2
+BURST pal_furyopen_1.80_CP1,C25 open 30.0 mean 66417.8 p10 59187.9 p90 73316.6
+BURST pal_furyopen_1.80_CP1,C25 window 3 peak 15039.8 p10peak 13277.0 steady 6107.4
+BURST pal_furyopen_1.80_CP1,C25 window 6 peak 20402.9 p10peak 18579.3 steady 12214.9
+BURST pal_furyopen_1.80_CP1,C25 window 10 peak 31435.2 p10peak 28923.2 steady 20358.1
+PERTARGET [2063.0170686027236]
+TMI avg=18.55 std=1.95
+RESULT dur=180 propose="CP1,C25" tps=2063.0 dps=614.4 dtps=252.4 swings=79.7 hit=1.3% miss=10.9% dodge=17.5% parry=13.8% block=55.7% crit=0.1% crush=0.7%
+### W | FEEDBACK_DUR=180
+PERTARGET [1991.0255871031484]
+TMI avg=20
+RESULT dur=180 propose="" tps=1991.5 dps=601.1 dtps=304.8 swings=81.1 hit=3.5% miss=8.4% dodge=19.3% parry=11.2% block=55.7% crit=0.4% crush=1.5%
+### W | FEEDBACK_DUR=300
+PERTARGET [1972.8874850853633]
+TMI avg=20
+RESULT dur=300 propose="" tps=1973.2 dps=594.2 dtps=308.7 swings=135.0 hit=3.5% miss=8.4% dodge=19.4% parry=11.3% block=55.6% crit=0.4% crush=1.5%
+### D | FEEDBACK_DUR=180
+PERTARGET [2643.6242788018167]
+RESULT druid dur=180 tps=2644.3 dtps=317.8 tmi=14.66 crush=15.0%
+### W | FEEDBACK_NOENG=1 FEEDBACK_DUR=180 FEEDBACK_BURST=war
+BURST war open 1.5 mean 4641.8 p10 2381.7 p90 6811.1
+BURST war open 3.0 mean 8526.4 p10 5043.0 p90 12601.9
+BURST war open 4.5 mean 10994.0 p10 6720.3 p90 15303.9
+BURST war open 6.0 mean 13286.8 p10 8803.2 p90 17722.2
+BURST war open 8.0 mean 18028.7 p10 12798.1 p90 23229.7
+BURST war open 10.0 mean 23917.8 p10 17355.6 p90 30656.3
+BURST war open 15.0 mean 34657.5 p10 26891.0 p90 42573.5
+BURST war open 20.0 mean 43706.7 p10 35250.1 p90 52180.2
+BURST war open 30.0 mean 64096.4 p10 53885.5 p90 74860.6
+BURST war window 3 peak 15790.7 p10peak 13835.8 steady 5921.7
+BURST war window 6 peak 22795.2 p10peak 20153.5 steady 11843.4
+BURST war window 10 peak 32470.5 p10peak 29224.8 steady 19739.0
+PERTARGET [1985.0078983963622]
+TMI avg=20
+RESULT dur=180 propose="" tps=1985.0 dps=599.5 dtps=304.7 swings=81.1 hit=4.0% miss=8.4% dodge=19.2% parry=11.1% block=55.3% crit=0.4% crush=1.6%
+### W | FEEDBACK_NOENG=1 FEEDBACK_CHARGE=1 FEEDBACK_DUR=180 FEEDBACK_BURST=war_charge
+BURST war_charge open 1.5 mean 75.1 p10 13.5 p90 271.4
+BURST war_charge open 3.0 mean 162.8 p10 65.5 p90 341.2
+BURST war_charge open 4.5 mean 240.3 p10 79.0 p90 460.9
+BURST war_charge open 6.0 mean 326.8 p10 131.0 p90 512.9
+BURST war_charge open 8.0 mean 433.6 p10 239.3 p90 625.4
+BURST war_charge open 10.0 mean 526.1 p10 302.8 p90 740.9
+BURST war_charge open 15.0 mean 721.3 p10 440.3 p90 998.8
+BURST war_charge open 20.0 mean 927.5 p10 596.5 p90 1208.5
+BURST war_charge open 30.0 mean 1889.8 p10 915.9 p90 3168.1
+BURST war_charge window 3 peak 1966.5 p10peak 1717.7 steady 156.1
+BURST war_charge window 6 peak 2095.8 p10peak 1807.0 steady 312.2
+BURST war_charge window 10 peak 2315.9 p10peak 2031.9 steady 520.3
+PERTARGET [53.29063038766569]
+TMI avg=19
+RESULT dur=180 propose="" tps=53.3 dps=8.6 dtps=271.1 swings=75.0 hit=0.5% miss=8.4% dodge=19.6% parry=11.4% block=59.7% crit=0.0% crush=0.2%
+### W | FEEDBACK_DUR=180 FEEDBACK_BURST=war_sapper
+BURST war_sapper open 1.5 mean 4650.7 p10 1876.7 p90 7754.7
+BURST war_sapper open 3.0 mean 9329.5 p10 5129.0 p90 13872.7
+BURST war_sapper open 4.5 mean 11514.8 p10 7312.7 p90 15796.3
+BURST war_sapper open 6.0 mean 14022.4 p10 9560.4 p90 18669.0
+BURST war_sapper open 8.0 mean 19770.5 p10 13732.6 p90 26437.8
+BURST war_sapper open 10.0 mean 24141.6 p10 17847.4 p90 30644.9
+BURST war_sapper open 15.0 mean 35346.5 p10 27526.7 p90 43457.0
+BURST war_sapper open 20.0 mean 45409.6 p10 36311.9 p90 55251.5
+BURST war_sapper open 30.0 mean 65536.6 p10 54606.7 p90 76307.8
+BURST war_sapper window 3 peak 15835.4 p10peak 13971.5 steady 5904.5
+BURST war_sapper window 6 peak 22938.8 p10peak 20232.6 steady 11808.9
+BURST war_sapper window 10 peak 32589.8 p10peak 29132.0 steady 19681.6
+PERTARGET [1989.6498553806885]
+TMI avg=20
+RESULT dur=180 propose="" tps=1989.6 dps=600.7 dtps=304.1 swings=81.1 hit=3.4% miss=8.4% dodge=19.3% parry=11.3% block=55.7% crit=0.3% crush=1.5%
+### D | FEEDBACK_DUR=180 FEEDBACK_BURST=bear
+BURST bear open 1.5 mean 5866.3 p10 2702.4 p90 9136.2
+BURST bear open 3.0 mean 9088.0 p10 5232.7 p90 12935.2
+BURST bear open 4.5 mean 9980.3 p10 6108.8 p90 13959.7
+BURST bear open 6.0 mean 14164.7 p10 9442.4 p90 18931.5
+BURST bear open 8.0 mean 22472.7 p10 15994.8 p90 28877.2
+BURST bear open 10.0 mean 24215.2 p10 17400.4 p90 30938.2
+BURST bear open 15.0 mean 38458.8 p10 29358.4 p90 47652.3
+BURST bear open 20.0 mean 52899.0 p10 42263.6 p90 63365.0
+BURST bear open 30.0 mean 78415.1 p10 65687.0 p90 91248.4
+BURST bear window 3 peak 19259.1 p10peak 16866.6 steady 7863.5
+BURST bear window 6 peak 28994.2 p10peak 25810.9 steady 15726.9
+BURST bear window 10 peak 42084.9 p10peak 37676.3 steady 26211.5
+PERTARGET [2636.4798872462]
+RESULT druid dur=180 tps=2636.5 dtps=317.0 tmi=14.64 crush=15.1%
+### P | FEEDBACK_DUR=180 PROPOSE=CP1,RD20,NOTOUGH
+TMI avg=19.20 std=2.02
+RESULT dur=180 propose="CP1,RD20,NOTOUGH" tps=1501.6 dps=605.3 dtps=258.3 swings=79.6 hit=2.2% miss=10.9% dodge=17.4% parry=13.8% block=54.6% crit=0.1% crush=1.1%
+DONE

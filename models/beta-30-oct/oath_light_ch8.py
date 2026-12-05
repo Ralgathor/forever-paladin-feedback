@@ -53,8 +53,8 @@ def peak(p, hp=715, bonus=0.75):
 
 def burst(p, hp=715, bonus=0.75, conv=0.06, light=1.12):
     c = CRIT_BASE + PAL_CRIT + conv
-    if p is None: f, h, s = (308 + 115 + 1.5/3.5*hp), (1580 + 400 + 2.5/3.5*hp), (320 + 229 + 1.5/3.5*hp)
-    else: f, h, s = [(b + x*hp)*(1 + p) for b, x in ((308, 1.5/3.5), (1580, 2.5/3.5), (320, 1.5/3.5))]
+    if p is None: f, h, s = (308 + B.OATH_FOL + 1.5/3.5*hp), (1580 + B.OATH_HL + 2.5/3.5*hp), (B.HS_BASE + B.OATH_HS + 1.5/3.5*hp)
+    else: f, h, s = [(b + x*hp)*(1 + p) for b, x in ((308, 1.5/3.5), (1580, 2.5/3.5), (B.HS_BASE, 1.5/3.5))]
     f, h, s = f*light, h*light, s*light
     k = 1 + bonus*c
     sp = [R.B("Flash of Light", 1.5, f*k, tags=("trigger",), cc=c), R.B("Holy Light", 2.5, h*k, tags=("infusable",), cc=c),
@@ -93,8 +93,8 @@ if __name__ == "__main__":
             print(f"  {bn} {n:14s} " + " / ".join(f"{x:.0f} ({pc(x/y - 1)})" for x, y in zip(v, d)))
     print("\nOath bonus on one heal (no critical heal), by healing power: Holy Light | Flash of Light | Holy Shock")
     for hp in (300, 500, 715, 900):
-        base = [(b + x*hp)*1.12 for b, x in ((1580, 2.5/3.5), (308, 1.5/3.5), (320, 1.5/3.5))]
-        print(f"  {hp}: live +{400*1.12:.0f} | +{115*1.12:.0f} | +{229*1.12:.0f}; 30%: " + " | ".join(f"+{0.3*v:.0f}" for v in base)
+        base = [(b + x*hp)*1.12 for b, x in ((1580, 2.5/3.5), (308, 1.5/3.5), (B.HS_BASE, 1.5/3.5))]
+        print(f"  {hp}: live +{B.OATH_HL*1.12:.0f} | +{B.OATH_FOL*1.12:.0f} | +{B.OATH_HS*1.12:.0f}; 30%: " + " | ".join(f"+{0.3*v:.0f}" for v in base)
               + "; 20%: " + " | ".join(f"+{0.2*v:.0f}" for v in base))
 
 def build_hps(p, rev, bonus, T, hp=715):

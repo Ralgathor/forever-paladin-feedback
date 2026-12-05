@@ -2,7 +2,7 @@
 
 **Question.** Does the Paladin tank hold a boss and a group as well as the Warrior and the Druid?
 
-All values are threat each sec (TPS). The tanks are level 60 and the boss is level 63. The values come from a model and from wowsims. The proposed values include Righteous Fury +90% (C25). Part 9 compares C25 alone with the alternative C25a (+80%). Part 10 gives the inputs.
+All values are threat each sec (TPS). The tanks are level 60 and the boss is level 63. The values come from a model and from wowsims. Parts 1 to 11 use the values before the hotfixes of 4 December 2026. Their proposed values include Righteous Fury +90% (C25, withdrawn on 4 December). Part 9 compares C25 alone with the alternative C25a (+80%, adopted on 4 December). Part 10 gives the inputs. Part 12 gives the values after the hotfixes.
 
 The Warrior and Druid values use the development notes of 2 November 2026. Defensive Stance gives +80% threat (was +30%) and Defiance 7/13/20% (was 5/10/15%). Bear Form and Dire Bear Form give +115% (was +50%). The hotfix pushes of 4 November 2026 (113600 and 113605) have these values, and wowsims Forever master 9a8624af9 reads them from the game data. Thus the wowsims Warrior and Druid values are now native values, with no scaling. A test on the live realms must confirm them.
 
@@ -10,6 +10,7 @@ All tanks in wowsims have the full threat consumables of 17 November (part 6). S
 
 ## Short answer
 
+- **Hotfixes of 4 December 2026 (part 12).** Righteous Fury now gives +80% to all threat (C25a, adopted). Seal of Fury, Judgement of Fury and Holy Shield do 18% less damage. The Druid loses 22% threat. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat and 86% of the Druid threat. Parts 1 to 11 use the values before these hotfixes. Righteous Fury +90% (C25) is withdrawn.
 - **No. After the development notes of 2 November 2026, the Paladin tank has less threat than the Warrior and the Druid.** The notes give the Warrior ×1.44 and the Druid ×1.43 more threat. This replaces Blessing of Salvation (1 ÷ 0.7 = ×1.43). The Paladin received ×1.33 from Righteous Fury in the beta of 30 October, and no more on 2 November.
 - **With the same gear, the live Paladin has 70% of the Warrior threat** in the model. In wowsims, it has 76% of the Warrior and 54% of the Druid (master a0c26b1758, item pool tank sets of 29 November, full threat consumables). Before the notes, it had 101% and 108% of the Warrior.
 - **The Druid has 141% of the Warrior threat on one boss in wowsims.** Master 52471a100 (12 November) gives Lacerate 10/3 threat for each point of damage: Druid +43%. Master 129fcd89e (12 November evening) decreases the Hand of Justice and Ironfoe procs: Warrior −3%, Druid −1%. On 13 November, the new Warrior set had 5% less threat and took 9% less damage. On 15 November, new rage rules give the Warrior +3% and the Druid +7%, and the new Warrior set has 7% more threat. On 16 November, an open item search gives the Warrior set 10% more threat. On 17 November, the full threat consumables give the Druid 6% and the Warrior 3% more threat (part 6). On 18 November, the Warrior gains 1% from a new rage rule, and the new Druid set has 1% less threat. On 18 November evening, the same enchant rules give the Druid 4% and the Warrior 1% more threat. On 28 November, master dc09e002f0 gives the Warrior 5% less threat (Unbridled Wrath rule of 24 November). The new sets then give the Warrior 6% and the Druid 3% more threat. On 29 November, master a0c26b1758 gives the Warrior 1.6% less threat, and the Druid does not change. wowsims measured this rule in the game only on rank 2, at levels 38 to 50. Its own note says that the later ranks fit it only in part (part 6). On 11 November, the Druid had 99% of the Warrior.
@@ -765,3 +766,35 @@ C25a (+80%) gives 96–98% of the Warrior on one boss in the late raids in the m
 - **Burst threat (part 8).** `models/wowsims-b2/patches/burst-threat.patch` adds the threat recorder. `run.sh` gives the runs. The openers are sim rotations. A player can use a different opener.
 - **Groups model.** Trash has no Sunder Armor or Faerie Fire. Demoralizing Shout, Demoralizing Roar and tab targets are not in the model.
 - The earlier version of this tab (trees of 18 October) is in the history of the repository.
+
+## 12. Hotfixes of 4 December 2026
+
+Blizzard published a post with class changes on 4 December 2026 (Sources). On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with the Paladin, Druid and Rogue hotfixes (`models/wowsims-b2`). The runs use the item pool tank sets of 29 November, the full threat consumables, full buffs and one level 63 boss, 3 min. Logs: `checks_acf2abe6d_pool_full.log` and `checks_acf2abe6d_pool_surv_full.log`. The values before 4 December come from master `f6a0cf831` (`checks_f6a0cf831_pool_full_before_dec4.log`). On 4 December, a patch gave the first values (`patches/hotfix-dec4.patch`).
+
+**Changes in the game data of build 71309**
+
+- **Righteous Fury:** +80% to all threat (was +33%). This is the alternative C25a. The +90% for Holy threat does not change.
+- **Seal of Fury, Judgement of Fury and Holy Shield:** 18–19% less damage. Seal of Fury does 29 damage + 8.2% of spell power (was 35 + 10%). Holy Shield rank 4 does 181 damage (was 221). Seal of Fury converts 100% of its damage into an absorb (was 50%). Improved Righteous Fury gives 4/8/12% (was 3/6/9%).
+- **Druid:** Maul ×1.2 (was ×1.75). Lacerate weapon hit ×1.5 and bleed ×2.3 (was ×10/3), with 20% weapon damage for each stack (was 10%). Primal Bite ×2.1 (was ×3). Thick Hide and Natural Reaction also change: the Druid takes 2% less damage (318 → 312).
+- **Warrior:** no change in the post. Master `f6a0cf831` has a new Warrior rotation (Sunder Armor). Without the hotfixes, the Warrior gains 3.7% (1,921 → 1,992). The Paladin does not change (1,453), and the Druid loses 2% (2,699 → 2,644).
+
+**wowsims, master acf2abe6d0 (game build 71309), threat sets, one boss**
+
+| Case | Threat each sec | % of the Warrior | % of the Druid | Damage taken each sec |
+| --- | --- | --- | --- | --- |
+| Warrior | 1,992 | 100% | 96% | 305 |
+| Druid (before 4 December: 2,644) | 2,068 | 104% | 100% | 312 |
+| Paladin before 4 December (+33%) | 1,453 | 73% | 70% | 282 |
+| **Paladin, live of 4 December (+80%)** | **1,769** | **89%** | **86%** | **260** |
+| Paladin, live of 4 December and Redoubt (C-P1) | 1,824 | 92% | 88% | 232 |
+| Paladin, +90% (C25, withdrawn) | 1,867 | 94% | 90% | 260 |
+| Paladin, +90% and Redoubt (C-P1) | 1,925 | 97% | 93% | 232 |
+
+- **The gap decreases from 27 to 11 points against the Warrior.** Against the Druid, it decreases from 45 to 14 points. The Druid has 104% of the Warrior threat (before: 133%).
+- **The first estimate was near.** The estimate of 4 December gave the Paladin +22% and the Druid −22%. The game data gives +22% and −22%. The estimate gave 92% of the Warrior, because it used the Warrior value of 29 November (1,921). The patch of 4 December used −18% and gave 1,789 (90%).
+- **Why C25 is withdrawn.** C25a is now the live value. C25 adds only 5 points. Redoubt (C-P1) adds 3 points.
+- **Damage taken.** The live tank takes 8% less damage (282 → 260), not 13% as in the estimate. With Redoubt (C-P1), it takes 232. The Warrior takes 305. The crushing blows do not change (10.1%, Redoubt C-P1: 1.1%).
+- **Survival sets.** The live Paladin has 1,555 threat each sec: 96% of the Warrior (1,616) and 82% of the Druid (1,903). Before the hotfixes: 1,277 (79% and 52%).
+- **Groups.** On 3 enemies, the live Paladin has 2,676 threat each sec: 103% of the Warrior (2,602) and 124% of the Druid (2,166). On 5 enemies, it has 3,215.
+- **Burst threat.** Parts 7 and 8 use the values before the hotfixes. With the hotfixes, the live values of the burst runs increase by about 22% (patch of 4 December, default rotation: 1,452 → 1,788 each sec).
+- **Limits.** The sim uses the game data of build 71309. Players must confirm the Warrior and Druid values on the live realms (W28).

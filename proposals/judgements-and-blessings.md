@@ -12,7 +12,7 @@
 - **Change.** Judgement of the Crusader does not count against the one-Judgement limit. But it increases only the Holy damage of the Paladin who applies it.
 - **Precedent.** Improved Seal of the Crusader is now baseline.
 - **Tradeoff.** Other players who do Holy damage do not receive the bonus.
-- **For Protection.** A raid can need the one Judgement of the tank for Light or Wisdom. In the live version, the tank then loses Judgement of the Crusader. With Personal Judgement of the Crusader (C2), the tank keeps it and can also apply Light or Wisdom. Judgement of the Crusader gives a Protection Paladin about +72 TPS, and +103 TPS with Righteous Fury (C25) (see Analysis, Threat).
+- **For Protection.** A raid can need the one Judgement of the tank for Light or Wisdom. In the live version, the tank then loses Judgement of the Crusader. With Personal Judgement of the Crusader (C2), the tank keeps it and can also apply Light or Wisdom. Judgement of the Crusader gives a Protection Paladin about +72 TPS before the hotfixes of 4 December 2026, and about +97 TPS with the live Righteous Fury +80% (estimate, see Analysis, Threat).
 
 ## Alternatives to Personal Judgement of the Crusader (C2)
 
@@ -30,8 +30,7 @@
 ## Blessing of Light: removed in the live version
 
 - **Adopted.** The live version removes Blessing of Light and Greater Blessing of Light, as Blessing of Light removal (C3) asked. C3 is no longer a proposal.
-- **Oath of Light.** The live version adds Oath of Light, a Holy row 4 talent. It gives the Blessing of Light bonus (+400 Holy Light, +115 Flash of Light) and +229 Holy Shock, on one ally only.
-- **Oath of Light: a %.** Oath of Light (C-H8) gives 30% more healing to Holy Light, Flash of Light and Holy Shock on its target, in place of the flat values (see Holy). Healing Light keeps 4/8/12%.
+- **Oath of Light.** The live version adds Oath of Light, a Holy row 4 talent. It gave the Blessing of Light bonus (+400 Holy Light, +115 Flash of Light) and +229 Holy Shock, on one ally only. The hotfixes of 4 December 2026 increase these values by 50%: +600 / +175 / +345. Healing Light keeps 4/8/12%.
 
 ## C4. Hand of Sacrifice: a damage pool
 

@@ -181,6 +181,8 @@ def run_job(W, cache, job):
     title, tag, fixed, etext, grep = job
     b, cwd, test = TESTS[tag]
     env = fixed + env_list(etext)
+    if os.environ.get('HOTFIX_DEC4'):  # hotfixes of 4 December 2026 (patches/hotfix-dec4.patch)
+        env = env + [('HOTFIX_DEC4', os.environ['HOTFIX_DEC4'])]
     key = hashlib.sha1(json.dumps([bin_hash(b), ui_hash(W, cwd), cwd, test, env, grep]).encode()).hexdigest()[:16]
     f = os.path.join(cache, key + '.out')
     if os.path.exists(f):
