@@ -33,7 +33,7 @@ All runs: wowsims Forever spec presets (level 60 pre-raid blue gear from dungeon
 - **Holy Shock Retribution**: wowsims Holy Shock build, talents 05025210221001--0523330110130035, Holy Shock gear and APL. Base 784 DPS. Strength = 1. Hit is not capped for this build (the spell hit cap is higher).
 - **Protection, threat**: wowsims default Protection build, talents 050050002-05302102213301531-502, default gear, APL and healing model, Human. Base 1186 threat per sec. Strength = 1. Defensive stats are left out (dodge and parry lower the threat a little in the sim).
 - **Protection, survival**: same run, damage taken per sec (base 308). Each stat is converted to Stamina by effective health: 1% less damage taken has the same value as 1% more health (5451 health, 11 health for each Stamina). Stamina = 1. Crushing blows, block and avoidance are all in the sim result.
-- **Holy, healing**: wowsims Holy talents 55320015022101251-503020005001, Holy default gear, Flask of Distilled Wisdom, Human. Plan: Holy Light rank 9 with Divine Favor on cooldown, heals on self, no overhealing. Base 395 healing per sec; the mana runs out at 112 sec, so Intellect, MP5 and Spirit are strong. The critical heal value is the one in wowsims for the live version. Reference: spell damage and healing = 1.
+- **Holy, healing**: wowsims Holy talents 55320015022101251-503020005001, Holy default gear, Flask of Distilled Wisdom, Human. Plan: Holy Light rank 9 with Divine Favor on cooldown, heals on self, no overhealing. Base 395 healing per sec; the mana is empty at 112 sec, so Intellect, MP5 and Spirit are strong. The critical heal value is the one in wowsims for the live version. Reference: spell damage and healing = 1.
 
 ## Notes
 

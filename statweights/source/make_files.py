@@ -1,8 +1,9 @@
 """Turn the wowsims finite differences into Sixty Upgrades equivalency points (Forever units)."""
 import json, os, csv
 
-SRC = '/tmp/claude-0/zw'
-OUT = '/mnt/project-files/statweights'
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.environ.get('ZW_SRC', HERE)  # raw results of run.sh (ZW_OUT files)
+OUT = os.path.dirname(HERE)
 os.makedirs(OUT, exist_ok=True)
 
 # Size of one step in Sixty Upgrades units (Forever: hit, crit, haste, expertise, dodge, parry, block in %).
