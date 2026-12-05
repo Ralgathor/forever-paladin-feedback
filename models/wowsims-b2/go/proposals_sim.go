@@ -26,8 +26,10 @@ func proposeFlag(f string) bool {
 func hotfixDec4() bool { return os.Getenv("HOTFIX_DEC4") == "1" }
 
 func (paladin *Paladin) applySimProposals() {
-	rfBase := 1.33
-	if hotfixDec4() {
+	// The Righteous Fury threat of the game data: 33% before build 71309 (wowsims master a04bfc5175, 5 December
+	// 2026), 80% since. HOTFIX_DEC4 adds the +80% only on a commit that still has 33%.
+	rfBase := 1 + spellData.RighteousFury.Highest().EffectN(5).BasePoints/100
+	if hotfixDec4() && rfBase < 1.5 {
 		rfBase = 1.80
 		paladin.PseudoStats.ThreatMultiplier *= 1.80 / 1.33
 		paladin.AddStaticMod(core.SpellModConfig{

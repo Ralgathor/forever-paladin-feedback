@@ -304,8 +304,8 @@ Blizzard published a class tuning post on 4 December 2026 (Sources). The Druid, 
 
 **Changes in the model**
 
-- **Holy Shock:** base healing +20%. The model applies the +20% to the base value only (320 → 384), not to the healing power part (Open items).
-- **Oath of Light:** about +50%. Holy Light +600, Flash of Light +172.5, Holy Shock +343.5 on the Oath target (was +400 / +115 / +229). At 715 healing power, this is +29% / +28% / +50%. At 900, it is +27% / +25% / +45%.
+- **Holy Shock:** base healing +20%. The game data of build 71309 applies the +20% to the base value only (320 → 384), not to the healing power part. The model uses the same rule.
+- **Oath of Light:** +50%. Holy Light +600, Flash of Light +175, Holy Shock +345 on the Oath target (was +400 / +115 / +229, game data of build 71309). The model uses +172.5 and +343.5, the first estimate from the post. The difference is less than 1 point. At 715 healing power, this is +29% / +28% / +50%. At 900, it is +27% / +25% / +45%.
 
 **Healing model, against the Druid, raid | one tank, 3 / 5 / 10 min**
 
@@ -329,5 +329,5 @@ Blizzard published a class tuning post on 4 December 2026 (Sources). The Druid, 
 - **All Holy proposals.** The one-tank lead is 12–15% at 715 healing power and 14–18% at 900 (before: 14–17% and 18–22% with C-H8). This is below the 20% limit (W31).
 - **Recovery after a large hit (175%, all cooldowns).** The live Paladin is 2% above the Druid after 3 sec (before: 8% below), and 0% after 6 sec. With short cooldowns only, it is 24% above.
 - **Maximum.** The raw healing each sec for 30 sec on one tank is 1,478 (before: 1,368, Druid: 1,312).
-- **PvP.** The Paladin can put the Oath on itself. Holy Shock then heals 344 more, and Holy Light 600 more. The instant self-heal increases. Monitor it with W17.
+- **PvP.** The Paladin can put the Oath on itself. Holy Shock then heals 345 more, and Holy Light 600 more. The instant self-heal increases. Monitor it with W17.
 - **Limits.** The post gives "approximately 50%". The model uses ×1.5 on the flat values. Part 10 (item pool sets) uses the values before the hotfixes.

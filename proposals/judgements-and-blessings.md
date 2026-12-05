@@ -30,7 +30,7 @@
 ## Blessing of Light: removed in the live version
 
 - **Adopted.** The live version removes Blessing of Light and Greater Blessing of Light, as Blessing of Light removal (C3) asked. C3 is no longer a proposal.
-- **Oath of Light.** The live version adds Oath of Light, a Holy row 4 talent. It gave the Blessing of Light bonus (+400 Holy Light, +115 Flash of Light) and +229 Holy Shock, on one ally only. The hotfixes of 4 December 2026 increase these values by about 50%: +600 / +173 / +344. Healing Light keeps 4/8/12%.
+- **Oath of Light.** The live version adds Oath of Light, a Holy row 4 talent. It gave the Blessing of Light bonus (+400 Holy Light, +115 Flash of Light) and +229 Holy Shock, on one ally only. The hotfixes of 4 December 2026 increase these values by 50%: +600 / +175 / +345. Healing Light keeps 4/8/12%.
 
 ## C4. Hand of Sacrifice: a damage pool
 
