@@ -2,7 +2,7 @@
 
 The analysis examined these ideas and rejected them. They are not proposals.
 
-## Withdrawn on 4 December 2026: the class tuning of 4 December
+## Withdrawn on 4 December 2026: the class changes of 4 December
 
 | Earlier proposal (ID) | Why it was withdrawn |
 | --- | --- |

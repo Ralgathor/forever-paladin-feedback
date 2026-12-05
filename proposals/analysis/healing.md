@@ -300,7 +300,7 @@ This part gives each healer a set from the level 60 item pool, with the same rul
 
 ## 11. Hotfixes of 4 December 2026
 
-Blizzard published a class tuning post on 4 December 2026 (Sources). The Druid, Shaman and Priest healers do not change. Script: `models/beta-30-oct/tuning_dec4.py`. The other scripts of `models/beta-30-oct` give the new values with `TUNING=dec4`.
+Blizzard published a post with class changes on 4 December 2026 (Sources). The Druid, Shaman and Priest healers do not change. Script: `models/beta-30-oct/tuning_dec4.py`. The other scripts of `models/beta-30-oct` give the new values with `TUNING=dec4`.
 
 **Changes in the model**
 

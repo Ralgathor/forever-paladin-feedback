@@ -1,8 +1,8 @@
 # Beta test results
 
-## Class tuning of 4 and 7 December 2026
+## Class changes of 4 and 7 December 2026
 
-Blizzard published a class tuning post on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more tuning comes when players have better gear. On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with these hotfixes. The tank and damage values below come from this commit. The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
+Blizzard published a post with class changes on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more changes come when players have better gear. On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with these hotfixes. The tank and damage values below come from this commit. The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
 
 | Change | Before | Result |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ Blizzard published a class tuning post on 4 December 2026 ([Blizzard forums](htt
 | Shadow Priest, Elemental and Enhancement Shaman: more damage | — | Not in the pure average of this document |
 | Warrior | — | No change |
 
-### Model results after the tuning of 4 December
+### Model results after the hotfixes of 4 December
 
 | Case | Before 4 December | After 4 December |
 | --- | --- | --- |

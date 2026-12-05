@@ -769,7 +769,7 @@ C25a (+80%) gives 96–98% of the Warrior on one boss in the late raids in the m
 
 ## 12. Hotfixes of 4 December 2026
 
-Blizzard published a class tuning post on 4 December 2026 (Sources). On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with the Paladin, Druid and Rogue hotfixes (`models/wowsims-b2`). The runs use the item pool tank sets of 29 November, the full threat consumables, full buffs and one level 63 boss, 3 min. Logs: `checks_acf2abe6d_pool_full.log` and `checks_acf2abe6d_pool_surv_full.log`. The values before 4 December come from master `f6a0cf831` (`checks_f6a0cf831_pool_full_before_dec4.log`). On 4 December, a patch gave the first values (`patches/hotfix-dec4.patch`).
+Blizzard published a post with class changes on 4 December 2026 (Sources). On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with the Paladin, Druid and Rogue hotfixes (`models/wowsims-b2`). The runs use the item pool tank sets of 29 November, the full threat consumables, full buffs and one level 63 boss, 3 min. Logs: `checks_acf2abe6d_pool_full.log` and `checks_acf2abe6d_pool_surv_full.log`. The values before 4 December come from master `f6a0cf831` (`checks_f6a0cf831_pool_full_before_dec4.log`). On 4 December, a patch gave the first values (`patches/hotfix-dec4.patch`).
 
 **Changes in the game data of build 71309**
 
