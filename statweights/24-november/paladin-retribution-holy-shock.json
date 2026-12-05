@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "name": "Holy Shock Ret DPS (Forever live)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 1.02,
+        "intellect": 1.18,
+        "attackPower": 0.41,
+        "spellDamage": 1.67,
+        "holyDamage": 1.44,
+        "hit": 31.82,
+        "crit": 22.55,
+        "haste": 14.88,
+        "expertise": 18.82,
+        "dps": 5.4
+      }
+    }
+  ]
+}

@@ -16,6 +16,7 @@ This project gives player feedback for the Paladin in **World of Warcraft: Forev
 - **Analysis:** crushing blows, threat (with burst threat at the pull), PvP burst, mana, healing, damage, builds and tree balance, each with its model and limits.
 - **Builds:** the main builds for each spec and role (raid, dungeon, PvP), with calculator version 6 codes (Analysis, Builds).
 - **Best builds, gear and stat weights:** the best build and stat weights of each spec in wowsims Forever, and a talent order to level up ([builds](builds/README.md)). This folder uses the live trees and the proposed trees of calculator version 6.
+- **Stat weights for Sixty Upgrades:** EP lists for the live talents of each spec, with import links and JSON files ([statweights](statweights/README.md)). wowsims Forever of 5 December 2026, game build 1.60.1.71309 with the class hotfixes of 4 December.
 
 ## IDs
 

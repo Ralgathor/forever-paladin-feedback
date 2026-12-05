@@ -1,0 +1,22 @@
+{
+  "points": [
+    {
+      "name": "Prot Paladin survival (Forever live)",
+      "stats": {
+        "strength": 0.02,
+        "agility": 0.51,
+        "stamina": 1.0,
+        "hit": 0.39,
+        "crit": 0.21,
+        "haste": 0.83,
+        "expertise": 2.83,
+        "armor": 0.04,
+        "defense": 1.13,
+        "dodge": 7.48,
+        "parry": 7.42,
+        "block": 0.61,
+        "blockValue": 0.49
+      }
+    }
+  ]
+}

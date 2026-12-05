@@ -1,0 +1,22 @@
+{
+  "points": [
+    {
+      "name": "Prot Paladin survival (Forever 4 Dec)",
+      "stats": {
+        "strength": 0.02,
+        "agility": 0.46,
+        "stamina": 1.0,
+        "hit": 0.56,
+        "crit": 0.31,
+        "haste": 0.8,
+        "expertise": 2.75,
+        "armor": 0.04,
+        "defense": 1.01,
+        "dodge": 6.62,
+        "parry": 6.64,
+        "block": 0.46,
+        "blockValue": 0.46
+      }
+    }
+  ]
+}

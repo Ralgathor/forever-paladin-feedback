@@ -1,0 +1,15 @@
+{
+  "points": [
+    {
+      "name": "Holy Paladin healing (Forever live)",
+      "stats": {
+        "intellect": 3.15,
+        "spirit": 1.92,
+        "spellDamage": 1.0,
+        "mp5": 4.22,
+        "crit": 34.65,
+        "haste": 3.55
+      }
+    }
+  ]
+}

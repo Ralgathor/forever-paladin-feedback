@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "name": "Ret Paladin DPS (Forever live)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.68,
+        "intellect": 0.58,
+        "attackPower": 0.41,
+        "spellDamage": 0.78,
+        "holyDamage": 0.64,
+        "hit": 19.14,
+        "crit": 13.28,
+        "haste": 12.17,
+        "expertise": 20.31,
+        "dps": 5.87
+      }
+    }
+  ]
+}

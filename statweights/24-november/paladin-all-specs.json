@@ -1,0 +1,81 @@
+{
+  "points": [
+    {
+      "name": "Ret Paladin DPS (Forever live)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.68,
+        "intellect": 0.58,
+        "attackPower": 0.41,
+        "spellDamage": 0.78,
+        "holyDamage": 0.64,
+        "hit": 19.14,
+        "crit": 13.28,
+        "haste": 12.17,
+        "expertise": 20.31,
+        "dps": 5.87
+      }
+    },
+    {
+      "name": "Holy Shock Ret DPS (Forever live)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 1.02,
+        "intellect": 1.18,
+        "attackPower": 0.41,
+        "spellDamage": 1.67,
+        "holyDamage": 1.44,
+        "hit": 31.82,
+        "crit": 22.55,
+        "haste": 14.88,
+        "expertise": 18.82,
+        "dps": 5.4
+      }
+    },
+    {
+      "name": "Prot Paladin threat (Forever live)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.71,
+        "attackPower": 0.41,
+        "spellDamage": 2.18,
+        "holyDamage": 2.18,
+        "hit": 47.22,
+        "crit": 22.56,
+        "haste": 14.76,
+        "expertise": 47.0,
+        "dps": 5.77,
+        "block": 8.33
+      }
+    },
+    {
+      "name": "Prot Paladin survival (Forever live)",
+      "stats": {
+        "strength": 0.02,
+        "agility": 0.51,
+        "stamina": 1.0,
+        "hit": 0.39,
+        "crit": 0.21,
+        "haste": 0.83,
+        "expertise": 2.83,
+        "armor": 0.04,
+        "defense": 1.13,
+        "dodge": 7.48,
+        "parry": 7.42,
+        "block": 0.61,
+        "blockValue": 0.49
+      }
+    },
+    {
+      "name": "Holy Paladin healing (Forever live)",
+      "stats": {
+        "intellect": 3.15,
+        "spirit": 1.92,
+        "spellDamage": 1.0,
+        "mp5": 4.22,
+        "crit": 34.65,
+        "haste": 3.55
+      }
+    }
+  ]
+}
