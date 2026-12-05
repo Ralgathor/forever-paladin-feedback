@@ -18,7 +18,7 @@ The weights of 24 November 2026 (wowsims commit 23dd537, client build 1.60.1.707
 | Protection, survival | `paladin-protection-survival.json` | [link](https://sixtyupgrades.com/forever/ep/import?name=Prot+Paladin+survival+%28Forever+4+Dec%29&strength=0.02&agility=0.46&stamina=1.0&hit=0.56&crit=0.31&haste=0.8&expertise=2.75&armor=0.04&defense=1.01&dodge=6.62&parry=6.64&block=0.46&blockValue=0.46) |
 | Holy, healing | `paladin-holy.json` | [link](https://sixtyupgrades.com/forever/ep/import?name=Holy+Paladin+healing+%28Forever+4+Dec%29&intellect=4.21&spirit=2.59&spellDamage=1.0&mp5=5.68&crit=45.74&haste=4.19) |
 
-`paladin-statweights.csv` has all weights in one table, to read or compare.
+`paladin-statweights.csv` has all weights in one table, to read or compare. [stat-weights.md](stat-weights.md) gives the same weights as a plain table, with no import links.
 
 ## Units
 
