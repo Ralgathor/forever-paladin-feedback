@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "name": "Holy Shock Ret DPS (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.76,
+        "intellect": 0.68,
+        "attackPower": 0.41,
+        "spellDamage": 0.92,
+        "holyDamage": 0.77,
+        "hit": 28.61,
+        "crit": 16.84,
+        "haste": 9.08,
+        "expertise": 19.88,
+        "dps": 5.84
+      }
+    }
+  ]
+}

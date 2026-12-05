@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "name": "Prot Paladin threat (Forever live)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.71,
+        "attackPower": 0.41,
+        "spellDamage": 2.18,
+        "holyDamage": 2.18,
+        "hit": 47.22,
+        "crit": 22.56,
+        "haste": 14.76,
+        "expertise": 47.0,
+        "dps": 5.77,
+        "block": 8.33
+      }
+    }
+  ]
+}

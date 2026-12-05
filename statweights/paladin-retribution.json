@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "name": "Ret Paladin DPS (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.78,
+        "intellect": 0.62,
+        "attackPower": 0.41,
+        "spellDamage": 0.8,
+        "holyDamage": 0.65,
+        "hit": 16.91,
+        "crit": 15.71,
+        "haste": 9.47,
+        "expertise": 22.46,
+        "dps": 5.83
+      }
+    }
+  ]
+}

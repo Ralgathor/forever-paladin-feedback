@@ -1,0 +1,15 @@
+{
+  "points": [
+    {
+      "name": "Holy Paladin healing (Forever 4 Dec)",
+      "stats": {
+        "intellect": 4.21,
+        "spirit": 2.59,
+        "spellDamage": 1.0,
+        "mp5": 5.68,
+        "crit": 45.74,
+        "haste": 4.19
+      }
+    }
+  ]
+}

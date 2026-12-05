@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "ret": {
+   "base": 974.3511702158459,
+   "hit_above": 3.73,
+   "exp_above": 22.0
+  },
+  "shock": {
+   "base": 944.4631954925461,
+   "hit_above": 4.6,
+   "exp_above": 19.91
+  },
+  "prot": {
+   "tps": 1434.4108468278,
+   "dtps": 290.68191697470644,
+   "health": 7276,
+   "hp_per_sta": 16.5,
+   "hit_above": 39.58
+  },
+  "holy": {
+   "hps": 519.9147400997356,
+   "oom": 112.68483000018229,
+   "healing_vs_sd": 1.0
+  }
+ },
+ "links": {
+  "ret": "https://sixtyupgrades.com/forever/ep/import?name=Ret+Paladin+DPS+%28Forever+4+Dec%29&strength=1.0&agility=0.78&intellect=0.62&attackPower=0.41&spellDamage=0.8&holyDamage=0.65&hit=16.91&crit=15.71&haste=9.47&expertise=22.46&dps=5.83",
+  "shock": "https://sixtyupgrades.com/forever/ep/import?name=Holy+Shock+Ret+DPS+%28Forever+4+Dec%29&strength=1.0&agility=0.76&intellect=0.68&attackPower=0.41&spellDamage=0.92&holyDamage=0.77&hit=28.61&crit=16.84&haste=9.08&expertise=19.88&dps=5.84",
+  "prot_threat": "https://sixtyupgrades.com/forever/ep/import?name=Prot+Paladin+threat+%28Forever+4+Dec%29&strength=1.0&agility=0.65&attackPower=0.41&spellDamage=1.98&holyDamage=1.98&hit=42.9&crit=22.35&haste=10.16&expertise=42.9&dps=5.77&block=7.69",
+  "prot_survival": "https://sixtyupgrades.com/forever/ep/import?name=Prot+Paladin+survival+%28Forever+4+Dec%29&strength=0.02&agility=0.46&stamina=1.0&hit=0.56&crit=0.31&haste=0.8&expertise=2.75&armor=0.04&defense=1.01&dodge=6.62&parry=6.64&block=0.46&blockValue=0.46",
+  "holy": "https://sixtyupgrades.com/forever/ep/import?name=Holy+Paladin+healing+%28Forever+4+Dec%29&intellect=4.21&spirit=2.59&spellDamage=1.0&mp5=5.68&crit=45.74&haste=4.19"
+ }
+}
