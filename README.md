@@ -13,7 +13,7 @@ This project gives player feedback for the Paladin in **World of Warcraft: Forev
 ## Contents
 
 - **Proposals:** 15 changes and 1 move for the live trees. 3 changes are baseline spell changes (C2, C4, C5). Shoulder the Burden (C-P5) is a new baseline spell. 11 changes are talent changes (C-H1, C-H7, C-H9, C-H10, C-H11, C-P1, C-P7, C-P11, C-P13, C-P14, C-R3). Sealed Strike (C-H11), Devoted Sacrifice (C-P11) and Reach of Law (C-P7) are new talents. One move: Stoicism to row 4, column 4 (M-P2).
-- **Adopted proposals:** the live version adopts 7 earlier proposals: C3, the C-H1 move, the C-P5 removal, C-R1, M-H5 and M-R1 (4 November 2026), and Righteous Fury +80% (C25a, hotfixes of 4 December 2026). It also makes 22 other proposals unnecessary ([Withdrawn ideas](proposals/withdrawn-ideas.md)).
+- **Adopted proposals:** the live version adopts 7 earlier proposals. The live version of 4 November 2026 adopts C3, the C-H1 move, the C-P5 removal, C-R1, M-H5 and M-R1. The hotfixes of 4 December 2026 adopt Righteous Fury +80% (C25a). It also makes 22 other proposals unnecessary ([Withdrawn ideas](proposals/withdrawn-ideas.md)).
 - **Talent calculator:** you can try the proposals and compare them with the live trees.
 - **Analysis:** crushing blows, threat (with burst threat at the pull), PvP burst, mana, healing, damage, builds and tree balance, each with its model and limits.
 - **Builds:** the main builds for each spec and role (raid, dungeon, PvP), with calculator version 6 codes (Analysis, Builds).
