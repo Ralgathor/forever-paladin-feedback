@@ -30,7 +30,7 @@ Blizzard published a post with class changes on 4 December 2026 ([Blizzard forum
 | Holy, raid, against the Druid (175%) | 40–43% below | 40–43% below (C-H1 and C-H7: 8–14% below) |
 | Holy, recovery after a large hit, 3 sec (175%) | 8% below the Druid | 2% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,368 | 1,478 (Druid: 1,312) |
-| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 97% (942 against 973). wowsims has the Hunter and Rogue changes (W15) |
+| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 96% (940 against 977, wowsims master 9d41fb062c of 8 December). wowsims has the Hunter and Rogue changes (W15) |
 
 - **Protection.** The tank gap (W28) decreases from 27 to 11 points against the Warrior. The Druid now has 104% of the Warrior threat. The wowsims master of 4 December also has a new Warrior rotation: +3.7% before the hotfixes.
 - **Holy.** At 715 healing power, the live Oath of Light now gives about +30% on Holy Light and Flash of Light, and +50% on Holy Shock.
