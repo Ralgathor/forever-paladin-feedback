@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "name": "Prot Paladin threat BiS (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.63,
+        "attackPower": 0.45,
+        "spellDamage": 1.95,
+        "holyDamage": 1.95,
+        "hit": 43.74,
+        "crit": 22.01,
+        "haste": 13.83,
+        "expertise": 44.32,
+        "dps": 5.82,
+        "block": 6.79
+      }
+    }
+  ]
+}

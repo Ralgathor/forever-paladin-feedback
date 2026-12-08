@@ -57,6 +57,18 @@ points['prot_survival'] = {'name': 'Prot Paladin survival (Forever 4 Dec)',
 meta['prot'] = dict(tps=d['base']['tps'], dtps=dt, health=hp, hp_per_sta=hps,
                     hit_above=round(t['hit_above'] / t['strength'], 2))
 
+# Protection with the wowsims Balanced BiS default of 7 December 2026 (harder raid boss, shared tank healing model).
+d = load('prot_bis'); t = per_unit(d, 'tps')
+points['prot_bis_threat'] = {'name': 'Prot Paladin threat BiS (Forever 4 Dec)',
+                             'stats': clean(t, 'strength', keep=['strength', 'agility', 'attackPower', 'spellDamage', 'holyDamage', 'hit', 'crit', 'haste', 'expertise', 'dps', 'block'])}
+dt = d['base']['dtps']; hp = d['health']; hps = d['hp_per_sta']
+surv = {k: (-r['dtps'] / STEP[k] / dt) / (hps / hp) for k, r in d['rows'].items()}
+surv['stamina'] = 1.0
+points['prot_bis_survival'] = {'name': 'Prot Paladin survival BiS (Forever 4 Dec)',
+                               'stats': clean(surv, 'stamina', keep=['stamina', 'agility', 'strength', 'armor', 'defense', 'dodge', 'parry', 'block', 'blockValue', 'hit', 'expertise', 'crit', 'haste'])}
+meta['prot_bis'] = dict(tps=d['base']['tps'], dtps=dt, health=hp, hp_per_sta=hps,
+                        hit_above=round(t['hit_above'] / t['strength'], 2), exp_above=round(t['expertise_above'] / t['strength'], 2))
+
 # Holy: healing per sec. +1 "damage and healing" = +1 healing power, so spellDamage carries the healing value.
 d = load('holy'); h = per_unit(d, 'hps')
 hp_w = {k: v for k, v in h.items() if k != 'healing'}
@@ -64,7 +76,8 @@ points['holy'] = {'name': 'Holy Paladin healing (Forever 4 Dec)', 'stats': clean
 meta['holy'] = dict(hps=d['base']['hps'], oom=d['base']['oom'], healing_vs_sd=round(h['healing'] / h['spellDamage'], 3))
 
 FILES = {'ret': 'retribution', 'shock': 'retribution-holy-shock', 'prot_threat': 'protection-threat',
-         'prot_survival': 'protection-survival', 'holy': 'holy'}
+         'prot_survival': 'protection-survival', 'prot_bis_threat': 'protection-bis-threat',
+         'prot_bis_survival': 'protection-bis-survival', 'holy': 'holy'}
 for k, f in FILES.items():
     json.dump({'points': [points[k]]}, open(f'{OUT}/paladin-{f}.json', 'w'), indent=2)
 json.dump({'points': [points[k] for k in FILES]}, open(f'{OUT}/paladin-all-specs.json', 'w'), indent=2)
