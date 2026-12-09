@@ -1,0 +1,114 @@
+{
+  "points": [
+    {
+      "name": "Ret Paladin DPS (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.78,
+        "intellect": 0.62,
+        "attackPower": 0.41,
+        "spellDamage": 0.8,
+        "holyDamage": 0.65,
+        "hit": 16.91,
+        "crit": 15.71,
+        "haste": 9.47,
+        "expertise": 22.46,
+        "dps": 5.83
+      }
+    },
+    {
+      "name": "Holy Shock Ret DPS (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.76,
+        "intellect": 0.68,
+        "attackPower": 0.41,
+        "spellDamage": 0.92,
+        "holyDamage": 0.77,
+        "hit": 28.61,
+        "crit": 16.84,
+        "haste": 9.08,
+        "expertise": 19.88,
+        "dps": 5.84
+      }
+    },
+    {
+      "name": "Prot Paladin threat (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.65,
+        "attackPower": 0.41,
+        "spellDamage": 1.98,
+        "holyDamage": 1.98,
+        "hit": 42.9,
+        "crit": 22.35,
+        "haste": 10.16,
+        "expertise": 42.9,
+        "dps": 5.77,
+        "block": 7.69
+      }
+    },
+    {
+      "name": "Prot Paladin survival (Forever 4 Dec)",
+      "stats": {
+        "strength": 0.02,
+        "agility": 0.46,
+        "stamina": 1.0,
+        "hit": 0.56,
+        "crit": 0.31,
+        "haste": 0.8,
+        "expertise": 2.75,
+        "armor": 0.04,
+        "defense": 1.01,
+        "dodge": 6.62,
+        "parry": 6.64,
+        "block": 0.46,
+        "blockValue": 0.46
+      }
+    },
+    {
+      "name": "Prot Paladin threat BiS (Forever 4 Dec)",
+      "stats": {
+        "strength": 1.0,
+        "agility": 0.63,
+        "attackPower": 0.45,
+        "spellDamage": 1.95,
+        "holyDamage": 1.95,
+        "hit": 43.74,
+        "crit": 22.01,
+        "haste": 13.83,
+        "expertise": 44.32,
+        "dps": 5.82,
+        "block": 6.79
+      }
+    },
+    {
+      "name": "Prot Paladin survival BiS (Forever 4 Dec)",
+      "stats": {
+        "agility": 0.48,
+        "stamina": 1.0,
+        "hit": 0.23,
+        "crit": 0.18,
+        "haste": 0.18,
+        "expertise": 2.55,
+        "armor": 0.04,
+        "defense": 1.05,
+        "dodge": 7.0,
+        "parry": 6.97,
+        "block": 0.22,
+        "blockValue": 0.19
+      }
+    },
+    {
+      "name": "Holy Paladin healing (Forever 4 Dec)",
+      "stats": {
+        "intellect": 4.21,
+        "spirit": 2.59,
+        "spellDamage": 1.0,
+        "mp5": 5.68,
+        "crit": 45.74,
+        "haste": 4.19
+      }
+    }
+  ]
+}

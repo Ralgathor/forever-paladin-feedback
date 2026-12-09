@@ -2,6 +2,8 @@
 
 This folder gives the best build and the stat weights of each spec. It uses the live trees and the proposed trees of calculator version 6. It also gives a talent order to level up. This folder is a reference. It does not change a proposal.
 
+For EP lists to import in Sixty Upgrades (live talents, game build 1.60.1.71309 with the class hotfixes of 4 December 2026), see [statweights](../statweights/README.md).
+
 | Spec | File | Best proposed build | Best live build |
 | --- | --- | --- | --- |
 | Holy (healer) | [holy.md](holy.md) | HB2, 31/12/8: [`v6p50320115202101251-50122000000000002-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p50320115202101251-50122000000000002-0503) | HB1, 38/5/8: [`b250325115202121251-5-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b250325115202121251-5-0503) |

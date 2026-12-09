@@ -1,0 +1,21 @@
+stat,Ret Paladin DPS (Forever live),Holy Shock Ret DPS (Forever live),Prot Paladin threat (Forever live),Prot Paladin survival (Forever live),Holy Paladin healing (Forever live)
+strength,1.0,1.0,1.0,0.02,
+agility,0.68,1.02,0.71,0.51,
+stamina,,,,1.0,
+intellect,0.58,1.18,,,3.15
+spirit,,,,,1.92
+attackPower,0.41,0.41,0.41,,
+spellDamage,0.78,1.67,2.18,,1.0
+holyDamage,0.64,1.44,2.18,,
+mp5,,,,,4.22
+hit,19.14,31.82,47.22,0.39,
+crit,13.28,22.55,22.56,0.21,34.65
+haste,12.17,14.88,14.76,0.83,3.55
+expertise,20.31,18.82,47.0,2.83,
+dps,5.87,5.4,5.77,,
+armor,,,,0.04,
+defense,,,,1.13,
+dodge,,,,7.48,
+parry,,,,7.42,
+block,,,8.33,0.61,
+blockValue,,,,0.49,

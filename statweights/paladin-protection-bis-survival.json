@@ -1,0 +1,21 @@
+{
+  "points": [
+    {
+      "name": "Prot Paladin survival BiS (Forever 4 Dec)",
+      "stats": {
+        "agility": 0.48,
+        "stamina": 1.0,
+        "hit": 0.23,
+        "crit": 0.18,
+        "haste": 0.18,
+        "expertise": 2.55,
+        "armor": 0.04,
+        "defense": 1.05,
+        "dodge": 7.0,
+        "parry": 6.97,
+        "block": 0.22,
+        "blockValue": 0.19
+      }
+    }
+  ]
+}
