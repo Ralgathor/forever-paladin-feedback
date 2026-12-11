@@ -26,6 +26,7 @@ if os.environ.get('SEED'): items=[{'id':x['id']} if x.get('id') else {} for x in
 items=[x if x.get('id') and x['id'] in by and pre_raid(by[x['id']]) else {} for x in items]
 for k in range(17):
     if items[k].get('id') and lim_clash([x.get('id') for x in items[:k]]+[0]*(17-k),k,items[k]['id']): items[k]={}
+if items[15].get('id') and items[15].get('id')==items[14].get('id') and by[items[15]['id']].get('unique'): items[15]={}  # one unique item in two hands
 log=open(f'/tmp/ms/log_{spec}.txt','w')
 def P(*a):
     print(*a); print(*a,file=log); log.flush()
@@ -57,6 +58,7 @@ for s in range(17):
             if s in (11,13) and items[s-1].get('id')==i: continue
             if s in (10,12) and items[s+1].get('id')==i: continue
             if lim_clash([x.get('id') for x in items],s,i): continue
+            if s==15 and items[14].get('id')==i and by[i].get('unique'): continue
             items[s]={'id':i}; break
 def val(it,iters=1000): return run([{'spec':spec,'items':it,'iters':iters}])[0]['dps']
 best=val(items); P('start',round(best,1))
@@ -69,7 +71,7 @@ for p in range(3):
         for i in cand[s]:
             if i==items[s].get('id'): continue
             if other is not None and items[other].get('id')==i: continue
-            if s==14 and dual and items[15].get('id')==i and by[i].get('unique'): continue
+            if s in (14,15) and dual and items[29-s].get('id')==i and by[i].get('unique'): continue  # 11 December 2026: both hands (two Felstriker before)
             if lim_clash([x.get('id') for x in items],s,i): continue
             t=[dict(x) for x in items]; t[s]={'id':i}; jobs.append({'spec':spec,'items':t,'iters':1000}); ids.append(i)
         if not jobs: continue

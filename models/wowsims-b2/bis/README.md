@@ -8,8 +8,8 @@ All runs use wowsims Forever master commit `694f13b39` (10 December 2026). This 
 
 The item pool sets of 28 and 29 November have pieces of the crafted class sets of Forever (Justice, Glory, Grovekeeper, Manaflare, Demonheart). These pieces break the pool rule "no raid source":
 
-- The recipes need Malleable Essence of Nature. Players disenchant raid gear for this material (Icy Veins datamine, wowhead).
-- All 72 crafted pieces are in one equip limit group (limitCategory 708). At the start of Forever, a player can wear 1 piece. The Guardians of Hyjal reputation increases the limit to 2. The old sets have 2 to 4 pieces.
+- The recipes need Malleable Essence of Nature. Players disenchant raid gear for this material (beta datamine of Icy Veins, and raid guides of 10 December).
+- All 72 crafted pieces are in one equip limit group (limitCategory 708, wowsims data). The datamine gives a limit of 1 piece at the start of Forever, and 2 with the Guardians of Hyjal reputation. The old sets have 2 to 4 pieces.
 - The old Retribution and Shockadin sets have two Initiate's Signets. The signets are in one equip limit group (710).
 
 ## Rules
@@ -44,7 +44,10 @@ The enchants and consumables do not change: `../tank_gear/enchants_*.json` and `
 1. `../round/setup.sh <clone> 694f13b39`.
 2. Pre-raid: the searches of `../round/searches.sh` (full mode, `SCREEN=250`), from the sets of 28 and 29 November. Each set first drops the items outside the pool. The open search (`search_open.py`) puts the pool item with the best tank stat sum in each empty slot. The damage search (`main.py`) fills each empty slot with the best item of the stat values. Then the tank set bonus search runs. A set bonus goes in only with a score 0.5% better. The Shockadin set (SB1) keeps its items: only the second Initiate's Signet changes (Songstone of Ironforge).
 3. Raid: the same searches with `POOL=raid`, from the pre-raid sets. No Shockadin raid set.
-4. Final values: `enchants_consumables.py` and `solo.py` (damage, 10,000 iterations, 2 min), the tank tests with `FEEDBACK_DUR=180` and the full threat consumables. `zzlink` and `zzsets` make the links. `make_pages.py` writes the pages.
+4. `drive.sh <copy of models/wowsims-b2> <preraid|raid> [tank,shock,dps]` runs the searches of steps 2 and 3 in a copy of this folder. The Shockadin step of `drive.sh` runs a full open search: do not use it for SB1 (step 2).
+5. Final values (`finals.sh <copy> [shock]`): `enchants_consumables.py` and `solo.py` (damage, 10,000 iterations, 2 min), the tank tests with `FEEDBACK_DUR=180` and the full threat consumables. `zzlink` and `zzsets` make the links. `make_pages.py` writes the pages.
+
+The damage search does not put one unique item in both hands (11 December 2026). Before, the Combat Rogue sets of 18 November and later had two Felstriker. The pre-raid Rogue set now has Felstriker and Bonescraper.
 
 The logs are in `preraid/logs/` and `raid/logs/`. The links are in `*/dps_links.json` and `*/tank_links.json`.
 
@@ -53,11 +56,11 @@ The logs are in `preraid/logs/` and `raid/logs/`. The links are in `*/dps_links.
 | Spec | Pre-raid BiS | Raid BiS | Raid against pre-raid |
 | --- | --- | --- | --- |
 | Fury Warrior | 967.7 | 1,030.1 | +6.4% |
-| Combat Rogue | 1,111.0 | 1,158.8 | +4.3% |
+| Combat Rogue | 1,115.3 | 1,158.8 | +3.9% |
 | Hunter | 843.2 | 910.6 | +8.0% |
 | Fire Mage | 926.3 | 1,013.4 | +9.4% |
 | Demonology Warlock | 999.2 | 1,075.7 | +7.7% |
-| Pure average | 969.5 | 1,037.7 | +7.0% |
+| Pure average | 970.3 | 1,037.7 | +6.9% |
 | Retribution (live) | 927.2 (95.6%) | 997.6 (96.1%) | +7.6% |
 | Shockadin (SB1, 3 min) | 849.5 | – | |
 
@@ -77,7 +80,7 @@ The raid search of the Rogue keeps many pre-raid items (average item level 61.0,
 - **Pre-raid.** The live Paladin has 89.9% of the Warrior threat and 89.3% of the Druid threat.
 - **Raid.** The live Paladin has 76.8% of the Warrior threat and 72.5% of the Druid threat. The Paladin raid set has 4 pieces of Justice Battleplate. It takes 24% less damage than the pre-raid set, but its threat does not increase. The Warrior gains 16% threat and the Druid 22%.
 
-**Old sets on the same commit.** Without the crafted pieces, the pre-raid sets lose threat against the sets of 28 and 29 November. Protection Paladin: −6.5% (1,771.0 → 1,655.6), survival −4.2%. Protection Warrior: −7.7% (1,996.7 → 1,842.3), survival −5.0%. Bear Druid: −4.3% (1,937.2 → 1,853.6), survival −5.3%. The damage specs: Retribution 943.6 (commit dc09e002f0) → 927.2, pure average 962.4 → 969.5. These damage values come from two commits.
+**Old sets on the same commit.** Without the crafted pieces, the pre-raid sets lose threat against the sets of 28 and 29 November. Protection Paladin: −6.5% (1,771.0 → 1,655.6), survival −4.2%. Protection Warrior: −7.7% (1,996.7 → 1,842.3), survival −5.0%. Bear Druid: −4.3% (1,937.2 → 1,853.6), survival −5.3%. The damage specs: Retribution 943.6 (commit dc09e002f0) → 927.2, pure average 962.4 → 970.3. These damage values come from two commits.
 
 ## Not in this folder
 
