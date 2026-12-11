@@ -1,0 +1,14 @@
+OUT 2 Pauldrons of Glory -> Spaulders of Valor
+OUT 6 Handguards of Glory -> Handguards of Heroism
+OUT 8 Legguards of Glory -> Warmaster Legguards
+OUT 9 Sabatons of Glory -> Sabatons of Heroism
+REF {"tps": 1617.3784106246185, "dps": 482.7300039027405, "dtps": 232.79914098143635, "tmi": 13.88383155267707}
+BASE 0.9438 {"tps": 1515.3443897241125, "dps": 450.99304784032074, "dtps": 243.51610841443556, "tmi": 14.757522834421218}
+PASS 0
+SLOT 4 Chestguard of Heroism -> Breastplate of the Chromatic Flight 12895 62 [] 0.9438 -> 0.9462
+SLOT 5 Vigorsteel Vambraces -> Gargantuan Wristguards 280010 63 [] 0.9462 -> 0.9501
+PASS 1
+FINAL old {"tps": 1620.257098323584, "dps": 483.6152347279041, "dtps": 233.74956758566555, "tmi": 13.944367862709454} 0.9982
+FINAL new {"tps": 1538.7313059009698, "dps": 458.2400597497601, "dtps": 244.75093681820502, "tmi": 15.085127320541659} 0.942
+SET [226869, 13177, 16733, 18511, 12895, 280010, 226870, 272403, 12935, 226871, 2246, 276396, 14557, 18466, 2244, 18696, 13023]
+SETNAMES Faceguard of Heroism ; Talisman of Evasion ; Spaulders of Valor ; Shifting Cloak ; Breastplate of the Chromatic Flight ; Gargantuan Wristguards ; Handguards of Heroism ; Valiant's Waistguard ; Warmaster Legguards ; Sabatons of Heroism ; Myrmidon's Signet ; Ezra's Seal of Authenticity ; The Lion Horn of Stormwind ; Royal Seal of Eldre'Thalas ; Krol Blade ; Intricately Runed Shield ; Eaglehorn Long Bow

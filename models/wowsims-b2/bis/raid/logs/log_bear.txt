@@ -1,0 +1,21 @@
+REF {"tps": 1855.436500228299, "dps": 550.8986406256308, "dtps": 276.8438037468122, "tmi": 13.554712651501454}
+BASE 1.0 {"tps": 1855.436500228299, "dps": 550.8986406256308, "dtps": 276.8438037468122, "tmi": 13.554712651501454}
+PASS 0
+SLOT 0 Feralheart Faceguard -> Roostkeeper's Visage 278273 65 ['ilvl'] 1.0 -> 1.0056
+SLOT 1 Horn of Ve'han -> Great Bear's Mark 278323 65 ['ilvl'] 1.0056 -> 1.0195
+SLOT 2 Truestrike Shoulders -> Spaulders of Lost Paths 278421 65 ['ilvl'] 1.0195 -> 1.0337
+SLOT 3 Cloak of Warding -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0337 -> 1.0413
+SLOT 5 Warden's Leather Bracers -> Astral Bindings 278300 65 ['ilvl'] 1.0413 -> 1.0626
+SLOT 6 Feralheart Grips -> Grovekeeper Gauntlets 280991 65 ['ilvl'] 1.0626 -> 1.0778
+SLOT 7 Cloudrunner Girdle -> Winterhide Cinch 278616 65 ['ilvl'] 1.0778 -> 1.0911
+SLOT 8 Plaguehound Leggings -> Greatbear Legguards 278958 65 ['ilvl'] 1.0911 -> 1.1214
+SLOT 9 Feralheart Treads -> Grovekeeper Treads 280990 65 ['ilvl'] 1.1214 -> 1.1341
+SLOT 10 Thrall's Resolve -> Nordrassil's Ward 279518 65 ['ilvl'] 1.1341 -> 1.1422
+SLOT 12 The Lion Horn of Stormwind -> Adaptive Combat Assistant 272437 65 ['ilvl'] 1.1422 -> 1.1459
+SLOT 13 Glimmering Mithril Insignia -> Seed of Eternity 278208 65 ['ilvl'] 1.1459 -> 1.1511
+SLOT 14 Unyielding Maul -> Sorlandris, Branch of a Thousand Shapes 278477 65 ['ilvl'] 1.1511 -> 1.1599
+PASS 1
+FINAL old {"tps": 1853.6272572510425, "dps": 550.515084775122, "dtps": 276.71988923026765, "tmi": 13.559068746980914} 0.9995
+FINAL new {"tps": 2265.0141222629086, "dps": 688.2074138340873, "dtps": 286.03140445910856, "tmi": 11.968296431859283} 1.1582
+SET [278273, 278323, 278421, 278446, 226804, 278300, 280991, 278616, 278958, 280990, 279518, 15855, 272437, 278208, 278477, 0, 0]
+SETNAMES Roostkeeper's Visage ; Great Bear's Mark ; Spaulders of Lost Paths ; Cloak of the Verdant Conclave ; Feralheart Armor ; Astral Bindings ; Grovekeeper Gauntlets ; Winterhide Cinch ; Greatbear Legguards ; Grovekeeper Treads ; Nordrassil's Ward ; Ring of Protection ; Adaptive Combat Assistant ; Seed of Eternity ; Sorlandris, Branch of a Thousand Shapes ; - ; -

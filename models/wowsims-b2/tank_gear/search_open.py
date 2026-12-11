@@ -8,7 +8,7 @@
 import json, os, sys, time
 TG=os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TG+'/../matched_gear')
-from opt import d, by, pre_raid, ok_class, ilvl, st, SLOT_TYPE, ARMOR, WEAP, RANGED, RAIDISH, PVP, PVPREP, RAID_ZONES, WORLD_BOSS, atl
+from opt import d, by, pre_raid, lim_clash, ok_class, ilvl, st, SLOT_TYPE, ARMOR, WEAP, RANGED, RAIDISH, PVP, PVPREP, RAID_ZONES, WORLD_BOSS, atl
 ARMOR[11] = {1, 2}; WEAP[11] = {2, 3, 4, 8}; RANGED[11] = {9}
 WEAP[1] = WEAP[1] | {7}; WEAP[2] = WEAP[2] | {7}
 import importlib.util
@@ -45,6 +45,14 @@ def name(i): return by[i]['name'] if i in by else '-'
 ref = run([start], 1000)[0]
 SUF=os.environ.get('SUF','')
 cur = json.load(open(TG+f'/set_{tank}{SUF}.json'))
+# 10 December 2026: an item of the set outside the pool (POOL, opt.py), or the second item of an equip limit group,
+# is replaced by the pool item of the slot with the best tank stat sum (START=<set file> sets the start set).
+if os.environ.get('START'): cur = json.load(open(os.environ['START']))
+for s in range(17):
+    if cur[s] and (cur[s] not in by or not P(by[cur[s]]) or lim_clash(cur, s, cur[s])):
+        L = sorted([it for it in pool if fits(it, s) and it['id'] not in cur and not lim_clash(cur, s, it['id'])], key=lambda it: -val(it))
+        print('OUT', s, name(cur[s]), '->', L[0]['name'] if L else '-', flush=True)
+        cur[s] = L[0]['id'] if L else 0
 base = run([cur], 1000)[0]
 print('REF', json.dumps(ref)); print('BASE', round(score(base, ref),4), json.dumps(base), flush=True)
 DELTA = set(int(x) for x in open(os.environ['DELTA'])) if os.environ.get('DELTA') else None
@@ -64,9 +72,9 @@ for ps in range(3):
     for s in range(17):
         if not cur[s]: continue
         used = set(cur)
-        L = sorted([it for it in pool if fits(it, s) and it['id'] not in used], key=lambda it: -val(it))[:12]
-        L += [it for it in pool if fits(it, s) and it['id'] not in used and it['id'] in EFF and it.get('itemEffects') and it not in L]
-        L += [it for it in pool if fits(it, s) and it['id'] not in used and spdef(it) and it not in L]
+        L = sorted([it for it in pool if fits(it, s) and it['id'] not in used and not lim_clash(cur, s, it['id'])], key=lambda it: -val(it))[:12]
+        L += [it for it in pool if fits(it, s) and it['id'] not in used and not lim_clash(cur, s, it['id']) and it['id'] in EFF and it.get('itemEffects') and it not in L]
+        L += [it for it in pool if fits(it, s) and it['id'] not in used and not lim_clash(cur, s, it['id']) and spdef(it) and it not in L]
         if DELTA is not None: L = [it for it in L if it['id'] in DELTA]
         if not L: continue
         L, res = runs(L, s)
@@ -76,6 +84,6 @@ for ps in range(3):
             cur[s] = best[0]['id']; base = best[1]; changed=True
     
     if not changed: break
-fin = run([json.load(open(TG+f'/set_{tank}{SUF}.json')), cur], 3000)
+fin = run([json.load(open(os.environ.get('START') or TG+f'/set_{tank}{SUF}.json')), cur], 3000)
 print('FINAL old', json.dumps(fin[0]), round(score(fin[0], ref),4)); print('FINAL new', json.dumps(fin[1]), round(score(fin[1], ref),4))
 print('SET', json.dumps(cur)); print('SETNAMES', ' ; '.join(name(i) for i in cur))

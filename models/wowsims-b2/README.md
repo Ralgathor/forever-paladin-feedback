@@ -117,3 +117,7 @@ The folders: `patches/` (the wowsims patches), `go/` (the sim flags and the test
 - **Lean buffs.** Gift of the Wild, Battle Shout, Kings, Might and Wisdom only.
 - The results are in Retribution and Protection (wowsims check). They are also in Analysis: Threat (parts 6 to 9), Crushing blows and Damage (part 9).
 - Protection, wowsims check still has the 2 min runs of commit db28d84a8. The 3 min runs of master give almost the same values (Analysis, Crushing blows).
+
+## Pre-raid BiS and raid BiS sets (11 December 2026)
+
+`bis/` has a pre-raid BiS set and a raid BiS set for each spec, on master commit `694f13b39` (10 December 2026, with the raid loot of Forever phase 1). The pre-raid sets have no crafted class set pieces (their recipes need a raid material) and one item of each equip limit group. `POOL=raid` in `matched_gear/opt.py` gives the raid pool. See `bis/README.md`.

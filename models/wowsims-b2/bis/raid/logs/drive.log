@@ -1,0 +1,223 @@
+[0 min] open search prot
+SLOT 0 Stalwart Helm -> Helm of the Unbreakable 278315 65 ['ilvl'] 1.0 -> 1.0115
+SLOT 1 Horn of Ve'han -> Oath of Elune 278538 65 ['ilvl'] 1.0115 -> 1.0163
+SLOT 2 Stockade Pauldrons -> Thundercrest Pauldrons 278297 65 ['ilvl'] 1.0163 -> 1.0337
+SLOT 3 Shifting Cloak -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0337 -> 1.0364
+SLOT 4 Soulforge Chestguards -> Ironoak Breastplate 278207 65 ['ilvl'] 1.0364 -> 1.0423
+SLOT 5 Warder's Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.0423 -> 1.05
+SLOT 6 Soulforge Handguards -> Suffocating Gauntlets 278418 65 ['ilvl'] 1.05 -> 1.0634
+SLOT 7 Warder's Waistguard -> Belt of Fallen Kingdoms 278513 65 ['ilvl'] 1.0634 -> 1.0744
+SLOT 8 Legplates of the Eternal Guardian -> Talusguard Legplates 278920 65 ['ilvl'] 1.0744 -> 1.079
+SLOT 9 Shalehusk Boots -> Justice Sabatons 280939 65 ['ilvl'] 1.079 -> 1.0941
+SLOT 10 Initiate's Signet of Vigilance -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.0941 -> 1.1037
+SLOT 11 Myrmidon's Signet -> Basaltus' Seal 278269 65 ['ilvl'] 1.1037 -> 1.1187
+SLOT 12 The Lion Horn of Stormwind -> Onyxia Blood Talisman 18406 65 ['ilvl'] 1.1187 -> 1.1279
+SLOT 13 Mark of Tyranny -> Defender's Grip Stabilizer 272440 65 ['ilvl'] 1.1279 -> 1.1394
+SLOT 15 Draconian Deflector -> Barrow Bastion 278992 65 ['ilvl'] 1.1394 -> 1.1755
+SLOT 16 Libram of Invocation -> Steadfast Libram 279247 65 ['ilvl'] 1.1755 -> 1.1921
+SLOT 0 Helm of the Unbreakable -> Justice Greathelm 280937 65 ['ilvl'] 1.1921 -> 1.2021
+SLOT 3 Cloak of the Verdant Conclave -> Shifting Cloak 18511 62 [] 1.2021 -> 1.2083
+FINAL old {"tps": 1655.6089887980822, "dps": 496.73029028330546, "dtps": 243.72232187316757, "tmi": 21.02207730228419} 0.9995
+FINAL new {"tps": 1570.8017065209615, "dps": 476.47196224762564, "dtps": 183.1934685803305, "tmi": 11.377237736093173} 1.2063
+[11 min] set bonus search prot
+  set bonus taken: [280937, 278538, 278297, 18511, 280941, 278445, 278418, 278513, 280940, 280939, 275984, 278269, 18406, 272440, 2243, 278992, 279247]
+SLOT 1 Oath of Elune -> Talisman of Evasion 13177 60 [] 1.0 -> 1.0022
+FINAL old {"tps": 1641.9027702529697, "dps": 496.62237632648277, "dtps": 187.77097929308738, "tmi": 11.827183600855728} 1.0007
+FINAL new {"tps": 1642.3388245403887, "dps": 496.5478329378926, "dtps": 184.53125834694268, "tmi": 12.008258384411288} 1.0013
+[23 min] open search prot_surv
+SLOT 0 Enriched Thorium Helm -> Justice Greathelm 280937 65 ['ilvl'] 1.0 -> 1.0213
+SLOT 1 Talisman of Evasion -> Oath of Elune 278538 65 ['ilvl'] 1.0213 -> 1.024
+SLOT 2 Stockade Pauldrons -> Justice Pauldrons 280942 65 ['ilvl'] 1.024 -> 1.0462
+SLOT 4 Deathbone Chestplate -> Ironoak Breastplate 278207 65 ['ilvl'] 1.0462 -> 1.0542
+SLOT 5 Warder's Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.0542 -> 1.0651
+SLOT 6 Warder's Gloves -> Suffocating Gauntlets 278418 65 ['ilvl'] 1.0651 -> 1.0858
+SLOT 7 Deathbone Girdle -> Belt of Fallen Kingdoms 278513 65 ['ilvl'] 1.0858 -> 1.1173
+SLOT 9 Shalehusk Boots -> Monolith Sabatons 278439 65 ['ilvl'] 1.1173 -> 1.1218
+SLOT 10 Initiate's Signet of Vigilance -> Basaltus' Seal 278269 65 ['ilvl'] 1.1218 -> 1.1458
+SLOT 11 Ezra's Seal of Authenticity -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.1458 -> 1.167
+SLOT 12 The Lion Horn of Stormwind -> Onyxia Blood Talisman 18406 65 ['ilvl'] 1.167 -> 1.1699
+SLOT 13 Smotts' Compass -> The Lion Horn of Stormwind 14557 63 [] 1.1699 -> 1.183
+SLOT 14 Hand of Edward the Odd -> Jang'thraze the Protector 11086 50 [] 1.183 -> 1.1927
+SLOT 15 Barrier Shield -> Barrow Bastion 278992 65 ['ilvl'] 1.1927 -> 1.2318
+SLOT 16 Libram of Invocation -> Steadfast Libram 279247 65 ['ilvl'] 1.2318 -> 1.2745
+SLOT 8 Legplates of the Eternal Guardian -> Legguards of the Last Stand 278267 65 ['ilvl'] 1.2745 -> 1.2891
+SLOT 13 The Lion Horn of Stormwind -> Seed of Eternity 278208 65 ['ilvl'] 1.2891 -> 1.2921
+FINAL old {"tps": 1489.4292169962616, "dps": 446.6813750018812, "dtps": 176.84313001114998, "tmi": 14.864604566594043} 1.0003
+FINAL new {"tps": 1404.169753535918, "dps": 429.74711099130025, "dtps": 141.09997478616467, "tmi": 8.250383621132052} 1.2941
+[35 min] set bonus search prot_surv
+2026/12/11 01:44:45 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[37 min] open search war
+SLOT 0 Lionheart Helm -> Helm of the Unbreakable 278315 65 ['ilvl'] 1.0 -> 1.0181
+SLOT 1 Horn of Ve'han -> Great Bear's Mark 278323 65 ['ilvl'] 1.0181 -> 1.0349
+SLOT 2 Spaulders of Valor -> Shoulders of Glory 280903 65 ['ilvl'] 1.0349 -> 1.057
+SLOT 3 Shifting Cloak -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.057 -> 1.0742
+SLOT 4 Breastplate of Heroism -> Breastplate of Glory 280902 65 ['ilvl'] 1.0742 -> 1.0981
+SLOT 5 Gargantuan Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.0981 -> 1.107
+SLOT 6 Handguards of Heroism -> Gauntlets of Glory 280899 65 ['ilvl'] 1.107 -> 1.127
+SLOT 8 Legplates of Valor -> Legplates of Glory 280901 65 ['ilvl'] 1.127 -> 1.1408
+SLOT 9 Sabatons of Heroism -> Sabatons of Glory 280906 65 ['ilvl'] 1.1408 -> 1.1469
+SLOT 10 Blackstone Ring -> Gloomrunner's Ring 278426 65 ['ilvl'] 1.1469 -> 1.1584
+SLOT 11 Myrmidon's Signet -> Basaltus' Seal 278269 65 ['ilvl'] 1.1584 -> 1.1672
+SLOT 13 The Lion Horn of Stormwind -> Adaptive Combat Assistant 272437 65 ['ilvl'] 1.1672 -> 1.1711
+SLOT 15 Intricately Runed Shield -> Bulwark of Lost Seasons 278216 65 ['ilvl'] 1.1711 -> 1.1905
+SLOT 16 Satyr's Bow -> Wraithfang Knives 278260 65 ['ilvl'] 1.1905 -> 1.1944
+SLOT 0 Helm of the Unbreakable -> Greathelm of Glory 280910 65 ['ilvl'] 1.1944 -> 1.1991
+FINAL old {"tps": 1842.3446211713542, "dps": 554.2824188074554, "dtps": 305.75968863252126, "tmi": 20.171115094362023} 0.9996
+FINAL new {"tps": 2137.1556298574496, "dps": 648.3369850121755, "dtps": 262.7454190124645, "tmi": 15.005806668393898} 1.1989
+2026/12/11 01:54:49 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[48 min] set bonus search war
+2026/12/11 01:57:05 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[50 min] open search war_surv
+SLOT 0 Faceguard of Heroism -> Helm of the Unbreakable 278315 65 ['ilvl'] 1.0 -> 1.0123
+SLOT 1 Talisman of Evasion -> Great Bear's Mark 278323 65 ['ilvl'] 1.0123 -> 1.0216
+SLOT 2 Spaulders of Valor -> Shoulders of Glory 280903 65 ['ilvl'] 1.0216 -> 1.0458
+SLOT 3 Shifting Cloak -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0458 -> 1.0509
+SLOT 4 Breastplate of the Chromatic Flight -> Breastplate of Glory 280902 65 ['ilvl'] 1.0509 -> 1.067
+SLOT 5 Gargantuan Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.067 -> 1.0828
+SLOT 6 Handguards of Heroism -> Gauntlets of Glory 280899 65 ['ilvl'] 1.0828 -> 1.0946
+SLOT 7 Valiant's Waistguard -> Belt of Fallen Kingdoms 278513 65 ['ilvl'] 1.0946 -> 1.0982
+SLOT 8 Warmaster Legguards -> Legplates of Glory 280901 65 ['ilvl'] 1.0982 -> 1.1094
+SLOT 9 Sabatons of Heroism -> Sabatons of Glory 280906 65 ['ilvl'] 1.1094 -> 1.1231
+SLOT 10 Myrmidon's Signet -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.1231 -> 1.1367
+SLOT 11 Ezra's Seal of Authenticity -> Basaltus' Seal 278269 65 ['ilvl'] 1.1367 -> 1.1513
+SLOT 14 Krol Blade -> Greenhammer 279261 65 ['ilvl'] 1.1513 -> 1.165
+SLOT 15 Intricately Runed Shield -> Barrow Bastion 278992 65 ['ilvl'] 1.165 -> 1.1911
+SLOT 0 Helm of the Unbreakable -> Greathelm of Glory 280910 65 ['ilvl'] 1.1911 -> 1.2032
+SLOT 1 Great Bear's Mark -> Oath of Elune 278538 65 ['ilvl'] 1.2032 -> 1.2062
+SLOT 12 The Lion Horn of Stormwind -> Onyxia Blood Talisman 18406 65 ['ilvl'] 1.2062 -> 1.2098
+SLOT 16 Eaglehorn Long Bow -> Wraithfang Knives 278260 65 ['ilvl'] 1.2098 -> 1.2133
+FINAL old {"tps": 1538.7313059009698, "dps": 458.2400597497601, "dtps": 244.75093681820502, "tmi": 15.085127320541659} 0.9915
+FINAL new {"tps": 1904.7704068365547, "dps": 568.9570650333712, "dtps": 221.2492127716838, "tmi": 11.45512057984394} 1.2117
+2026/12/11 02:07:40 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[60 min] set bonus search war_surv
+  set bonus taken: [280910, 278538, 280909, 278446, 280908, 278445, 280905, 278513, 280907, 280906, 275984, 278269, 18406, 18466, 279261, 278992, 278260]
+2026/12/11 02:10:20 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+SLOT 1 Oath of Elune -> Great Bear's Mark 278323 65 ['ilvl'] 1.0 -> 1.0039
+FINAL old {"tps": 1761.0285237355095, "dps": 524.6819283943248, "dtps": 207.34526636887762, "tmi": 10.4488010663083} 1.0013
+FINAL new {"tps": 1795.6303755791685, "dps": 535.0750963692552, "dtps": 210.2185521620987, "tmi": 10.605185467054016} 1.0006
+2026/12/11 02:17:54 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[71 min] open search bear
+SLOT 0 Feralheart Faceguard -> Roostkeeper's Visage 278273 65 ['ilvl'] 1.0 -> 1.0056
+SLOT 1 Horn of Ve'han -> Great Bear's Mark 278323 65 ['ilvl'] 1.0056 -> 1.0195
+SLOT 2 Truestrike Shoulders -> Spaulders of Lost Paths 278421 65 ['ilvl'] 1.0195 -> 1.0337
+SLOT 3 Cloak of Warding -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0337 -> 1.0413
+SLOT 5 Warden's Leather Bracers -> Astral Bindings 278300 65 ['ilvl'] 1.0413 -> 1.0626
+SLOT 6 Feralheart Grips -> Grovekeeper Gauntlets 280991 65 ['ilvl'] 1.0626 -> 1.0778
+SLOT 7 Cloudrunner Girdle -> Winterhide Cinch 278616 65 ['ilvl'] 1.0778 -> 1.0911
+SLOT 8 Plaguehound Leggings -> Greatbear Legguards 278958 65 ['ilvl'] 1.0911 -> 1.1214
+SLOT 9 Feralheart Treads -> Grovekeeper Treads 280990 65 ['ilvl'] 1.1214 -> 1.1341
+SLOT 10 Thrall's Resolve -> Nordrassil's Ward 279518 65 ['ilvl'] 1.1341 -> 1.1422
+SLOT 12 The Lion Horn of Stormwind -> Adaptive Combat Assistant 272437 65 ['ilvl'] 1.1422 -> 1.1459
+SLOT 13 Glimmering Mithril Insignia -> Seed of Eternity 278208 65 ['ilvl'] 1.1459 -> 1.1511
+SLOT 14 Unyielding Maul -> Sorlandris, Branch of a Thousand Shapes 278477 65 ['ilvl'] 1.1511 -> 1.1599
+FINAL old {"tps": 1853.6272572510425, "dps": 550.515084775122, "dtps": 276.71988923026765, "tmi": 13.559068746980914} 0.9995
+FINAL new {"tps": 2265.0141222629086, "dps": 688.2074138340873, "dtps": 286.03140445910856, "tmi": 11.968296431859283} 1.1582
+2026/12/11 02:37:07 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[90 min] set bonus search bear
+2026/12/11 02:43:52 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[97 min] open search bear_surv
+SLOT 1 Artifact Seeker's Pendant -> Oath of Elune 278538 65 ['ilvl'] 1.0 -> 1.0098
+SLOT 2 Stormshroud Shoulders -> Grovekeeper Spaulders 280987 65 ['ilvl'] 1.0098 -> 1.0271
+SLOT 3 Cloak of Warding -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0271 -> 1.0308
+SLOT 5 Elven Chain Wristguards -> Astral Bindings 278300 65 ['ilvl'] 1.0308 -> 1.0529
+SLOT 6 Feralheart Grips -> Grovekeeper Gauntlets 280991 65 ['ilvl'] 1.0529 -> 1.0701
+SLOT 7 Dinosaur Hide Belt -> Winterhide Cinch 278616 65 ['ilvl'] 1.0701 -> 1.0748
+SLOT 8 Blademaster Leggings -> Greatbear Legguards 278958 65 ['ilvl'] 1.0748 -> 1.1121
+SLOT 9 Ash Covered Boots -> Ashleaf Treads 278409 65 ['ilvl'] 1.1121 -> 1.1252
+SLOT 10 Thrall's Resolve -> Nordrassil's Ward 279518 65 ['ilvl'] 1.1252 -> 1.1332
+SLOT 11 Ring of Protection -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.1332 -> 1.1422
+SLOT 12 Glimmering Mithril Insignia -> Seed of Eternity 278208 65 ['ilvl'] 1.1422 -> 1.1486
+SLOT 13 The Lion Horn of Stormwind -> Adaptive Combat Assistant 272437 65 ['ilvl'] 1.1486 -> 1.1516
+SLOT 0 Feralheart Faceguard -> Roostkeeper's Visage 278273 65 ['ilvl'] 1.1516 -> 1.1553
+SLOT 7 Winterhide Cinch -> Dinosaur Hide Belt 287040 61 [] 1.1553 -> 1.1592
+FINAL old {"tps": 1689.9362846751194, "dps": 496.64093801195213, "dtps": 234.21799505700218, "tmi": 10.992269637216955} 0.9959
+FINAL new {"tps": 1974.1937274781292, "dps": 592.1661858668091, "dtps": 230.62299571011775, "tmi": 8.431383163642808} 1.1583
+2026/12/11 03:10:39 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[124 min] set bonus search bear_surv
+[129 min] damage search Retribution
+  pass0 slot1: Mark of Fordring -> Gorget of Remorse 691.6->693.7
+  pass0 slot2: Shroud of the Nathrezim -> Pauldrons of Zin-Azshari 693.7->700.4
+  pass0 slot3: Cape of the Black Baron -> Shroud of Bygone Thrones 700.4->703.2
+  pass0 slot6: Storm Gauntlets -> Grips of Fading Life 703.2->705.6
+  pass0 slot7: Vindicator's Belt -> Winterhide Cinch 705.6->711.0
+  pass0 slot8: Pristine Scorpid Leggings -> Undertow Legplates 711.0->717.3
+  pass0 slot10: Initiate's Signet of Ferocity -> Ring of Violet Diamonds 717.3->724.3
+  pass0 slot11: Blackstone Ring -> Warden's Signet of Ferocity 724.3->727.2
+  pass0 slot14: Destiny -> Abysswalker Greathammer 727.2->733.9
+  pass0 slot16: Libram of Holy Alacrity -> Libram of Law 733.9->736.3
+  pass1 slot2: Pauldrons of Zin-Azshari -> Thundercrest Pauldrons 736.3->743.4
+  pass1 slot3: Shroud of Bygone Thrones -> Cloak of the Unerring 743.4->748.4
+  pass1 slot9: Bloodmail Boots -> Justice Greaves 748.4->752.5
+  pass2 slot2: Thundercrest Pauldrons -> Justice Spaulders 752.5->755.6
+FINAL Retribution 755.8 +- 0.5
+SET Lionheart Helm(61) ; Gorget of Remorse(65) ; Justice Spaulders(65) ; Cloak of the Unerring(65) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Grips of Fading Life(65) ; Winterhide Cinch(65) ; Undertow Legplates(65) ; Justice Greaves(65) ; Ring of Violet Diamonds(65) ; Warden's Signet of Fero
+[131 min] damage search DpsWarrior
+  pass0 slot1: Mark of Fordring -> Seed of Unreason 728.2->731.1
+  pass0 slot2: Truestrike Shoulders -> Thundercrest Pauldrons 731.1->738.7
+  pass0 slot3: Cape of the Black Baron -> Cloak of the Unerring 738.7->750.5
+  pass0 slot6: Gauntlets of Heroism -> Grips of Fading Life 750.5->759.1
+  pass0 slot7: Valiant's Waistguard -> Moonsplitter Cord 759.1->761.4
+  pass0 slot10: Magni's Will -> Loop of Lingering Echoes 761.4->767.5
+  pass0 slot11: Blackstone Ring -> Warden's Signet of Ferocity 767.5->771.7
+  pass0 slot14: Ironfoe -> Rumination 771.7->779.8
+  pass0 slot15: Felstriker -> Sacred Glade Talwar 779.8->788.7
+  pass0 slot16: Satyr's Bow -> Crystalstring Hornbow 788.7->791.7
+  pass1 slot8: Cloudkeeper Legplates -> Mortal King Legguards 791.7->793.3
+  pass1 slot9: Battleboots of Heroism -> Greaves of Glory 793.3->796.4
+  pass2 slot7: Moonsplitter Cord -> Shattering Star Girdle 796.4->799.3
+FINAL DpsWarrior 798.4 +- 0.5
+SET Lionheart Helm(61) ; Seed of Unreason(65) ; Thundercrest Pauldrons(65) ; Cloak of the Unerring(65) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Grips of Fading Life(65) ; Shattering Star Girdle(65) ; Mortal King Legguards(65) ; Greaves of Glory(65) ; Loop of Lingering Echoes(65) ; Warden's
+[135 min] damage search Hunter
+  pass0 slot1: Mark of Fordring -> Seed of Unreason 686.4->688.9
+  pass0 slot2: Truestrike Shoulders -> Wildstalker's Spaulders 688.9->694.6
+  pass0 slot6: Beaststalker's Gloves -> Longwatch Handguards 694.6->701.7
+  pass0 slot7: Ranger's Belt -> Moonsplitter Cord 701.7->706.1
+  pass0 slot8: Beaststalker's Pants -> Leggings of Borrowed Flesh 706.1->717.9
+  pass0 slot9: Windreaver Greaves -> Boots of Emerald Lightning 717.9->722.1
+  pass0 slot10: Initiate's Signet of Ferocity -> Gloomrunner's Ring 722.1->728.4
+  pass0 slot11: Tarnished Elven Ring -> Loop of Lingering Echoes 728.4->733.1
+  pass0 slot14: The Blackrock Slicer -> Strataspike 733.1->742.7
+  pass1 slot3: Cape of the Black Baron -> Howler's Furs 742.7->744.5
+  pass1 slot5: Beaststalker's Bindings -> Bands of the Abyss 744.5->749.1
+FINAL Hunter 746.9 +- 0.4
+SET Black Dragonscale Helm(61) ; Seed of Unreason(65) ; Wildstalker's Spaulders(65) ; Howler's Furs(65) ; Dawn Armor(61) ; Bands of the Abyss(65) ; Longwatch Handguards(65) ; Moonsplitter Cord(65) ; Leggings of Borrowed Flesh(65) ; Boots of Emerald Lightning(65) ; Gloomrunner's Ring(65) ; Loop of Li
+[138 min] damage search DemonologyFireBrand
+  pass0 slot0: Eye of Flame -> Demonheart Skullcap 667.3->669.3
+  pass0 slot2: Burial Shawl -> Demonheart Spaulders 669.3->682.7
+  pass0 slot3: Hide of the Wild -> Astral Veil 682.7->693.3
+  pass0 slot4: Robes of Dark Summons -> Demonheart Robes 693.3->696.9
+  pass0 slot5: Runecloth Cuffs -> Moonwake Bands 696.9->701.1
+  pass0 slot6: Inferno Gloves -> Demonheart Gloves 701.1->708.0
+  pass0 slot8: Skyshroud Leggings -> Demonheart Leggings 708.0->715.6
+  pass0 slot10: Songstone of Ironforge -> Band of the Bound Wyrm 715.6->717.6
+  pass0 slot12: Eye of the Beast -> Weakness Analyzer 717.6->721.5
+  pass0 slot14: Elemental Mage Staff -> Soulrip Staff 721.5->724.4
+  pass0 slot16: Bonecreeper Stylus -> Wand of Forgotten Wails 724.4->725.9
+FINAL DemonologyFireBrand 725.1 +- 0.3
+SET Demonheart Skullcap(65) ; Star of Mystaria(63) ; Demonheart Spaulders(65) ; Astral Veil(65) ; Demonheart Robes(65) ; Moonwake Bands(65) ; Demonheart Gloves(65) ; Belt of the Archmage(62) ; Demonheart Leggings(65) ; Omnicast Boots(59) ; Band of the Bound Wyrm(65) ; Eye of Orgrimmar(60) ; Weakness
+[139 min] damage search Fire
+  pass0 slot2: Burial Shawl -> Dreamless Sky Epaulets 676.9->683.6
+  pass0 slot3: Hide of the Wild -> Astral Veil 683.6->695.8
+  pass0 slot5: Sublime Wristguards -> Moonwake Bands 695.8->698.4
+  pass0 slot8: Skyshroud Leggings -> Wildweave Pants 698.4->704.7
+  pass0 slot10: Songstone of Ironforge -> Band of the Bound Wyrm 704.7->706.4
+  pass0 slot12: Eye of the Beast -> Weakness Analyzer 706.4->708.2
+  pass0 slot15: Book of the Dead -> Ancient Cornerstone Grimoire 708.2->721.3
+  pass0 slot16: Brilliant Wand -> Wand of Forgotten Wails 721.3->724.0
+  pass1 slot4: Sorcerer's Robes -> Manaflare Robes 724.0->725.7
+  pass1 slot5: Moonwake Bands -> Sorcerer's Bindings 725.7->731.4
+  pass1 slot6: Sorcerer's Gauntlets -> Manaflare Gloves 731.4->735.4
+  pass1 slot11: Eye of Orgrimmar -> Channeler's Ring 735.4->739.8
+FINAL Fire 738.5 +- 0.4
+SET Sorcerer's Crown(60) ; Star of Mystaria(63) ; Dreamless Sky Epaulets(65) ; Astral Veil(65) ; Manaflare Robes(65) ; Sorcerer's Bindings(65) ; Manaflare Gloves(65) ; Belt of the Archmage(62) ; Wildweave Pants(65) ; Sorcerer's Sandals(60) ; Band of the Bound Wyrm(65) ; Channeler's Ring(65) ; Weakne
+[141 min] damage search Rogue
+  pass0 slot1: Mark of Fordring -> Seed of Unreason 895.9->899.5
+  pass0 slot9: Darkmantle Footpads -> Stillwater Striders 899.5->903.2
+  pass0 slot10: Initiate's Signet of Ferocity -> Loop of Lingering Echoes 903.2->911.1
+  pass0 slot11: Blackstone Ring -> Warden's Signet of Ferocity 911.1->916.2
+  pass0 slot14: Felstriker -> Rumination 916.2->928.1
+  pass0 slot15: Felstriker -> Eskhandar's Left Claw 928.1->930.4
+  pass1 slot12: Chained Essence of Eranikus -> Blackhand's Breadth 930.4->934.5
+FINAL Rogue 934.1 +- 0.4
+SET Shadowcraft Cap(62) ; Seed of Unreason(65) ; Shadowcraft Spaulders(60) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Shadowcraft Bracers(57) ; Devilsaur Gauntlets(58) ; Assassin's Waistguard(60) ; Devilsaur Leggings(60) ; Stillwater Striders(65) ; Loop of Lingering Echoes(65) ; Warden's Signe
+[144 min] done

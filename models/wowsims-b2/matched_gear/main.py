@@ -1,5 +1,6 @@
 import json, sys, os
 from opt import *
+from opt import _pre_raid
 spec=sys.argv[1]; c=CLASS[spec]
 req=json.load(open(f'/tmp/zzdump/Test{spec}-Average-Default.json'))
 start=req['raid']['parties'][0]['players'][0]['equipment']['items']
@@ -21,6 +22,10 @@ def fits(it,slot):
 items=[{'id':x['id']} if x.get('id') and x['id'] in by and pre_raid(by[x['id']]) and not x.get('randomSuffix') else {} for x in start]
 # SEED=<set file>: start from that set (the run of 6 November 2026 starts from the sets of sets_9a8624af9/, the run of 8 November from sets_df57e2571/, the run of 9 November from sets_ae9b8c23a/, the run of 11 November from sets_9f254e8d8/)
 if os.environ.get('SEED'): items=[{'id':x['id']} if x.get('id') else {} for x in json.load(open(os.environ['SEED']))['items']]
+# 10 December 2026: the seed items outside the pool (POOL, opt.py) and the second item of an equip limit group leave the set.
+items=[x if x.get('id') and x['id'] in by and pre_raid(by[x['id']]) else {} for x in items]
+for k in range(17):
+    if items[k].get('id') and lim_clash([x.get('id') for x in items[:k]]+[0]*(17-k),k,items[k]['id']): items[k]={}
 log=open(f'/tmp/ms/log_{spec}.txt','w')
 def P(*a):
     print(*a); print(*a,file=log); log.flush()
@@ -51,6 +56,7 @@ for s in range(17):
         for i in cand[s]:
             if s in (11,13) and items[s-1].get('id')==i: continue
             if s in (10,12) and items[s+1].get('id')==i: continue
+            if lim_clash([x.get('id') for x in items],s,i): continue
             items[s]={'id':i}; break
 def val(it,iters=1000): return run([{'spec':spec,'items':it,'iters':iters}])[0]['dps']
 best=val(items); P('start',round(best,1))
@@ -64,6 +70,7 @@ for p in range(3):
             if i==items[s].get('id'): continue
             if other is not None and items[other].get('id')==i: continue
             if s==14 and dual and items[15].get('id')==i and by[i].get('unique'): continue
+            if lim_clash([x.get('id') for x in items],s,i): continue
             t=[dict(x) for x in items]; t[s]={'id':i}; jobs.append({'spec':spec,'items':t,'iters':1000}); ids.append(i)
         if not jobs: continue
         if SCREEN and len(jobs)>TOP:

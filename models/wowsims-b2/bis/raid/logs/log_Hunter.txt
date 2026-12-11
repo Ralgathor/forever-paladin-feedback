@@ -1,0 +1,65 @@
+EP {0: 0.101, 1: 0.584, 3: 0.277, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.092, 15: 0.155, 17: 0.729, 18: 0.484, 19: 0.334, 20: 0.07, 13: 0.0} {0: 1.2742581091730472, 1: 0.0, 2: 1.3224359779039787}
+cands {0: 19, 1: 16, 2: 15, 3: 17, 4: 17, 5: 15, 6: 19, 7: 16, 8: 15, 9: 17, 10: 20, 11: 20, 12: 59, 13: 59, 14: 55, 15: 0, 16: 31}
+start 686.4
+  pass0 slot0 all: Moon Guard Warhelm 681.5 ; Wildstalker's Helm 681.1 ; Beastmaster's Cap 681.2 ; Mask of Festering Madness 681.2 ; Crown of the Crescent Hunt 679.6
+  pass0 slot1 all: Seed of Unreason 688.9 ; Skywarden Pendant 688.0 ; Star of Mystaria 684.4 ; Shockseed Amulet 682.7 ; Evil Eye Pendant 682.3
+  pass0 slot1: Mark of Fordring -> Seed of Unreason 686.4->688.9
+  pass0 slot2 all: Wildstalker's Spaulders 694.6 ; Theramore Pauldrons 693.9 ; Theramore Epaulets 693.9 ; Spaulders of the King's Hunt 691.3 ; Twin Fang Mantle 688.7
+  pass0 slot2: Truestrike Shoulders -> Wildstalker's Spaulders 688.9->694.6
+  pass0 slot3 all: Omenfur Pelt 695.1 ; Howler's Furs 695.2 ; Eskhandar's Pelt 694.6 ; Cloak of the Unerring 693.9 ; Shroud of Bygone Thrones 691.3
+  pass0 slot4 all: Scarletfang Vest 694.2 ; Wildstalker's Breastplate 689.0 ; Wildfang Chainmail 685.9 ; Cuirass of the Broken Oath 685.3 ; Breastplate of Bloodthirst 685.3
+  pass0 slot5 all: Bands of the Abyss 691.7 ; Bracers of the Eclipse 690.1 ; Sky-Shorn Bracers 690.0 ; Beastmaster's Bindings 689.7 ; Satyrhide Armbands 689.2
+  pass0 slot6 all: Longwatch Handguards 701.7 ; Wildstalker's Gauntlets 698.4 ; Theramore Gloves 692.7 ; Mourning Handguards 691.9 ; Gauntlets of Accuracy 692.2
+  pass0 slot6: Beaststalker's Gloves -> Longwatch Handguards 694.6->701.7
+  pass0 slot7 all: Moonsplitter Cord 706.1 ; Belt of Endless Marches 701.4 ; Warpwood Binding 699.9 ; Winterhide Cinch 699.0 ; Girdle of Soothing Winds 697.7
+  pass0 slot7: Ranger's Belt -> Moonsplitter Cord 701.7->706.1
+  pass0 slot8 all: Leggings of Borrowed Flesh 717.9 ; Wildstalker's Legguards 714.8 ; Plaguehound Leggings 712.3 ; Nightsaber Leggings 710.7 ; Dusksong Dungarees 709.3
+  pass0 slot8: Beaststalker's Pants -> Leggings of Borrowed Flesh 706.1->717.9
+  pass0 slot9 all: Boots of Emerald Lightning 722.1 ; Wildstalker's Greaves 720.9 ; Pulsewalker Boots 718.5 ; Stillwater Striders 718.5 ; Foreststalker Treads 714.9
+  pass0 slot9: Windreaver Greaves -> Boots of Emerald Lightning 717.9->722.1
+  pass0 slot10 all: Gloomrunner's Ring 728.4 ; Loop of Lingering Echoes 727.7 ; Warden's Signet of Ferocity 725.7 ; Cutthroat's Signet 724.8 ; Watcher's Signet of Ferocity 724.6
+  pass0 slot10: Initiate's Signet of Ferocity -> Gloomrunner's Ring 722.1->728.4
+  pass0 slot11 all: Loop of Lingering Echoes 733.1 ; Warden's Signet of Ferocity 731.3 ; Cutthroat's Signet 730.6 ; Watcher's Signet of Ferocity 730.2 ; Blackstone Ring 727.7
+  pass0 slot11: Tarnished Elven Ring -> Loop of Lingering Echoes 728.4->733.1
+  pass0 slot12 all: Chained Essence of Eranikus 728.2 ; Bolt's Charged Eyeball 726.4 ; Behemoth Bones 725.9 ; Counterattack Lodestone 724.9 ; The Hanging Thread 724.9
+  pass0 slot13 all: Chained Essence of Eranikus 732.3 ; Bolt's Charged Eyeball 729.3 ; Behemoth Bones 729.0 ; Prism of Duality 729.7 ; Counterattack Lodestone 728.0
+  pass0 slot14 all: Strataspike 742.7 ; Arcanite Reaper 732.9 ; Demonshear 727.4 ; Flameslash Crescent 724.7 ; Dreadforge Retaliator 724.8
+  pass0 slot14: The Blackrock Slicer -> Strataspike 733.1->742.7
+  pass0 slot16 all: Featherstorm Longbow 743.2 ; Core Marksman Rifle 741.0 ; Crystalstring Hornbow 742.1 ; Dwarven Hand Cannon 737.6 ; Blackcrow 738.0
+  pass1 slot0 all: Wildstalker's Helm 739.8 ; Mask of Festering Madness 739.0 ; Beastmaster's Cap 739.0 ; Moon Guard Warhelm 737.6 ; Mask of the Unforgiven 735.3
+  pass1 slot1 all: Skywarden Pendant 743.5 ; Star of Mystaria 739.8 ; Mark of Fordring 740.2 ; Horn of Ve'han 737.8 ; Shockseed Amulet 737.2
+  pass1 slot2 all: Theramore Pauldrons 742.5 ; Theramore Epaulets 742.5 ; Spaulders of the King's Hunt 740.6 ; Spaulders of Lost Paths 739.2 ; Truestrike Shoulders 737.9
+  pass1 slot3 all: Eskhandar's Pelt 744.5 ; Howler's Furs 744.5 ; Omenfur Pelt 744.0 ; Cloak of the Unerring 742.7 ; Astral Veil 741.1
+  pass1 slot3: Cape of the Black Baron -> Howler's Furs 742.7->744.5
+  pass1 slot4 all: Scarletfang Vest 744.2 ; Wildstalker's Breastplate 737.0 ; Wildfang Chainmail 735.7 ; Breastplate of Bloodthirst 735.0 ; Tunic of the Restless 733.8
+  pass1 slot5 all: Bands of the Abyss 749.1 ; Slashclaw Bracers 747.1 ; Bracers of the Eclipse 747.3 ; Sky-Shorn Bracers 747.3 ; Beastmaster's Bindings 747.1
+  pass1 slot5: Beaststalker's Bindings -> Bands of the Abyss 744.5->749.1
+  pass1 slot6 all: Wildstalker's Gauntlets 745.4 ; Gauntlets of Accuracy 739.5 ; Theramore Gloves 740.1 ; Mourning Handguards 739.2 ; Voone's Vice Grips 739.6
+  pass1 slot7 all: Ranger's Belt 745.0 ; Belt of Endless Marches 744.6 ; Warpwood Binding 743.0 ; Winterhide Cinch 742.1 ; Wildkeeper's Cord 741.8
+  pass1 slot8 all: Wildstalker's Legguards 745.6 ; Plaguehound Leggings 743.7 ; Nightsaber Leggings 741.5 ; Dusksong Dungarees 740.0 ; Legguards of the Chromatic Defier 739.7
+  pass1 slot9 all: Wildstalker's Greaves 747.5 ; Windreaver Greaves 745.5 ; Pulsewalker Boots 745.2 ; Stillwater Striders 745.2 ; Summitrider Footpads 742.5
+  pass1 slot10 all: Warden's Signet of Ferocity 746.0 ; Cutthroat's Signet 745.4 ; Watcher's Signet of Ferocity 745.0 ; Tarnished Elven Ring 743.3 ; Blackstone Ring 742.5
+  pass1 slot11 all: Warden's Signet of Ferocity 747.3 ; Cutthroat's Signet 746.7 ; Watcher's Signet of Ferocity 746.3 ; Tarnished Elven Ring 744.6 ; Blackstone Ring 743.8
+  pass1 slot12 all: Chained Essence of Eranikus 744.3 ; Cleansed Vilebranch Medallion 741.8 ; Prism of Duality 742.1 ; Behemoth Bones 742.0 ; Smolderweb's Eye 740.5
+  pass1 slot13 all: Chained Essence of Eranikus 748.6 ; Prism of Duality 745.5 ; Cleansed Vilebranch Medallion 745.0 ; Behemoth Bones 744.9 ; Smolderweb's Eye 744.0
+  pass1 slot14 all: The Blackrock Slicer 738.4 ; Arcanite Reaper 738.4 ; Demonshear 733.0 ; Dreadforge Retaliator 730.8 ; Flameslash Crescent 729.9
+  pass1 slot16 all: Featherstorm Longbow 749.6 ; Core Marksman Rifle 747.1 ; Crystalstring Hornbow 748.5 ; Dwarven Hand Cannon 744.6 ; Heartseeking Crossbow 743.0
+  pass2 slot0 all: Wildstalker's Helm 746.4 ; Beastmaster's Cap 744.6 ; Mask of Festering Madness 744.2 ; Moon Guard Warhelm 744.0 ; Crown of the Crescent Hunt 742.5
+  pass2 slot1 all: Skywarden Pendant 748.5 ; Mark of Fordring 746.6 ; Star of Mystaria 745.5 ; Horn of Ve'han 743.4 ; Shockseed Amulet 743.5
+  pass2 slot2 all: Theramore Pauldrons 748.4 ; Theramore Epaulets 748.4 ; Spaulders of the King's Hunt 745.9 ; Spaulders of Lost Paths 744.0 ; Twin Fang Mantle 742.6
+  pass2 slot3 all: Eskhandar's Pelt 749.2 ; Omenfur Pelt 748.6 ; Cloak of the Unerring 747.9 ; Cape of the Black Baron 747.3 ; Astral Veil 745.7
+  pass2 slot4 all: Scarletfang Vest 748.8 ; Wildstalker's Breastplate 741.5 ; Wildfang Chainmail 740.3 ; Breastplate of Bloodthirst 739.5 ; Tunic of the Restless 738.4
+  pass2 slot5 all: Slashclaw Bracers 747.1 ; Bracers of the Eclipse 747.3 ; Sky-Shorn Bracers 747.3 ; Beastmaster's Bindings 747.1 ; Satyrhide Armbands 746.6
+  pass2 slot6 all: Wildstalker's Gauntlets 745.4 ; Gauntlets of Accuracy 739.5 ; Theramore Gloves 740.1 ; Mourning Handguards 739.2 ; Voone's Vice Grips 739.6
+  pass2 slot7 all: Ranger's Belt 745.0 ; Belt of Endless Marches 744.6 ; Warpwood Binding 743.0 ; Winterhide Cinch 742.1 ; Wildkeeper's Cord 741.8
+  pass2 slot8 all: Wildstalker's Legguards 745.6 ; Plaguehound Leggings 743.7 ; Nightsaber Leggings 741.5 ; Dusksong Dungarees 740.0 ; Legguards of the Chromatic Defier 739.7
+  pass2 slot9 all: Wildstalker's Greaves 747.5 ; Windreaver Greaves 745.5 ; Pulsewalker Boots 745.2 ; Stillwater Striders 745.2 ; Summitrider Footpads 742.5
+  pass2 slot10 all: Warden's Signet of Ferocity 746.0 ; Cutthroat's Signet 745.4 ; Watcher's Signet of Ferocity 745.0 ; Tarnished Elven Ring 743.3 ; Blackstone Ring 742.5
+  pass2 slot11 all: Warden's Signet of Ferocity 747.3 ; Cutthroat's Signet 746.7 ; Watcher's Signet of Ferocity 746.3 ; Tarnished Elven Ring 744.6 ; Blackstone Ring 743.8
+  pass2 slot12 all: Chained Essence of Eranikus 744.3 ; Cleansed Vilebranch Medallion 741.8 ; Prism of Duality 742.1 ; Behemoth Bones 742.0 ; Smolderweb's Eye 740.5
+  pass2 slot13 all: Chained Essence of Eranikus 748.6 ; Prism of Duality 745.5 ; Cleansed Vilebranch Medallion 745.0 ; Behemoth Bones 744.9 ; Smolderweb's Eye 744.0
+  pass2 slot14 all: The Blackrock Slicer 738.4 ; Arcanite Reaper 738.4 ; Demonshear 733.0 ; Dreadforge Retaliator 730.8 ; Flameslash Crescent 729.9
+  pass2 slot16 all: Featherstorm Longbow 749.6 ; Core Marksman Rifle 747.1 ; Crystalstring Hornbow 748.5 ; Dwarven Hand Cannon 744.6 ; Heartseeking Crossbow 743.0
+FINAL Hunter 746.9 +- 0.4
+SET Black Dragonscale Helm(61) ; Seed of Unreason(65) ; Wildstalker's Spaulders(65) ; Howler's Furs(65) ; Dawn Armor(61) ; Bands of the Abyss(65) ; Longwatch Handguards(65) ; Moonsplitter Cord(65) ; Leggings of Borrowed Flesh(65) ; Boots of Emerald Lightning(65) ; Gloomrunner's Ring(65) ; Loop of Lingering Echoes(65) ; Highborne Research Tablet(55) ; Blackhand's Breadth(63) ; Strataspike(65) ; Deep Jungle Rifle(63)
+ILVL 63.6 epics 12

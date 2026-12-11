@@ -1,0 +1,9 @@
+REF {"tps": 1644.5684354967846, "dps": 497.66074318549846, "dtps": 188.70966083784958, "tmi": 11.873889266582369}
+BASE 1.0 {"tps": 1644.5684354967846, "dps": 497.66074318549846, "dtps": 188.70966083784958, "tmi": 11.873889266582369}
+PASS 0
+SLOT 1 Oath of Elune -> Talisman of Evasion 13177 60 [] 1.0 -> 1.0022
+PASS 1
+FINAL old {"tps": 1641.9027702529697, "dps": 496.62237632648277, "dtps": 187.77097929308738, "tmi": 11.827183600855728} 1.0007
+FINAL new {"tps": 1642.3388245403887, "dps": 496.5478329378926, "dtps": 184.53125834694268, "tmi": 12.008258384411288} 1.0013
+SET [280937, 13177, 278297, 18511, 280941, 278445, 278418, 278513, 280940, 280939, 275984, 278269, 18406, 272440, 2243, 278992, 279247]
+SETNAMES Justice Greathelm ; Talisman of Evasion ; Thundercrest Pauldrons ; Shifting Cloak ; Justice Chestguard ; Vambraces of Bound Spirit ; Suffocating Gauntlets ; Belt of Fallen Kingdoms ; Justice Legguards ; Justice Sabatons ; Warden's Signet of Vigilance ; Basaltus' Seal ; Onyxia Blood Talisman ; Defender's Grip Stabilizer ; Hand of Edward the Odd ; Barrow Bastion ; Steadfast Libram

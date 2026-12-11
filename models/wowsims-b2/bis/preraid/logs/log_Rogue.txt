@@ -1,0 +1,23 @@
+EP {0: 0.398, 1: 0.65, 3: 0.0, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.361, 15: 0.0, 17: 0.478, 18: 0.492, 19: 0.238, 20: 0.075, 13: 0.0} {0: 2.9252457359357664, 1: 0.6791464334276839, 2: 0.0}
+cands {0: 18, 1: 16, 2: 15, 3: 17, 4: 15, 5: 15, 6: 16, 7: 15, 8: 15, 9: 15, 10: 20, 11: 20, 12: 49, 13: 49, 14: 77, 15: 63, 16: 35}
+start 895.9
+  pass0 slot0 all: Darkmantle Cap 892.2 ; Eye of Rend 888.4 ; Deathmaw's Guise 887.0 ; Blue Suede Hat 887.0 ; Horns of Varrox 886.9
+  pass0 slot1 all: Imperial Jewel 891.2 ; Will of the Martyr 890.5 ; Skibi's Pendant 889.5 ; Evil Eye Pendant 888.8 ; Artifact Seeker's Pendant 888.5
+  pass0 slot2 all: Truestrike Shoulders 885.9 ; Wyrmtongue Shoulders 884.6 ; Spaulders of the Unseen 884.1 ; Death's Clutch 883.4 ; Defias Enforcer's Shoulderpads 883.5
+  pass0 slot3 all: Blackveil Cape 890.5 ; Shifting Cloak 889.8 ; Blisterbane Wrap 888.6 ; Dark Phantom Cape 888.6 ; Predator's Shroud 888.4
+  pass0 slot4 all: Breastplate of Bloodthirst 890.7 ; Timbermaw Tunic 891.5 ; Darkmantle Tunic 887.4 ; Nightbrace Tunic 882.3 ; Shadowcraft Tunic 881.2
+  pass0 slot5 all: Bracers of the Eclipse 890.1 ; Deepfury Bracers 886.4 ; Warpwood Bracers 885.3 ; Bladebane Armguards 883.9 ; Skulker's Leather Bracers 883.7
+  pass0 slot6 all: Darkmantle Grips 887.0 ; Cadaverous Gloves 885.3 ; Skul's Fingerbone Claws 884.6 ; Panic Hands 882.5 ; Gordok's Gloves 882.1
+  pass0 slot7 all: Cadaverous Belt 887.2 ; Girdle of Beastial Fury 886.9 ; Cloudrunner Girdle 886.7 ; Skulker's Leather Waistguard 886.3 ; Belt of Shadows 886.3
+  pass0 slot8 all: Plaguehound Leggings 886.8 ; Warbear Woolies 885.7 ; Blademaster Leggings 883.0 ; Cadaverous Leggings 881.7 ; Traveler's Leggings 880.8
+  pass0 slot9 all: Swiftwalker Boots 892.6 ; Shadowcraft Boots 892.3 ; Mongoose Boots 892.0 ; Pads of the Dread Wolf 891.7 ; Apprentice's Protective Treads 891.3
+  pass0 slot10 all: Tarnished Elven Ring 895.1 ; Painweaver Band 895.0 ; Magni's Will 893.6 ; Queen Guard's Royal Seal 893.3 ; Innervating Band 893.2
+  pass0 slot11 all: Tarnished Elven Ring 895.1 ; Painweaver Band 895.0 ; Magni's Will 893.6 ; Queen Guard's Royal Seal 893.3 ; Innervating Band 893.2
+  pass0 slot12 all: Blackhand's Breadth 897.7 ; Behemoth Bones 897.3 ; Counterattack Lodestone 895.8 ; Bolt's Charged Eyeball 895.3 ; Hand of Justice 894.0
+  pass0 slot13 all: Behemoth Bones 895.4 ; Blackhand's Breadth 895.4 ; Counterattack Lodestone 893.9 ; Bolt's Charged Eyeball 893.1 ; Hand of Justice 892.0
+  pass0 slot14 all: Sword of Zeal 885.9 ; Ironfoe 884.7 ; Dragon's Call 882.5 ; Dal'Rend's Sacred Charge 882.0 ; Krol Blade 881.7
+  pass0 slot15 all: Bonescraper 894.0 ; Alcor's Sunrazor 892.7 ; King Mosh's Tooth 891.6 ; Frightalon 889.9 ; Scarlet Kris 888.1
+  pass0 slot16 all: Riphook 895.7 ; Deep Jungle Rifle 895.2 ; Blackcrow 894.6 ; Ancient Bone Bow 894.7 ; Escape Plan 894.7
+FINAL Rogue 894.7 +- 0.4
+SET Shadowcraft Cap(62) ; Mark of Fordring(63) ; Shadowcraft Spaulders(60) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Shadowcraft Bracers(57) ; Devilsaur Gauntlets(58) ; Assassin's Waistguard(60) ; Devilsaur Leggings(60) ; Darkmantle Footpads(60) ; Initiate's Signet of Ferocity(63) ; Blackstone Ring(54) ; Chained Essence of Eranikus(60) ; Highborne Research Tablet(55) ; Felstriker(63) ; Felstriker(63) ; Precisely Calibrated Boomstick(48)
+ILVL 59.4 epics 6

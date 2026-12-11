@@ -1,0 +1,41 @@
+EP {0: 0.636, 1: 0.524, 3: 0.0, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.289, 15: 0.0, 17: 0.732, 18: 0.682, 19: 0.546, 20: 0.096, 13: 0.0} {0: 2.8835832286611662, 1: 1.0018278522919217, 2: 0.0}
+cands {0: 18, 1: 16, 2: 16, 3: 17, 4: 19, 5: 16, 6: 20, 7: 17, 8: 15, 9: 16, 10: 20, 11: 20, 12: 48, 13: 48, 14: 89, 15: 68, 16: 35}
+start 725.8
+  pass0 slot0 all: Scarlet Executioner's Guise 709.1 ; Eye of Rend 707.7 ; Stalwart Helm 703.6 ; Mask of the Unforgiven 705.0 ; Ragefury Eyepatch 701.8
+  pass0 slot1 all: Artifact Seeker's Pendant 719.2 ; Skibi's Pendant 719.7 ; Sentimental Locket 718.6 ; Conqueror's Medallion 718.2 ; Imperial Jewel 718.5
+  pass0 slot2 all: Hermit's Pauldron 725.7 ; Lightforge Spaulders 724.4 ; Savage Gladiator Shoulders 725.0 ; Death's Clutch 725.3 ; Wyrmhide Spaulders 722.2
+  pass0 slot3 all: Blackveil Cape 723.9 ; Windserpent Scaled Cloak 721.9 ; Heliotrope Cloak 721.9 ; Chromatic Cloak 721.9 ; Stoneskin Gargoyle Cape 721.9
+  pass0 slot4 all: Savage Gladiator Chain 717.5 ; Dawn Armor 718.1 ; Breastplate of Bloodthirst 716.8 ; Breastplate of Heroism 711.7 ; Onyxia Scale Breastplate 713.0
+  pass0 slot5 all: Vambraces of the Sadist 724.3 ; Gordok Bracers of Power 719.5 ; Bracers of the Eclipse 720.4 ; Officer's Wristguards 718.9 ; Warpwood Bracers 719.9
+  pass0 slot6 all: Death Grips 722.9 ; Devilsaur Gauntlets 722.2 ; Reiver Claws 721.0 ; Bloodmail Gauntlets 721.0 ; Officer's Gloves 720.6
+  pass0 slot7 all: Omokk's Girth Restrainer 724.0 ; Cloudrunner Girdle 720.4 ; Brigam Girdle 719.5 ; Warpwood Binding 720.3 ; Skulker's Leather Waistguard 719.8
+  pass0 slot8 all: Warbear Woolies 722.9 ; Devilsaur Leggings 718.3 ; Legguards of the Chromatic Defier 716.4 ; Pristine Scorpid Leggings 716.5 ; Legplates of Reinforced Crystal 716.5
+  pass0 slot9 all: Bloodmail Boots 722.8 ; Battlechaser's Greaves 722.2 ; Sabatons of Heroism 719.9 ; Apprentice's Protective Treads 722.7 ; Windreaver Greaves 723.2
+  pass0 slot10 all: Magni's Will 728.2 ; Engraved Band 727.9 ; Initiate's Signet of Ferocity 726.9 ; Painweaver Band 727.0 ; Signet of the Soulless Rider 727.2
+  pass0 slot10: Tarnished Elven Ring -> Magni's Will 725.8->728.2
+  pass0 slot11 all: Tarnished Elven Ring 727.9 ; Initiate's Signet of Ferocity 728.2 ; Signet of the Soulless Rider 725.8 ; Painweaver Band 722.2 ; Engraved Band 723.9
+  pass0 slot12 all: Hand of Justice 719.1 ; Behemoth Bones 716.0 ; Cleansed Vilebranch Medallion 716.7 ; Counterattack Lodestone 714.8 ; Bolt's Charged Eyeball 714.4
+  pass0 slot13 all: Hand of Justice 724.0 ; Cleansed Vilebranch Medallion 722.5 ; Behemoth Bones 722.5 ; Counterattack Lodestone 721.4 ; Bolt's Charged Eyeball 720.7
+  pass0 slot14 all: Krol Blade 720.3 ; Dal'Rend's Sacred Charge 720.2 ; Axe of the Deep Woods 715.3 ; Sword of Zeal 723.1 ; Dragon's Call 716.1
+  pass0 slot15 all: Dragon's Call 725.7 ; Mirah's Song 722.6 ; Crystal-Infused Cleaver 719.9 ; Talon of Tor'Rel 721.6 ; Heartseeker 720.0
+  pass0 slot16 all: Blackcrow 728.5 ; Deep Jungle Rifle 725.8 ; Precisely Calibrated Boomstick 722.6 ; Truesight Rifle 722.2 ; Riphook 721.9
+  pass1 slot0 all: Mask of the Unforgiven 705.9 ; Scarlet Executioner's Guise 706.0 ; Stalwart Helm 703.9 ; Eye of Rend 705.7 ; Ragefury Eyepatch 700.1
+  pass1 slot1 all: Sentimental Locket 722.2 ; Skibi's Pendant 721.0 ; Artifact Seeker's Pendant 720.7 ; Imperial Jewel 719.3 ; Will of the Martyr 718.7
+  pass1 slot2 all: Hermit's Pauldron 726.3 ; Wyrmhide Spaulders 724.6 ; Savage Gladiator Shoulders 722.9 ; Death's Clutch 722.2 ; Lightforge Spaulders 722.1
+  pass1 slot3 all: Windserpent Scaled Cloak 725.8 ; Blackveil Cape 725.1 ; Heliotrope Cloak 724.8 ; Chromatic Cloak 724.8 ; Pale Moon Cloak 723.4
+  pass1 slot4 all: Dawn Armor 722.8 ; Breastplate of Bloodthirst 720.2 ; Savage Gladiator Chain 720.0 ; Onyxia Scale Breastplate 714.7 ; Breastplate of Heroism 715.1
+  pass1 slot5 all: Spike Crested Bracers 722.6 ; Slashclaw Bracers 721.8 ; Blackmist Armguards 720.5 ; Gargantuan Wristguards 721.4 ; Bracers of the Eclipse 720.9
+  pass1 slot6 all: Death Grips 725.5 ; Devilsaur Gauntlets 724.6 ; Reiver Claws 723.5 ; Bloodmail Gauntlets 723.5 ; Gordok's Gloves 721.4
+  pass1 slot7 all: Omokk's Girth Restrainer 725.7 ; Warpwood Binding 722.6 ; Cloudrunner Girdle 722.0 ; Brigam Girdle 722.9 ; Girdle of Beastial Fury 719.3
+  pass1 slot8 all: Warbear Woolies 724.0 ; Legguards of the Chromatic Defier 719.7 ; Devilsaur Leggings 720.0 ; Blademaster Leggings 720.1 ; Plaguehound Leggings 719.2
+  pass1 slot9 all: Bloodmail Boots 725.4 ; Windreaver Greaves 726.9 ; Battlechaser's Greaves 718.6 ; Apprentice's Protective Treads 717.6 ; Sabatons of Heroism 719.5
+  pass1 slot10 all: Engraved Band 727.9 ; Initiate's Signet of Ferocity 726.9 ; Painweaver Band 727.0 ; Signet of the Soulless Rider 727.2 ; Queen Guard's Royal Seal 724.8
+  pass1 slot11 all: Tarnished Elven Ring 727.9 ; Initiate's Signet of Ferocity 728.2 ; Signet of the Soulless Rider 725.8 ; Painweaver Band 722.2 ; Engraved Band 723.9
+  pass1 slot12 all: Hand of Justice 719.1 ; Behemoth Bones 716.0 ; Cleansed Vilebranch Medallion 716.7 ; Counterattack Lodestone 714.8 ; Bolt's Charged Eyeball 714.4
+  pass1 slot13 all: Hand of Justice 724.0 ; Cleansed Vilebranch Medallion 722.5 ; Behemoth Bones 722.5 ; Counterattack Lodestone 721.4 ; Bolt's Charged Eyeball 720.7
+  pass1 slot14 all: Krol Blade 720.3 ; Dal'Rend's Sacred Charge 720.2 ; Axe of the Deep Woods 715.3 ; Sword of Zeal 723.1 ; Dragon's Call 716.1
+  pass1 slot15 all: Dragon's Call 725.7 ; Mirah's Song 722.6 ; Crystal-Infused Cleaver 719.9 ; Talon of Tor'Rel 721.6 ; Heartseeker 720.0
+  pass1 slot16 all: Blackcrow 728.5 ; Deep Jungle Rifle 725.8 ; Precisely Calibrated Boomstick 722.6 ; Truesight Rifle 722.2 ; Riphook 721.9
+FINAL DpsWarrior 728.6 +- 0.5
+SET Lionheart Helm(61) ; Mark of Fordring(63) ; Truestrike Shoulders(61) ; Cape of the Black Baron(63) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Gauntlets of Heroism(55) ; Valiant's Waistguard(60) ; Cloudkeeper Legplates(62) ; Battleboots of Heroism(60) ; Magni's Will(60) ; Blackstone Ring(54) ; Blackhand's Breadth(63) ; Highborne Research Tablet(55) ; Ironfoe(60) ; Felstriker(63) ; Satyr's Bow(58)
+ILVL 60.1 epics 8

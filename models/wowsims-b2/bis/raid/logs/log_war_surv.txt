@@ -1,0 +1,27 @@
+REF {"tps": 1545.0980015269886, "dps": 460.34406730290533, "dtps": 242.1289881235512, "tmi": 14.901303499695468}
+BASE 1.0 {"tps": 1545.0980015269886, "dps": 460.34406730290533, "dtps": 242.1289881235512, "tmi": 14.901303499695468}
+PASS 0
+SLOT 0 Faceguard of Heroism -> Helm of the Unbreakable 278315 65 ['ilvl'] 1.0 -> 1.0123
+SLOT 1 Talisman of Evasion -> Great Bear's Mark 278323 65 ['ilvl'] 1.0123 -> 1.0216
+SLOT 2 Spaulders of Valor -> Shoulders of Glory 280903 65 ['ilvl'] 1.0216 -> 1.0458
+SLOT 3 Shifting Cloak -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0458 -> 1.0509
+SLOT 4 Breastplate of the Chromatic Flight -> Breastplate of Glory 280902 65 ['ilvl'] 1.0509 -> 1.067
+SLOT 5 Gargantuan Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.067 -> 1.0828
+SLOT 6 Handguards of Heroism -> Gauntlets of Glory 280899 65 ['ilvl'] 1.0828 -> 1.0946
+SLOT 7 Valiant's Waistguard -> Belt of Fallen Kingdoms 278513 65 ['ilvl'] 1.0946 -> 1.0982
+SLOT 8 Warmaster Legguards -> Legplates of Glory 280901 65 ['ilvl'] 1.0982 -> 1.1094
+SLOT 9 Sabatons of Heroism -> Sabatons of Glory 280906 65 ['ilvl'] 1.1094 -> 1.1231
+SLOT 10 Myrmidon's Signet -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.1231 -> 1.1367
+SLOT 11 Ezra's Seal of Authenticity -> Basaltus' Seal 278269 65 ['ilvl'] 1.1367 -> 1.1513
+SLOT 14 Krol Blade -> Greenhammer 279261 65 ['ilvl'] 1.1513 -> 1.165
+SLOT 15 Intricately Runed Shield -> Barrow Bastion 278992 65 ['ilvl'] 1.165 -> 1.1911
+PASS 1
+SLOT 0 Helm of the Unbreakable -> Greathelm of Glory 280910 65 ['ilvl'] 1.1911 -> 1.2032
+SLOT 1 Great Bear's Mark -> Oath of Elune 278538 65 ['ilvl'] 1.2032 -> 1.2062
+SLOT 12 The Lion Horn of Stormwind -> Onyxia Blood Talisman 18406 65 ['ilvl'] 1.2062 -> 1.2098
+SLOT 16 Eaglehorn Long Bow -> Wraithfang Knives 278260 65 ['ilvl'] 1.2098 -> 1.2133
+PASS 2
+FINAL old {"tps": 1538.7313059009698, "dps": 458.2400597497601, "dtps": 244.75093681820502, "tmi": 15.085127320541659} 0.9915
+FINAL new {"tps": 1904.7704068365547, "dps": 568.9570650333712, "dtps": 221.2492127716838, "tmi": 11.45512057984394} 1.2117
+SET [280910, 278538, 280903, 278446, 280902, 278445, 280899, 278513, 280901, 280906, 275984, 278269, 18406, 18466, 279261, 278992, 278260]
+SETNAMES Greathelm of Glory ; Oath of Elune ; Shoulders of Glory ; Cloak of the Verdant Conclave ; Breastplate of Glory ; Vambraces of Bound Spirit ; Gauntlets of Glory ; Belt of Fallen Kingdoms ; Legplates of Glory ; Sabatons of Glory ; Warden's Signet of Vigilance ; Basaltus' Seal ; Onyxia Blood Talisman ; Royal Seal of Eldre'Thalas ; Greenhammer ; Barrow Bastion ; Wraithfang Knives

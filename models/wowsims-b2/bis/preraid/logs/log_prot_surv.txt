@@ -1,0 +1,15 @@
+OUT 2 Justice Pauldrons -> Stockade Pauldrons
+OUT 6 Justice Handguards -> Soulforge Handguards
+OUT 8 Justice Legguards -> Warmaster Legguards
+OUT 9 Justice Sabatons -> Shalehusk Boots
+REF {"tps": 1552.6653889299853, "dps": 467.6302441499923, "dtps": 184.6954761081459, "tmi": 14.71907910266255}
+BASE 0.9829 {"tps": 1465.886767220799, "dps": 441.2269472649308, "dtps": 177.50131937055738, "tmi": 15.06793826155476}
+PASS 0
+SLOT 0 Helm of Awareness -> Enriched Thorium Helm 250597 63 [] 0.9829 -> 0.9861
+SLOT 6 Soulforge Handguards -> Warder's Gloves 250553 55 [] 0.9861 -> 0.9901
+SLOT 8 Warmaster Legguards -> Legplates of the Eternal Guardian 11927 57 [] 0.9901 -> 0.9938
+PASS 1
+FINAL old {"tps": 1554.7998914238208, "dps": 468.2837397246315, "dtps": 184.96291811740636, "tmi": 14.742974520152629} 0.9996
+FINAL new {"tps": 1489.4292169962616, "dps": 446.6813750018812, "dtps": 176.84313001114998, "tmi": 14.864604566594043} 0.9941
+SET [250597, 13177, 14552, 18511, 14624, 250583, 250553, 14620, 11927, 11787, 275971, 276396, 14557, 4130, 2243, 18499, 249442]
+SETNAMES Enriched Thorium Helm ; Talisman of Evasion ; Stockade Pauldrons ; Shifting Cloak ; Deathbone Chestplate ; Warder's Wristguards ; Warder's Gloves ; Deathbone Girdle ; Legplates of the Eternal Guardian ; Shalehusk Boots ; Initiate's Signet of Vigilance ; Ezra's Seal of Authenticity ; The Lion Horn of Stormwind ; Smotts' Compass ; Hand of Edward the Odd ; Barrier Shield ; Libram of Invocation

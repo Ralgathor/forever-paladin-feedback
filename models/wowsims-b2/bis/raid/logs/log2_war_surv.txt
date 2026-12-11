@@ -1,0 +1,9 @@
+REF {"tps": 1761.5271543658425, "dps": 524.3423660656349, "dtps": 207.89001014872065, "tmi": 10.471685804018778}
+BASE 1.0 {"tps": 1761.5271543658425, "dps": 524.3423660656349, "dtps": 207.89001014872065, "tmi": 10.471685804018778}
+PASS 0
+SLOT 1 Oath of Elune -> Great Bear's Mark 278323 65 ['ilvl'] 1.0 -> 1.0039
+PASS 1
+FINAL old {"tps": 1761.0285237355095, "dps": 524.6819283943248, "dtps": 207.34526636887762, "tmi": 10.4488010663083} 1.0013
+FINAL new {"tps": 1795.6303755791685, "dps": 535.0750963692552, "dtps": 210.2185521620987, "tmi": 10.605185467054016} 1.0006
+SET [280910, 278323, 280909, 278446, 280908, 278445, 280905, 278513, 280907, 280906, 275984, 278269, 18406, 18466, 279261, 278992, 278260]
+SETNAMES Greathelm of Glory ; Great Bear's Mark ; Pauldrons of Glory ; Cloak of the Verdant Conclave ; Chestguard of Glory ; Vambraces of Bound Spirit ; Handguards of Glory ; Belt of Fallen Kingdoms ; Legguards of Glory ; Sabatons of Glory ; Warden's Signet of Vigilance ; Basaltus' Seal ; Onyxia Blood Talisman ; Royal Seal of Eldre'Thalas ; Greenhammer ; Barrow Bastion ; Wraithfang Knives

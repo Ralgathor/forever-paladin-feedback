@@ -1,0 +1,26 @@
+REF {"tps": 1489.5596929443104, "dps": 446.8646501613244, "dtps": 176.9142588305377, "tmi": 14.87484655905169}
+BASE 1.0 {"tps": 1489.5596929443104, "dps": 446.8646501613244, "dtps": 176.9142588305377, "tmi": 14.87484655905169}
+PASS 0
+SLOT 0 Enriched Thorium Helm -> Justice Greathelm 280937 65 ['ilvl'] 1.0 -> 1.0213
+SLOT 1 Talisman of Evasion -> Oath of Elune 278538 65 ['ilvl'] 1.0213 -> 1.024
+SLOT 2 Stockade Pauldrons -> Justice Pauldrons 280942 65 ['ilvl'] 1.024 -> 1.0462
+SLOT 4 Deathbone Chestplate -> Ironoak Breastplate 278207 65 ['ilvl'] 1.0462 -> 1.0542
+SLOT 5 Warder's Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.0542 -> 1.0651
+SLOT 6 Warder's Gloves -> Suffocating Gauntlets 278418 65 ['ilvl'] 1.0651 -> 1.0858
+SLOT 7 Deathbone Girdle -> Belt of Fallen Kingdoms 278513 65 ['ilvl'] 1.0858 -> 1.1173
+SLOT 9 Shalehusk Boots -> Monolith Sabatons 278439 65 ['ilvl'] 1.1173 -> 1.1218
+SLOT 10 Initiate's Signet of Vigilance -> Basaltus' Seal 278269 65 ['ilvl'] 1.1218 -> 1.1458
+SLOT 11 Ezra's Seal of Authenticity -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.1458 -> 1.167
+SLOT 12 The Lion Horn of Stormwind -> Onyxia Blood Talisman 18406 65 ['ilvl'] 1.167 -> 1.1699
+SLOT 13 Smotts' Compass -> The Lion Horn of Stormwind 14557 63 [] 1.1699 -> 1.183
+SLOT 14 Hand of Edward the Odd -> Jang'thraze the Protector 11086 50 [] 1.183 -> 1.1927
+SLOT 15 Barrier Shield -> Barrow Bastion 278992 65 ['ilvl'] 1.1927 -> 1.2318
+SLOT 16 Libram of Invocation -> Steadfast Libram 279247 65 ['ilvl'] 1.2318 -> 1.2745
+PASS 1
+SLOT 8 Legplates of the Eternal Guardian -> Legguards of the Last Stand 278267 65 ['ilvl'] 1.2745 -> 1.2891
+SLOT 13 The Lion Horn of Stormwind -> Seed of Eternity 278208 65 ['ilvl'] 1.2891 -> 1.2921
+PASS 2
+FINAL old {"tps": 1489.4292169962616, "dps": 446.6813750018812, "dtps": 176.84313001114998, "tmi": 14.864604566594043} 1.0003
+FINAL new {"tps": 1404.169753535918, "dps": 429.74711099130025, "dtps": 141.09997478616467, "tmi": 8.250383621132052} 1.2941
+SET [280937, 278538, 280942, 18511, 278207, 278445, 278418, 278513, 278267, 278439, 278269, 275984, 18406, 278208, 11086, 278992, 279247]
+SETNAMES Justice Greathelm ; Oath of Elune ; Justice Pauldrons ; Shifting Cloak ; Ironoak Breastplate ; Vambraces of Bound Spirit ; Suffocating Gauntlets ; Belt of Fallen Kingdoms ; Legguards of the Last Stand ; Monolith Sabatons ; Basaltus' Seal ; Warden's Signet of Vigilance ; Onyxia Blood Talisman ; Seed of Eternity ; Jang'thraze the Protector ; Barrow Bastion ; Steadfast Libram

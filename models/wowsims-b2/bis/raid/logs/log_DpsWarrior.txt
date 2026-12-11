@@ -1,0 +1,70 @@
+EP {0: 0.648, 1: 0.509, 3: 0.0, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.295, 15: 0.0, 17: 0.717, 18: 0.758, 19: 0.489, 20: 0.102, 13: 0.0} {0: 2.9562547750327894, 1: 1.0282601533893398, 2: 0.0}
+cands {0: 19, 1: 16, 2: 16, 3: 17, 4: 20, 5: 16, 6: 21, 7: 17, 8: 15, 9: 17, 10: 20, 11: 20, 12: 57, 13: 57, 14: 92, 15: 71, 16: 36}
+start 728.2
+  pass0 slot0 all: Helm of Glory 709.8 ; Mask of the Unforgiven 705.9 ; Greathelm of the Colossus 706.9 ; Moon Guard Warhelm 708.9 ; Scarlet Executioner's Guise 706.0
+  pass0 slot1 all: Seed of Unreason 731.1 ; Gorget of Remorse 727.7 ; Riptide Pendant 728.8 ; Skywarden Pendant 724.8 ; Sentimental Locket 722.2
+  pass0 slot1: Mark of Fordring -> Seed of Unreason 728.2->731.1
+  pass0 slot2 all: Thundercrest Pauldrons 738.7 ; Theramore Pauldrons 730.5 ; Theramore Epaulets 730.5 ; Shoulders of Glory 732.9 ; Hermit's Pauldron 729.2
+  pass0 slot2: Truestrike Shoulders -> Thundercrest Pauldrons 731.1->738.7
+  pass0 slot3 all: Cloak of the Unerring 750.5 ; Howler's Furs 745.3 ; Eskhandar's Pelt 745.3 ; Omenfur Pelt 741.4 ; Drape of the Black Thorn 739.4
+  pass0 slot3: Cape of the Black Baron -> Cloak of the Unerring 738.7->750.5
+  pass0 slot4 all: Warplate of Burden 749.5 ; Vest of the Lightless Sky 743.9 ; Breastplate of Bloodthirst 740.8 ; Dawn Armor 742.9 ; Dynastic Breastplate 739.8
+  pass0 slot5 all: Bearclaw Bracers 746.7 ; Spike Crested Bracers 744.5 ; Slashclaw Bracers 744.7 ; Gargantuan Wristguards 743.0 ; Bracers of Royal Authority 743.2
+  pass0 slot6 all: Grips of Fading Life 759.1 ; Theramore Gauntlets 752.3 ; Gemcutter's Grips 752.2 ; Longwatch Handguards 753.3 ; Theramore Gloves 749.5
+  pass0 slot6: Gauntlets of Heroism -> Grips of Fading Life 750.5->759.1
+  pass0 slot7 all: Shattering Star Girdle 759.6 ; Winterhide Cinch 758.1 ; Moonsplitter Cord 761.4 ; Girdle of the Drowned 754.6 ; Omokk's Girth Restrainer 756.9
+  pass0 slot7: Valiant's Waistguard -> Moonsplitter Cord 759.1->761.4
+  pass0 slot8 all: Undertow Legplates 762.8 ; Mortal King Legguards 762.4 ; Warbear Woolies 758.1 ; Legplates of Glory 758.4 ; Azerothium Legplates 755.1
+  pass0 slot9 all: Greaves of Glory 761.0 ; Grovewalker Treads 756.0 ; Bloodmail Boots 758.7 ; Pulsewalker Boots 757.5 ; Stillwater Striders 757.5
+  pass0 slot10 all: Loop of Lingering Echoes 767.5 ; Ring of Last Light 766.9 ; Engraved Band 759.9 ; Warden's Signet of Ferocity 760.8 ; Gloomrunner's Ring 761.2
+  pass0 slot10: Magni's Will -> Loop of Lingering Echoes 761.4->767.5
+  pass0 slot11 all: Ring of Last Light 769.4 ; Warden's Signet of Ferocity 771.7 ; Watcher's Signet of Ferocity 770.5 ; Engraved Band 763.9 ; Magni's Will 764.0
+  pass0 slot11: Blackstone Ring -> Warden's Signet of Ferocity 767.5->771.7
+  pass0 slot12 all: Hand of Justice 759.9 ; Behemoth Bones 758.9 ; Counterattack Lodestone 757.8 ; The Hanging Thread 757.8 ; Bolt's Charged Eyeball 757.3
+  pass0 slot13 all: Hand of Justice 766.0 ; Behemoth Bones 765.7 ; Counterattack Lodestone 764.4 ; The Hanging Thread 764.4 ; Bolt's Charged Eyeball 763.8
+  pass0 slot14 all: Rumination 779.8 ; Deathbringer 778.5 ; Deepscar Knucklebreaker 771.3 ; Dreadmire Hatchet 769.0 ; Vis'kag the Bloodletter 767.4
+  pass0 slot14: Ironfoe -> Rumination 771.7->779.8
+  pass0 slot15 all: Sacred Glade Talwar 788.7 ; Rumination 783.1 ; Dragon's Call 782.8 ; Deepscar Knucklebreaker 781.9 ; Dreadmire Hatchet 779.3
+  pass0 slot15: Felstriker -> Sacred Glade Talwar 779.8->788.7
+  pass0 slot16 all: Crystalstring Hornbow 791.7 ; Deep Jungle Rifle 787.8 ; Wraithfang Knives 790.5 ; Precisely Calibrated Boomstick 787.1 ; Vicious Throwing Stars 785.5
+  pass0 slot16: Satyr's Bow -> Crystalstring Hornbow 788.7->791.7
+  pass1 slot0 all: Helm of Glory 775.2 ; Moon Guard Warhelm 775.0 ; Eye of Rend 770.7 ; Scarlet Executioner's Guise 770.7 ; Greathelm of the Colossus 770.4
+  pass1 slot1 all: Riptide Pendant 789.3 ; Mark of Fordring 788.7 ; Gorget of Remorse 785.3 ; Artifact Seeker's Pendant 779.8 ; Imperial Jewel 778.7
+  pass1 slot2 all: Twin Fang Mantle 784.6 ; Drake Root Pauldrons 781.9 ; Shoulders of Glory 784.3 ; Theramore Pauldrons 785.9 ; Theramore Epaulets 785.9
+  pass1 slot3 all: Eskhandar's Pelt 787.3 ; Omenfur Pelt 783.3 ; Shroud of Bygone Thrones 783.1 ; Drape of the Black Thorn 783.0 ; Cape of the Black Baron 783.7
+  pass1 slot4 all: Warplate of Burden 791.0 ; Vest of the Lightless Sky 785.0 ; Savage Gladiator Chain 782.5 ; Dawn Armor 782.3 ; Breastplate of Glory 777.6
+  pass1 slot5 all: Bearclaw Bracers 791.5 ; Vambraces of the Sadist 787.9 ; Bracers of Natural Order 787.4 ; Bands of the Abyss 786.6 ; Bracers of Royal Authority 786.3
+  pass1 slot6 all: Theramore Gauntlets 781.6 ; Gemcutter's Grips 782.2 ; Longwatch Handguards 781.9 ; Theramore Gloves 781.9 ; Gauntlets of Heroism 779.8
+  pass1 slot7 all: Valiant's Waistguard 788.6 ; Shattering Star Girdle 788.8 ; Omokk's Girth Restrainer 784.9 ; Belt of Faded Steps 784.9 ; Warpwood Binding 783.9
+  pass1 slot8 all: Mortal King Legguards 793.3 ; Undertow Legplates 791.8 ; Warbear Woolies 788.3 ; Legplates of Glory 786.5 ; Azerothium Legplates 785.3
+  pass1 slot8: Cloudkeeper Legplates -> Mortal King Legguards 791.7->793.3
+  pass1 slot9 all: Greaves of Glory 796.4 ; Pulsewalker Boots 793.8 ; Stillwater Striders 793.8 ; Foreststalker Treads 790.7 ; Grovewalker Treads 792.1
+  pass1 slot9: Battleboots of Heroism -> Greaves of Glory 793.3->796.4
+  pass1 slot10 all: Ring of Last Light 795.2 ; Gloomrunner's Ring 792.8 ; Signet of the Soulless Rider 789.9 ; Blackstone Ring 790.3 ; Cutthroat's Signet 790.5
+  pass1 slot11 all: Ring of Last Light 796.4 ; Gloomrunner's Ring 797.1 ; Watcher's Signet of Ferocity 795.2 ; Signet of the Soulless Rider 792.2 ; Cutthroat's Signet 793.6
+  pass1 slot12 all: Hand of Justice 788.2 ; Behemoth Bones 786.4 ; Counterattack Lodestone 785.2 ; The Hanging Thread 785.2 ; Cleansed Vilebranch Medallion 785.6
+  pass1 slot13 all: Hand of Justice 792.6 ; Behemoth Bones 790.7 ; Prism of Duality 787.9 ; Counterattack Lodestone 789.5 ; The Hanging Thread 789.5
+  pass1 slot14 all: Deathbringer 790.4 ; Deepscar Knucklebreaker 782.0 ; Dreadmire Hatchet 779.8 ; Ironfoe 778.1 ; Ironwood Blade 779.5
+  pass1 slot15 all: Greenhammer 796.2 ; Rumination 792.8 ; Ironwood Blade 793.9 ; Deepscar Knucklebreaker 791.2 ; Eskhandar's Left Claw 791.9
+  pass1 slot16 all: Deep Jungle Rifle 793.4 ; Wraithfang Knives 795.2 ; Satyr's Bow 793.4 ; Riphook 790.3 ; Precisely Calibrated Boomstick 791.9
+  pass2 slot0 all: Helm of Glory 787.7 ; Moon Guard Warhelm 780.0 ; Eye of Rend 777.3 ; Greathelm of the Colossus 778.2 ; Scarlet Executioner's Guise 775.8
+  pass2 slot1 all: Riptide Pendant 794.0 ; Gorget of Remorse 791.8 ; Mark of Fordring 793.4 ; Skywarden Pendant 790.1 ; Sentimental Locket 789.0
+  pass2 slot2 all: Shoulders of Glory 794.9 ; Twin Fang Mantle 789.7 ; Theramore Pauldrons 788.6 ; Theramore Epaulets 788.6 ; Drake Root Pauldrons 787.0
+  pass2 slot3 all: Eskhandar's Pelt 792.5 ; Howler's Furs 791.1 ; Omenfur Pelt 789.0 ; Cape of the Black Baron 788.6 ; Shroud of Bygone Thrones 787.6
+  pass2 slot4 all: Warplate of Burden 795.8 ; Breastplate of Glory 792.3 ; Dawn Armor 792.4 ; Breastplate of Bloodthirst 789.0 ; Vest of the Lightless Sky 789.7
+  pass2 slot5 all: Bearclaw Bracers 796.3 ; Vambraces of the Sadist 792.7 ; Spike Crested Bracers 792.3 ; Gargantuan Wristguards 791.7 ; Bracers of Natural Order 791.9
+  pass2 slot6 all: Theramore Gauntlets 788.1 ; Longwatch Handguards 787.9 ; Gemcutter's Grips 788.5 ; Great-Horn Gauntlets 787.1 ; Theramore Gauntlets 785.4
+  pass2 slot7 all: Shattering Star Girdle 799.3 ; Valiant's Waistguard 795.5 ; Omokk's Girth Restrainer 793.2 ; Belt of Faded Steps 793.2 ; Winterhide Cinch 794.7
+  pass2 slot7: Moonsplitter Cord -> Shattering Star Girdle 796.4->799.3
+  pass2 slot8 all: Legplates of Glory 798.9 ; Undertow Legplates 798.5 ; Cloudkeeper Legplates 797.0 ; Warbear Woolies 793.8 ; Azerothium Legplates 790.8
+  pass2 slot9 all: Grovewalker Treads 795.4 ; Pulsewalker Boots 795.0 ; Stillwater Striders 795.0 ; Rootbreaker Boots 793.6 ; Foreststalker Treads 791.5
+  pass2 slot10 all: Ring of Last Light 798.7 ; Magni's Will 793.3 ; Engraved Band 792.7 ; Painweaver Band 792.1 ; Queen Guard's Royal Seal 790.4
+  pass2 slot11 all: Ring of Last Light 800.3 ; Watcher's Signet of Ferocity 798.1 ; Gloomrunner's Ring 798.3 ; Blackstone Ring 795.1 ; Initiate's Signet of Ferocity 795.1
+  pass2 slot12 all: Hand of Justice 789.6 ; Behemoth Bones 787.5 ; Counterattack Lodestone 786.3 ; The Hanging Thread 786.3 ; Bolt's Charged Eyeball 785.4
+  pass2 slot13 all: Hand of Justice 794.9 ; Behemoth Bones 793.6 ; Counterattack Lodestone 792.3 ; The Hanging Thread 792.3 ; Bolt's Charged Eyeball 791.3
+  pass2 slot14 all: Deathbringer 791.9 ; Deepscar Knucklebreaker 785.4 ; Dreadmire Hatchet 784.7 ; Vis'kag the Bloodletter 784.1 ; Sword of Zeal 783.4
+  pass2 slot15 all: Greenhammer 794.5 ; Rumination 792.8 ; Eskhandar's Left Claw 793.4 ; Deepscar Knucklebreaker 793.7 ; Ironwood Blade 794.4
+  pass2 slot16 all: Wraithfang Knives 798.1 ; Satyr's Bow 796.3 ; Core Marksman Rifle 795.1 ; Blackcrow 794.9 ; Deep Jungle Rifle 794.4
+FINAL DpsWarrior 798.4 +- 0.5
+SET Lionheart Helm(61) ; Seed of Unreason(65) ; Thundercrest Pauldrons(65) ; Cloak of the Unerring(65) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Grips of Fading Life(65) ; Shattering Star Girdle(65) ; Mortal King Legguards(65) ; Greaves of Glory(65) ; Loop of Lingering Echoes(65) ; Warden's Signet of Ferocity(65) ; Blackhand's Breadth(63) ; Highborne Research Tablet(55) ; Rumination(65) ; Sacred Glade Talwar(65) ; Crystalstring Hornbow(65)
+ILVL 63.7 epics 14

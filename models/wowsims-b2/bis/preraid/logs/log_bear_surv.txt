@@ -1,0 +1,13 @@
+OUT 2 Grovekeeper Spaulders -> Stormshroud Shoulders
+OUT 6 Grovekeeper Gauntlets -> Feralheart Grips
+OUT 8 Grovekeeper Leggings -> Blademaster Leggings
+OUT 9 Grovekeeper Treads -> Ash Covered Boots
+REF {"tps": 1787.0190026959567, "dps": 529.2940951192119, "dtps": 231.55703516877674, "tmi": 9.972396877001657}
+BASE 0.9481 {"tps": 1678.1805784552205, "dps": 493.64670908273706, "dtps": 229.78375586387844, "tmi": 11.074202693352895}
+PASS 0
+SLOT 1 Evil Eye Pendant -> Artifact Seeker's Pendant 277202 58 [] 0.9481 -> 0.9509
+PASS 1
+FINAL old {"tps": 1784.5287263028963, "dps": 528.5780320376433, "dtps": 231.13701651375217, "tmi": 9.93475737558229} 1.0011
+FINAL new {"tps": 1689.9362846751194, "dps": 496.64093801195213, "dtps": 234.21799505700218, "tmi": 10.992269637216955} 0.947
+SET [226801, 277202, 15058, 18413, 226804, 269501, 226802, 287040, 12963, 18716, 12544, 15855, 10418, 14557, 18531, 0, 0]
+SETNAMES Feralheart Faceguard ; Artifact Seeker's Pendant ; Stormshroud Shoulders ; Cloak of Warding ; Feralheart Armor ; Elven Chain Wristguards ; Feralheart Grips ; Dinosaur Hide Belt ; Blademaster Leggings ; Ash Covered Boots ; Thrall's Resolve ; Ring of Protection ; Glimmering Mithril Insignia ; The Lion Horn of Stormwind ; Unyielding Maul ; - ; -
