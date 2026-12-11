@@ -1,0 +1,15 @@
+OUT 2 Justice Pauldrons -> Stockade Pauldrons
+OUT 6 Justice Handguards -> Soulforge Handguards
+OUT 8 Justice Legguards -> Warmaster Legguards
+OUT 9 Justice Sabatons -> Shalehusk Boots
+REF {"tps": 1774.3001609880966, "dps": 535.0885512899222, "dtps": 261.9513992032731, "tmi": 20.541104334238053}
+BASE 0.9531 {"tps": 1669.5251686747004, "dps": 503.36799217661826, "dtps": 259.0851438385362, "tmi": 22.049453468138672}
+PASS 0
+SLOT 5 Bracers of Valor -> Warder's Wristguards 250583 50 [] 0.9531 -> 0.9606
+SLOT 8 Warmaster Legguards -> Legplates of the Eternal Guardian 11927 57 [] 0.9606 -> 0.965
+SLOT 13 Blackhand's Breadth -> Mark of Tyranny 13966 63 [] 0.965 -> 0.9698
+PASS 1
+FINAL old {"tps": 1770.9720071238648, "dps": 534.1693705266387, "dtps": 260.5414766515625, "tmi": 20.502621236149047} 1.0004
+FINAL new {"tps": 1655.6089887980822, "dps": 496.73029028330546, "dtps": 243.72232187316757, "tmi": 21.02207730228419} 0.9693
+SET [250599, 275736, 14552, 18511, 226992, 250583, 226990, 250573, 11927, 11787, 275971, 2246, 14557, 13966, 2243, 12602, 249442]
+SETNAMES Stalwart Helm ; Horn of Ve'han ; Stockade Pauldrons ; Shifting Cloak ; Soulforge Chestguards ; Warder's Wristguards ; Soulforge Handguards ; Warder's Waistguard ; Legplates of the Eternal Guardian ; Shalehusk Boots ; Initiate's Signet of Vigilance ; Myrmidon's Signet ; The Lion Horn of Stormwind ; Mark of Tyranny ; Hand of Edward the Odd ; Draconian Deflector ; Libram of Invocation

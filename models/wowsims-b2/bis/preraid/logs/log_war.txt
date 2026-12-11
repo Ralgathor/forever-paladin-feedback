@@ -1,0 +1,13 @@
+OUT 2 Shoulders of Glory -> Spaulders of Valor
+OUT 6 Gauntlets of Glory -> Handguards of Heroism
+OUT 8 Legplates of Glory -> Warmaster Legguards
+OUT 9 Sabatons of Glory -> Sabatons of Heroism
+REF {"tps": 1995.3891616009307, "dps": 600.9271911620745, "dtps": 304.21383088067915, "tmi": 19.907126260434165}
+BASE 0.9456 {"tps": 1811.922175587905, "dps": 542.8833391654532, "dtps": 301.145561500992, "tmi": 19.943877395560946}
+PASS 0
+SLOT 8 Warmaster Legguards -> Legplates of Valor 16732 61 [] 0.9456 -> 0.9506
+PASS 1
+FINAL old {"tps": 1996.6663905144653, "dps": 601.3541745029498, "dtps": 304.8576468227889, "tmi": 19.914840225676073} 0.9999
+FINAL new {"tps": 1842.3446211713542, "dps": 554.2824188074554, "dtps": 305.75968863252126, "tmi": 20.171115094362023} 0.9502
+SET [12640, 275736, 16733, 18511, 226862, 280010, 226870, 272403, 16732, 226871, 17713, 2246, 18466, 14557, 11684, 18696, 18323]
+SETNAMES Lionheart Helm ; Horn of Ve'han ; Spaulders of Valor ; Shifting Cloak ; Breastplate of Heroism ; Gargantuan Wristguards ; Handguards of Heroism ; Valiant's Waistguard ; Legplates of Valor ; Sabatons of Heroism ; Blackstone Ring ; Myrmidon's Signet ; Royal Seal of Eldre'Thalas ; The Lion Horn of Stormwind ; Ironfoe ; Intricately Runed Shield ; Satyr's Bow

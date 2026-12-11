@@ -1,0 +1,22 @@
+EP {0: 0.0, 1: 0.0, 3: 0.184, 5: 0.726, 7: 0.585, 11: 0.141, 14: 0.0, 15: 0.0, 17: 0.703, 18: 0.29, 19: 0.175, 20: 0.0, 13: 0.058} {0: 0.0, 1: 0.0, 2: 0.0}
+cands {0: 16, 1: 16, 2: 15, 3: 16, 4: 15, 5: 15, 6: 15, 7: 15, 8: 15, 9: 15, 10: 20, 11: 20, 12: 48, 13: 48, 14: 39, 15: 0, 16: 26}
+start 667.3
+  pass0 slot0 all: Deathmist Mask 665.4 ; Crimson Felt Hat 663.7 ; Spellpower Goggles Xtreme Plus 659.5 ; Cowl of Dark Ambition 658.2 ; Dreamweave Circlet 657.0
+  pass0 slot1 all: Conqueror's Pendant 667.4 ; Illegible Dogtags 666.1 ; Demon Worshipper's Necklace 666.8 ; Archlight Talisman 666.8 ; Horn of Ve'han 665.7
+  pass0 slot2 all: Kentic Amice 662.6 ; Ghostweave Mantle 662.3 ; Shroud of the Nathrezim 662.7 ; Soulstealer Mantle 661.7 ; Netherflame Shoulders 661.6
+  pass0 slot3 all: Amplifying Cloak 668.0 ; Mageflame Cloak 668.0 ; Spritecaster Cape 666.9 ; Shroud of the Exile 666.3 ; Regal Direhorn Drape 664.3
+  pass0 slot4 all: Alanna's Embrace 664.1 ; Robe of Everlasting Night 661.8 ; The Postmaster's Tunic 657.7 ; Robe of Combustion 657.8 ; Cindercloth Robe 655.2
+  pass0 slot5 all: Sublime Wristguards 668.4 ; Cultist's Cuffs 667.3 ; Netherflame Cuffs 666.7 ; Shallow Bindings 665.8 ; Wyrmthalak's Shackles 664.2
+  pass0 slot6 all: Deathmist Wraps 665.7 ; Hands of Power 665.1 ; Gloves of Spell Mastery 663.2 ; Compound Gloves 661.4 ; Dreamweave Gloves 660.1
+  pass0 slot7 all: Magician's Cord 663.8 ; Ban'thok Sash 663.0 ; Valconian Sash 658.5 ; Oddly Magical Belt 657.7 ; Fiery Waistcord 658.6
+  pass0 slot8 all: Ghostweave Pants 663.8 ; Spellshock Leggings 661.7 ; Leggings of Curation 660.0 ; Cindercloth Pants 660.6 ; Spiritshroud Leggings 661.7
+  pass0 slot9 all: Fire Striders 668.4 ; Venomspew Footpads 667.4 ; Dragonrider Boots 667.7 ; Fiery Sandals 664.0 ; Ghostweave Boots 663.2
+  pass0 slot10 all: Maiden's Circle 666.3 ; Jereman's Bauble 665.8 ; Band of the Damned 665.7 ; Initiate's Signet of Brilliance 662.2 ; The Postmaster's Seal 662.0
+  pass0 slot11 all: Maiden's Circle 666.3 ; Jereman's Bauble 665.8 ; Band of the Damned 665.7 ; Initiate's Signet of Brilliance 662.2 ; The Postmaster's Seal 662.0
+  pass0 slot12 all: Infernal Lasso 665.6 ; Chained Essence of Eranikus 665.0 ; Briarwood Reed 664.6 ; Second Wind 661.3 ; Pimgib's Collar 661.9
+  pass0 slot13 all: Chained Essence of Eranikus 665.8 ; Briarwood Reed 665.1 ; Infernal Lasso 666.0 ; Second Wind 662.4 ; Pimgib's Collar 662.3
+  pass0 slot14 all: Headmaster's Charge 665.9 ; Nanaya's Control Spire 659.0 ; Staff of Sorrow 658.5 ; Rod of the Ogre Magi 656.4 ; Stoneflower Staff 655.1
+  pass0 slot16 all: Pyric Caduceus 665.9 ; Oblivion's Touch 666.5 ; Brilliant Wand 666.5 ; Lethtendris's Wand 664.8 ; Greater Eternal Wand 664.8
+FINAL DemonologyFireBrand 667.8 +- 0.3
+SET Eye of Flame(55) ; Star of Mystaria(63) ; Burial Shawl(61) ; Hide of the Wild(62) ; Robes of Dark Summons(59) ; Runecloth Cuffs(57) ; Inferno Gloves(62) ; Belt of the Archmage(62) ; Skyshroud Leggings(60) ; Omnicast Boots(59) ; Songstone of Ironforge(60) ; Eye of Orgrimmar(60) ; Eye of the Beast(63) ; Royal Seal of Eldre'Thalas(62) ; Elemental Mage Staff(61) ; Lord Sakrasis' Scepter(47) ; Bonecreeper Stylus(62)
+ILVL 59.7 epics 4

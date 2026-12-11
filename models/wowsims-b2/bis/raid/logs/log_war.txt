@@ -1,0 +1,24 @@
+REF {"tps": 1841.3953528847167, "dps": 553.9883077141699, "dtps": 305.3618653723226, "tmi": 20.12280695067679}
+BASE 1.0 {"tps": 1841.3953528847167, "dps": 553.9883077141699, "dtps": 305.3618653723226, "tmi": 20.12280695067679}
+PASS 0
+SLOT 0 Lionheart Helm -> Helm of the Unbreakable 278315 65 ['ilvl'] 1.0 -> 1.0181
+SLOT 1 Horn of Ve'han -> Great Bear's Mark 278323 65 ['ilvl'] 1.0181 -> 1.0349
+SLOT 2 Spaulders of Valor -> Shoulders of Glory 280903 65 ['ilvl'] 1.0349 -> 1.057
+SLOT 3 Shifting Cloak -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.057 -> 1.0742
+SLOT 4 Breastplate of Heroism -> Breastplate of Glory 280902 65 ['ilvl'] 1.0742 -> 1.0981
+SLOT 5 Gargantuan Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.0981 -> 1.107
+SLOT 6 Handguards of Heroism -> Gauntlets of Glory 280899 65 ['ilvl'] 1.107 -> 1.127
+SLOT 8 Legplates of Valor -> Legplates of Glory 280901 65 ['ilvl'] 1.127 -> 1.1408
+SLOT 9 Sabatons of Heroism -> Sabatons of Glory 280906 65 ['ilvl'] 1.1408 -> 1.1469
+SLOT 10 Blackstone Ring -> Gloomrunner's Ring 278426 65 ['ilvl'] 1.1469 -> 1.1584
+SLOT 11 Myrmidon's Signet -> Basaltus' Seal 278269 65 ['ilvl'] 1.1584 -> 1.1672
+SLOT 13 The Lion Horn of Stormwind -> Adaptive Combat Assistant 272437 65 ['ilvl'] 1.1672 -> 1.1711
+SLOT 15 Intricately Runed Shield -> Bulwark of Lost Seasons 278216 65 ['ilvl'] 1.1711 -> 1.1905
+SLOT 16 Satyr's Bow -> Wraithfang Knives 278260 65 ['ilvl'] 1.1905 -> 1.1944
+PASS 1
+SLOT 0 Helm of the Unbreakable -> Greathelm of Glory 280910 65 ['ilvl'] 1.1944 -> 1.1991
+PASS 2
+FINAL old {"tps": 1842.3446211713542, "dps": 554.2824188074554, "dtps": 305.75968863252126, "tmi": 20.171115094362023} 0.9996
+FINAL new {"tps": 2137.1556298574496, "dps": 648.3369850121755, "dtps": 262.7454190124645, "tmi": 15.005806668393898} 1.1989
+SET [280910, 278323, 280903, 278446, 280902, 278445, 280899, 272403, 280901, 280906, 278426, 278269, 18466, 272437, 11684, 278216, 278260]
+SETNAMES Greathelm of Glory ; Great Bear's Mark ; Shoulders of Glory ; Cloak of the Verdant Conclave ; Breastplate of Glory ; Vambraces of Bound Spirit ; Gauntlets of Glory ; Valiant's Waistguard ; Legplates of Glory ; Sabatons of Glory ; Gloomrunner's Ring ; Basaltus' Seal ; Royal Seal of Eldre'Thalas ; Adaptive Combat Assistant ; Ironfoe ; Bulwark of Lost Seasons ; Wraithfang Knives

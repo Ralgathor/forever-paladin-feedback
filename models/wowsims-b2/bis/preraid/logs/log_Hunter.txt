@@ -1,0 +1,22 @@
+EP {0: 0.101, 1: 0.584, 3: 0.277, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.092, 15: 0.155, 17: 0.729, 18: 0.484, 19: 0.334, 20: 0.07, 13: 0.0} {0: 1.2742581091730472, 1: 0.0, 2: 1.3224359779039787}
+cands {0: 18, 1: 16, 2: 15, 3: 17, 4: 16, 5: 15, 6: 17, 7: 16, 8: 15, 9: 16, 10: 20, 11: 20, 12: 50, 13: 50, 14: 54, 15: 0, 16: 29}
+start 686.4
+  pass0 slot0 all: Beastmaster's Cap 681.2 ; Backwood Helm 677.5 ; Mask of the Unforgiven 677.8 ; Crown of Tyranny 673.8 ; Dinofrill Casque 673.7
+  pass0 slot1 all: Star of Mystaria 684.4 ; Evil Eye Pendant 682.3 ; Skibi's Pendant 681.7 ; Tempest Talisman 681.7 ; Imperial Jewel 681.3
+  pass0 slot2 all: Hermit's Pauldron 685.7 ; Stratholme Militia Shoulderguard 683.8 ; Death's Clutch 683.7 ; Bone Golem Shoulders 683.7 ; Wyrmtongue Shoulders 683.1
+  pass0 slot3 all: Windserpent Scaled Cloak 682.6 ; Shifting Cloak 682.5 ; Heliotrope Cloak 682.5 ; Blackveil Cape 681.5 ; Blisterbane Wrap 681.5
+  pass0 slot4 all: Beastmaster's Tunic 676.0 ; Breastplate of Bloodthirst 676.8 ; Furbolg Rib Protector 674.3 ; Ogre Forged Hauberk 673.0 ; Onyxia Scale Breastplate 672.1
+  pass0 slot5 all: Bracers of the Eclipse 682.2 ; Marksman Bands 681.0 ; Satyrhide Armbands 681.0 ; Slashclaw Bracers 681.0 ; Deepfury Bracers 679.4
+  pass0 slot6 all: Gordok's Gloves 682.9 ; Voone's Vice Grips 683.9 ; Gauntlets of Accuracy 683.5 ; Devilsaur Gauntlets 681.9 ; Skul's Fingerbone Claws 680.2
+  pass0 slot7 all: Warpwood Binding 684.5 ; Substandard Belt Chain 680.5 ; Clutch of Andros 681.2 ; Chiselbrand Girdle 680.0 ; Belt of the Archmage 680.0
+  pass0 slot8 all: Plaguehound Leggings 684.9 ; Legguards of the Chromatic Defier 681.6 ; Blademaster Leggings 680.2 ; Leggings of Destruction 678.9 ; Devilsaur Leggings 679.0
+  pass0 slot9 all: Beastmaster's Treads 682.6 ; Bloodmail Boots 682.2 ; Scalegut Treaders 680.8 ; Mongoose Boots 680.4 ; Shadowcraft Boots 680.9
+  pass0 slot10 all: Blackstone Ring 686.4 ; Eagle's Head Signet 684.9 ; Painweaver Band 683.9 ; Innervating Band 683.2 ; Ring of Demonic Guile 684.2
+  pass0 slot11 all: Eagle's Head Signet 684.1 ; Blackstone Ring 685.4 ; Painweaver Band 683.1 ; Innervating Band 682.4 ; Masons Fraternity Ring 681.9
+  pass0 slot12 all: Chained Essence of Eranikus 681.3 ; Bolt's Charged Eyeball 679.2 ; Behemoth Bones 678.5 ; Cleansed Vilebranch Medallion 678.4 ; Counterattack Lodestone 677.5
+  pass0 slot13 all: Chained Essence of Eranikus 686.1 ; Bolt's Charged Eyeball 682.8 ; Behemoth Bones 682.3 ; Cleansed Vilebranch Medallion 682.4 ; Counterattack Lodestone 681.3
+  pass0 slot14 all: Arcanite Reaper 686.0 ; Demonshear 681.2 ; Dreadforge Retaliator 678.3 ; Flameslash Crescent 677.9 ; Stoneslayer 675.1
+  pass0 slot16 all: Blackcrow 683.5 ; Heartseeking Crossbow 681.0 ; Carapace Spine Crossbow 677.5 ; Dwarven Hand Cannon 676.6 ; Flawless Arcanite Rifle 672.0
+FINAL Hunter 684.9 +- 0.3
+SET Black Dragonscale Helm(61) ; Mark of Fordring(63) ; Truestrike Shoulders(61) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Beaststalker's Bindings(57) ; Beaststalker's Gloves(59) ; Ranger's Belt(60) ; Beaststalker's Pants(61) ; Windreaver Greaves(61) ; Initiate's Signet of Ferocity(63) ; Tarnished Elven Ring(61) ; Highborne Research Tablet(55) ; Blackhand's Breadth(63) ; The Blackrock Slicer(58) ; Deep Jungle Rifle(63)
+ILVL 60.6 epics 3

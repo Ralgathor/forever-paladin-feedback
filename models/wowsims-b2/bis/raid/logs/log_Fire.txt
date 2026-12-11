@@ -1,0 +1,69 @@
+EP {0: 0.0, 1: 0.0, 3: 0.23, 5: 0.653, 7: 0.575, 11: 0.0, 14: 0.0, 15: 0.0, 17: 0.743, 18: 0.434, 19: 0.032, 20: 0.0, 13: 0.041} {0: 0.0, 1: 0.0, 2: 0.0}
+cands {0: 16, 1: 17, 2: 15, 3: 16, 4: 16, 5: 15, 6: 15, 7: 15, 8: 15, 9: 15, 10: 20, 11: 20, 12: 54, 13: 54, 14: 61, 15: 29, 16: 26}
+start 676.9
+  pass0 slot0 all: Manaflare Crown 669.7 ; Eye of Flame 669.5 ; Crown of the Hollow Queen 668.5 ; Crimson Felt Hat 664.5 ; Tempestwing Circlet 663.3
+  pass0 slot1 all: Lady Maye's Pendant 676.8 ; Shockseed Amulet 675.3 ; Conqueror's Pendant 675.5 ; Archlight Talisman 675.2 ; Demon Worshipper's Necklace 675.3
+  pass0 slot2 all: Dreamless Sky Epaulets 683.6 ; Manaflare Mantle 682.6 ; Theramore Shoulderpads 674.6 ; Shroud of the Nathrezim 674.4 ; Spritewing Mantle 673.9
+  pass0 slot2: Burial Shawl -> Dreamless Sky Epaulets 676.9->683.6
+  pass0 slot3 all: Astral Veil 695.8 ; Arcanoweave Cloak 693.1 ; Eskhandar's Pelt 685.9 ; Sapphiron Drape 688.1 ; Mageflame Cloak 684.0
+  pass0 slot3: Hide of the Wild -> Astral Veil 683.6->695.8
+  pass0 slot4 all: Manaflare Robes 695.1 ; Vest of Unshackled Beasts 690.8 ; Alanna's Embrace 691.5 ; Robe of Withered Boughs 689.1 ; Robes of Fiery Devastation 687.8
+  pass0 slot5 all: Moonwake Bands 698.4 ; Sorcerer's Bindings 696.6 ; Runecloth Cuffs 694.9 ; Netherflame Cuffs 694.4 ; Manacle Cuffs 693.6
+  pass0 slot5: Sublime Wristguards -> Moonwake Bands 695.8->698.4
+  pass0 slot6 all: Manaflare Gloves 695.8 ; Inferno Gloves 692.6 ; Hands of Power 690.3 ; Gloves of Spell Mastery 691.2 ; Gloves of Flourishing Grace 687.0
+  pass0 slot7 all: Magician's Cord 694.3 ; Belt of Restorative Gales 692.4 ; Sorcerer's Belt 689.5 ; Ban'thok Sash 691.5 ; Fiery Waistcord 688.3
+  pass0 slot8 all: Wildweave Pants 704.7 ; Moonscribe Trousers 700.7 ; Manaflare Pants 700.3 ; Dreadspun Legwraps 696.1 ; Cindercloth Pants 693.7
+  pass0 slot8: Skyshroud Leggings -> Wildweave Pants 698.4->704.7
+  pass0 slot9 all: Manaflare Boots 701.7 ; Dragonrider Boots 697.6 ; Fire Striders 696.8 ; Omnicast Boots 697.0 ; Venomspew Footpads 695.3
+  pass0 slot10 all: Band of the Bound Wyrm 706.4 ; Channeler's Ring 705.1 ; Warden's Signet of Brilliance 705.4 ; Watcher's Signet of Brilliance 704.0 ; Dragonslayer's Signet 701.4
+  pass0 slot10: Songstone of Ironforge -> Band of the Bound Wyrm 704.7->706.4
+  pass0 slot11 all: Warden's Signet of Brilliance 707.0 ; Watcher's Signet of Brilliance 705.7 ; Songstone of Ironforge 706.4 ; Channeler's Ring 706.7 ; Dragonslayer's Signet 703.3
+  pass0 slot12 all: Briarwood Reed 706.8 ; Cleansed Vilebranch Icon 705.3 ; Weakness Analyzer 708.2 ; Zarla's Snack Pouch 704.1 ; Cannonball Runner 706.5
+  pass0 slot12: Eye of the Beast -> Weakness Analyzer 706.4->708.2
+  pass0 slot13 all: Briarwood Reed 708.0 ; Cannonball Runner 708.1 ; Eye of the Beast 707.8 ; Zarla's Snack Pouch 705.3 ; Cleansed Vilebranch Icon 706.0
+  pass0 slot14 all: Eventide Blade 706.1 ; Witchblade 692.3 ; Grove Subjugator's Blade 688.7 ; Clever Expeditionary's Spellblade 688.8 ; Arbiter's Blade 685.5
+  pass0 slot15 all: Ancient Cornerstone Grimoire 721.3 ; Obsidian Bauble 695.1 ; Spirit of Aquementas 693.8 ; Personal Spellbook 692.9 ; Despair's End 690.4
+  pass0 slot15: Book of the Dead -> Ancient Cornerstone Grimoire 708.2->721.3
+  pass0 slot16 all: Wand of Forgotten Wails 724.0 ; Bonecreeper Stylus 722.2 ; Oblivion's Touch 721.3 ; Sorrow's Reflection 721.0 ; Pyric Caduceus 721.4
+  pass0 slot16: Brilliant Wand -> Wand of Forgotten Wails 721.3->724.0
+  pass1 slot0 all: Manaflare Crown 718.5 ; Eye of Flame 716.7 ; Crown of the Hollow Queen 715.7 ; Crimson Felt Hat 711.6 ; Tempestwing Circlet 711.5
+  pass1 slot1 all: Horn of Ve'han 721.9 ; Shockseed Amulet 722.6 ; Lady Maye's Pendant 722.5 ; Skywarden Pendant 719.8 ; Conqueror's Pendant 721.1
+  pass1 slot2 all: Manaflare Mantle 723.7 ; Burial Shawl 714.6 ; Soulstealer Mantle 711.5 ; Shroud of the Nathrezim 712.0 ; Spritewing Mantle 711.8
+  pass1 slot3 all: Arcanoweave Cloak 721.8 ; Sapphiron Drape 716.8 ; Eskhandar's Pelt 714.6 ; Hide of the Wild 711.9 ; Mageflame Cloak 712.4
+  pass1 slot4 all: Manaflare Robes 725.7 ; Robes of Dark Summons 721.0 ; Alanna's Embrace 720.7 ; Vest of Unshackled Beasts 719.2 ; Robe of Withered Boughs 718.0
+  pass1 slot4: Sorcerer's Robes -> Manaflare Robes 724.0->725.7
+  pass1 slot5 all: Sorcerer's Bindings 731.4 ; Sublime Wristguards 722.7 ; Runecloth Cuffs 721.1 ; Manacle Cuffs 720.5 ; Netherflame Cuffs 720.9
+  pass1 slot5: Moonwake Bands -> Sorcerer's Bindings 725.7->731.4
+  pass1 slot6 all: Manaflare Gloves 735.4 ; Inferno Gloves 721.9 ; Gloves of Spell Mastery 720.0 ; Hands of Power 719.2 ; Last Seer's Handwraps 716.9
+  pass1 slot6: Sorcerer's Gauntlets -> Manaflare Gloves 731.4->735.4
+  pass1 slot7 all: Sorcerer's Belt 733.2 ; Webwoven Sash 732.0 ; Magician's Cord 731.7 ; Ban'thok Sash 730.8 ; Belt of Restorative Gales 729.9
+  pass1 slot8 all: Moonscribe Trousers 730.3 ; Manaflare Pants 728.6 ; Skyshroud Leggings 723.4 ; Dreadspun Legwraps 722.2 ; Spiritshroud Leggings 721.1
+  pass1 slot9 all: Manaflare Boots 733.2 ; Dragonrider Boots 729.0 ; Omnicast Boots 728.4 ; Fire Striders 727.6 ; Venomspew Footpads 725.9
+  pass1 slot10 all: Channeler's Ring 735.9 ; Songstone of Ironforge 731.6 ; Warden's Signet of Brilliance 731.2 ; Maiden's Circle 730.0 ; Jereman's Bauble 729.6
+  pass1 slot11 all: Channeler's Ring 739.8 ; Warden's Signet of Brilliance 735.9 ; Songstone of Ironforge 735.4 ; Watcher's Signet of Brilliance 734.5 ; Jereman's Bauble 733.8
+  pass1 slot11: Eye of Orgrimmar -> Channeler's Ring 735.4->739.8
+  pass1 slot12 all: Infernal Lasso 736.2 ; Eye of the Beast 732.6 ; Everlook Delivery Bot 732.1 ; Blackhand's Breadth 730.8 ; Briarwood Reed 734.8
+  pass1 slot13 all: Briarwood Reed 736.7 ; Infernal Lasso 737.7 ; Cannonball Runner 735.5 ; Second Wind 734.7 ; Cleansed Vilebranch Icon 734.9
+  pass1 slot14 all: Eventide Blade 736.0 ; Witchblade 722.5 ; Clever Expeditionary's Spellblade 719.7 ; Grove Subjugator's Blade 718.1 ; Arbiter's Blade 715.6
+  pass1 slot15 all: Book of the Dead 726.9 ; Obsidian Bauble 711.8 ; Personal Spellbook 710.0 ; Lapidis Tankard of Tidesippe 709.0 ; Spirit of Aquementas 709.2
+  pass1 slot16 all: Bonecreeper Stylus 737.5 ; Oblivion's Touch 737.0 ; Brilliant Wand 737.0 ; Pyric Caduceus 736.1 ; Sorrow's Reflection 735.4
+  pass2 slot0 all: Manaflare Crown 736.3 ; Eye of Flame 733.4 ; Crown of the Hollow Queen 733.2 ; Tempestwing Circlet 729.5 ; Crimson Felt Hat 728.1
+  pass2 slot1 all: Lady Maye's Pendant 738.3 ; Shockseed Amulet 737.7 ; Horn of Ve'han 735.9 ; Demon Worshipper's Necklace 736.3 ; Conqueror's Pendant 735.9
+  pass2 slot2 all: Manaflare Mantle 738.3 ; Sorcerer's Mantle 733.0 ; Burial Shawl 728.9 ; Shroud of the Nathrezim 728.0 ; Soulstealer Mantle 727.6
+  pass2 slot3 all: Arcanoweave Cloak 736.3 ; Sapphiron Drape 731.1 ; Eskhandar's Pelt 728.3 ; Hide of the Wild 726.0 ; Spritecaster Cape 725.5
+  pass2 slot4 all: Sorcerer's Robes 726.2 ; Robes of Dark Summons 724.5 ; Alanna's Embrace 722.6 ; Vest of Unshackled Beasts 721.6 ; Robe of Withered Boughs 720.1
+  pass2 slot5 all: Moonwake Bands 739.8 ; Sublime Wristguards 736.7 ; Netherflame Cuffs 735.1 ; Runecloth Cuffs 735.3 ; Manacle Cuffs 734.4
+  pass2 slot6 all: Sorcerer's Gauntlets 733.7 ; Inferno Gloves 725.7 ; Hands of Power 722.9 ; Gloves of Spell Mastery 724.0 ; Last Seer's Handwraps 719.8
+  pass2 slot7 all: Sorcerer's Belt 736.4 ; Magician's Cord 735.9 ; Belt of Restorative Gales 733.6 ; Thuzadin Sash 728.0 ; Stagspeaker Sash 727.9
+  pass2 slot8 all: Moonscribe Trousers 733.9 ; Manaflare Pants 732.8 ; Skyshroud Leggings 728.0 ; Dreadspun Legwraps 727.0 ; Magister's Leggings 725.3
+  pass2 slot9 all: Manaflare Boots 738.1 ; Omnicast Boots 733.3 ; Dragonrider Boots 733.4 ; Fire Striders 731.3 ; Wolfrunner Shoes 729.5
+  pass2 slot10 all: Warden's Signet of Brilliance 736.9 ; Songstone of Ironforge 735.9 ; Eye of Orgrimmar 735.9 ; Watcher's Signet of Brilliance 735.5 ; Maiden's Circle 734.2
+  pass2 slot11 all: Warden's Signet of Brilliance 735.9 ; Songstone of Ironforge 735.4 ; Eye of Orgrimmar 735.4 ; Watcher's Signet of Brilliance 734.5 ; Jereman's Bauble 733.8
+  pass2 slot12 all: Infernal Lasso 736.2 ; Eye of the Beast 732.6 ; Everlook Delivery Bot 732.1 ; Blackhand's Breadth 730.8 ; Briarwood Reed 734.8
+  pass2 slot13 all: Briarwood Reed 736.7 ; Infernal Lasso 737.7 ; Cannonball Runner 735.5 ; Second Wind 734.7 ; Cleansed Vilebranch Icon 734.9
+  pass2 slot14 all: Eventide Blade 736.0 ; Witchblade 722.5 ; Clever Expeditionary's Spellblade 719.7 ; Grove Subjugator's Blade 718.1 ; Arbiter's Blade 715.6
+  pass2 slot15 all: Book of the Dead 726.9 ; Obsidian Bauble 711.8 ; Personal Spellbook 710.0 ; Lapidis Tankard of Tidesippe 709.0 ; Spirit of Aquementas 709.2
+  pass2 slot16 all: Bonecreeper Stylus 737.5 ; Oblivion's Touch 737.0 ; Brilliant Wand 737.0 ; Pyric Caduceus 736.1 ; Sorrow's Reflection 735.4
+FINAL Fire 738.5 +- 0.4
+SET Sorcerer's Crown(60) ; Star of Mystaria(63) ; Dreamless Sky Epaulets(65) ; Astral Veil(65) ; Manaflare Robes(65) ; Sorcerer's Bindings(65) ; Manaflare Gloves(65) ; Belt of the Archmage(62) ; Wildweave Pants(65) ; Sorcerer's Sandals(60) ; Band of the Bound Wyrm(65) ; Channeler's Ring(65) ; Weakness Analyzer(65) ; Chained Essence of Eranikus(60) ; Dream's Divide(62) ; Ancient Cornerstone Grimoire(65) ; Wand of Forgotten Wails(65)
+ILVL 63.6 epics 12

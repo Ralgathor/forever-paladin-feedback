@@ -1,0 +1,41 @@
+EP {0: 0.426, 1: 0.283, 3: 0.214, 5: 0.287, 7: 0.0, 11: 0.0, 14: 0.175, 15: 0.0, 17: 0.999, 18: 0.384, 19: 0.474, 20: 0.034, 13: 0.0} {0: 2.4770746079695867, 1: 0.0, 2: 0.0}
+cands {0: 18, 1: 16, 2: 16, 3: 17, 4: 19, 5: 16, 6: 19, 7: 17, 8: 15, 9: 16, 10: 20, 11: 20, 12: 50, 13: 50, 14: 57, 15: 0, 16: 2}
+start 670.0
+  pass0 slot0 all: Soulforge Greathelm 669.6 ; Black Dragonscale Helm 668.7 ; Stalwart Helm 666.7 ; Eye of Rend 664.4 ; Ragefury Eyepatch 662.9
+  pass0 slot1 all: Mark of Fordring 678.5 ; Emberfury Talisman 675.8 ; Tempest Talisman 675.6 ; Artifact Seeker's Pendant 675.0 ; Conqueror's Medallion 674.5
+  pass0 slot1: Horn of Ve'han -> Mark of Fordring 670.0->678.5
+  pass0 slot2 all: Shroud of the Nathrezim 683.6 ; Earthslag Shoulders 683.2 ; Death's Clutch 682.6 ; Bile-etched Spaulders 682.2 ; Splinthide Shoulders 682.2
+  pass0 slot2: Truestrike Shoulders -> Shroud of the Nathrezim 678.5->683.6
+  pass0 slot3 all: Heliotrope Cloak 683.5 ; Regal Direhorn Drape 682.7 ; Blackveil Cape 682.2 ; Hide of the Wild 682.2 ; Shadewood Cloak 681.6
+  pass0 slot4 all: Soulforge Breastplate 680.2 ; Savage Gladiator Chain 678.2 ; Onyxia Scale Breastplate 678.1 ; Dawn Armor 675.5 ; Breastplate of Bloodthirst 675.6
+  pass0 slot5 all: Vambraces of the Sadist 681.6 ; Spike Crested Bracers 681.7 ; Gargantuan Wristguards 681.6 ; Gordok Bracers of Power 680.1 ; Blackmist Armguards 680.4
+  pass0 slot6 all: Storm Gauntlets 691.6 ; Soulforge Gauntlets 685.0 ; Bloodmail Gauntlets 684.9 ; Death Grips 684.6 ; Stonerender Gauntlets 683.2
+  pass0 slot6: Voone's Vice Grips -> Storm Gauntlets 683.6->691.6
+  pass0 slot7 all: Belt of the Archmage 691.5 ; Bloodmail Belt 689.0 ; Omokk's Girth Restrainer 688.1 ; Skirmisher's Mail Belt 686.8 ; Warpwood Binding 686.8
+  pass0 slot8 all: Ironfeather Leggings 687.6 ; Cloudkeeper Legplates 686.1 ; Warbear Woolies 684.5 ; Bloodmail Legguards 682.3 ; Legguards of the Chromatic Defier 681.6
+  pass0 slot9 all: Windreaver Greaves 689.4 ; Soulforge Warboots 685.2 ; Death Knight Sabatons 683.5 ; Hippogryph Hide Boots 683.3 ; Battlechaser's Greaves 683.1
+  pass0 slot10 all: Tarnished Elven Ring 690.6 ; Ring of Demonic Guile 689.8 ; Signet of the Soulless Rider 688.7 ; Engraved Band 686.8 ; Magni's Will 687.0
+  pass0 slot11 all: Tarnished Elven Ring 690.8 ; Ring of Demonic Guile 689.9 ; Signet of the Soulless Rider 688.8 ; Engraved Band 686.9 ; Magni's Will 687.1
+  pass0 slot12 all: Blackhand's Breadth 690.6 ; Hand of Justice 689.8 ; Infernal Lasso 687.9 ; Cannonball Runner 687.6 ; Behemoth Bones 687.0
+  pass0 slot13 all: Blackhand's Breadth 689.9 ; Hand of Justice 688.4 ; Infernal Lasso 686.6 ; Cannonball Runner 686.1 ; Behemoth Bones 685.7
+  pass0 slot14 all: The Blackrock Slicer 679.4 ; Demonshear 672.9 ; Blackblade of Shahram 674.7 ; Malown's Slam 673.2 ; Taran Icebreaker 672.8
+  pass0 slot16 all: Libram of Invocation 691.6
+  pass1 slot0 all: Stalwart Helm 689.3 ; Scarlet Executioner's Guise 678.1 ; Mask of the Unforgiven 678.5 ; Blue Dragonscale Helm 674.1 ; Soulforge Greathelm 673.3
+  pass1 slot1 all: Emberfury Talisman 688.8 ; Tempest Talisman 688.7 ; Artifact Seeker's Pendant 688.1 ; Demon Worshipper's Necklace 687.7 ; Conqueror's Medallion 687.7
+  pass1 slot2 all: Earthslag Shoulders 691.7 ; Death's Clutch 690.9 ; Bile-etched Spaulders 690.7 ; Splinthide Shoulders 690.6 ; Cliffbreaker's Pauldrons 690.3
+  pass1 slot3 all: Heliotrope Cloak 691.6 ; Regal Direhorn Drape 691.1 ; Hide of the Wild 690.5 ; Blackveil Cape 690.2 ; Stoneskin Gargoyle Cape 689.9
+  pass1 slot4 all: Soulforge Breastplate 688.7 ; Onyxia Scale Breastplate 686.4 ; Savage Gladiator Chain 686.2 ; Breastplate of Bloodthirst 683.9 ; Dawn Armor 683.5
+  pass1 slot5 all: Spike Crested Bracers 689.1 ; Gargantuan Wristguards 688.2 ; Blackmist Armguards 688.8 ; Slashclaw Bracers 688.5 ; Vambraces of the Sadist 685.1
+  pass1 slot6 all: Soulforge Gauntlets 685.0 ; Bloodmail Gauntlets 684.9 ; Death Grips 684.6 ; Stonerender Gauntlets 683.2 ; Gauntlets of Accuracy 684.6
+  pass1 slot7 all: Belt of the Archmage 691.5 ; Bloodmail Belt 689.0 ; Omokk's Girth Restrainer 688.1 ; Skirmisher's Mail Belt 686.8 ; Warpwood Binding 686.8
+  pass1 slot8 all: Ironfeather Leggings 687.6 ; Cloudkeeper Legplates 686.1 ; Warbear Woolies 684.5 ; Bloodmail Legguards 682.3 ; Legguards of the Chromatic Defier 681.6
+  pass1 slot9 all: Windreaver Greaves 689.4 ; Soulforge Warboots 685.2 ; Death Knight Sabatons 683.5 ; Hippogryph Hide Boots 683.3 ; Battlechaser's Greaves 683.1
+  pass1 slot10 all: Tarnished Elven Ring 690.6 ; Ring of Demonic Guile 689.8 ; Signet of the Soulless Rider 688.7 ; Engraved Band 686.8 ; Magni's Will 687.0
+  pass1 slot11 all: Tarnished Elven Ring 690.8 ; Ring of Demonic Guile 689.9 ; Signet of the Soulless Rider 688.8 ; Engraved Band 686.9 ; Magni's Will 687.1
+  pass1 slot12 all: Blackhand's Breadth 690.6 ; Hand of Justice 689.8 ; Infernal Lasso 687.9 ; Cannonball Runner 687.6 ; Behemoth Bones 687.0
+  pass1 slot13 all: Blackhand's Breadth 689.9 ; Hand of Justice 688.4 ; Infernal Lasso 686.6 ; Cannonball Runner 686.1 ; Behemoth Bones 685.7
+  pass1 slot14 all: The Blackrock Slicer 679.4 ; Demonshear 672.9 ; Blackblade of Shahram 674.7 ; Malown's Slam 673.2 ; Taran Icebreaker 672.8
+  pass1 slot16 all: Libram of Invocation 691.6
+FINAL Retribution 691.2 +- 0.5
+SET Lionheart Helm(61) ; Mark of Fordring(63) ; Shroud of the Nathrezim(63) ; Cape of the Black Baron(63) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Storm Gauntlets(59) ; Vindicator's Belt(60) ; Pristine Scorpid Leggings(61) ; Bloodmail Boots(61) ; Initiate's Signet of Ferocity(63) ; Blackstone Ring(54) ; Chained Essence of Eranikus(60) ; Highborne Research Tablet(55) ; Destiny(57) ; Libram of Holy Alacrity(60)
+ILVL 60.2 epics 5

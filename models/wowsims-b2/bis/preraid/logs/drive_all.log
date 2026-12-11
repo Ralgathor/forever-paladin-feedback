@@ -1,0 +1,47 @@
+[0 min] open search prot
+OUT 2 Justice Pauldrons -> Stockade Pauldrons
+OUT 6 Justice Handguards -> Soulforge Handguards
+OUT 8 Justice Legguards -> Warmaster Legguards
+OUT 9 Justice Sabatons -> Shalehusk Boots
+SLOT 5 Bracers of Valor -> Warder's Wristguards 250583 50 [] 0.9531 -> 0.9606
+SLOT 8 Warmaster Legguards -> Legplates of the Eternal Guardian 11927 57 [] 0.9606 -> 0.965
+SLOT 13 Blackhand's Breadth -> Mark of Tyranny 13966 63 [] 0.965 -> 0.9698
+FINAL old {"tps": 1770.9720071238648, "dps": 534.1693705266387, "dtps": 260.5414766515625, "tmi": 20.502621236149047} 1.0004
+FINAL new {"tps": 1655.6089887980822, "dps": 496.73029028330546, "dtps": 243.72232187316757, "tmi": 21.02207730228419} 0.9693
+[6 min] set bonus search prot
+[9 min] open search prot_surv
+OUT 2 Justice Pauldrons -> Stockade Pauldrons
+OUT 6 Justice Handguards -> Soulforge Handguards
+OUT 8 Justice Legguards -> Warmaster Legguards
+OUT 9 Justice Sabatons -> Shalehusk Boots
+SLOT 0 Helm of Awareness -> Enriched Thorium Helm 250597 63 [] 0.9829 -> 0.9861
+SLOT 6 Soulforge Handguards -> Warder's Gloves 250553 55 [] 0.9861 -> 0.9901
+SLOT 8 Warmaster Legguards -> Legplates of the Eternal Guardian 11927 57 [] 0.9901 -> 0.9938
+FINAL old {"tps": 1554.7998914238208, "dps": 468.2837397246315, "dtps": 184.96291811740636, "tmi": 14.742974520152629} 0.9996
+FINAL new {"tps": 1489.4292169962616, "dps": 446.6813750018812, "dtps": 176.84313001114998, "tmi": 14.864604566594043} 0.9941
+[16 min] set bonus search prot_surv
+2026/12/10 23:24:52 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[19 min] open search war
+OUT 2 Shoulders of Glory -> Spaulders of Valor
+OUT 6 Gauntlets of Glory -> Handguards of Heroism
+OUT 8 Legplates of Glory -> Warmaster Legguards
+OUT 9 Sabatons of Glory -> Sabatons of Heroism
+SLOT 8 Warmaster Legguards -> Legplates of Valor 16732 61 [] 0.9456 -> 0.9506
+FINAL old {"tps": 1996.6663905144653, "dps": 601.3541745029498, "dtps": 304.8576468227889, "tmi": 19.914840225676073} 0.9999
+FINAL new {"tps": 1842.3446211713542, "dps": 554.2824188074554, "dtps": 305.75968863252126, "tmi": 20.171115094362023} 0.9502
+2026/12/10 23:30:29 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[24 min] set bonus search war
+2026/12/10 23:32:08 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[26 min] open search war_surv
+OUT 2 Pauldrons of Glory -> Spaulders of Valor
+OUT 6 Handguards of Glory -> Handguards of Heroism
+OUT 8 Legguards of Glory -> Warmaster Legguards
+OUT 9 Sabatons of Glory -> Sabatons of Heroism
+SLOT 4 Chestguard of Heroism -> Breastplate of the Chromatic Flight 12895 62 [] 0.9438 -> 0.9462
+SLOT 5 Vigorsteel Vambraces -> Gargantuan Wristguards 280010 63 [] 0.9462 -> 0.9501
+FINAL old {"tps": 1620.257098323584, "dps": 483.6152347279041, "dtps": 233.74956758566555, "tmi": 13.944367862709454} 0.9982
+FINAL new {"tps": 1538.7313059009698, "dps": 458.2400597497601, "dtps": 244.75093681820502, "tmi": 15.085127320541659} 0.942
+2026/12/10 23:37:46 no gear json file, skipping gear set: ../../../ui/specs/warrior/protection/gear_sets/prebis.gear.json
+[31 min] set bonus search war_surv
+2026/12/10 23:39:19 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[33 min] open search bear

@@ -11,12 +11,13 @@ TG = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, TG + '/../matched_gear')
 src = open(TG + '/search_tank.py').read()
 exec(src.split("tank, dump = sys.argv[1], sys.argv[2]")[0])
+from opt import lim_clash
 tank, dump = sys.argv[1], sys.argv[2]
 c = CLS[tank]
 req = json.load(open(dump))
 cur = [x.get('id', 0) for x in (req['raid']['parties'][0]['players'][0]['equipment']['items'] + [{}] * 17)[:17]]
 SUF = os.environ.get('SUF', '')
-assert cur == json.load(open(TG + f'/set_{tank}{SUF}.json')), 'the dump is not the current set'
+assert cur == json.load(open(os.environ.get('START') or TG + f'/set_{tank}{SUF}.json')), 'the dump is not the current set'
 twoh = by.get(cur[14], {}).get('handType') == 4
 pool = [it for it in d['items'] if pre_raid(it) and ok_class(it, c) and 'randomSuffixOptions' not in it and ilvl(it) >= 45]
 exec("def fits(it, s):" + src.split("def fits(it, s):")[1].split("def name(i)")[0])
@@ -43,6 +44,7 @@ for (sid, sn), L in sets.items():
             pick = next((it for it in best[s] if it['id'] not in used), None)
             if pick: new[s] = pick['id']; used.add(pick['id'])
         if sum(1 for i in new if by.get(i, {}).get('setId') == sid) < 2 or new == cur: continue
+        if any(lim_clash(new, k, i) for k, i in enumerate(new) if i): continue  # equip limit groups (10 December 2026)
         cands.append((sn, k, new))
 print('BASE', json.dumps(base), 'CANDIDATES', len(cands), 'SETS', len(set(x[0] for x in cands)), flush=True)
 res = run([x[2] for x in cands], 1000)

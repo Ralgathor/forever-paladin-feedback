@@ -1,0 +1,62 @@
+2026/12/10 23:41:54 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[0 min] open search bear
+OUT 2 Grovekeeper Spaulders -> Stormshroud Shoulders
+OUT 6 Grovekeeper Gauntlets -> Feralheart Grips
+OUT 8 Grovekeeper Leggings -> Blademaster Leggings
+OUT 9 Grovekeeper Treads -> Ash Covered Boots
+SLOT 2 Stormshroud Shoulders -> Truestrike Shoulders 12927 61 [] 0.9377 -> 0.9482
+FINAL old {"tps": 1937.2439494286095, "dps": 579.1150227531328, "dtps": 272.347711380518, "tmi": 12.538269980273556} 1.0004
+FINAL new {"tps": 1859.673327532643, "dps": 553.8601264467791, "dtps": 277.6563997263656, "tmi": 14.486899321796377} 0.9449
+2026/12/11 00:01:46 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[20 min] set bonus search bear
+  set bonus taken: [226801, 275736, 12927, 18413, 226804, 252541, 226802, 13252, 12963, 226803, 12544, 15855, 18537, 10418, 18531, 0, 0]
+2026/12/11 00:06:21 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+SLOT 8 Blademaster Leggings -> Plaguehound Leggings 18736 62 [] 1.0 -> 1.0024
+SLOT 12 Counterattack Lodestone -> The Lion Horn of Stormwind 14557 63 [] 1.0024 -> 1.0079
+FINAL old {"tps": 1880.3676659705677, "dps": 559.6104508290197, "dtps": 282.9900342863256, "tmi": 14.275620889175714} 1.0012
+FINAL new {"tps": 1853.6272572510425, "dps": 550.515084775122, "dtps": 276.71988923026765, "tmi": 13.559068746980914} 1.0074
+2026/12/11 00:25:07 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[43 min] open search bear_surv
+OUT 2 Grovekeeper Spaulders -> Stormshroud Shoulders
+OUT 6 Grovekeeper Gauntlets -> Feralheart Grips
+OUT 8 Grovekeeper Leggings -> Blademaster Leggings
+OUT 9 Grovekeeper Treads -> Ash Covered Boots
+SLOT 1 Evil Eye Pendant -> Artifact Seeker's Pendant 277202 58 [] 0.9481 -> 0.9509
+FINAL old {"tps": 1784.5287263028963, "dps": 528.5780320376433, "dtps": 231.13701651375217, "tmi": 9.93475737558229} 1.0011
+FINAL new {"tps": 1689.9362846751194, "dps": 496.64093801195213, "dtps": 234.21799505700218, "tmi": 10.992269637216955} 0.947
+2026/12/11 00:44:11 no gear json file, skipping gear set: ../../../ui/specs/druid/feralbear/gear_sets/default.gear.json
+[62 min] set bonus search bear_surv
+[66 min] Shockadin open search
+Terminated
+OUT 10 Initiate's Signet of Ferocity -> Songstone of Ironforge
+SLOT 0 Magister's Crown -> Stalwart Helm 250599 61 [] 0.8811 -> 0.9024
+SLOT 1 Archlight Talisman -> Mark of Fordring 15411 63 [] 0.9024 -> 0.9057
+SLOT 4 Vest of Elements -> Dawn Armor 252483 61 [] 0.9057 -> 0.918
+SLOT 8 Magister's Leggings -> Pristine Scorpid Leggings 252606 61 [] 0.918 -> 0.933
+SLOT 9 Magister's Boots -> Soulforge Warboots 226974 60 [] 0.933 -> 0.9391
+[75 min] damage search Retribution
+  pass0 slot1: Horn of Ve'han -> Mark of Fordring 670.0->678.5
+  pass0 slot2: Truestrike Shoulders -> Shroud of the Nathrezim 678.5->683.6
+  pass0 slot6: Voone's Vice Grips -> Storm Gauntlets 683.6->691.6
+FINAL Retribution 691.2 +- 0.5
+SET Lionheart Helm(61) ; Mark of Fordring(63) ; Shroud of the Nathrezim(63) ; Cape of the Black Baron(63) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Storm Gauntlets(59) ; Vindicator's Belt(60) ; Pristine Scorpid Leggings(61) ; Bloodmail Boots(61) ; Initiate's Signet of Ferocity(63) ; Blackst
+[77 min] damage search DpsWarrior
+  pass0 slot10: Tarnished Elven Ring -> Magni's Will 725.8->728.2
+FINAL DpsWarrior 728.6 +- 0.5
+SET Lionheart Helm(61) ; Mark of Fordring(63) ; Truestrike Shoulders(61) ; Cape of the Black Baron(63) ; Timbermaw Tunic(61) ; Battleborn Armbraces(63) ; Gauntlets of Heroism(55) ; Valiant's Waistguard(60) ; Cloudkeeper Legplates(62) ; Battleboots of Heroism(60) ; Magni's Will(60) ; Blackstone Ring(
+[79 min] damage search Hunter
+FINAL Hunter 684.9 +- 0.3
+SET Black Dragonscale Helm(61) ; Mark of Fordring(63) ; Truestrike Shoulders(61) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Beaststalker's Bindings(57) ; Beaststalker's Gloves(59) ; Ranger's Belt(60) ; Beaststalker's Pants(61) ; Windreaver Greaves(61) ; Initiate's Signet of Ferocity(63) ; Tarn
+[81 min] damage search DemonologyFireBrand
+FINAL DemonologyFireBrand 667.8 +- 0.3
+SET Eye of Flame(55) ; Star of Mystaria(63) ; Burial Shawl(61) ; Hide of the Wild(62) ; Robes of Dark Summons(59) ; Runecloth Cuffs(57) ; Inferno Gloves(62) ; Belt of the Archmage(62) ; Skyshroud Leggings(60) ; Omnicast Boots(59) ; Songstone of Ironforge(60) ; Eye of Orgrimmar(60) ; Eye of the Beast
+[81 min] damage search Fire
+  pass0 slot4: Robes of Dark Summons -> Sorcerer's Robes 627.6->635.9
+  pass0 slot14: Witchblade -> Dream's Divide 635.9->649.5
+  pass0 slot15: Lord Sakrasis' Scepter -> Book of the Dead 649.5->676.9
+FINAL Fire 677.0 +- 0.4
+SET Sorcerer's Crown(60) ; Star of Mystaria(63) ; Burial Shawl(61) ; Hide of the Wild(62) ; Sorcerer's Robes(60) ; Sublime Wristguards(60) ; Sorcerer's Gauntlets(55) ; Belt of the Archmage(62) ; Skyshroud Leggings(60) ; Sorcerer's Sandals(60) ; Songstone of Ironforge(60) ; Eye of Orgrimmar(60) ; Eye
+[83 min] damage search Rogue
+FINAL Rogue 894.7 +- 0.4
+SET Shadowcraft Cap(62) ; Mark of Fordring(63) ; Shadowcraft Spaulders(60) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Shadowcraft Bracers(57) ; Devilsaur Gauntlets(58) ; Assassin's Waistguard(60) ; Devilsaur Leggings(60) ; Darkmantle Footpads(60) ; Initiate's Signet of Ferocity(63) ; Blackston
+[84 min] done

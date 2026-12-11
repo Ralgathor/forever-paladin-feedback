@@ -1,0 +1,27 @@
+REF {"tps": 1655.7306662003398, "dps": 496.76382264980555, "dtps": 243.35837710908754, "tmi": 21.006393487264177}
+BASE 1.0 {"tps": 1655.7306662003398, "dps": 496.76382264980555, "dtps": 243.35837710908754, "tmi": 21.006393487264177}
+PASS 0
+SLOT 0 Stalwart Helm -> Helm of the Unbreakable 278315 65 ['ilvl'] 1.0 -> 1.0115
+SLOT 1 Horn of Ve'han -> Oath of Elune 278538 65 ['ilvl'] 1.0115 -> 1.0163
+SLOT 2 Stockade Pauldrons -> Thundercrest Pauldrons 278297 65 ['ilvl'] 1.0163 -> 1.0337
+SLOT 3 Shifting Cloak -> Cloak of the Verdant Conclave 278446 65 ['ilvl'] 1.0337 -> 1.0364
+SLOT 4 Soulforge Chestguards -> Ironoak Breastplate 278207 65 ['ilvl'] 1.0364 -> 1.0423
+SLOT 5 Warder's Wristguards -> Vambraces of Bound Spirit 278445 65 ['ilvl'] 1.0423 -> 1.05
+SLOT 6 Soulforge Handguards -> Suffocating Gauntlets 278418 65 ['ilvl'] 1.05 -> 1.0634
+SLOT 7 Warder's Waistguard -> Belt of Fallen Kingdoms 278513 65 ['ilvl'] 1.0634 -> 1.0744
+SLOT 8 Legplates of the Eternal Guardian -> Talusguard Legplates 278920 65 ['ilvl'] 1.0744 -> 1.079
+SLOT 9 Shalehusk Boots -> Justice Sabatons 280939 65 ['ilvl'] 1.079 -> 1.0941
+SLOT 10 Initiate's Signet of Vigilance -> Warden's Signet of Vigilance 275984 65 ['ilvl', 'rep'] 1.0941 -> 1.1037
+SLOT 11 Myrmidon's Signet -> Basaltus' Seal 278269 65 ['ilvl'] 1.1037 -> 1.1187
+SLOT 12 The Lion Horn of Stormwind -> Onyxia Blood Talisman 18406 65 ['ilvl'] 1.1187 -> 1.1279
+SLOT 13 Mark of Tyranny -> Defender's Grip Stabilizer 272440 65 ['ilvl'] 1.1279 -> 1.1394
+SLOT 15 Draconian Deflector -> Barrow Bastion 278992 65 ['ilvl'] 1.1394 -> 1.1755
+SLOT 16 Libram of Invocation -> Steadfast Libram 279247 65 ['ilvl'] 1.1755 -> 1.1921
+PASS 1
+SLOT 0 Helm of the Unbreakable -> Justice Greathelm 280937 65 ['ilvl'] 1.1921 -> 1.2021
+SLOT 3 Cloak of the Verdant Conclave -> Shifting Cloak 18511 62 [] 1.2021 -> 1.2083
+PASS 2
+FINAL old {"tps": 1655.6089887980822, "dps": 496.73029028330546, "dtps": 243.72232187316757, "tmi": 21.02207730228419} 0.9995
+FINAL new {"tps": 1570.8017065209615, "dps": 476.47196224762564, "dtps": 183.1934685803305, "tmi": 11.377237736093173} 1.2063
+SET [280937, 278538, 278297, 18511, 278207, 278445, 278418, 278513, 278920, 280939, 275984, 278269, 18406, 272440, 2243, 278992, 279247]
+SETNAMES Justice Greathelm ; Oath of Elune ; Thundercrest Pauldrons ; Shifting Cloak ; Ironoak Breastplate ; Vambraces of Bound Spirit ; Suffocating Gauntlets ; Belt of Fallen Kingdoms ; Talusguard Legplates ; Justice Sabatons ; Warden's Signet of Vigilance ; Basaltus' Seal ; Onyxia Blood Talisman ; Defender's Grip Stabilizer ; Hand of Edward the Odd ; Barrow Bastion ; Steadfast Libram
