@@ -9,7 +9,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 12 chan
 
 **Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. See Beta test results.
 
-**Hotfixes of 15 December 2026 (estimate).** Holy Shock, Oath of Light, Infusion of Light and Illumination heal more or cost less. Light's Vigil costs 20% less mana, a part of Light's Vigil (C-H7). Thus, the live version adopts C-H7 in part. At a 175% critical heal, the live Paladin is 16–24% above the Druid on one tank (before: 3–10% below) and 8–11% below it in raids (before: 40–43% below). The Warrior receives a new Enrage: the live tank threat decreases to about 83–85% of the Warrior (W28). See Beta test results.
+**Hotfixes of 15 December 2026 (estimate).** Holy Shock, Oath of Light, Infusion of Light and Illumination heal more or cost less. Light's Vigil costs 20% less mana, a part of Light's Vigil (C-H7). Thus, the live version adopts C-H7 in part. At a 175% critical heal, the live Paladin is 19–25% above the Druid on one tank (before: 3–10% below; this uses the lower ranks with the full Oath of Light bonus) and 8–11% below it in raids (before: 40–43% below). The Warrior receives a new Enrage: the live tank threat decreases to about 83–85% of the Warrior (W28). See Beta test results.
 
 **Contents**
 

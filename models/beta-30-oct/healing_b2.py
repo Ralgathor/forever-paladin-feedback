@@ -32,13 +32,25 @@ OATH_HL, OATH_FOL, OATH_HS = (600, 350, 600) if DEC15 else tuple(x * (1.5 if DEC
 ILLUM = 0.70 if DEC15 else 0.50
 LV_COST = 1340 * (0.8 if DEC15 else 1.0)
 INF15 = DEC15
+# Lower ranks (review of 12 December 2026). Forever cuts the healing power coefficient of a low heal rank:
+# x clamp((32 + max level - 60) / 20, 0.1, 1) (wowsims EV-0243, Priest logs; Druid Regrowth 5 matches, EV-0274).
+# Assumption: the Paladin follows the same rule, and Oath of Light adds its full flat bonus to every rank.
+# Rows: (rank, max level, base heal at level 60, base mana cost). Game files (wowsims Forever).
+FOL_RANKS = ((1, 25, 51, 35), (2, 31, 72.5, 50), (3, 39, 109, 70), (4, 47, 160.5, 90), (5, 55, 234, 115))
+HL_RANKS = ((1, 5, 46, 35), (2, 11, 89, 60), (3, 19, 163.5, 110), (4, 27, 299, 190), (5, 35, 467.5, 275),
+            (6, 43, 665, 365), (7, 51, 922, 465), (8, 59, 1243, 580))
+HS_RANKS = ((1, 35, 114, 160), (2, 45, 156, 225), (3, 53, 230, 275))   # base before the x1.2 and x2 hotfixes
+RANKS = DEC15
+def rank_pen(maxlvl):
+    return min(max((32 + maxlvl - 60) / 20, 0.1), 1.0)
 
 def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0.30, light=1.12, rev=0.30,
-               illum=None, bened=0.10, lv=True, df_cd=120, bl_fol=0.0, spi=336, intel=438, crit=None):
+               illum=None, bened=0.10, lv=True, df_cd=120, bl_fol=0.0, spi=336, intel=438, crit=None, ranks=None):
     """oath: Oath of Light on the healed target (default: True on one tank, False in the raid).
     bonus: critical heal bonus (0.5 = no Holy Power, 1.25 = Holy Power 5/5 with the server rule)."""
     if oath is None: oath = tank
     if illum is None: illum = ILLUM
+    if ranks is None: ranks = RANKS
     c = (CRIT_BASE + PAL_CRIT if crit is None else crit) + conv   # crit: critical chance from gear, Intellect and base
     c_hs = c + (0 if oath else boundless)
     o = (lambda v: v) if oath else (lambda v: 0)
@@ -62,7 +74,7 @@ def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0
     sp.append(Spell("Divine Favor + Holy Light", df_r, df_r*0.8, 660 - illum*660 + 0.04*1512, t_hl,
                     maxn=cd_limit(df_cd, t_hl)))
     # Holy Shock, then Holy Light on Infusion of Light (chance c_hs). Shown as one spell with the same cooldown.
-    sp.append(Spell("Holy Shock", hs_r, hs_e, hs_cost, 1.5, maxn=cd_limit(10, 1.5)))
+    sp.append(Spell("Holy Shock", hs_r, hs_e, hs_cost, 1.5, maxn=cd_limit(10, 1.5), groups=(("hs_cd", 1),)))
     if lv:
         # Light's Vigil rank 3 + Holy Shock. The party heal: 704 + 14.3% of healing power, x5. With no Oath on the
         # Vigil target, Boundless Light applies to the Holy Shock (wowsims: the Oath check is on the Holy Shock).
@@ -76,8 +88,21 @@ def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0
     sp.append(Spell("Flash of Light, Holy Light on Infusion", fol_r + p_inf_fol*hl_r, fol_e + p_inf_fol*hl_e,
                     fol_cost + p_inf_fol*hl_cost, 1.5 + p_inf_fol*t_inf))
     sp.append(Spell("Holy Light", hl_r, hl_e, hl_cost, t_hl))
-    return dict(cls="Paladin", pool=1512 - 280 + 15*intel, regen=regen_full("pal", spi), castfrac=rev,
-                extra=None, spells=sp, groups={}, crit=c)
+    k = dict(cls="Paladin", pool=1512 - 280 + 15*intel, regen=regen_full("pal", spi), castfrac=rev,
+                extra=None, spells=sp, groups={"hs_cd": cd_limit(10, 1.5)}, crit=c)
+    if ranks:
+        hs_mult = HS_BASE / 320
+        for n, ml, base, cost in FOL_RANKS:
+            r, e = direct((base + o(OATH_FOL) + 1.5/3.5*rank_pen(ml)*hp) * light, c_fol, 0.15)
+            sp.append(Spell(f"Flash of Light rank {n}", r, e, cost - illum*cost*c_fol, 1.5))
+        for n, ml, base, cost in HL_RANKS:
+            r, e = direct((base + o(OATH_HL) + 2.5/3.5*rank_pen(ml)*hp) * light, c, 0.20)
+            sp.append(Spell(f"Holy Light rank {n}", r, e, cost - illum*cost*c, t_hl))
+        for n, ml, base, cost in HS_RANKS:
+            r, e = direct((base*hs_mult + o(OATH_HS) + 1.5/3.5*rank_pen(ml)*hp) * light, c_hs, 0.15)
+            sp.append(Spell(f"Holy Shock rank {n}", r, e, cost*(1-bened) - illum*cost*c_hs, 1.5,
+                            groups=(("hs_cd", 1),)))
+    return k
 
 def others(hp, T, tank):
     out = {}

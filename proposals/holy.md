@@ -1,6 +1,6 @@
 # Holy
 
-The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. The hotfixes of 15 December 2026 give Holy a large increase (estimate, Analysis, Healing, part 12). At a 175% critical heal, the live Paladin is now 16–24% above the Druid on one tank (W14). In raids, it is 8–11% below the Druid.
+The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. The hotfixes of 15 December 2026 give Holy a large increase (estimate, Analysis, Healing, part 12). At a 175% critical heal, the live Paladin is now 19–25% above the Druid on one tank (W14). In raids, it is 8–11% below the Druid.
 
 The same hotfixes decrease the mana cost of Light's Vigil by 20%. This is a part of Light's Vigil (C-H7), thus the live version adopts C-H7 in part. Holy now has two proposals: a stronger dispel on Purifying Power (C-H10) and the new talent Sealed Strike (C-H11). The spell changes (C2, C4, C5) also apply to Holy.
 
@@ -24,11 +24,12 @@ Blizzard published the changes on 12 December 2026 (Sources). They go live with 
 | Case | Raid | One tank |
 | --- | --- | --- |
 | Hotfixes of 4 December | −43% / −40% / −42% | −5% / −3% / −10% |
-| **Hotfixes of 15 December** | **−11% / −8% / −11%** | **+19% / +24% / +16%** |
-| Hotfixes of 15 December, 900 healing power | −12% / −9% / −12% | +18% / +23% / +16% |
-| Hotfixes of 15 December, 225% | +1% / +5% / +2% | +32% / +37% / +29% |
+| **Hotfixes of 15 December** | **−11% / −8% / −11%** | **+19% / +25% / +25%** |
+| Hotfixes of 15 December, 900 healing power | −12% / −9% / −12% | +18% / +25% / +24% |
+| Hotfixes of 15 December, 225% | +1% / +5% / +2% | +32% / +39% / +38% |
 
-- **One tank.** Oath of Light on Flash of Light gives most of the gain: Flash of Light heals 57% more on the Oath target at 715 healing power. The lead is above the 20% limit of W14 in fights of 5 min.
+- **One tank.** Oath of Light on Flash of Light gives most of the gain: Flash of Light heals 57% more on the Oath target at 715 healing power. The lead is above the 20% limit of W14 in fights of 5 and 10 min.
+- **Lower ranks.** The model uses all ranks of Flash of Light, Holy Light and Holy Shock. Forever decreases the healing power part of a low rank (Analysis, Healing, part 12). Oath of Light adds its full bonus to all ranks (assumption, Open items). In fights of 10 min, the Paladin casts Flash of Light rank 5 and Holy Light rank 1 on the tank to use less mana. This adds 9 points on one tank.
 - **Raids.** The raid case is limited by mana. Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman level (0–4% below) and below the Druid and the Priest.
 - **After a large hit.** The Paladin heals 34% more than the Druid in 3 sec and 51% more in 6 sec (was 2% more in 3 sec).
 - **Other healers.** The Shaman and the Priest also receive more healing on 15 December. The Druid does not change. The model Priest has no Penance, no Power Word: Shield and no Power Infusion, thus its values are too low.
@@ -79,20 +80,20 @@ Blizzard published the changes on 12 December 2026 (Sources). They go live with 
 
 | Holy Strikes that the Paladin uses | Seal | Raid | One tank |
 | --- | --- | --- | --- |
-| None (no Sealed Strike) | — | −11% / −8% / −11% | +19% / +24% / +16% |
-| 30% | Seal of Light | −9% / −6% / −9% | +16% / +20% / +12% |
-| 30% | Seal of Wisdom | −8% / −5% / −7% | +18% / +25% / +21% |
-| **50%** | **Seal of Light** | **−8% / −4% / −7%** | **+15% / +18% / +10%** |
-| **50%** | **Seal of Wisdom** | **−6% / −2% / −5%** | **+18% / +25% / +23%** |
-| 100% (maximum) | Seal of Light | −5% / −1% / −3% | +11% / +13% / +4% |
+| None (no Sealed Strike) | — | −11% / −8% / −11% | +19% / +25% / +25% |
+| 30% | Seal of Light | −9% / −6% / −9% | +16% / +23% / +21% |
+| 30% | Seal of Wisdom | −8% / −5% / −7% | +18% / +25% / +25% |
+| **50%** | **Seal of Light** | **−8% / −4% / −7%** | **+15% / +21% / +19%** |
+| **50%** | **Seal of Wisdom** | **−6% / −2% / −5%** | **+18% / +25% / +25%** |
+| 100% (maximum) | Seal of Light | −5% / −1% / −3% | +11% / +17% / +14% |
 | 100% (maximum) | Seal of Wisdom | −3% / +3% / +1% | +17% / +24% / +24% |
 
 - **The values use 30–50% of the possible Holy Strikes.** A healer uses Holy Strike only in melee range, when the party has damage or when the mana is low. 100% is the maximum, not a real case.
 - **Raids.** Seal of Light gives 3–4 points. Seal of Wisdom gives 5–6 points.
-- **One tank.** Seal of Light decreases the tank healing by 4–6 points: the tank receives only 1/5 of the party heal, and Holy Strike uses a global cooldown. Seal of Wisdom changes the one-tank value by −1 to +7 points, most in fights of 10 min.
-- **The one-tank lead.** The live lead is above the 20% limit (W14). Sealed Strike does not increase the lead in fights of 3 and 5 min. In fights of 10 min, Seal of Wisdom adds 7 points. The lever is the Seal of Wisdom value: at 25% of Intellect, it gives +15% / +21% / +17% on one tank.
-- **Fresh level 60 (300 Intellect), 50%.** Seal of Light: −11% / −7% / −11% in raids. Seal of Wisdom: −9% / −5% / −8% in raids and +16% / +23% / +20% on one tank. The talent has a small value with low gear, and no loss.
-- **900 healing power and 550 Intellect, 50%.** Seal of Light: −7% / −3% / −5% in raids (without the talent: −12% / −9% / −12%). Seal of Wisdom: +18% / +25% / +25% on one tank (without the talent: +18% / +23% / +16%).
+- **One tank.** Seal of Light decreases the tank healing by 4–6 points: the tank receives only 1/5 of the party heal, and Holy Strike uses a global cooldown. Seal of Wisdom changes the one-tank value by −1 to 0 points. Lower ranks already give the Paladin enough mana on one tank.
+- **The one-tank lead.** The live lead is above the 20% limit (W14). Sealed Strike does not increase the lead. At 25% of Intellect, Seal of Wisdom gives +15% / +21% / +21% on one tank.
+- **Fresh level 60 (300 Intellect), 50%.** Seal of Light: −11% / −7% / −11% in raids. Seal of Wisdom: −9% / −5% / −8% in raids and +16% / +23% / +22% on one tank. The talent has a small value with low gear, and no loss.
+- **900 healing power and 550 Intellect, 50%.** Seal of Light: −7% / −3% / −5% in raids (without the talent: −12% / −9% / −12%). Seal of Wisdom: +18% / +25% / +26% on one tank (without the talent: +18% / +25% / +24%).
 - **Overhealing.** The Seal of Light values use 25% overhealing, because the Paladin uses it after party damage. With 50% overhealing, the model does not use Seal of Light in raids.
 - **Other values.** Seal of Light at 125% of Intellect gives −6% / −2% / −4% in raids at 50%: 2 points more than 100%. Seal of Wisdom at 75% of Intellect gives +21% / +28% / +28% on one tank. Thus Seal of Wisdom stays at 50%.
 - **Model inputs.** Seal of Wisdom costs 200 mana and Seal of Light 210 mana for 30 sec. The Paladin keeps the Seal active only while it uses Holy Strike. The live Seal of Wisdom effect restores 90 mana (50% chance with a 2.0 speed weapon). Judgement of Wisdom gives 59 mana with a 50% chance. Judgement does not remove the Seal.

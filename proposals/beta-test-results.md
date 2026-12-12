@@ -22,7 +22,7 @@ Blizzard published two posts with class changes on 12 December 2026 ([Blizzard f
 
 | Case | After 4 December | After 15 December |
 | --- | --- | --- |
-| Holy, one tank, against the Druid (175%) | 3–10% below | 16–24% above |
+| Holy, one tank, against the Druid (175%) | 3–10% below | 19–25% above (lower ranks, full Oath of Light bonus on each rank) |
 | Holy, raid, against the Druid (175%) | 40–43% below | 8–11% below |
 | Holy, raid, against the Shaman (175%) | 18–19% below | 0–4% below |
 | Holy, recovery after a large hit, 3 sec (175%) | 2% above the Druid | 34% above the Druid |
@@ -31,7 +31,7 @@ Blizzard published two posts with class changes on 12 December 2026 ([Blizzard f
 | Protection, threat against the Druid | 86% (wowsims) | 86% (no change) |
 | Retribution, against the pure average | 96% (wowsims) | About 96%. Fury in a raid takes no hits, thus Enrage gives it almost nothing |
 
-- **Holy, one tank.** The live lead is above the 20% limit of W14 in fights of 5 min. Oath of Light on Flash of Light gives most of it.
+- **Holy, one tank.** The live lead is above the 20% limit of W14 in fights of 5 and 10 min. Oath of Light on Flash of Light gives most of it. In long fights, the Paladin uses lower ranks with the Oath bonus to use less mana (assumption: the full bonus on each rank).
 - **Holy, raids.** Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman, and below the Druid and the Priest.
 - **Protection.** The tank gap (W28) increases again against the Warrior. A wowsims run must confirm the value when wowsims has the new Enrage.
 

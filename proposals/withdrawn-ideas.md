@@ -4,7 +4,7 @@ The analysis examined these ideas and rejected them. They are not proposals.
 
 ## Withdrawn on 12 December 2026: the class changes of 15 December
 
-The hotfixes of 15 December 2026 put the live Paladin 16–24% above the Druid on one tank, and 8–11% below it in raids (model estimate, Analysis, Healing, part 12). These Holy proposals then give too much healing.
+The hotfixes of 15 December 2026 put the live Paladin 19–25% above the Druid on one tank, and 8–11% below it in raids (model estimate, Analysis, Healing, part 12). These Holy proposals then give too much healing.
 
 | Earlier proposal (ID) | Why it was withdrawn |
 | --- | --- |
