@@ -77,7 +77,7 @@ def eval_paladin(seq, W, pal, samples=3000, seed=7):
         for s in seq:
             ct = s.t
             if "infusable" in s.tags and inf:
-                ct = max(GCD, s.t - 1.0); inf = False
+                ct = max(GCD, s.t - 1.0); inf = bool(pal.get("inf15"))   # 15 December: no charges for 15 sec
             end = t + ct
             if end > W + 1e-9: break
             v += s.direct
@@ -173,10 +173,14 @@ def shaman_burst(hp=HPG):
     c = 0.243; k = 1 + 0.5*c; kh = k if H.HOT_CRIT else 1.0
     hw = (1371.5 + 3/3.5*hp)*1.1*1.25*k
     rt_hot = (805 + 0.5*hp)*1.1*kh
-    sp = [B("Healing Wave", 2.5, hw),
+    rt_dir = 0.0 if H.NOTES_NOV2 else (841 + 0.2*hp)*1.1*k   # notes of 2 November: no direct heal
+    hw_t, ch_t, ch_b = 2.5, 2.5, 1.25
+    if H.DEC15:   # 15 December (estimate): 20% of healing power each tick, a first tick on application, Purification -0.5 sec, Chain Heal +50% on a Riptide target
+        tick = (805/5 + 0.2*hp)*1.1*kh; rt_dir = tick; rt_hot = 5*tick; hw_t = ch_t = 2.0; ch_b = 1.5
+    sp = [B("Healing Wave", hw_t, hw),
           B("Lesser Healing Wave", 1.5, (820 + 1.5/3.5*hp)*1.1*k),
-          B("Riptide", GCD, 0.0 if H.NOTES_NOV2 else (841 + 0.2*hp)*1.1*k, rt_hot, 15, cd="short"),   # notes of 2 November: no direct heal
-          B("Chain Heal (on the tank, after Riptide)", 2.5, (506.5 + 2.5/3.5*hp)*1.1*1.25*k),
+          B("Riptide", GCD, rt_dir, rt_hot, 15, cd="short"),
+          B("Chain Heal (on the tank, after Riptide)", ch_t, (506.5 + 2.5/3.5*hp)*1.1*ch_b*k),
           B("Nature's Swiftness + Healing Wave", 1.5, hw, cd="long")]
     pre = [("Riptide", rt_hot/15, 15), ("Healing Stream Totem", (11 + 0.02*hp)*kh/2, None)]
     return sp, None, pre, None

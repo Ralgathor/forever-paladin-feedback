@@ -2,18 +2,19 @@
 
 This project gives player feedback for the Paladin in **World of Warcraft: Forever**. It is not an official project. It is not related to Blizzard Entertainment.
 
-**The three main asks**
+**The two main asks**
 
 1. **Redoubt on each Holy Shield cast (C-P1).** Crushing blows go from 10.1% to 1.1% of the boss attacks (wowsims, Warrior 1.0%). With the same consumable rules, the Paladin then takes 15% less damage than the Warrior (live: 5% less).
-2. **Reverence 25/50% (C-H1) and a cheaper Light's Vigil (C-H7, 50% mana cost).** On one tank, the Paladin goes from 3–10% below the Druid to the Druid level (1% below to 3% above). In raids of 5 and 10 min, from 40–42% to 8–11% below.
-3. **Holy Power stacks (C-H9) and Sealed Strike (C-H11).** With all Holy proposals, the Paladin is at the Druid level in raids of 5 and 10 min, and 12–15% above it on one tank. This is below the 20% limit (W14).
+2. **Sealed Strike (C-H11) and Purifying Power (C-H10).** Holy Strike and the Seals receive a use in a healer build, and Cleanse removes one more effect. With Seal of Light, Sealed Strike gives 3–4 points of raid healing, and it does not increase the one-tank lead (W14).
 
-**Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. Thus, the live Paladin is 3–10% below the Druid on one tank (before: 10–16%). See [Beta test results](proposals/beta-test-results.md).
+**Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. See [Beta test results](proposals/beta-test-results.md).
+
+**Hotfixes of 15 December 2026 (estimate).** Holy Shock, Oath of Light, Infusion of Light and Illumination heal more or cost less. Light's Vigil costs 20% less mana, a part of Light's Vigil (C-H7). Thus, the live version adopts C-H7 in part. At a 175% critical heal, the live Paladin is 16–24% above the Druid on one tank (before: 3–10% below) and 8–11% below it in raids (before: 40–43% below). The Warrior receives a new Enrage: the live tank threat decreases to about 83–85% of the Warrior (W28). See [Beta test results](proposals/beta-test-results.md).
 
 ## Contents
 
-- **Proposals:** 15 changes and 1 move for the live trees. 3 changes are baseline spell changes (C2, C4, C5). Shoulder the Burden (C-P5) is a new baseline spell. 11 changes are talent changes (C-H1, C-H7, C-H9, C-H10, C-H11, C-P1, C-P7, C-P11, C-P13, C-P14, C-R3). Sealed Strike (C-H11), Devoted Sacrifice (C-P11) and Reach of Law (C-P7) are new talents. One move: Stoicism to row 4, column 4 (M-P2).
-- **Adopted proposals:** the live version adopts 7 earlier proposals. The live version of 4 November 2026 adopts C3, the C-H1 move, the C-P5 removal, C-R1, M-H5 and M-R1. The hotfixes of 4 December 2026 adopt Righteous Fury +80% (C25a). It also makes 22 other proposals unnecessary ([Withdrawn ideas](proposals/withdrawn-ideas.md)).
+- **Proposals:** 12 changes and 1 move for the live trees. 3 changes are baseline spell changes (C2, C4, C5). Shoulder the Burden (C-P5) is a new baseline spell. 8 changes are talent changes (C-H10, C-H11, C-P1, C-P7, C-P11, C-P13, C-P14, C-R3). Sealed Strike (C-H11), Devoted Sacrifice (C-P11) and Reach of Law (C-P7) are new talents. One move: Stoicism to row 4, column 4 (M-P2).
+- **Adopted proposals:** the live version adopts 8 earlier proposals. The live version of 4 November 2026 adopts C3, the C-H1 move, the C-P5 removal, C-R1, M-H5 and M-R1. The hotfixes of 4 December 2026 adopt Righteous Fury +80% (C25a). The hotfixes of 15 December 2026 adopt a part of Light's Vigil (C-H7): 20% less mana. It also makes 24 other proposals unnecessary ([Withdrawn ideas](proposals/withdrawn-ideas.md)).
 - **Talent calculator:** you can try the proposals and compare them with the live trees.
 - **Analysis:** crushing blows, threat (with burst threat at the pull), PvP burst, mana, healing, damage, builds and tree balance, each with its model and limits.
 - **Builds:** the main builds for each spec and role (raid, dungeon, PvP), with calculator version 6 codes (Analysis, Builds).
@@ -26,7 +27,7 @@ C2 to C5 change baseline spells. C-H, C-P and C-R change, add or remove a talent
 
 ## Changes
 
-The [Summary](proposals/README.md#summary) gives the live and proposed text of each change, and the seven proposals that the live version adopts. Each proposal tab gives the reason, the model talent from another class and the model results.
+The [Summary](proposals/README.md#summary) gives the live and proposed text of each change, and the eight proposals that the live version adopts. Each proposal tab gives the reason, the model talent from another class and the model results.
 
 ## Read and try
 

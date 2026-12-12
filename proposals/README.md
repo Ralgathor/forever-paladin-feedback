@@ -1,14 +1,15 @@
 # Forever Paladin Talent Proposals
 
-This document gives talent proposals for the WoW Forever Paladin. It has 15 changes and 1 move. The proposals use the live trees of 4 November 2026 and the hotfixes of 4 December 2026. The live version adopts 7 earlier proposals, and makes 22 others unnecessary. The proposals follow the rules that Forever uses for the other classes. Each proposal uses a talent from another class in the same game build as a model.
+This document gives talent proposals for the WoW Forever Paladin. It has 12 changes and 1 move. The proposals use the live trees of 4 November 2026 and the hotfixes of 4 and 15 December 2026. The live version adopts 8 earlier proposals, and makes 24 others unnecessary. The proposals follow the rules that Forever uses for the other classes. Each proposal uses a talent from another class in the same game build as a model.
 
-**The three main asks**
+**The two main asks**
 
 1. **Redoubt on each Holy Shield cast (C-P1).** Crushing blows go from 10.1% to 1.1% of the boss attacks (wowsims, Warrior 1.0%). With the same consumable rules, the Paladin then takes 15% less damage than the Warrior (live: 5% less).
-2. **Reverence 25/50% (C-H1) and a cheaper Light's Vigil (C-H7, 50% mana cost).** On one tank, the Paladin goes from 3–10% below the Druid to the Druid level (1% below to 3% above). In raids of 5 and 10 min, from 40–42% to 8–11% below.
-3. **Holy Power stacks (C-H9) and Sealed Strike (C-H11).** With all Holy proposals, the Paladin is at the Druid level in raids of 5 and 10 min, and 12–15% above it on one tank. This is below the 20% limit (W14).
+2. **Sealed Strike (C-H11) and Purifying Power (C-H10).** Holy Strike and the Seals receive a use in a healer build, and Cleanse removes one more effect. With Seal of Light, Sealed Strike gives 3–4 points of raid healing, and it does not increase the one-tank lead (W14).
 
-**Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. Thus, the live Paladin is 3–10% below the Druid on one tank (before: 10–16%). See Beta test results.
+**Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. See Beta test results.
+
+**Hotfixes of 15 December 2026 (estimate).** Holy Shock, Oath of Light, Infusion of Light and Illumination heal more or cost less. Light's Vigil costs 20% less mana, a part of Light's Vigil (C-H7). Thus, the live version adopts C-H7 in part. At a 175% critical heal, the live Paladin is 16–24% above the Druid on one tank (before: 3–10% below) and 8–11% below it in raids (before: 40–43% below). The Warrior receives a new Enrage: the live tank threat decreases to about 83–85% of the Warrior (W28). See Beta test results.
 
 **Contents**
 
@@ -26,7 +27,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 15 chan
 - **Names.** The text gives the name first and the ID in parentheses, for example Sanctified Judgement (C-R3).
 - **C2a** is the alternative to Personal Judgement of the Crusader (C2). **C-P11a** is the alternative to the Lay on Hands part of Devoted Sacrifice (C-P11).
 - **Withdrawn ideas** have no ID. They are in the [Withdrawn ideas](withdrawn-ideas.md) tab only. A withdrawn proposal shows its earlier ID there, because the Analysis tabs still use it.
-- **Data.** Forever client build 1.60.1.70755, hotfix push 113578 (live version of 4 November 2026, launch), from the game files in wowsims Forever. The hotfixes of 4 and 7 December 2026 come from the Blizzard post of 4 December (Sources). Since 5 December, wowsims master acf2abe6d0 has the game data of build 71309 with these hotfixes. The doc uses its exact values. Player tests from 19 October 2026 and later. The text tells you when a value comes from an in-game tooltip. The live trees are the trees of the beta of 30 October 2026 (hotfix push 113554). The names b2 and beta-30-oct refer to these trees.
+- **Data.** Forever client build 1.60.1.70755, hotfix push 113578 (live version of 4 November 2026, launch), from the game files in wowsims Forever. The hotfixes of 4 and 7 December 2026 come from the Blizzard post of 4 December (Sources). Since 5 December, wowsims master acf2abe6d0 has the game data of build 71309 with these hotfixes. The doc uses its exact values. The hotfixes of 15 December 2026 come from the Blizzard post of 12 December (Sources). wowsims does not have them yet, thus their values are model estimates. Player tests from 19 October 2026 and later. The text tells you when a value comes from an in-game tooltip. The live trees are the trees of the beta of 30 October 2026 (hotfix push 113554). The names b2 and beta-30-oct refer to these trees.
 - **Analysis values.** The Analysis tabs use the live trees. Beta test results gives the first model results for the live trees. A proposal says when its values must be modeled again.
 - **Limits.** These are design proposals. No player has tested them in the game. The combat and mana values use Classic 1.12 rules when no test gives a different rule. Each estimate gives its assumptions.
 - **Calculator.** You can try all proposals in the talent calculator. Use the Live/Proposed button to compare.
@@ -40,9 +41,6 @@ This document gives talent proposals for the WoW Forever Paladin. It has 15 chan
 | C2 | Judgement of the Crusader | Baseline spell | Uses the one Judgement of the Paladin | Personal debuff. It does not count against the one-Judgement limit |
 | C4 | Hand of Sacrifice | Baseline spell | Blessing of Sacrifice: 55 damage for each hit moves to you. No cooldown | Up to 825 damage moves to you. Lasts 30 sec, 15 sec cooldown |
 | C5 | Hands: Sacrifice, Protection and Freedom | Baseline spells | Blessings of Sacrifice, Protection and Freedom use a Blessing slot | The spells take the name Hand of. No Blessing slot. One Hand from each Paladin on a target |
-| C-H1 | Reverence | Holy, row 2 | 15/30% of the mana regeneration continues during casts | 25/50% |
-| C-H7 | Light's Vigil | Holy, row 7 | A cast on an ally (1,340 mana): the next Holy Shock on the ally has no cooldown and heals the party | The same spell. All ranks cost 50% less mana: 365 / 500 / 670 (live: 730 / 1,000 / 1,340) |
-| C-H9 | Holy Power | Holy, row 6 | Critical heal bonus +10/20/30/40/50% | The same. Also, each heal that is not a critical heal gives the next heal +1/2/3/4/5% critical chance, up to 5 stacks, until a critical heal |
 | C-H10 | Purifying Power | Holy, row 2 | Cleanse and Purify cost 10/20% less. Exorcism and Holy Wrath cooldown −17/33% | Cleanse and Purify have a 50/100% chance to remove 1 more effect. Exorcism and Holy Wrath cooldown −17/33% |
 | C-H11 | Sealed Strike (new) | Holy, row 5 | — | 2 ranks: Holy Strike gains an effect from your active Seal. Seal of Light: party heal of 50/100% of your Intellect. Seal of Wisdom: mana equal to 25/50% of your Intellect. Seal of Righteousness, Command or Fury: Holy damage equal to 25/50% of your Intellect |
 | C-P1 | Redoubt | Protection, row 1 | 10% chance on each melee attack against you: +6–30% block | The same. Each Holy Shield cast also starts it |
@@ -60,7 +58,8 @@ This document gives talent proposals for the WoW Forever Paladin. It has 15 chan
 | --- | --- | --- |
 | C25a | Righteous Fury: all threat +80% | Hotfixes of 4 December 2026: Righteous Fury increases all threat by 80% (was 33%). Holy threat keeps its additional 90% |
 | C3 | Blessing of Light: removed | Blessing of Light and Greater Blessing of Light are removed. Oath of Light (new Holy talent) gives their bonus on one ally |
-| C-H1 (move) | Reverence to Holy row 2 | Reverence is in row 2. Its values are 15/30%. The 25/50% part is a proposal (C-H1) |
+| C-H7 (in part) | Light's Vigil: a lower mana cost | Hotfixes of 15 December 2026: all ranks of Light's Vigil cost 20% less mana (rank 3: 1,072, was 1,340). The proposal asked for 50% less |
+| C-H1 (move) | Reverence to Holy row 2 | Reverence is in row 2. Its values are 15/30% |
 | C-P5 (removal) | Improved Seal of Fury: removed | Improved Seal of Fury is removed |
 | C-R1 | Conviction: attacks and spells | Conviction gives 2/4/6% critical chance with all spells and attacks |
 | M-H5 | Divine Precision: row 4, no requirement | Divine Precision is in row 4 with no requirement |
@@ -90,9 +89,9 @@ Blizzard gave its class design direction in the development notes of 3 November 
 
 | Pattern | Other classes | Paladin, live |
 | --- | --- | --- |
-| Mana regeneration during casts (healers) | Meditation (Priest), Reflection (Druid), Mindfulness (Shaman): 50% | Reverence: 30% |
+| Mana regeneration during casts (healers) | Meditation (Priest), Reflection (Druid), Mindfulness (Shaman): 50% | Reverence: 30%. Illumination returns 70% of the base mana cost since 15 December 2026 |
 | Mana regeneration during casts (damage and hybrid specs) | 50% at about 20 points: Bestial Discipline, Resourcefulness (Hunter), Improved Stormstrike (Shaman), Spirit Tap (Priest) | None for Protection or Retribution |
-| Healing bonus deep in the tree | Spiritual Healing (Priest, 25 points), Purification (Shaman, 25 points) | Healing Light (+12%) at 5 points. Oath of Light (flat bonus, one ally, +50% on 4 December 2026) at 15 points |
+| Healing bonus deep in the tree | Spiritual Healing (Priest, 25 points), Purification (Shaman, 25 points) | Healing Light (+12%) at 5 points. Oath of Light (flat bonus, one ally, +50% on 4 December 2026, Flash of Light and Holy Shock +100% and +74% on 15 December) at 15 points |
 | Shared critical hit | Thundering Strikes (Shaman, row 1): all spells and attacks | Conviction (row 2): all spells and attacks |
 | Two-handed weapon talent | Warrior: 15 points | 15 points |
 | Stun cooldown talent | Brutal Impact (Druid): 2 ranks, −15/−30 sec on Bash | Improved Hammer of Justice: 3 ranks, −5/−10/−15 sec |

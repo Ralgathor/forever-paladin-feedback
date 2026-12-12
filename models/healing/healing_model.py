@@ -26,7 +26,9 @@ PAL_CRIT = 0.035   # Paladin base spell critical chance (game files, wowsims For
 HOT_CRIT = True    # heals over time can be critical heals in Forever (each tick, x1.5). False: Classic 1.12 rule
 MP5 = 117          # 40 gear + 25 Mana Spring + 40 Wisdom + 12 mana oil
 POT = 1800         # one major mana potion, 2 min cooldown
-TIDE = 1160        # Mana Tide Totem (4 x 290 over 12 sec), 5 min cooldown
+import os
+DEC15 = os.environ.get("TUNING") == "dec15"   # hotfixes of 15 December 2026 (Shaman and Mana Tide Totem), estimate
+TIDE = 1160 * (1.25 if DEC15 else 1.0)  # Mana Tide Totem (4 x 290 over 12 sec), 5 min cooldown. 15 December: +25%
 # Development notes of 2 November 2026 (not in the game files of client 1.60.1.70707). True: use them.
 # Druid: Gift of the Earthmother removed (Rejuvenation and Swiftmend use the 1.5 sec global cooldown), Bloom in its
 # place (row 3: a heal for 100% of Spirit when Rejuvenation or Regrowth ends at its full duration), Genesis 10%
@@ -224,11 +226,19 @@ def shaman(hp=HPG, tank=False, T=180, spi=336, intel=438, crit=0.243):
     hw = (1371.5 + 3/3.5*hp)*1.1*1.25*k        # Purification +10%, Healing Way +25% (Forever text)
     ch_j = (506.5 + 2.5/3.5*hp)*1.1             # Chain Heal rank 3: 506.5 average (game files)
     ch = 2431.2*ch_j/1089.0                     # 2.5 targets, 90% on a Riptide target (DoubleZug). In Forever, Chain Heal does not remove the Riptide (player report, 1 November 2026; wowsims removes it)
+    hw_t = ch_t = 2.5; tf = 1.0; lhw_cost = 380*0.95 - 24.7
+    if DEC15:
+        # 15 December (estimate): Riptide 8 sec cooldown, 20% of healing power each tick (was 10%) and a first tick
+        # on application (6 ticks), Chain Heal bonus on a Riptide target 50% (was 25%: first jump x1.45/1.225),
+        # Purification -0.5 sec on Healing Wave and Chain Heal, Tidal Focus 10% (was 5%).
+        rt_hot = (805/5*6 + 0.2*6*hp)*1.1*kh; rt_cd = 8
+        ch *= (1.45 + 0.625)/(1.225 + 0.625)
+        hw_t = ch_t = 2.0; tf = 0.90/0.95; rt_cost *= tf; lhw_cost = 380*0.90 - 24.7
     n_hst = uses(T, 300, 0)
     hst = (11 + 0.02*hp)*(T/2)*5/n_hst*kh       # Healing Stream Totem: 5 min, 5 targets, each 2 sec
     sp = [Spell("Healing Stream Totem", hst, hst*0.5, 80, 1.5, maxn=lambda TT: n_hst, tank=0.2),
-          Spell("Healing Wave", hw, hw*0.8, 507, 2.5),
-          Spell("Lesser Healing Wave", (820 + 1.5/3.5*hp)*1.1*k, (820 + 1.5/3.5*hp)*1.1*k*0.85, 380*0.95 - 24.7, 1.5)]
+          Spell("Healing Wave", hw, hw*0.8, 507*tf, hw_t),
+          Spell("Lesser Healing Wave", (820 + 1.5/3.5*hp)*1.1*k, (820 + 1.5/3.5*hp)*1.1*k*0.85, lhw_cost, 1.5)]
     if tank:
         # Riptide on one tank: kept 15 sec (full heal over time), or recast each 6 sec (6/15 of it)
         r1 = rt_dir + rt_hot; r2 = rt_dir + rt_hot*rt_cd/15
@@ -238,7 +248,7 @@ def shaman(hp=HPG, tank=False, T=180, spi=336, intel=438, crit=0.243):
     else:
         r = rt_dir + rt_hot
         sp += [Spell("Riptide", r, r*0.75, rt_cost, 1.5, maxn=cd_limit(rt_cd, 1.5)),
-               Spell("Chain Heal (2.5 targets, on a Riptide target)", ch, ch*0.75, 333.7, 2.5)]
+               Spell("Chain Heal (2.5 targets, on a Riptide target)", ch, ch*0.75, 333.7*tf, ch_t)]
         groups = {}
     return dict(cls="Shaman", pool=1520 - 280 + 15*intel, regen=regen_full("sha", spi), castfrac=0.5,
                 extra=None, spells=sp, groups=groups, crit=c)

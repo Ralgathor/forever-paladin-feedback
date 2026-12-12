@@ -6,10 +6,11 @@ import os; D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, sys.argv[1] if len(sys.argv) > 1 else os.path.join(D, "..", "healing"))
 import recovery as R
 from recovery import B, GCD, best, HPG, CRIT_BASE, PAL_CRIT
-# TUNING=dec4: the hotfixes of 4 December 2026 (see healing_b2.py).
-DEC4 = os.environ.get("TUNING") == "dec4"
-HS_BASE = 320 * (1.2 if DEC4 else 1.0)
-OATH_HL, OATH_FOL, OATH_HS = (x * (1.5 if DEC4 else 1.0) for x in (400, 115, 229))
+# TUNING=dec4: the hotfixes of 4 December 2026. TUNING=dec15: also the hotfixes of 15 December 2026 (see healing_b2.py).
+DEC15 = os.environ.get("TUNING") == "dec15"
+DEC4 = os.environ.get("TUNING") == "dec4" or DEC15
+HS_BASE = 320 * (1.2 if DEC4 else 1.0) * (2.0 if DEC15 else 1.0)
+OATH_HL, OATH_FOL, OATH_HS = (600, 350, 600) if DEC15 else tuple(x * (1.5 if DEC4 else 1.0) for x in (400, 115, 229))
 
 def paladin_burst_b2(hp=HPG, bonus=0.75, conv=0.06, light=1.12):
     c = CRIT_BASE + PAL_CRIT + conv
@@ -21,7 +22,7 @@ def paladin_burst_b2(hp=HPG, bonus=0.75, conv=0.06, light=1.12):
           B("Holy Light", 2.5, hl*k, tags=("infusable",), cc=c),
           B("Holy Shock", GCD, hs*k, cd="short", tags=("trigger",), cc=c),
           B("Divine Favor + Holy Light", 2.5, hl*(1+bonus), cd="long", tags=("infusable",), cc=1.0)]
-    return sp, None, (), dict(c=c, ling=0.0, fol=fol, inf_all=False, kt=1.0)
+    return sp, None, (), dict(c=c, ling=0.0, fol=fol, inf_all=False, kt=1.0, inf15=DEC15)
 
 if __name__ == "__main__":
     for hp in (715, 900):

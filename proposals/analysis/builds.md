@@ -7,7 +7,7 @@ The builds use the proposed trees of calculator version 6 (the live version, wit
 ## Short answer
 
 - **Each spec has a clear main build.** Each role also has real choices: saves, mana and PvP control.
-- **Holy (HB2)** takes Reverence 50% (C-H1) and Devoted Sacrifice (C-P11) with 12 Protection points. Toughness removal (C-P13) moves Devoted Sacrifice to row 3. Thus, the healer loses no healing talent.
+- **Holy (HB2)** takes Devoted Sacrifice (C-P11) with 12 Protection points. Toughness removal (C-P13) moves Devoted Sacrifice to row 3. Thus, the healer loses no healing talent.
 - **Protection (PT1)** puts 34 points in Protection for Shieldsworn and all tank talents. The other 17 points go to Retribution rows 1–2.
 - **Retribution (RB1)** needs 31 points for Unsealed Wrath. The other 20 points go to Holy (Improved Seals, Reverence) and Protection (Divine Intellect).
 - **PvP.** Two builds take Swift Judgement and Hammer of Justice each 45 sec: the Reckoning bomb (0/25/26) and an Unsealed Wrath build (0/20/31).
@@ -19,6 +19,7 @@ The builds use the proposed trees of calculator version 6 (the live version, wit
 | HB1. Raid healer, live talents | 38/5/8: [`v6p50325115202121251-5-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p50325115202121251-5-0503) | 691 / 632 | All healing talents. Divine Intellect 5, Benediction 5, Conviction 3. Improved Seals 5, Holy Conduit 2 and Consecrated Ground 2 fill the rows |
 | **HB2. Raid healer, Devoted Sacrifice** | 31/12/8: [`v6p50320115202101251-50122000000000002-0503`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p50320115202101251-50122000000000002-0503) | 732 / 674 | All healing talents, with Reverence 50% (C-H1), Light's Vigil (C-H7) and Oath of Light 30% (C-H8). Devoted Sacrifice 2/2 (C-P11): Lay on Hands drains only 50% of the mana. Guardian's Favor 2/2 (Hand of Protection each 3 min), Sacred Duty 2/2 (Divine Shield −60 sec), Precision 1 |
 
+- **Values before 12 December 2026.** The healing values of this part use Reverence 50% (C-H1), Light's Vigil at 50% cost (C-H7) and Oath of Light 30% (C-H8). These proposals are withdrawn, and the hotfixes of 15 December change the live healing (Healing, part 12). The build codes stay valid: the ranks do not change.
 - **HB2 is the main build with the proposals.** It loses only two damage talents: Improved Seals and Consecrated Ground. Reverence 50% gives +6–7% healing in fights of 5 min, and +6–10% in fights of 10 min.
 - **Both builds take Light's Vigil (C-H7).** In the proposed trees, it gives the raid healing: the live spell for 50% of the mana cost (Healing, part 7). HB1 heals 691 in raids, against 487 with the live talent.
 - **Holy needs 31 points for Light's Vigil.** Holy Conduit 2/2 fills the rows. It makes only Consecration, Holy Wrath, Exorcism and Hammer of Wrath cheaper.

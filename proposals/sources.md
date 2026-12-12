@@ -20,6 +20,8 @@
 - [Blizzard forums – WoW Forever Beta Development Notes](https://us.forums.blizzard.com/en/wow/t/wow-classic-forever-beta-patch-notes/2360696)
 - [Blizzard forums – Development Notes, updated 2 November (post of 3 November 2026: class design direction, all changes since 15 October)](https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9)
 - [Blizzard forums – Class Tuning Incoming, December 4-7 (post of 4 December 2026: Righteous Fury +80%, Oath of Light +50%, Holy Shock +20%, Druid tank threat)](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)
+- [Blizzard forums – WoW Forever Class Tuning Incoming, December 15 (posts of 12 December 2026: Holy Shock, Oath of Light, Infusion of Light, Illumination, Light's Vigil; Priest and Shaman healing; Warrior Enrage, Mortal Strike, Spearing Strike, Iron Will)](https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984)
+- [wowsims/forever – Holy Power aura read as a bonus on the critical part (commit bee801de8, 10 December 2026)](https://github.com/wowsims/forever/commit/bee801de8)
 - [Blizzard forums – No extra Rage on crit has been reverted](https://us.forums.blizzard.com/en/wow/t/warriors-rejoice-no-extra-rage-on-crit-has-been-reverted/2367562)
 - [Icy Veins – WoW Forever reworked Warrior rage](https://www.icy-veins.com/wow-forever/news/wow-forever-just-reworked-warrior-rage-and-players-cant-stop-talking-about-it/)
 - [Kami-labs – Consecration in WoW Forever](https://kami-labs.fr/en/wow-forever/consecration-wow-forever-quatre-cibles/)
