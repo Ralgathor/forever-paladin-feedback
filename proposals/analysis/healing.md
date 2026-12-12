@@ -13,6 +13,7 @@ The Druid, Shaman and Priest values use the development notes of 2 November 2026
 ## Short answer
 
 - **Hotfixes of 4 December 2026 (part 11).** Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. The live Paladin is now 3–10% below the Druid on one tank, and 1% below to 3% above with Reverence 50% (C-H1). Raids do not change. Parts 1 to 10 use the values before these hotfixes. Oath of Light 30% (C-H8) is withdrawn.
+- **Hotfixes of 15 December 2026 (part 12, estimate).** Holy Shock, Oath of Light, Infusion of Light, Illumination and Light's Vigil change. The live Paladin is now 16–24% above the Druid on one tank, and 8–11% below it in raids. The live version adopts 20% less mana on Light's Vigil (C-H7, in part). Reverence 50% (C-H1), the rest of C-H7 and Holy Power stacks (C-H9) are withdrawn: they put the one-tank lead above the 20% limit or the raid healing above the Druid.
 - **On one tank, the Druid is first.** The Paladin is 10–16% below the Druid. It is 10–14% above the Shaman and the Priest. This is not the design goal of Holy (W14).
 - **After a large hit on the tank, the Druid is first with all cooldowns:** the Paladin is 8% below in the first 3 sec. With short cooldowns only, the Paladin is first: 11% above the Druid.
 - **In raids, the Paladin is the weakest healer:** 40–43% below the Druid, 18–19% below the Shaman and 39–45% below the Priest. Light's Vigil (C-H7) gives the raid healing.
@@ -331,3 +332,59 @@ Blizzard published a post with class changes on 4 December 2026 (Sources). The D
 - **Maximum.** The raw healing each sec for 30 sec on one tank is 1,478 (before: 1,368, Druid: 1,312).
 - **PvP.** The Paladin can put the Oath on itself. Holy Shock then heals 345 more, and Holy Light 600 more. The instant self-heal increases. Monitor it with W17.
 - **Limits.** The post gives "approximately 50%". The model uses ×1.5 on the flat values. Part 10 (item pool sets) uses the values before the hotfixes.
+
+## 12. Hotfixes of 15 December 2026
+
+Blizzard published two posts with class changes on 12 December 2026 (Sources). They go live on 15 December. wowsims does not have them yet. Script: `models/beta-30-oct/tuning_dec15.py`. The other scripts of `models/beta-30-oct` give the new values with `TUNING=dec15` (this includes the hotfixes of 4 December).
+
+**Changes in the model**
+
+- **Holy Shock:** base healing +100%. The model doubles the base of 4 December (384 → 768). The healing power part does not change, as on 4 December. If the base is 640, the raid values are about 4 points lower and the one-tank values 0–2 points lower.
+- **Oath of Light:** Holy Shock +600 (was +345), Flash of Light +350 (was +175), Holy Light +600. At 715 healing power, this is +29% / +57% / +56%. At 900, it is +27% / +50% / +52%. Oath of Light has no mana cost now. The model never counted its cost.
+- **Infusion of Light:** no charges. Holy Light is 1 sec faster for the full 15 sec. The model uses an uptime of 89%: a critical heal in the last 8 casts, with 23.8% critical chance.
+- **Illumination:** 70% of the base mana cost (was 50%).
+- **Light's Vigil:** 20% less mana on all ranks (rank 3: 1,072, was 1,340).
+- **Shaman:** Riptide 8 sec cooldown (was 12), 20% of healing power each tick (was 10%) and a first tick on application, Chain Heal +50% on a Riptide target (was 25%), Healing Wave and Chain Heal 0.5 sec faster (Purification 5/5), Tidal Focus 10% (was 5%). Mana Tide Totem +25%: the model gives Mana Tide to all healers.
+- **Priest:** Penance +100%, Soul Warding 60%, Power Infusion on the Priest and on Power Word: Shield. The model Priest (DoubleZug build) has none of these spells, thus its values do not change. They are too low.
+- **Druid:** no change.
+
+**Healing model, against the Druid, raid | one tank, 175%, 3 / 5 / 10 min**
+
+| Healing power | Case | Raid | One tank |
+| --- | --- | --- | --- |
+| 715 | Live of 4 December | −43% / −40% / −42% | −5% / −3% / −10% |
+| **715** | **Live of 15 December** | **−11% / −8% / −11%** | **+19% / +24% / +16%** |
+| 715 | Live, Holy Shock base 640 | −15% / −12% / −15% | +17% / +22% / +16% |
+| 715 | Reverence 50% (C-H1, withdrawn) | −7% / −3% / −6% | +24% / +31% / +27% |
+| 715 | Light's Vigil 670 mana (C-H7, withdrawn part) | +7% / +18% / +16% | +19% / +24% / +16% |
+| 715 | Holy Power stacks, 5% (C-H9, withdrawn) | +7% / +12% / +8% | +31% / +38% / +30% |
+| 715 | Holy Power stacks, 2% | −1% / +2% / −2% | +25% / +31% / +23% |
+| 715 | Sealed Strike (C-H11), Seal of Light, 50% of the Holy Strikes | −8% / −4% / −7% | +15% / +18% / +10% |
+| 715 | Sealed Strike (C-H11), Seal of Wisdom, 50% of the Holy Strikes | −6% / −2% / −5% | +18% / +25% / +23% |
+| 715 | All five Holy proposals of 4 December | +25% / +45% / +51% | +37% / +44% / +44% |
+| 900 | Live of 15 December | −12% / −9% / −12% | +18% / +23% / +16% |
+| 715, 200% | Live of 15 December | −5% / −2% / −5% | +25% / +30% / +22% |
+| 715, 225% | Live of 15 December | +1% / +5% / +2% | +32% / +37% / +29% |
+
+**One change at a time, 715 healing power, 175%**
+
+| Step | Raid | One tank |
+| --- | --- | --- |
+| Hotfixes of 4 December (Mana Tide +25% for all healers) | −43% / −40% / −42% | −5% / −3% / −9% |
+| + Holy Shock base ×2 | −37% / −34% / −35% | −3% / −3% / −9% |
+| + Oath of Light | −37% / −34% / −35% | +14% / +17% / +10% |
+| + Infusion of Light | −37% / −34% / −35% | +15% / +18% / +10% |
+| + Illumination 70% | −22% / −19% / −21% | +19% / +24% / +16% |
+| + Light's Vigil −20% | −11% / −8% / −11% | +19% / +24% / +16% |
+
+- **One tank.** Oath of Light on Flash of Light gives 17–20 points. The lead is above the 20% limit (W14) in fights of 5 min. The one-tank case is limited by time: the Paladin casts Flash of Light on the tank, thus Infusion of Light gives only 1 point.
+- **Raids.** The raid case is limited by mana: in 5 min, the Paladin waits 149 sec with no cast. Illumination 70% gives 15 points, and Light's Vigil −20% gives 10 points.
+- **Other healers, 715, 5 min.** Raid: Druid 815, Priest 841, Shaman 759 (was 592). One tank: Druid 649, Shaman 586 (was 508), Priest 515. Against the Shaman, the Paladin is 0–4% below in raids (was 18–19% below). Against the Priest, it is 5–16% below in raids.
+- **Why Reverence 50% (C-H1) is withdrawn.** The live Paladin is already above the Druid on one tank. C-H1 adds 5–11 points and puts the lead at 24–31%.
+- **Why the rest of Light's Vigil (C-H7) is withdrawn.** The live version adopts −20%. With 670 mana, the Paladin is 7–18% above the Druid in raids. Holy is not a raid healer first (design rule 5).
+- **Why Holy Power stacks (C-H9) are withdrawn.** They add 12–14 points on one tank. With 2% for each stack, they still add 6–7 points.
+- **Sealed Strike (C-H11) stays.** With Seal of Light, it gives 3–4 points in raids and decreases the one-tank value. With Seal of Wisdom, it gives −1 to +7 points on one tank (W31).
+- **Recovery after a large hit (175%, all cooldowns).** The Paladin is 34% above the Druid after 3 sec (8,602 against 6,424) and 51% after 6 sec. The Shaman is 25% below after 3 sec and 3% below after 6 sec.
+- **Maximum.** The raw healing each sec for 30 sec on one tank is 2,258 (4 December: 1,478, Druid: 1,312, Shaman: 1,530).
+- **PvP.** With the Oath on itself, Holy Shock heals the Paladin for 600 more. Monitor the instant self-heal with W17.
+- **Limits.** The values are estimates from the post. The Holy Shock base and the Infusion of Light uptime are assumptions. The Priest has no Penance in the model. Part 10 (item pool sets) uses the values before 4 December.

@@ -27,7 +27,7 @@ TS = (180, 300, 600)
 def oath_pct(p):
     """paladin_b2 with Oath of Light as +p% on Holy Light, Flash of Light and Holy Shock (None: live flat values)."""
     def pal(hp=715, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0.30, light=1.12, rev=0.30,
-            illum=0.50, bened=0.10, lv=True, df_cd=120, bl_fol=0.0):
+            illum=None, bened=0.10, lv=True, df_cd=120, bl_fol=0.0):
         if oath is None: oath = tank
         if p is None or not oath:
             return ORIG(hp, tank, oath, bonus, conv, boundless, light, rev, illum, bened, lv, df_cd, bl_fol)

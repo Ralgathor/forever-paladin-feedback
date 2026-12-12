@@ -29,9 +29,9 @@ def ch7(hp=715, tank=False, cost=None, oh=None, bonus=0.75, rev=0.30, **gear):
     cost = COST if cost is None else cost
     k = B.paladin_b2(hp, tank, bonus=bonus, rev=rev, lv=True, **gear)
     sp = {s.name: s for s in k["spells"]}; s, hs = sp["Light's Vigil + Holy Shock"], sp["Holy Shock"]
-    illum = gear.get("illum", 0.50)
+    illum = gear.get("illum") or B.ILLUM
     p_any = 1 - (1 - k["crit"])**5
-    s.cost -= (1 - cost)*1340*(1 - illum*p_any)
+    s.cost -= (B.LV_COST - cost*1340)*(1 - illum*p_any)   # cost: part of the original 1,340 mana (C-H7: 670)
     if oh is not None:
         party = s.raw - hs.raw
         s.eff = hs.eff + party*(1 - oh)

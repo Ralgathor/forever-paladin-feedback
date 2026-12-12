@@ -56,7 +56,7 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 | Benediction (instant spells −10%, Retribution row 1) | Convection (−10%, row 1) | Equal |
 | Conviction (+6% critical hit, 3 points, Retribution row 2) | Cruelty, Malice, Lethal Attacks (+5%, 5 points, row 1) | Stronger for each point, but one row deeper |
 | Precision (+3% hit, Protection row 2) | Precision (Rogue, row 2), Elemental Precision (row 1) | Equal |
-| Reverence (15/30%, Holy row 2) | Mindfulness (row 2), Meditation and Reflection (row 3) | Equal row, but weaker: 30% against 50%. With Reverence 25/50% (C-H1): equal |
+| Reverence (15/30%, Holy row 2) | Mindfulness (row 2), Meditation and Reflection (row 3) | Equal row, but weaker: 30% against 50%. Reverence 25/50% (C-H1) was withdrawn on 12 December 2026: Illumination returns 70% of the base mana cost since 15 December |
 | Improved Seals (+15% Seals and Judgements, Holy row 2) | Concussion (+5%), Improved Eviscerate (+20%) | Parity |
 | Improved Judgement (−2 sec, 2 points) | Improved Mind Blast (−2.5 sec, 5 points) | Stronger for each point. It is the Classic value |
 | Anticipation (+20 Defense, Protection row 4) | Anticipation (Warrior, row 2) | Weaker: two rows deeper |
