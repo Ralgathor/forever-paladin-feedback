@@ -5,7 +5,7 @@ This project gives player feedback for the Paladin in **World of Warcraft: Forev
 **The two main asks**
 
 1. **Redoubt on each Holy Shield cast (C-P1).** Crushing blows go from 10.1% to 1.1% of the boss attacks (wowsims, Warrior 1.0%). With the same consumable rules, the Paladin then takes 15% less damage than the Warrior (live: 5% less).
-2. **Purifying Power (C-H10).** Cleanse and Purify remove one more effect, in place of a small mana cost decrease. The hotfixes of 15 December 2026 already give Holy its one-tank goal, thus this is the only Holy proposal.
+2. **Oath of Light in raids (C-H12).** Your critical heals on other targets also heal your Oath target for 100% of your Intellect. In raids, Holy goes from 8–11% below the Druid to between 2% below and 2% above (model). The one-tank lead does not change.
 
 **Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. See [Beta test results](proposals/beta-test-results.md).
 
@@ -13,7 +13,7 @@ This project gives player feedback for the Paladin in **World of Warcraft: Forev
 
 ## Contents
 
-- **Proposals:** 11 changes and 1 move for the live trees. 3 changes are baseline spell changes (C2, C4, C5). Shoulder the Burden (C-P5) is a new baseline spell. 7 changes are talent changes (C-H10, C-P1, C-P7, C-P11, C-P13, C-P14, C-R3). Devoted Sacrifice (C-P11) and Reach of Law (C-P7) are new talents. One move: Stoicism to row 4, column 4 (M-P2).
+- **Proposals:** 12 changes and 1 move for the live trees. 3 changes are baseline spell changes (C2, C4, C5). Shoulder the Burden (C-P5) is a new baseline spell. 8 changes are talent changes (C-H10, C-H12, C-P1, C-P7, C-P11, C-P13, C-P14, C-R3). Devoted Sacrifice (C-P11) and Reach of Law (C-P7) are new talents. One move: Stoicism to row 4, column 4 (M-P2).
 - **Adopted proposals:** the live version adopts 8 earlier proposals. The live version of 4 November 2026 adopts C3, the C-H1 move, the C-P5 removal, C-R1, M-H5 and M-R1. The hotfixes of 4 December 2026 adopt Righteous Fury +80% (C25a). The hotfixes of 15 December 2026 adopt a part of Light's Vigil (C-H7): 20% less mana. It also makes 25 other proposals unnecessary ([Withdrawn ideas](proposals/withdrawn-ideas.md)).
 - **Talent calculator:** you can try the proposals and compare them with the live trees.
 - **Analysis:** crushing blows, threat (with burst threat at the pull), PvP burst, mana, healing, damage, builds and tree balance, each with its model and limits.

@@ -45,7 +45,8 @@ def rank_pen(maxlvl):
     return min(max((32 + maxlvl - 60) / 20, 0.1), 1.0)
 
 def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0.30, light=1.12, rev=0.30,
-               illum=None, bened=0.10, lv=True, df_cd=120, bl_fol=0.0, spi=336, intel=438, crit=None, ranks=None):
+               illum=None, bened=0.10, lv=True, df_cd=120, bl_fol=0.0, spi=336, intel=438, crit=None, ranks=None,
+               bond=0.0, bond_oh=0.30):
     """oath: Oath of Light on the healed target (default: True on one tank, False in the raid).
     bonus: critical heal bonus (0.5 = no Holy Power, 1.25 = Holy Power 5/5 with the server rule)."""
     if oath is None: oath = tank
@@ -102,6 +103,20 @@ def paladin_b2(hp=HPG, tank=False, oath=None, bonus=0.75, conv=0.06, boundless=0
             r, e = direct((base*hs_mult + o(OATH_HS) + 1.5/3.5*rank_pen(ml)*hp) * light, c_hs, 0.15)
             sp.append(Spell(f"Holy Shock rank {n}", r, e, cost*(1-bened) - illum*cost*c_hs, 1.5,
                             groups=(("hs_cd", 1),)))
+    if bond and not oath:
+        # Oath of Light (C-H12, proposal of 14 December 2026): each critical heal on a target with no Oath also heals
+        # the Oath target for bond x Intellect (no crit, bond_oh overhealing). On one tank, all heals go to the Oath
+        # target, thus the effect gives nothing there.
+        for s_ in sp:
+            n = s_.name
+            if n.startswith("Light's Vigil"): crits = 5*c + c_hs
+            elif n.startswith("Holy Shock"): crits = c_hs
+            elif n.startswith("Divine Favor"): crits = 1.0
+            elif n.startswith("Flash of Light, Holy Light on Infusion"): crits = c_fol + p_inf_fol*c
+            elif n.startswith("Flash of Light"): crits = c_fol
+            else: crits = c
+            add = crits * bond * intel
+            s_.raw += add; s_.eff += add*(1 - bond_oh)
     return k
 
 def others(hp, T, tank):

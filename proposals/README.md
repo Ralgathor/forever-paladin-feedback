@@ -1,11 +1,11 @@
 # Forever Paladin Talent Proposals
 
-This document gives talent proposals for the WoW Forever Paladin. It has 11 changes and 1 move. The proposals use the live trees of 4 November 2026 and the hotfixes of 4 and 15 December 2026. The live version adopts 8 earlier proposals, and makes 25 others unnecessary. The proposals follow the rules that Forever uses for the other classes. Each proposal uses a talent from another class in the same game build as a model.
+This document gives talent proposals for the WoW Forever Paladin. It has 12 changes and 1 move. The proposals use the live trees of 4 November 2026 and the hotfixes of 4 and 15 December 2026. The live version adopts 8 earlier proposals, and makes 25 others unnecessary. The proposals follow the rules that Forever uses for the other classes. Each proposal uses a talent from another class in the same game build as a model.
 
 **The two main asks**
 
 1. **Redoubt on each Holy Shield cast (C-P1).** Crushing blows go from 10.1% to 1.1% of the boss attacks (wowsims, Warrior 1.0%). With the same consumable rules, the Paladin then takes 15% less damage than the Warrior (live: 5% less).
-2. **Purifying Power (C-H10).** Cleanse and Purify remove one more effect, in place of a small mana cost decrease. The hotfixes of 15 December 2026 already give Holy its one-tank goal, thus this is the only Holy proposal.
+2. **Oath of Light in raids (C-H12).** Your critical heals on other targets also heal your Oath target for 100% of your Intellect. In raids, Holy goes from 8–11% below the Druid to between 2% below and 2% above (model). The one-tank lead does not change.
 
 **Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. See Beta test results.
 
@@ -42,6 +42,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 11 chan
 | C4 | Hand of Sacrifice | Baseline spell | Blessing of Sacrifice: 55 damage for each hit moves to you. No cooldown | Up to 825 damage moves to you. Lasts 30 sec, 15 sec cooldown |
 | C5 | Hands: Sacrifice, Protection and Freedom | Baseline spells | Blessings of Sacrifice, Protection and Freedom use a Blessing slot | The spells take the name Hand of. No Blessing slot. One Hand from each Paladin on a target |
 | C-H10 | Purifying Power | Holy, row 2 | Cleanse and Purify cost 10/20% less. Exorcism and Holy Wrath cooldown −17/33% | Cleanse and Purify have a 50/100% chance to remove 1 more effect. Exorcism and Holy Wrath cooldown −17/33% |
+| C-H12 | Oath of Light | Holy, row 4 | Holy Light +600, Flash of Light +350, Holy Shock +600 on one ally | The same. Your critical heals on other targets also heal the Oath target for 100% of your Intellect |
 | C-P1 | Redoubt | Protection, row 1 | 10% chance on each melee attack against you: +6–30% block | The same. Each Holy Shield cast also starts it |
 | C-P5 | Shoulder the Burden (new) | Baseline spell | — | 50% of the threat of an ally moves to you, 5 min cooldown |
 | C-P7 | Reach of Law (new) | Protection, row 5 | — | 2 ranks, requires Swift Judgement: Judgement and Swift Judgement range +5/10 yards while Seal of Fury is active |

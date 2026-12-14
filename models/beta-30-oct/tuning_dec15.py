@@ -47,6 +47,8 @@ def pkg(step=0.0, **kw):
 def cases(hp, intel):
     return (("Live (15 December)", pkg()),
             ("Holy Shock base 640 in place of 768", None),
+            ("Oath of Light (C-H12), critical heals on others heal the Oath target for 100% of Intellect",
+             lambda t, T, hp: solve(B.paladin_b2(hp, t, bond=intel/438), T, t)["eff"]),  # same mana and crit as the live row
             ("Reverence 50% (earlier C-H1)", pkg(rev=0.5)),
             ("Light's Vigil 670 mana (earlier C-H7)", pkg(cost=0.5)),
             ("Holy Power stacks, 5% (earlier C-H9)", pkg(P.STEP)),
@@ -73,10 +75,20 @@ def main():
     for bonus, lab in ((1.0, "200%"), (1.25, "225%")):
         f = lambda t, T: solve(P.package(t, 0.0, hp=715, bonus=bonus, oath=None, **LIVE), T, t)["eff"]
         print(f"| Live, critical heal {lab}, 715 | {row(f, 715)} |")
+        f = lambda t, T: solve(B.paladin_b2(715, t, bonus=bonus, bond=1.0), T, t)["eff"]
+        print(f"| Oath of Light (C-H12), critical heal {lab}, 715 | {row(f, 715)} |")
     print("\n## Against the Shaman and the Priest, live, 715, 175%: raid | one tank")
     for key in ("Shaman", "Priest"):
         f = lambda t, T: solve(P.package(t, 0.0, hp=715, oath=None, **LIVE), T, t)["eff"]
         print(f"| {key} | " + " | ".join(" / ".join(pc(f(t, T)/B.others(715, T, t)[key] - 1) for T in TS) for t in (False, True)) + " |")
+    print("\n## Oath of Light (C-H12), 715, 175%: against the Shaman and the Priest, raid; sensitivity")
+    for key in ("Shaman", "Priest"):
+        f = lambda t, T: solve(B.paladin_b2(715, t, bond=1.0), T, t)["eff"]
+        print(f"| {key} | " + " / ".join(pc(f(False, T)/B.others(715, T, False)[key] - 1) for T in TS) + " |")
+    for lab, kw in (("300 Intellect (fresh level 60)", dict(bond=300/438)), ("50% overhealing on the Oath heal", dict(bond_oh=0.5)),
+                    ("50% of Intellect", dict(bond=0.5)), ("150% of Intellect", dict(bond=1.5))):
+        f = lambda t, T: solve(B.paladin_b2(715, t, **dict(dict(bond=1.0), **kw)), T, t)["eff"]
+        print(f"| {lab} | {row(f, 715)} |")
     print("\n## HPS of the other healers, 715 (raid | one tank, 3 / 5 / 10 min)")
     for key in ("Druid", "Shaman", "Priest"):
         print(f"| {key} | " + " | ".join(" / ".join(f"{B.others(715, T, t)[key]:.0f}" for T in TS) for t in (False, True)) + " |")
