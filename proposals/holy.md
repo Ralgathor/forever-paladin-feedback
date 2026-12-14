@@ -26,7 +26,6 @@ Blizzard published the changes on 12 December 2026 (Sources). They go live with 
 | Hotfixes of 4 December | −43% / −40% / −42% | −5% / −3% / −10% |
 | **Hotfixes of 15 December** | **−11% / −8% / −11%** | **+19% / +25% / +25%** |
 | Hotfixes of 15 December, 900 healing power | −12% / −9% / −12% | +18% / +25% / +24% |
-| Hotfixes of 15 December, 225% | +1% / +5% / +2% | +32% / +39% / +38% |
 
 - **One tank.** Oath of Light on Flash of Light gives most of the gain: Flash of Light heals 57% more on the Oath target at 715 healing power. The lead is above the 20% limit of W14 in fights of 5 and 10 min.
 - **Lower ranks.** The model uses all ranks of Flash of Light, Holy Light and Holy Shock. Forever decreases the healing power part of a low rank (Analysis, Healing, part 12). Oath of Light adds its full bonus to all ranks (assumption, Open items). In fights of 10 min, the Paladin casts Flash of Light rank 5 and Holy Light rank 1 on the tank to use less mana. This adds 9 points on one tank.
@@ -78,8 +77,6 @@ Blizzard published the changes on 12 December 2026 (Sources). They go live with 
 | C-H12, 300 Intellect (fresh level 60) | −5% / −2% / −5% | +19% / +25% / +25% |
 | C-H12, 50% overhealing on the Oath heal | −5% / −1% / −5% | +19% / +25% / +25% |
 | C-H12, 50% of Intellect | −7% / −3% / −7% | +19% / +25% / +25% |
-| C-H12, 200% | +5% / +8% / +5% | +25% / +32% / +31% |
-| C-H12, 225% | +11% / +15% / +11% | +32% / +39% / +38% |
 
 - **Raids.** The Paladin goes from 899 to 995 healing each sec in a fight of 3 min (Druid: 1,014). It is then 2% below to 2% above the Druid, 7–11% above the Shaman and 7% below to 5% above the Priest.
 - **One tank.** The values do not change.

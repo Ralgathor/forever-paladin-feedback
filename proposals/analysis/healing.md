@@ -4,7 +4,7 @@
 
 The design goal of Holy is a healer for long fights and the best healer on one target. It does not need to be the best raid healer. This tab has the values of two Holy talent proposals, Reverence 25/50% (C-H1) and Light's Vigil (C-H7), and of Oath of Light 30% (C-H8, withdrawn on 4 December 2026). Part 12 has the values of Holy Power stacks (C-H9) and Sealed Strike (C-H11), both withdrawn, and of the Oath of Light proposal (C-H12). The other values are for the live Holy Paladin.
 
-All values are healing each sec after overhealing, at 715 healing power, from the healing model. A critical heal heals for 175% (Holy Power 5/5, main hypothesis since 3 November). All healers have the same gear. Part 10 gives each healer a set from the level 60 item pool.
+All values are healing each sec after overhealing, at 715 healing power, from the healing model. A critical heal heals for 175% (Holy Power 5/5, confirmed by combat logs, part 6). All healers have the same gear. Part 10 gives each healer a set from the level 60 item pool.
 
 **Review of 24 November 2026.** A check against the DoubleZug healer sheets (November 2026) and the game data of wowsims Forever corrected two model inputs. Spirit regeneration now uses the Forever formula (6.25 + Spirit/8 mana each sec, all classes), not the Classic formulas. Wild Growth now uses the game files. The Druid gains 5–8%, and the Paladin 1–3%. Against the Druid, the Paladin is 1–3 points lower.
 
@@ -20,10 +20,10 @@ The Druid, Shaman and Priest values use the development notes of 2 November 2026
 - **Why the Paladin is weak in raids.** Oath of Light helps only one ally. The Priest has Prayer of Mending. The Druid has Bloom and Genesis on each heal over time.
 - **Why the Druid gains.** Bloom heals for 100% of Spirit each time a Rejuvenation or Regrowth ends, and Genesis now gives +10%. These gains are larger than the loss of Gift of the Earthmother.
 - **The Paladin has the least mana.** Reverence keeps only 30% of the Spirit regeneration during casts. The other healers keep 50%. Reverence 50% (C-H1) gives the same 50%.
-- **The results use the 175% hypothesis.** Holy Power can change them. At 225%, the Paladin is 0–7% below the Druid on one tank. A live test must give the real value (Open items).
+- **The results use a 175% critical heal.** Combat logs confirm this value (part 6).
 - **Light's Vigil (C-H7) is the raid proposal (2 December).** The live spell with a 50% mana cost: 365 / 500 / 670 mana for ranks 1 / 2 / 3 (live: 730 / 1,000 / 1,340). Raid: +24 to +25 points. With Reverence 50% (C-H1), the Paladin is 10–16% below the Druid in raids. No change on one tank. From 3 November to 2 December, C-H7 was a buff on Holy Shock (withdrawn, see Withdrawn ideas).
 - **Reverence 50% (C-H1) is the Holy proposal for mana (2 November).** It gives +4 to +6 points in raids. On one tank, the Paladin is then 5–8% below the Druid. It has no link to critical heals. Lingering Light (C-H2) is withdrawn.
-- **Oath of Light 30% (C-H8) was the one-tank proposal from 3 November to 4 December 2026 (withdrawn, part 11).** It gives 30% to Holy Light, Flash of Light and Holy Shock on the Oath target, in place of the flat values. With Reverence 50% and Light's Vigil, the Paladin is 0–4% above the Druid on one tank. No change in raids. At 225%, the value is 20%.
+- **Oath of Light 30% (C-H8) was the one-tank proposal from 3 November to 4 December 2026 (withdrawn, part 11).** It gives 30% to Holy Light, Flash of Light and Holy Shock on the Oath target, in place of the flat values. With Reverence 50% and Light's Vigil, the Paladin is 0–4% above the Druid on one tank. No change in raids.
 - **The same gear is not neutral (part 10).** In sets from the level 60 item pool, the Druid has 905 Spirit. The Druid uses Spirit for regeneration, Innervate and Bloom. The Paladin is limited by cast time, not by mana. Then the live Paladin is 59–62% below the Druid in raids and 28–34% below on one tank. With the three Holy proposals: 36–42% and 14–20% below.
 
 ## 1. Raid healing
@@ -78,7 +78,6 @@ Before the hit, each healer heals the tank as usual. Thus, its heals over time a
 - **With all cooldowns, the Druid is first:** the Paladin is 8% below the Druid after 3 sec and after 6 sec. Divine Favor and Holy Light with Oath of Light heal for about 4,900.
 - **With short cooldowns only, the Paladin is first:** 11% above the Druid after 3 sec, 1% after 6 sec. Without Gift of the Earthmother, Rejuvenation and Swiftmend use the full 1.5 sec global cooldown. Bloom does not help in 6 sec.
 - **The Paladin is 16% or more above the Shaman and the Priest** after 6 sec, with all cooldowns.
-- **At 225%,** the Paladin is first with all cooldowns: 16% above the Druid after 3 sec, 10% after 6 sec.
 - **Oath of Light 30% (C-H8), 175%:** 6,334 / 10,034 with all cooldowns (1–2% below the Druid) and 4,595 / 8,294 with short cooldowns only (18% and 8% above the Druid).
 - Power Word: Shield is not in the table. It absorbs about 1,100 damage.
 
@@ -116,29 +115,19 @@ Two values for each spell: raw healing for each mana point · healing for each m
 - **Riptide is now weaker.** It has no direct heal. In raids, the Shaman cast plan uses Chain Heal and no Riptide.
 - **Divine Favor and Holy Light** is the most efficient Paladin heal, but only once each 2 min.
 
-## 6. Holy Power: 175%, 200% or 225%
+## 6. Holy Power: 175% (confirmed)
 
-The Holy Power text says: "increases the critical heal bonus of Holy spells by 50%". A normal critical heal heals for 150%. The text has three possible meanings:
+The Holy Power text says: "increases the critical heal bonus of Holy spells by 50%". A normal critical heal heals for 150%. With Holy Power 5/5, a critical heal heals for 175%: 1 + 0.5 × 1.5.
 
-- **175% (main hypothesis since 3 November):** +50% of the bonus, the rule of Ruin and Elemental Fury. This is the general view of the players.
-- **200% (main hypothesis from 1 to 2 November):** +50 points on 150%.
-- **225% (main hypothesis on 2 November):** ×1.5 on the full critical heal. This is the wowsims value.
+**Proof.** wowsims counted 1,512 critical heals of 32 Paladins in combat logs (EV-0290, builds 1.60.1.70959 to 1.60.1.71346). The method divides each critical heal by the normal heals of the same rank on the same target. 27 Paladins have a median of 1.70 to 1.80. 4 Paladins have 1.50 (no Holy Power), and 1 Paladin has 1.65. No Paladin is near 2.25. wowsims uses 175% since 10 December 2026.
 
-**Why the three cases.** The game files give Holy Power the aura A_MOD_CRITICAL_HEALING_AMOUNT (+10/20/30/40/50%). No other spell in the Forever files has this aura. All other talents that change the critical size use the critical damage bonus modifier. Examples: Ruin, Elemental Fury, Ice Shards, Arcane Mind, Shadowform, Impale, Lethality, Mortal Shots and Vengeance. They give +100% of the bonus: a 200% critical hit.
-
-- **For 175%.** The tooltip says "critical strike healing bonus". With the Ruin rule and +50%, this gives 175%. The players agree on this value (3 November).
-- **For 225%.** The designers did not use the usual modifier. In later game versions, the server multiplies the full critical heal by this aura. wowsims does the same.
-- **Against 200%.** It needs the Ruin modifier and +100%. The data has neither.
+**History.** The model used 200% from 1 to 2 November, 225% on 2 November (the wowsims value before 10 December), and 175% since 3 November (the rule of Ruin and Elemental Fury). The game files give Holy Power the aura A_MOD_CRITICAL_HEALING_AMOUNT. This aura changes only the bonus part of the critical heal.
 
 | Case | Raid against the Druid, 3 / 5 / 10 min | One tank against the Druid, 3 / 5 / 10 min |
 | --- | --- | --- |
-| **175% (main)** | **−43% / −40% / −42%** | **−12% / −10% / −16%** |
-| 200% | −40% / −36% / −39% | −7% / −5% / −12% |
-| 225% | −36% / −33% / −35% | −2% / −0% / −7% |
+| 175% (values of 3 November) | −43% / −40% / −42% | −12% / −10% / −16% |
 
-- **At 175% and at 200%,** the Druid is first on one tank in all fight lengths. The design goal is not reached (W14).
-- **At 225%,** the Paladin is equal to the Druid on one tank in fights of 3 and 5 min. The Druid stays first in fights of 10 min.
-- **The test (Open items):** take Holy Power 5/5, cast Divine Favor, then Holy Light on a target with no Oath of Light. Compare the heal with the tooltip average: 2 times is 200%, 2.25 times is 225%, 1.75 times is 175%.
+- **At 175%,** the Druid is first on one tank in all fight lengths. The design goal is not reached (W14). The hotfixes of 4 and 15 December change this result (parts 11 and 12).
 
 ## 7. Options examined
 
@@ -158,14 +147,14 @@ Reverence 50% (C-H1) and Light's Vigil (C-H7) are proposals. Oath of Light 30% (
 | Boundless Light also +15% critical chance for Flash of Light | −37% / −32% / −32% | −12% / −10% / −16% |
 | Flash of Light +30% critical chance | −31% / −24% / −22% | −12% / −10% / −16% |
 
-- **C-H1 and C-H2 together** gave 20–25% above the Druid on one tank before the notes of 2 November, past the 20% limit. This was the reason to withdraw them on 31 October. With the notes of 2 November and the review of 24 November, they give 9–14% at 225%, and 3% below to 1% above at 175%.
-- **Reverence 50% alone** gives −7% / −5% / −8% on one tank. At 225%, it gives +3% / +6% / +2%, below the limit (+4% / +8% / +4% at 900 healing power).
-- **Lingering Light alone** gives about the same raid gain, but its value grows with the critical heal size. At 225% and at 175%, it gives +6–7 and +4–5 points on one tank. Reverence gives +5–9 and +5–8 points. Reverence has no link to critical heals, thus it is the proposal (decision of 2 November).
+- **C-H1 and C-H2 together** gave 20–25% above the Druid on one tank before the notes of 2 November, past the 20% limit. This was the reason to withdraw them on 31 October. With the notes of 2 November and the review of 24 November, they give 3% below to 1% above at 175%.
+- **Reverence 50% alone** gives −7% / −5% / −8% on one tank.
+- **Lingering Light alone** gives about the same raid gain, but its value grows with the critical heal size. At 175%, it gives +4–5 points on one tank. Reverence gives +5–9 and +5–8 points. Reverence has no link to critical heals, thus it is the proposal (decision of 2 November).
 - **Boundless Light for Flash of Light** changes only the raid values, because the tank has Oath of Light.
 - **Infusion of Light on all hits (C-H3)** adds nothing in the model, because the Paladin casts almost only Flash of Light.
 - **Light's Vigil (C-H7)** gives +24 to +25 points in raids and no change on one tank. With Reverence 50%, the Paladin is 10–16% below the Druid in raids. The party heal has 25% overhealing, because the healer casts it after party damage. With 50% overhealing, the Paladin is 33–35% below the Druid.
-- **Oath of Light 30% (C-H8)** is the smallest value of the model that puts the Paladin at or above the Druid on one tank in all fight lengths at 175%. At 900 healing power, it gives +4% / +8% / +5%. At 225%, it gives +12% to +16% (900: +16% to +20%), at the 20% limit. Thus at 225%, the value is 20%: +3% to +7% (900: +7% to +11%). Oath of Light helps only one ally, thus the raid values do not change. Model: `models/beta-30-oct/oath_light_ch8.py`.
-- **The cost of 50% uses 175%.** At 225%, C-H7 with Reverence 50% gives −5% / +2% / −1% against the Druid in raids. No change is necessary. Model: `models/beta-30-oct/light_vigil_ch7.py`.
+- **Oath of Light 30% (C-H8)** is the smallest value of the model that puts the Paladin at or above the Druid on one tank in all fight lengths at 175%. At 900 healing power, it gives +4% / +8% / +5%. Oath of Light helps only one ally, thus the raid values do not change. Model: `models/beta-30-oct/oath_light_ch8.py`.
+- **The cost of 50% uses 175%.** Model: `models/beta-30-oct/light_vigil_ch7.py`.
 
 **Light's Vigil: options examined (3 November)**
 
@@ -289,8 +278,6 @@ This part gives each healer a set from the level 60 item pool, with the same rul
 | C-H7, 175% | −45% / −44% / −48% | −28% / −28% / −34% |
 | C-H7 and C-H1, 175% | −43% / −40% / −45% | −24% / −22% / −28% |
 | C-H7, C-H1 and C-H8, 175% | −43% / −40% / −45% | −16% / −14% / −20% |
-| Live version, 225% | −57% / −55% / −58% | −21% / −20% / −28% |
-| C-H7 and C-H1, 225% | −36% / −33% / −38% | −16% / −14% / −20% |
 
 - **With gear from the item pool, the Druid is far ahead.** The live Paladin is 59–62% below in raids and 28–34% below on one tank. With the three Holy proposals: 40–45% below in raids and 14–20% below on one tank.
 - **Insight.** The weapon enchant Insight (vendor) gives Spirit +100% for 10 sec. A spell cast has a 35% chance to start it, with a 45 sec cooldown. The model uses the mean uptime of 20%: Spirit ×1.20. The Druid, the Priest and the Shaman take it in place of a +healing weapon enchant. The Paladin keeps the +healing enchant.
@@ -317,9 +304,6 @@ Blizzard published a post with class changes on 4 December 2026 (Sources). The D
 | **715, 175%** | **C-H1 and Light's Vigil (C-H7)** | **−14% / −8% / −11%** | **+0% / +3% / −1%** |
 | 715, 175% | C-H1, C-H7 and Holy Power (C-H9) | −4% / +5% / +3% | +10% / +12% / +9% |
 | 715, 175% | All Holy proposals (Seal of Wisdom on 50% of the Holy Strikes) | −1% / +9% / +11% | +12% / +15% / +12% |
-| 715, 225% | Live of 4 December | −36% / −33% / −35% | +6% / +8% / +0% |
-| 715, 225% | C-H1 and C-H7 | −4% / +4% / +1% | +12% / +15% / +10% |
-| 715, 225% | C-H1, C-H7 and C-H9 | +10% / +21% / +18% | +25% / +28% / +25% |
 | 900, 175% | Live of 4 December | −40% / −36% / −38% | −4% / −2% / −9% |
 | 900, 175% | C-H1 and C-H7 | −14% / −8% / −11% | +1% / +4% / +1% |
 | 900, 175% | All Holy proposals (550 Intellect) | +1% / +11% / +12% | +14% / +18% / +15% |
@@ -370,10 +354,6 @@ Blizzard published two posts with class changes on 12 December 2026 (Sources). T
 | 715 | All five Holy proposals of 4 December | +25% / +45% / +51% | +37% / +44% / +44% |
 | 900 | Live of 15 December | −12% / −9% / −12% | +18% / +25% / +24% |
 | 900 | C-H12, 550 Intellect | 0% / +3% / 0% | +18% / +25% / +24% |
-| 715, 200% | Live of 15 December | −5% / −2% / −5% | +25% / +32% / +31% |
-| 715, 225% | Live of 15 December | +1% / +5% / +2% | +32% / +39% / +38% |
-| 715, 200% | C-H12 | +5% / +8% / +5% | +25% / +32% / +31% |
-| 715, 225% | C-H12 | +11% / +15% / +11% | +32% / +39% / +38% |
 
 **One change at a time, 715 healing power, 175%, with the lower ranks**
 
