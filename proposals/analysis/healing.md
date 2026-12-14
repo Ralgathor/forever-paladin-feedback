@@ -2,7 +2,7 @@
 
 **Question.** How well does the Holy Paladin heal against the other healers of Forever: Priest, Druid and Shaman?
 
-The design goal of Holy is a healer for long fights and the best healer on one target. It does not need to be the best raid healer. This tab has the values of two Holy talent proposals, Reverence 25/50% (C-H1) and Light's Vigil (C-H7), and of Oath of Light 30% (C-H8, withdrawn on 4 December 2026). The Holy tab has the values of Holy Power (C-H9) and Sealed Strike (C-H11). The other values are for the live Holy Paladin.
+The design goal of Holy is a healer for long fights and the best healer on one target. It does not need to be the best raid healer. This tab has the values of two Holy talent proposals, Reverence 25/50% (C-H1) and Light's Vigil (C-H7), and of Oath of Light 30% (C-H8, withdrawn on 4 December 2026). Part 12 has the values of Holy Power stacks (C-H9) and Sealed Strike (C-H11), both withdrawn. The other values are for the live Holy Paladin.
 
 All values are healing each sec after overhealing, at 715 healing power, from the healing model. A critical heal heals for 175% (Holy Power 5/5, main hypothesis since 3 November). All healers have the same gear. Part 10 gives each healer a set from the level 60 item pool.
 
@@ -361,8 +361,8 @@ Blizzard published two posts with class changes on 12 December 2026 (Sources). T
 | 715 | Light's Vigil 670 mana (C-H7, withdrawn part) | +7% / +18% / +16% | +19% / +25% / +25% |
 | 715 | Holy Power stacks, 5% (C-H9, withdrawn) | +8% / +12% / +8% | +31% / +38% / +37% |
 | 715 | Holy Power stacks, 2% | −1% / +2% / −2% | +25% / +31% / +31% |
-| 715 | Sealed Strike (C-H11), Seal of Light, 50% of the Holy Strikes | −8% / −4% / −7% | +15% / +21% / +19% |
-| 715 | Sealed Strike (C-H11), Seal of Wisdom, 50% of the Holy Strikes | −6% / −2% / −5% | +18% / +25% / +25% |
+| 715 | Sealed Strike (C-H11, withdrawn), Seal of Light, 50% of the Holy Strikes | −8% / −4% / −7% | +15% / +21% / +19% |
+| 715 | Sealed Strike (C-H11, withdrawn), Seal of Wisdom, 50% of the Holy Strikes | −6% / −2% / −5% | +18% / +25% / +25% |
 | 715 | All five Holy proposals of 4 December | +25% / +45% / +51% | +37% / +44% / +44% |
 | 900 | Live of 15 December | −12% / −9% / −12% | +18% / +25% / +24% |
 | 715, 200% | Live of 15 December | −5% / −2% / −5% | +25% / +32% / +31% |
@@ -386,7 +386,7 @@ Blizzard published two posts with class changes on 12 December 2026 (Sources). T
 - **Why Reverence 50% (C-H1) is withdrawn.** The live Paladin is already above the Druid on one tank. C-H1 adds 5–7 points and puts the lead at 24–32%.
 - **Why the rest of Light's Vigil (C-H7) is withdrawn.** The live version adopts −20%. With 670 mana, the Paladin is 7–18% above the Druid in raids. Holy is not a raid healer first (design rule 5).
 - **Why Holy Power stacks (C-H9) are withdrawn.** They add 12–13 points on one tank. With 2% for each stack, they still add 6 points.
-- **Sealed Strike (C-H11) stays.** With Seal of Light, it gives 3–4 points in raids and decreases the one-tank value. With Seal of Wisdom, it gives −1 to 0 points on one tank (W31).
+- **Why Sealed Strike (C-H11) is withdrawn (14 December).** Its main use was mana. Illumination 70%, the cheaper Light's Vigil and the lower ranks now give Holy enough mana. With Seal of Wisdom, it gives −1 to 0 points on one tank (before: +2 to +4) and 5–6 points in raids. With Seal of Light, it gives 3–4 points in raids and decreases the one-tank value by 4–6 points.
 - **Recovery after a large hit (175%, all cooldowns).** The Paladin is 34% above the Druid after 3 sec (8,602 against 6,424) and 51% after 6 sec. The Shaman is 25% below after 3 sec and 3% below after 6 sec.
 - **Maximum.** The raw healing each sec for 30 sec on one tank is 2,258 (4 December: 1,478, Druid: 1,312, Shaman: 1,530).
 - **PvP.** With the Oath on itself, Holy Shock heals the Paladin for 600 more. Monitor the instant self-heal with W17.

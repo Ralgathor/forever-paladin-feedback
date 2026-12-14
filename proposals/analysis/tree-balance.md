@@ -76,10 +76,10 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 | Mage | Arcane 49 | Fire 46 | Frost 48 | 143 |
 | Rogue | Assassination 48 | Combat 44 | Subtlety 47 | 139 |
 | **Paladin, live** | Holy 46 | Protection 49 | Retribution 44 | **139** |
-| **Paladin, proposed** | Holy 48 | Protection 48 | Retribution 44 | **140** |
+| **Paladin, proposed** | Holy 46 | Protection 48 | Retribution 44 | **138** |
 
 - **The other classes have 139–150 points** (mean 146). The live Paladin is equal to the Rogue.
-- **With the proposals, the Paladin has 140 points.** Toughness removal (C-P13) deletes 5 ranks. Devoted Sacrifice (C-P11), Reach of Law (C-P7) and Sealed Strike (C-H11) add 2 each.
+- **With the proposals, the Paladin has 138 points.** Toughness removal (C-P13) deletes 5 ranks. Devoted Sacrifice (C-P11) and Reach of Law (C-P7) add 2 each. Sealed Strike (C-H11, withdrawn on 14 December 2026) added 2 more to Holy.
 - **The small total is not a problem.** Each Paladin tree has 17 or 18 talents, as the other classes. Fewer ranks leave more points for dips: Holy takes 20 points outside its tree, the tank 17 and Retribution 19.
 - **Do not add ranks to reach the other totals.** New ranks become stat filler, as Toughness was.
 

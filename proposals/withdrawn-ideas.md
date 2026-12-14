@@ -2,6 +2,12 @@
 
 The analysis examined these ideas and rejected them. They are not proposals.
 
+## Withdrawn on 14 December 2026: Sealed Strike
+
+| Earlier proposal (ID) | Why it was withdrawn |
+| --- | --- |
+| Sealed Strike: Holy Strike gains an effect from your active Seal (C-H11, new talent, Holy row 5) | The hotfixes of 15 December 2026 remove its main use. Illumination 70%, the cheaper Light's Vigil and the lower ranks give Holy enough mana. With Seal of Wisdom on 50% of the Holy Strikes, it gives −1 to 0 points on one tank (before 15 December: +2 to +4) and 5–6 points in raids. With Seal of Light, it gives 3–4 points in raids and decreases the one-tank healing by 4–6 points. A Retribution build with it has 10–13% less damage than the Retribution build (wowsims). Holy keeps 46 points |
+
 ## Withdrawn on 12 December 2026: the class changes of 15 December
 
 The hotfixes of 15 December 2026 put the live Paladin 19–25% above the Druid on one tank, and 8–11% below it in raids (model estimate, Analysis, Healing, part 12). These Holy proposals then give too much healing.
