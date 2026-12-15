@@ -2,11 +2,11 @@
 
 ## Class changes of 15 December 2026
 
-Blizzard published two posts with class changes on 12 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984)). The changes go live with the weekly maintenance of 15 December. The first post improves the healing of three classes "who have fallen behind in group content at max level": Paladin, Priest and Shaman. The second post changes the Warrior, "especially in PvP situations". wowsims master `775eed4e4` (12 December) does not have these changes yet. The healing values come from the model (`models/beta-30-oct/tuning_dec15.py`). The threat value is an estimate.
+Blizzard published two posts with class changes on 12 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984)). The changes went live on 15 December 2026 with hotfix push 115073 (client build 1.60.1.71427). The first post improves the healing of three classes "who have fallen behind in group content at max level": Paladin, Priest and Shaman. The second post changes the Warrior, "especially in PvP situations". wowsims master `484de468f` (15 December) reads the new game files: they have all the values of the post. The healing values come from the model (`models/beta-30-oct/tuning_dec15.py`). The threat values come from wowsims.
 
 | Change | Before | Result |
 | --- | --- | --- |
-| Holy: Holy Shock base healing +100% | 384 (rank 4) | The model uses 768. The post does not say if the base is the value of 4 December (384) or of before (320). With 640, the raid values are about 4 points lower |
+| Holy: Holy Shock base healing +100% | 384 (rank 4) | 768 in the game files: the base of 4 December ×2, as in the model |
 | Holy: Oath of Light Holy Shock +600, Flash of Light +350, no mana cost | +345, +175, a mana cost | At 715 healing power: Holy Light +29%, Flash of Light +57%, Holy Shock +56% on the Oath target |
 | Holy: Infusion of Light has no charges. Holy Light is 1 sec faster for the full 15 sec | One faster Holy Light | Small effect in the model: the Paladin casts Flash of Light on one tank |
 | Holy: Illumination returns 70% of the base mana cost | 50% | The raid healing increases by about 15 points (the raid case is limited by mana) |
