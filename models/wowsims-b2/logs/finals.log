@@ -1,98 +1,98 @@
-# wowsims Forever master a0c26b175 (2026-11-29), 3 min, 3,000 iterations (search.py: FEEDBACK_ITEMS of matched_gear/set_Retribution.json and tank_gear/set_prot.json). Protection: tank consumables (feedbackConsumables). Item pool sets and enchants of the repository.
-BUILD ret raid beta 050250002-501-05233011201301351 {'dps': 941.8, 'oom': 0.0}
-BUILD ret raid beta 050150001-503-15233011101301351 {'dps': 945.5, 'oom': 0.0}
-BUILD ret raid prop 050250002-501-05233011201301351 {'dps': 942.0, 'oom': 0.0}
-BUILD ret raid prop 050150002-502-05233011201301351 {'dps': 943.8, 'oom': 0.0}
-BUILD ret fresh beta 050250002-501-05233011201301351 {'dps': 323.1, 'oom': 79.5}
-BUILD ret fresh beta 050150001-503-15233011101301351 {'dps': 317.6, 'oom': 88.7}
-BUILD ret fresh prop 050250002-501-05233011201301351 {'dps': 340.3, 'oom': 73.8}
-BUILD ret fresh prop 050050002-503-15233011101301351 {'dps': 316.9, 'oom': 87.4}
-BUILD prot raid beta 050050002-05302102213301531-502 {'dps': 489.8, 'tps': 1217.2, 'dtps': 287.5, 'tmi': 38.23, 'crush': 10.2, 'std': 4.64}
-BUILD prot raid beta 05005-05302102213201531-5023 {'dps': 511.2, 'tps': 1267.1, 'dtps': 288.9, 'tmi': 38.38, 'crush': 10.2, 'std': 4.77}
-BUILD prot raid beta -05302102313501531-52233000001 {'dps': 495.1, 'tps': 1235.2, 'dtps': 279.2, 'tmi': 37.2, 'crush': 10.2, 'std': 4.65}
-BUILD prot raid prop -3530110213501531-54233 {'dps': 502.6, 'tps': 1249.7, 'dtps': 258.9, 'tmi': 31.91, 'crush': 1.1, 'std': 2.89}
-BUILD prot raid prop -3530110213501531-53233000001 {'dps': 510.4, 'tps': 1275.9, 'dtps': 258.9, 'tmi': 31.91, 'crush': 1.1, 'std': 2.89}
-WEIGHTS ret raid beta 050250002-501-05233011201301351 base={'dps': 941.8, 'oom': 0.0}
-  Strength: dps=+0.505 oom=0.0
-  Agility: dps=+0.375 oom=0.0
-  Intellect: dps=+0.310 oom=0.0
-  Spell damage: dps=+0.393 oom=0.0
-  Attack power: dps=+0.203 oom=0.0
-  Hit rating: dps=+0.180 oom=0.0
-  Crit rating: dps=+0.530 oom=0.0
-  Haste rating: dps=+0.700 oom=0.0
-  Expertise rating: dps=+1.120 oom=0.0
-WEIGHTS ret raid prop 050250002-501-05233011201301351 base={'dps': 942.0, 'oom': 0.0}
-  Strength: dps=+0.505 oom=0.0
-  Agility: dps=+0.370 oom=0.0
-  Intellect: dps=+0.310 oom=0.0
-  Spell damage: dps=+0.393 oom=0.0
+# wowsims Forever master cda92b2e9 (2026-12-14), 3 min, 3,000 iterations (search.py: FEEDBACK_ITEMS of matched_gear/set_Retribution.json and tank_gear/set_prot.json). Protection: tank consumables (feedbackConsumables). Item pool sets and enchants of the repository.
+BUILD ret raid beta 050250002-501-05233011201301351 {'dps': 925.7, 'oom': 0.0}
+BUILD ret raid beta 050150001-503-15233011101301351 {'dps': 928.4, 'oom': 0.1}
+BUILD ret raid prop 050250002-501-05233011201301351 {'dps': 925.6, 'oom': 0.0}
+BUILD ret raid prop 050150002-502-05233011201301351 {'dps': 927.4, 'oom': 0.0}
+BUILD ret fresh beta 050250002-501-05233011201301351 {'dps': 314.1, 'oom': 89.8}
+BUILD ret fresh beta 050150001-503-15233011101301351 {'dps': 295.6, 'oom': 101.5}
+BUILD ret fresh prop 050250002-501-05233011201301351 {'dps': 329.4, 'oom': 81.8}
+BUILD ret fresh prop 050050002-503-15233011101301351 {'dps': 285.0, 'oom': 104.1}
+BUILD prot raid beta 050050002-05302102213301531-502 {'dps': 407.8, 'tps': 1391.6, 'dtps': 265.7, 'tmi': 21.6, 'crush': 7.7, 'std': 3.31}
+BUILD prot raid beta 05005-05302102213201531-5023 {'dps': 421.2, 'tps': 1430.8, 'dtps': 268.0, 'tmi': 21.8, 'crush': 8.1, 'std': 3.3}
+BUILD prot raid beta -05302102313501531-52233000001 {'dps': 411.9, 'tps': 1410.7, 'dtps': 257.4, 'tmi': 20.69, 'crush': 7.1, 'std': 3.21}
+BUILD prot raid prop -3530110213501531-54233 {'dps': 412.9, 'tps': 1409.1, 'dtps': 243.1, 'tmi': 18.06, 'crush': 0.9, 'std': 2.31}
+BUILD prot raid prop -3530110213501531-53233000001 {'dps': 419.8, 'tps': 1440.0, 'dtps': 243.1, 'tmi': 18.06, 'crush': 0.9, 'std': 2.31}
+WEIGHTS ret raid beta 050250002-501-05233011201301351 base={'dps': 925.7, 'oom': 0.0}
+  Strength: dps=+0.480 oom=0.0
+  Agility: dps=+0.355 oom=0.0
+  Intellect: dps=+0.305 oom=0.0
+  Spell damage: dps=+0.390 oom=0.0
   Attack power: dps=+0.200 oom=0.0
-  Hit rating: dps=+0.160 oom=0.0
-  Crit rating: dps=+0.530 oom=0.0
-  Haste rating: dps=+0.720 oom=0.0
-  Expertise rating: dps=+1.100 oom=0.0
-WEIGHTS ret fresh beta 050250002-501-05233011201301351 base={'dps': 323.1, 'oom': 79.5}
-  Strength: dps=+0.210 oom=79.5
-  Agility: dps=+0.160 oom=79.5
-  Intellect: dps=+0.825 oom=73.5
-  Spell damage: dps=+0.180 oom=79.5
-  Attack power: dps=+0.097 oom=79.5
-  Hit rating: dps=+0.070 oom=79.5
-  Crit rating: dps=+0.240 oom=79.5
-  Haste rating: dps=+0.190 oom=79.7
-  Expertise rating: dps=+0.280 oom=80.3
-WEIGHTS prot raid beta 050050002-05302102213301531-502 base={'dps': 489.8, 'tps': 1217.2, 'dtps': 287.5, 'tmi': 38.23}
-  Strength: dps=+0.215 tps=+0.350 dtps=-0.010 tmi=-0.001
-  Agility: dps=+0.135 tps=+0.270 dtps=-0.370 tmi=-0.029
-  Stamina: dps=+0.000 tps=+0.000 dtps=+0.000 tmi=-0.076
-  Intellect: dps=+0.015 tps=+0.010 dtps=+0.005 tmi=+0.001
-  Spell damage: dps=+0.315 tps=+0.832 dtps=-0.017 tmi=-0.002
-  Attack power: dps=+0.090 tps=+0.145 dtps=+0.000 tmi=+0.000
-  Hit rating: dps=+0.390 tps=+0.950 dtps=-0.020 tmi=+0.010
-  Crit rating: dps=+0.250 tps=+0.560 dtps=+0.000 tmi=+0.000
-  Expertise rating: dps=+0.660 tps=+1.470 dtps=-0.240 tmi=-0.028
-  Defense rating: dps=-0.070 tps=-0.180 dtps=-0.780 tmi=-0.080
-  Block rating: dps=+0.200 tps=+0.510 dtps=-0.110 tmi=-0.023
-  Block value: dps=+0.000 tps=+0.000 dtps=-0.240 tmi=-0.027
-  Dodge rating: dps=-0.040 tps=-0.120 dtps=-0.540 tmi=-0.041
-  Parry rating: dps=-0.010 tps=-0.020 dtps=-0.400 tmi=-0.034
-  Armor: dps=+0.000 tps=+0.000 dtps=-0.022 tmi=-0.004
-WEIGHTS prot raid beta -05302102313501531-52233000001 base={'dps': 495.1, 'tps': 1235.2, 'dtps': 279.2, 'tmi': 37.2}
-  Strength: dps=+0.210 tps=+0.365 dtps=-0.010 tmi=-0.001
-  Agility: dps=+0.090 tps=+0.175 dtps=-0.275 tmi=-0.024
-  Stamina: dps=+0.000 tps=+0.000 dtps=+0.000 tmi=-0.075
-  Intellect: dps=+0.005 tps=+0.000 dtps=+0.000 tmi=-0.001
-  Spell damage: dps=+0.307 tps=+0.825 dtps=-0.015 tmi=-0.002
-  Attack power: dps=+0.097 tps=+0.165 dtps=+0.000 tmi=+0.000
-  Hit rating: dps=+0.390 tps=+0.940 dtps=+0.050 tmi=+0.007
-  Crit rating: dps=+0.240 tps=+0.540 dtps=-0.010 tmi=-0.002
-  Expertise rating: dps=+0.640 tps=+1.450 dtps=-0.070 tmi=-0.016
-  Defense rating: dps=-0.120 tps=-0.280 dtps=-0.620 tmi=-0.083
-  Block rating: dps=+0.190 tps=+0.500 dtps=-0.090 tmi=-0.026
-  Block value: dps=+0.000 tps=+0.000 dtps=-0.240 tmi=-0.028
-  Dodge rating: dps=-0.120 tps=-0.290 dtps=-0.350 tmi=-0.026
-  Parry rating: dps=-0.070 tps=-0.180 dtps=-0.380 tmi=-0.035
-  Armor: dps=+0.000 tps=+0.000 dtps=-0.022 tmi=-0.004
-WEIGHTS prot raid prop -3530110213501531-54233 base={'dps': 502.6, 'tps': 1249.7, 'dtps': 258.9, 'tmi': 31.91}
-  Strength: dps=+0.210 tps=+0.345 dtps=-0.015 tmi=-0.002
-  Agility: dps=+0.065 tps=+0.095 dtps=-0.350 tmi=-0.032
-  Stamina: dps=+0.000 tps=+0.000 dtps=+0.000 tmi=-0.062
-  Intellect: dps=+0.010 tps=+0.000 dtps=-0.005 tmi=+0.000
-  Spell damage: dps=+0.305 tps=+0.815 dtps=-0.015 tmi=-0.002
-  Attack power: dps=+0.095 tps=+0.155 dtps=+0.000 tmi=+0.000
-  Hit rating: dps=+0.440 tps=+1.110 dtps=-0.020 tmi=+0.003
-  Crit rating: dps=+0.240 tps=+0.540 dtps=-0.020 tmi=-0.001
-  Expertise rating: dps=+0.750 tps=+1.720 dtps=-0.170 tmi=-0.023
-  Defense rating: dps=-0.190 tps=-0.500 dtps=-0.640 tmi=-0.053
-  Block rating: dps=+0.000 tps=+0.000 dtps=-0.020 tmi=+0.000
-  Block value: dps=+0.000 tps=+0.000 dtps=-0.300 tmi=-0.044
-  Dodge rating: dps=-0.140 tps=-0.340 dtps=-0.480 tmi=-0.038
-  Parry rating: dps=-0.120 tps=-0.320 dtps=-0.360 tmi=-0.028
+  Hit rating: dps=+0.180 oom=0.0
+  Crit rating: dps=+0.510 oom=0.0
+  Haste rating: dps=+0.550 oom=0.0
+  Expertise rating: dps=+1.040 oom=0.0
+WEIGHTS ret raid prop 050250002-501-05233011201301351 base={'dps': 925.6, 'oom': 0.0}
+  Strength: dps=+0.480 oom=0.0
+  Agility: dps=+0.355 oom=0.0
+  Intellect: dps=+0.305 oom=0.0
+  Spell damage: dps=+0.390 oom=0.0
+  Attack power: dps=+0.200 oom=0.0
+  Hit rating: dps=+0.200 oom=0.0
+  Crit rating: dps=+0.500 oom=0.0
+  Haste rating: dps=+0.530 oom=0.0
+  Expertise rating: dps=+1.060 oom=0.0
+WEIGHTS ret fresh beta 050250002-501-05233011201301351 base={'dps': 314.1, 'oom': 89.8}
+  Strength: dps=+0.215 oom=89.8
+  Agility: dps=+0.135 oom=89.8
+  Intellect: dps=+0.270 oom=89.3
+  Spell damage: dps=+0.180 oom=89.8
+  Attack power: dps=+0.097 oom=89.8
+  Hit rating: dps=+0.030 oom=89.8
+  Crit rating: dps=+0.200 oom=89.8
+  Haste rating: dps=+0.050 oom=91.4
+  Expertise rating: dps=+0.300 oom=89.8
+WEIGHTS prot raid beta 050050002-05302102213301531-502 base={'dps': 407.8, 'tps': 1391.6, 'dtps': 265.7, 'tmi': 21.6}
+  Strength: dps=+0.200 tps=+0.445 dtps=-0.005 tmi=-0.001
+  Agility: dps=+0.130 tps=+0.355 dtps=-0.365 tmi=-0.033
+  Stamina: dps=+0.000 tps=+0.045 dtps=+0.000 tmi=-0.054
+  Intellect: dps=+0.010 tps=+0.010 dtps=+0.005 tmi=+0.000
+  Spell damage: dps=+0.263 tps=+0.948 dtps=-0.025 tmi=-0.003
+  Attack power: dps=+0.083 tps=+0.185 dtps=+0.000 tmi=+0.000
+  Hit rating: dps=+0.500 tps=+1.620 dtps=+0.000 tmi=+0.000
+  Crit rating: dps=+0.210 tps=+0.640 dtps=+0.000 tmi=-0.002
+  Expertise rating: dps=+0.580 tps=+1.640 dtps=-0.150 tmi=-0.016
+  Defense rating: dps=-0.010 tps=-0.030 dtps=-0.850 tmi=-0.089
+  Block rating: dps=+0.180 tps=+0.640 dtps=-0.300 tmi=-0.050
+  Block value: dps=+0.000 tps=+0.000 dtps=-0.240 tmi=-0.022
+  Dodge rating: dps=-0.030 tps=-0.110 dtps=-0.490 tmi=-0.044
+  Parry rating: dps=-0.010 tps=-0.060 dtps=-0.410 tmi=-0.038
+  Armor: dps=+0.000 tps=+0.000 dtps=-0.021 tmi=-0.003
+WEIGHTS prot raid beta -05302102313501531-52233000001 base={'dps': 411.9, 'tps': 1410.7, 'dtps': 257.4, 'tmi': 20.69}
+  Strength: dps=+0.200 tps=+0.460 dtps=-0.005 tmi=-0.001
+  Agility: dps=+0.090 tps=+0.220 dtps=-0.355 tmi=-0.033
+  Stamina: dps=+0.000 tps=+0.050 dtps=+0.000 tmi=-0.052
+  Intellect: dps=+0.010 tps=+0.020 dtps=+0.000 tmi=-0.001
+  Spell damage: dps=+0.258 tps=+0.938 dtps=-0.022 tmi=-0.003
+  Attack power: dps=+0.090 tps=+0.210 dtps=+0.000 tmi=+0.000
+  Hit rating: dps=+0.460 tps=+1.520 dtps=+0.020 tmi=-0.003
+  Crit rating: dps=+0.200 tps=+0.610 dtps=-0.010 tmi=-0.003
+  Expertise rating: dps=+0.580 tps=+1.690 dtps=-0.050 tmi=-0.014
+  Defense rating: dps=-0.060 tps=-0.230 dtps=-0.760 tmi=-0.084
+  Block rating: dps=+0.200 tps=+0.680 dtps=-0.380 tmi=-0.053
+  Block value: dps=+0.000 tps=+0.000 dtps=-0.240 tmi=-0.023
+  Dodge rating: dps=-0.070 tps=-0.290 dtps=-0.410 tmi=-0.035
+  Parry rating: dps=-0.010 tps=-0.060 dtps=-0.380 tmi=-0.034
   Armor: dps=+0.000 tps=+0.000 dtps=-0.020 tmi=-0.003
-BUILD ret raid prop -50322130101000002-05233001211301351 {'dps': 869.4, 'oom': 4.8}
-BUILD ret raid prop -50322130101005002-052330012213013 {'dps': 729.4, 'oom': 0.0}
-BUILD ret raid prop 050250002-5-05233301101301351 {'dps': 929.3, 'oom': 0.0}
-BUILD prot raid prop 05005-3530110213201531-5023 {'dps': 529.8, 'tps': 1317.0, 'dtps': 263.9, 'tmi': 32.23, 'crush': 1.1, 'std': 3.01}
-BUILD prot raid prop -3530110213501531-45233 {'dps': 504.7, 'tps': 1254.6, 'dtps': 263.8, 'tmi': 32.3, 'crush': 1.1, 'std': 2.94}
-BUILD prot raid beta -25301102513501531-05233 {'dps': 489.2, 'tps': 1213.3, 'dtps': 296.9, 'tmi': 37.84, 'crush': 10.1, 'std': 4.23}
+WEIGHTS prot raid prop -3530110213501531-54233 base={'dps': 412.9, 'tps': 1409.1, 'dtps': 243.1, 'tmi': 18.06}
+  Strength: dps=+0.195 tps=+0.440 dtps=-0.010 tmi=-0.001
+  Agility: dps=+0.050 tps=+0.080 dtps=-0.310 tmi=-0.024
+  Stamina: dps=+0.000 tps=+0.050 dtps=+0.000 tmi=-0.044
+  Intellect: dps=+0.005 tps=+0.010 dtps=+0.000 tmi=+0.000
+  Spell damage: dps=+0.253 tps=+0.918 dtps=-0.023 tmi=-0.002
+  Attack power: dps=+0.090 tps=+0.200 dtps=+0.000 tmi=+0.000
+  Hit rating: dps=+0.500 tps=+1.720 dtps=+0.020 tmi=-0.005
+  Crit rating: dps=+0.200 tps=+0.620 dtps=-0.010 tmi=-0.002
+  Expertise rating: dps=+0.560 tps=+1.610 dtps=-0.070 tmi=-0.010
+  Defense rating: dps=-0.170 tps=-0.590 dtps=-0.510 tmi=-0.038
+  Block rating: dps=+0.030 tps=+0.100 dtps=+0.000 tmi=-0.001
+  Block value: dps=+0.000 tps=+0.000 dtps=-0.280 tmi=-0.029
+  Dodge rating: dps=-0.140 tps=-0.480 dtps=-0.360 tmi=-0.028
+  Parry rating: dps=-0.080 tps=-0.270 dtps=-0.270 tmi=-0.019
+  Armor: dps=+0.000 tps=+0.000 dtps=-0.020 tmi=-0.002
+BUILD ret raid prop -50322130101000002-05233001211301351 {'dps': 858.6, 'oom': 4.1}
+BUILD ret raid prop -50322130101005002-052330012213013 {'dps': 718.7, 'oom': 0.4}
+BUILD ret raid prop 050250002-5-05233301101301351 {'dps': 909.8, 'oom': 0.0}
+BUILD prot raid prop 05005-3530110213201531-5023 {'dps': 432.2, 'tps': 1471.3, 'dtps': 247.7, 'tmi': 18.3, 'crush': 1.0, 'std': 2.32}
+BUILD prot raid prop -3530110213501531-45233 {'dps': 413.8, 'tps': 1412.6, 'dtps': 248.0, 'tmi': 18.39, 'crush': 1.0, 'std': 2.35}
+BUILD prot raid beta -25301102513501531-05233 {'dps': 406.4, 'tps': 1385.6, 'dtps': 282.3, 'tmi': 22.48, 'crush': 10.1, 'std': 3.11}

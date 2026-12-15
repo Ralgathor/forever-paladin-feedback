@@ -22,7 +22,9 @@ func TestFeedbackBear(t *testing.T) {
 		Name: "Bear", Race: proto.Race_RaceNightElf, Class: proto.Class_ClassDruid,
 		Equipment:     feedbackItems(core.GetGearSet("../../../ui/specs/druid/feralbear/gear_sets", "default").GearSet),
 		Consumables:   feedbackConsumes(),
-		TalentsString: DefaultTalents,
+		// 14 December 2026: wowsims 47793950a changes DefaultTalents to a pure Feral survival build (-50230332123110125511-055).
+		// The comparison keeps the threat build of the earlier rounds. FEEDBACK_TALENTS sets another build.
+		TalentsString: feedbackBearTalents(),
 		Spec:          DefaultSpecOptions,
 		Rotation:      core.GetAplRotation("../../../ui/specs/druid/feralbear/apls", "adaptive").Rotation,
 		Buffs:         core.FullTankIndividualBuffs,
@@ -216,4 +218,12 @@ var feedbackFullConsumes = &proto.ConsumesSpec{
 	ElixirIds: []int32{13452, 250329, 9088},
 	// Goblin Sapper Charge, Rumsey Rum, Juju Power, Juju Might, R.O.I.D.S. and Dragonbreath Chili
 	ExtraIds: []int32{10646, 17048, 12451, 12460, 8410, 12217},
+}
+
+// feedbackBearTalents: the Bear talents of the rounds up to 8 December 2026 (wowsims DefaultTalents before 47793950a).
+func feedbackBearTalents() string {
+	if v := os.Getenv("FEEDBACK_TALENTS"); v != "" {
+		return v
+	}
+	return "050022-5023030212310112501-055"
 }

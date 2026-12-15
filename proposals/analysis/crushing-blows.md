@@ -8,6 +8,7 @@
 - **The fix.** With Redoubt (C-P1), each Holy Shield cast also starts Redoubt. The two block buffs are then active together. Crushing blows decrease to 1.1%, the Warrior level (1.0%).
 - **The tank takes 10% less damage** with C-P1. The tanks have the item pool tank sets, the full threat consumables and the enchants (the same rules for all tanks). The Paladin then takes 15% less damage than the Warrior (253 against 298 each sec), but its TMI is a little higher (30.8 against 30). With the survival sets, the Paladin takes 17% less damage than the Warrior (192 against 230), but its TMI is a little higher (24.8 against 23).
 - **Keep Redoubt at 6–30% block.** With the item pool set of 29 November, 4–20% gives the same crushing blows and damage taken on a normal boss (1.1%, 258 each sec without Toughness). Fast bosses and bosses with two weapons give up to 1% more damage taken. Without the enchants, 4–20% gave 2% more damage taken on a normal boss.
+- **Pre-raid sets of 14 December (Analysis, Threat, part 14).** The new Paladin set has more avoidance. The live tank takes crushing blows on 7.7% of the swings, and 0.9% with Redoubt (C-P1). The Warrior takes 1.5%. The tables below keep the set of 29 November.
 - **Fast bosses and bosses with two weapons** give both tanks more crushing blows. With C-P1, the Paladin is 0.1–0.7 points below the Warrior. At 4–20%, it is 0–0.7 points below.
 
 ## 1. Why crushing blows occur

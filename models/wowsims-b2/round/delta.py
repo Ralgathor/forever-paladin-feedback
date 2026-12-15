@@ -72,15 +72,16 @@ def main():
     # Several enchants share one effect id (one for each item type): compare each (effect id, item id). The UI fields
     # (name, icon, applySpellIds: the spell that puts the enchant on the item) do not change the sim.
     EIGN = {'name', 'icon', 'applySpellIds'}
-    ka = {(e['effectId'], e['itemId']): e for e in A['enchants']}
+    ekey = lambda e: (e['effectId'], e.get('itemId', e.get('spellId')))  # since cda92b2e9 (14 December 2026) an enchant keys on effect and spell
+    ka = {ekey(e): e for e in A['enchants']}
     eb_ = {e['effectId'] for e in B['enchants']}
     # Enchant ids only from changed lines of the enchant code of the sim (not the tests): the item code has many
     # numbers that are also enchant effect ids
     ep = [p for p in git(W, 'diff', '--name-only', o9, n9, '--', 'sim').split() if 'enchant' in p and not p.endswith('_test.go')]
     ed = git(W, 'diff', '-U0', o9, n9, '--', *ep) if ep else ''
     enums = {int(x) for l in ed.splitlines() if l[:1] in '+-' and not l.startswith(('+++', '---')) for x in re.findall(r'\b(\d{3,6})\b', l)}
-    ench = {e['effectId'] for e in B['enchants'] if (e['effectId'], e['itemId']) not in ka
-            or diff_keys(ka[(e['effectId'], e['itemId'])], e) - EIGN} | (enums & eb_)
+    ench = {e['effectId'] for e in B['enchants'] if ekey(e) not in ka
+            or diff_keys(ka[ekey(e)], e) - EIGN} | (enums & eb_)
     open(os.path.join(R, f'delta_{n9}.txt'), 'w').write(''.join(f'{i}\n' for i in sorted(items)))
     open(os.path.join(R, f'delta_enchants_{n9}.txt'), 'w').write(''.join(f'{i}\n' for i in sorted(ench)))
     print(f'{o9} -> {n9}: {len(items)} items ({len(added)} new, {len(changed)} changed in the database, '
