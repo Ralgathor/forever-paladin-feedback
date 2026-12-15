@@ -32,12 +32,13 @@ def avg_crit(c, step=STEP, stacks=STACKS):
         p = q
     return sum(w*min(1.0, c + step*n) for n, w in enumerate(p))
 
-def package(tank, step=0.0, stacks=STACKS, hp=715, bonus=0.75, oath=0.30):
-    """C-H1 + C-H7 + C-H8, and Holy Power (C-H9) when step > 0."""
+def package(tank, step=0.0, stacks=STACKS, hp=715, bonus=0.75, oath=0.30, rev=0.5, cost=None):
+    """C-H1 + C-H7 + C-H8, and Holy Power (C-H9) when step > 0.
+    rev=0.30 and cost=B.LV_COST/1340: the live Reverence and Light's Vigil (the talent alone on the live version)."""
     c = CRIT_BASE + C0
     B.PAL_CRIT = C0 + (avg_crit(c, step, stacks) - c if step else 0.0)
     B.paladin_b2 = O.oath_pct(oath)
-    try: return L.ch7(hp=hp, tank=tank, bonus=bonus, rev=0.5)
+    try: return L.ch7(hp=hp, tank=tank, bonus=bonus, rev=rev, cost=cost)
     finally: B.paladin_b2 = O.ORIG; B.PAL_CRIT = C0
 
 pc = lambda v: f"{v:+.0%}".replace("-", "−")

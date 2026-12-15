@@ -1,61 +1,61 @@
-# wowsims Forever master a0c26b175 (2026-11-29), item pool Shockadin set (tank_gear/set_shock.json), 3 min, 3,000 iterations. Proposed: REV50 only (2 December 2026: C-H7 has no damage effect).
-BUILD shock raid beta 05025210221021--0523330110130033 {'dps': 853.7, 'oom': 0.0}
-BUILD shock raid beta 05025211222021051--052323010013 {'dps': 715.2, 'oom': 0.0}
-BUILD shock raid beta 15325210222121201--052330002013 {'dps': 679.8, 'oom': 0.0}
-BUILD shock raid beta 0502521022102--0523330110130034 {'dps': 765.1, 'oom': 0.0}
-BUILD shock raid beta 0502520122102--0523330110130034 {'dps': 765.1, 'oom': 0.0}
-BUILD shock raid prop 05025210221021--0523330110130033 {'dps': 853.5, 'oom': 0.0}
-BUILD shock raid prop 05025211222021051--052323010013 {'dps': 715.5, 'oom': 0.0}
-BUILD shock raid prop 15325210222121201--052330002013 {'dps': 679.7, 'oom': 0.0}
-BUILD shock raid prop 0502521022102--0523330110130034 {'dps': 765.1, 'oom': 0.0}
-BUILD shock raid prop 0502520122102--0523330110130034 {'dps': 765.1, 'oom': 0.0}
-BUILD shock fresh beta 05025210221021--0523330110130033 {'dps': 278.0, 'oom': 114.5}
-BUILD shock fresh beta 05025211222021051--052323010013 {'dps': 223.2, 'oom': 121.5}
-BUILD shock fresh beta 15325210222121201--052330002013 {'dps': 250.5, 'oom': 110.6}
-BUILD shock fresh beta 0502521022102--0523330110130034 {'dps': 294.0, 'oom': 61.8}
-BUILD shock fresh beta 0502520122102--0523330110130034 {'dps': 296.0, 'oom': 61.3}
-BUILD shock fresh prop 05025210221021--0523330110130033 {'dps': 299.7, 'oom': 110.6}
-BUILD shock fresh prop 05025211222021051--052323010013 {'dps': 237.0, 'oom': 118.9}
-BUILD shock fresh prop 15325210222121201--052330002013 {'dps': 250.6, 'oom': 110.8}
-BUILD shock fresh prop 0502521022102--0523330110130034 {'dps': 314.9, 'oom': 42.4}
-BUILD shock fresh prop 0502520122102--0523330110130034 {'dps': 309.7, 'oom': 38.7}
-WEIGHTS shock raid beta 05025210221021--0523330110130033 base={'dps': 853.7, 'oom': 0.0}
-  Strength: dps=+0.395 oom=0.0
+# wowsims Forever master cda92b2e9 (2026-12-14), item pool Shockadin set (tank_gear/set_shock.json), 3 min, 3,000 iterations.
+BUILD shock raid beta 05025210221021--0523330110130033 {'dps': 853.1, 'oom': 0.0}
+BUILD shock raid beta 05025211222021051--052323010013 {'dps': 713.5, 'oom': 0.0}
+BUILD shock raid beta 15325210222121201--052330002013 {'dps': 673.4, 'oom': 0.0}
+BUILD shock raid beta 0502521022102--0523330110130034 {'dps': 763.5, 'oom': 0.0}
+BUILD shock raid beta 0502520122102--0523330110130034 {'dps': 763.5, 'oom': 0.0}
+BUILD shock raid prop 05025210221021--0523330110130033 {'dps': 853.0, 'oom': 0.0}
+BUILD shock raid prop 05025211222021051--052323010013 {'dps': 713.8, 'oom': 0.0}
+BUILD shock raid prop 15325210222121201--052330002013 {'dps': 673.3, 'oom': 0.0}
+BUILD shock raid prop 0502521022102--0523330110130034 {'dps': 763.5, 'oom': 0.0}
+BUILD shock raid prop 0502520122102--0523330110130034 {'dps': 763.5, 'oom': 0.0}
+BUILD shock fresh beta 05025210221021--0523330110130033 {'dps': 282.6, 'oom': 119.3}
+BUILD shock fresh beta 05025211222021051--052323010013 {'dps': 219.9, 'oom': 123.0}
+BUILD shock fresh beta 15325210222121201--052330002013 {'dps': 231.1, 'oom': 116.3}
+BUILD shock fresh beta 0502521022102--0523330110130034 {'dps': 290.8, 'oom': 69.7}
+BUILD shock fresh beta 0502520122102--0523330110130034 {'dps': 281.6, 'oom': 75.8}
+BUILD shock fresh prop 05025210221021--0523330110130033 {'dps': 299.8, 'oom': 113.0}
+BUILD shock fresh prop 05025211222021051--052323010013 {'dps': 236.4, 'oom': 119.4}
+BUILD shock fresh prop 15325210222121201--052330002013 {'dps': 251.7, 'oom': 112.1}
+BUILD shock fresh prop 0502521022102--0523330110130034 {'dps': 298.4, 'oom': 59.4}
+BUILD shock fresh prop 0502520122102--0523330110130034 {'dps': 311.3, 'oom': 55.2}
+WEIGHTS shock raid beta 05025210221021--0523330110130033 base={'dps': 853.1, 'oom': 0.0}
+  Strength: dps=+0.400 oom=0.0
   Agility: dps=+0.290 oom=0.0
   Intellect: dps=+0.195 oom=0.0
   Spell damage: dps=+0.430 oom=0.0
-  Attack power: dps=+0.165 oom=0.0
-  Hit rating: dps=+1.020 oom=0.0
-  Crit rating: dps=+0.460 oom=0.0
-  Haste rating: dps=+0.210 oom=0.0
-  Expertise rating: dps=+0.690 oom=0.0
-WEIGHTS shock raid prop 05025210221021--0523330110130033 base={'dps': 853.5, 'oom': 0.0}
+  Attack power: dps=+0.167 oom=0.0
+  Hit rating: dps=+1.010 oom=0.0
+  Crit rating: dps=+0.450 oom=0.0
+  Haste rating: dps=-0.120 oom=0.0
+  Expertise rating: dps=+0.770 oom=0.0
+WEIGHTS shock raid prop 05025210221021--0523330110130033 base={'dps': 853.0, 'oom': 0.0}
   Strength: dps=+0.395 oom=0.0
-  Agility: dps=+0.290 oom=0.0
-  Intellect: dps=+0.190 oom=0.0
+  Agility: dps=+0.285 oom=0.0
+  Intellect: dps=+0.195 oom=0.0
   Spell damage: dps=+0.430 oom=0.0
   Attack power: dps=+0.165 oom=0.0
-  Hit rating: dps=+1.080 oom=0.0
+  Hit rating: dps=+1.100 oom=0.0
   Crit rating: dps=+0.450 oom=0.0
-  Haste rating: dps=+0.170 oom=0.0
-  Expertise rating: dps=+0.660 oom=0.0
-WEIGHTS shock fresh beta 05025210221021--0523330110130033 base={'dps': 278.0, 'oom': 114.5}
-  Strength: dps=+0.180 oom=114.5
-  Agility: dps=+0.125 oom=114.5
-  Intellect: dps=+0.290 oom=108.9
-  Spell damage: dps=+0.178 oom=114.5
-  Attack power: dps=+0.083 oom=114.5
-  Hit rating: dps=+0.330 oom=114.5
-  Crit rating: dps=+0.210 oom=114.5
-  Haste rating: dps=+1.140 oom=114.5
-  Expertise rating: dps=+0.230 oom=114.5
-WEIGHTS shock raid prop 05025211222021051--052323010013 base={'dps': 715.5, 'oom': 0.0}
+  Haste rating: dps=-0.010 oom=0.0
+  Expertise rating: dps=+0.760 oom=0.0
+WEIGHTS shock fresh beta 05025210221021--0523330110130033 base={'dps': 282.6, 'oom': 119.3}
+  Strength: dps=+0.190 oom=119.3
+  Agility: dps=+0.130 oom=119.3
+  Intellect: dps=+0.250 oom=113.7
+  Spell damage: dps=+0.182 oom=119.3
+  Attack power: dps=+0.085 oom=119.3
+  Hit rating: dps=+0.320 oom=119.3
+  Crit rating: dps=+0.210 oom=119.3
+  Haste rating: dps=-0.170 oom=119.6
+  Expertise rating: dps=+0.260 oom=119.3
+WEIGHTS shock raid prop 05025211222021051--052323010013 base={'dps': 713.8, 'oom': 0.0}
   Strength: dps=+0.340 oom=0.0
   Agility: dps=+0.240 oom=0.0
   Intellect: dps=+0.015 oom=0.0
-  Spell damage: dps=+0.385 oom=0.0
-  Attack power: dps=+0.143 oom=0.0
-  Hit rating: dps=+0.890 oom=0.0
+  Spell damage: dps=+0.383 oom=0.0
+  Attack power: dps=+0.140 oom=0.0
+  Hit rating: dps=+0.850 oom=0.0
   Crit rating: dps=+0.380 oom=0.0
-  Haste rating: dps=-0.500 oom=0.0
-  Expertise rating: dps=+0.590 oom=0.0
+  Haste rating: dps=-0.570 oom=0.0
+  Expertise rating: dps=+0.630 oom=0.0

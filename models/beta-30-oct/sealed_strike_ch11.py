@@ -31,8 +31,8 @@ from healing_model import Spell, solve
 TS = (180, 300, 600)
 LIGHT, WIS, OH = 1.00, 0.50, 0.25
 
-def hps(tank, T, seal=None, intel=438, use=0.5, light=LIGHT, wis=WIS, oh=OH, ch9=False, hp=715, oath=0.30):
-    k = P.package(tank, P.STEP if ch9 else 0.0, hp=hp, oath=oath)
+def hps(tank, T, seal=None, intel=438, use=0.5, light=LIGHT, wis=WIS, oh=OH, ch9=False, hp=715, oath=0.30, **pk):
+    k = P.package(tank, P.STEP if ch9 else 0.0, hp=hp, oath=oath, **pk)
     if not seal: return solve(k, T, tank)["eff"]
     n = lambda T: use*(T/10 + 1)
     if seal == "wisdom":

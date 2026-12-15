@@ -1,0 +1,31 @@
+# wowsims Forever master cda92b2e9, Protection Paladin, item pool threat set (tank_gear/set_prot.json, enchants_prot.json), full threat consumables (FEEDBACK_CONSUMES=full), 3 min, 3,000 iterations. FEEDBACK_APL: default = Seal of Fury, sor = Seal of Righteousness, soc = Seal of Command (apl/sor.apl.siml, apl/soc.apl.siml; copy to ui/specs/paladin/protection/apls/).
+### S | FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=20.97 std=3.25
+RESULT dur=180 propose="" tps=1662.5 dps=490.4 dtps=259.5 swings=80.3 hit=1.8% miss=10.4% dodge=21.6% parry=14.6% block=42.9% crit=1.0% crush=7.7%
+### S | FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=23.69 std=3.41
+RESULT dur=180 propose="" tps=1756.4 dps=517.8 dtps=285.0 swings=80.3 hit=1.7% miss=10.4% dodge=21.6% parry=14.5% block=42.9% crit=1.1% crush=7.8%
+### S | FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=20.85 std=3.24
+RESULT dur=180 propose="" tps=1688.6 dps=498.1 dtps=258.8 swings=80.3 hit=1.8% miss=10.4% dodge=21.5% parry=14.5% block=42.9% crit=1.0% crush=7.8%
+### S | FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=23.68 std=3.41
+RESULT dur=180 propose="" tps=1784.6 dps=526.1 dtps=285.3 swings=80.3 hit=1.7% miss=10.4% dodge=21.6% parry=14.5% block=42.9% crit=1.1% crush=7.8%
+### S | FEEDBACK_DUR=180 PROPOSE= FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=23.34 std=3.48
+RESULT dur=180 propose="" tps=1647.9 dps=486.0 dtps=288.2 swings=81.2 hit=1.8% miss=10.5% dodge=21.4% parry=14.6% block=42.9% crit=1.1% crush=7.7%
+### S | FEEDBACK_DUR=180 PROPOSE=C25,CP1 FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=default
+TMI avg=17.10 std=2.20
+RESULT dur=180 propose="C25,CP1" tps=1791.4 dps=499.7 dtps=235.5 swings=80.4 hit=1.7% miss=10.4% dodge=21.6% parry=14.5% block=50.8% crit=0.1% crush=0.9%
+### S | FEEDBACK_DUR=180 PROPOSE=C25,CP1 FEEDBACK_TALENTS=050050002-05302102213301531-502 FEEDBACK_APL=sor
+TMI avg=19.65 std=2.31
+RESULT dur=180 propose="C25,CP1" tps=1893.7 dps=528.1 dtps=260.1 swings=80.4 hit=1.7% miss=10.5% dodge=21.6% parry=14.4% block=50.7% crit=0.1% crush=0.9%
+### S | FEEDBACK_DUR=180 PROPOSE=C25,CP1 FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=default
+TMI avg=17.01 std=2.20
+RESULT dur=180 propose="C25,CP1" tps=1820.3 dps=507.8 dtps=234.8 swings=80.4 hit=1.7% miss=10.4% dodge=21.6% parry=14.5% block=50.8% crit=0.1% crush=0.9%
+### S | FEEDBACK_DUR=180 PROPOSE=C25,CP1 FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=sor
+TMI avg=19.65 std=2.31
+RESULT dur=180 propose="C25,CP1" tps=1922.8 dps=536.1 dtps=260.4 swings=80.4 hit=1.7% miss=10.5% dodge=21.6% parry=14.4% block=50.7% crit=0.1% crush=0.9%
+### S | FEEDBACK_DUR=180 PROPOSE=C25,CP1 FEEDBACK_TALENTS=01005-05302102213301531-50223001 FEEDBACK_APL=soc
+TMI avg=19.37 std=2.41
+RESULT dur=180 propose="C25,CP1" tps=1775.7 dps=495.6 dtps=263.5 swings=81.2 hit=1.7% miss=10.5% dodge=21.6% parry=14.5% block=50.7% crit=0.1% crush=1.0%

@@ -1,5 +1,40 @@
 # Beta test results
 
+## Class changes of 15 December 2026
+
+Blizzard published two posts with class changes on 12 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984)). The changes went live on 15 December 2026 with hotfix push 115073 (client build 1.60.1.71427). The first post improves the healing of three classes "who have fallen behind in group content at max level": Paladin, Priest and Shaman. The second post changes the Warrior, "especially in PvP situations". wowsims master `484de468f` (15 December) reads the new game files: they have all the values of the post. The healing values come from the model (`models/beta-30-oct/tuning_dec15.py`). The threat values come from wowsims.
+
+| Change | Before | Result |
+| --- | --- | --- |
+| Holy: Holy Shock base healing +100% | 384 (rank 4) | 768 in the game files: the base of 4 December ×2, as in the model |
+| Holy: Oath of Light Holy Shock +600, Flash of Light +350, no mana cost | +345, +175, a mana cost | At 715 healing power: Holy Light +29%, Flash of Light +57%, Holy Shock +56% on the Oath target |
+| Holy: Infusion of Light has no charges. Holy Light is 1 sec faster for the full 15 sec | One faster Holy Light | Small effect in the model: the Paladin casts Flash of Light on one tank |
+| Holy: Illumination returns 70% of the base mana cost | 50% | The raid healing increases by about 15 points (the raid case is limited by mana) |
+| Holy: Light's Vigil mana cost −20% (all ranks) | 730 / 1,000 / 1,340 | 585 / 800 / 1,070 (game files). A part of Light's Vigil (C-H7, 50%). The live version adopts C-H7 in part |
+| Priest: Soul Warding 60%, Penance +100%, Power Infusion on the Priest and on Power Word: Shield | — | The model Priest has none of these spells. Its values are too low |
+| Shaman: Riptide 8 sec cooldown and 20% of healing power each tick, a first tick, Chain Heal +50% on a Riptide target, Purification −0.1 to −0.5 sec cast time, Tidal Focus 2–10%, Mana Tide Totem +25% | — | The Shaman heals 28% more in raids and 15% more on one tank (model) |
+| Druid | — | No change |
+| Warrior: Mortal Strike 150% weapon damage, Spearing Strike gives 15 rage | 100%, a rage cost | Arms is not in the pure average of this document |
+| Warrior: Enrage, a 30% chance on each hit taken for +2–10% Physical damage, and a 100% chance on a critical hit for +5–25%, 12 sec | Only a critical hit | The wowsims Protection Warrior takes Enrage 5/5. wowsims already rolls Enrage at 30% on each hit taken: Enrage 5/5 gives +5% threat. The game files of 15 December do not change the wowsims Warrior |
+| Warrior: Iron Will 3 ranks, 5/10/15% | 5 ranks | No effect on the comparisons |
+
+### Model results after the hotfixes of 15 December
+
+| Case | After 4 December | After 15 December |
+| --- | --- | --- |
+| Holy, one tank, against the Druid (175%) | 3–10% below | 19–25% above (lower ranks, full Oath of Light bonus on each rank) |
+| Holy, raid, against the Druid (175%) | 40–43% below | 8–11% below |
+| Holy, raid, against the Shaman (175%) | 18–19% below | 3% below to 1% above |
+| Holy, recovery after a large hit, 3 sec (175%) | 2% above the Druid | 34% above the Druid |
+| Holy, maximum raw healing each sec on one tank | 1,478 | 2,258 (Druid: 1,312) |
+| Protection, threat against the Warrior | 89% (wowsims) | 89% (wowsims master 484de468f, game files of 15 December, pre-raid tank sets of 14 December). wowsims already has the new Enrage |
+| Protection, threat against the Druid | 86% (wowsims) | 84% (wowsims master 484de468f). Other sim changes of 15 December decrease the Druid by 7% |
+| Retribution, against the pure average | 96% (wowsims) | About 96%. Fury in a raid takes no hits, thus Enrage gives it almost nothing |
+
+- **Holy, one tank.** The live lead is above the 20% limit of W14 in fights of 5 and 10 min. Oath of Light on Flash of Light gives most of it. In long fights, the Paladin uses lower ranks with the Oath bonus to use less mana (assumption: the full bonus on each rank).
+- **Holy, raids.** Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman, and below the Druid and the Priest.
+- **Protection.** The new Enrage does not change the wowsims values, because the wowsims Warrior already rolls Enrage at 30% on each hit taken. The pre-raid tank sets of 14 December have no crafted class set pieces. With these sets, the Paladin and the Warrior lose threat, and the Druid almost does not change (W28).
+
 ## Class changes of 4 and 7 December 2026
 
 Blizzard published a post with class changes on 4 December 2026 ([Blizzard forums](https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971)). The hotfixes go live on 4 December and on 7 December 2026. The post does not give the date of each change. Blizzard says that it tunes the largest outliers, and that more changes come when players have better gear. On 5 December, wowsims master `acf2abe6d0` adds the game data of build 71309 with these hotfixes. The tank and damage values below come from this commit. The healing values come from the model (`models/beta-30-oct/tuning_dec4.py`).
@@ -26,11 +61,11 @@ Blizzard published a post with class changes on 4 December 2026 ([Blizzard forum
 | Protection, threat against the Warrior (wowsims) | 73% | 89% (Redoubt, C-P1: 92%) |
 | Protection, threat against the Druid (wowsims) | 55% | 86% (Redoubt, C-P1: 88%) |
 | Protection, damage taken each sec, live tank (wowsims) | 282 | 260 (−8%) |
-| Holy, one tank, against the Druid (175%) | 10–16% below | 3–10% below (Reverence 50%, C-H1: 1% below to 3% above) |
-| Holy, raid, against the Druid (175%) | 40–43% below | 40–43% below (C-H1 and C-H7: 8–14% below) |
+| Holy, one tank, against the Druid (175%) | 10–16% below | 3–10% below |
+| Holy, raid, against the Druid (175%) | 40–43% below | 40–43% below |
 | Holy, recovery after a large hit, 3 sec (175%) | 8% below the Druid | 2% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,368 | 1,478 (Druid: 1,312) |
-| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 96% (940 against 977, wowsims master 9d41fb062c of 8 December). wowsims has the Hunter and Rogue changes (W15) |
+| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 96% (926 against 963, wowsims master cda92b2e9 of 14 December, pre-raid sets with no crafted class set pieces). wowsims has the Hunter and Rogue changes (W15) |
 
 - **Protection.** The tank gap (W28) decreases from 27 to 11 points against the Warrior. The Druid now has 104% of the Warrior threat. The wowsims master of 4 December also has a new Warrior rotation: +3.7% before the hotfixes.
 - **Holy.** At 715 healing power, the live Oath of Light now gives about +30% on Holy Light and Flash of Light, and +50% on Holy Shock.
@@ -79,7 +114,7 @@ The models of the Analysis tabs ran again on the new trees, with no proposal. He
 | Protection mana while it tanks, Blessing of Wisdom | +24 to +39 per sec | +15 to +37 per sec |
 | Retribution damage (wowsims test runs) | 824 DPS | 848 DPS (+3%). After the wowsims update of 1 November: 906 DPS. With build 70755 (wowsims master commit d97252f2a): 938 DPS (default set). With the item pool set (commit 8298ab833): 910 DPS. With the item pool set of 8 November (commit ae9b8c23a): 939 DPS. With the Windfury Totem rule of commit 9f254e8d8 (9 November): 841 DPS, the same on commit 3633d376a (11 November). With the set of 12 November (commit 52471a100): 848 DPS. With the Hand of Justice change and the set of 12 November, evening (commit 129fcd89e): 838 DPS. With the judgement hotfixes (commit 8c7b5a5f5, 13 November): 831 DPS, 825 with all three judgements ranged. With the Seal procs from the Windfury Totem strike (commit 6084403a9, 15 November): 882 DPS. With Destiny (commit ad6b13af8, 18 November): 905 DPS, 910 with the enchants of 18 November evening. With Justice Battlegear (commit dc09e002f0, 28 November): 939 DPS. This is about 98% of the pure average at fresh level 60 and 94% in Naxxramas (wowsims of 28 November and model) |
 
-- **Holy Power.** The Holy values use a 175% critical heal (main hypothesis, decision of 3 November, the general view of the players). Before the notes of 2 November, the Paladin was 1–7% below the Druid on one tank at 175%, and 3–10% above at 225%. With the Druid changes of the notes of 2 November: 8–15% below at 175%, 5% below to 5% above at 225%. With the Forever Spirit regeneration (review of 24 November 2026): 10–16% below at 175%, 0–7% below at 225%.
+- **Holy Power.** The Holy values use a 175% critical heal. Combat logs confirm this value (wowsims EV-0290, 10 December 2026). Before the notes of 2 November, the Paladin was 1–7% below the Druid on one tank. With the Druid changes of the notes of 2 November: 8–15% below. With the Forever Spirit regeneration (review of 24 November 2026): 10–16% below.
 - **Mana.** In raids, mana is still the limit of the Paladin. The best cast plan is almost only Flash of Light.
 - **Righteous Fury.** The +33% and Shieldsworn give most of the threat increase.
 

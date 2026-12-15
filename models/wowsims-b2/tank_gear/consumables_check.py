@@ -8,7 +8,7 @@ ITER=os.environ.get('IT','1000')
 def ids(f): return ','.join(map(str,json.load(open(f'{D}/tank_gear/{f}'))))
 T={'P':('prottest','sim/paladin/protection','TestFeedbackRun','prot'),'W':('wartest','sim/warrior/protection','TestFeedbackRun','war'),'D':('beartest','sim/druid/feralbear','TestFeedbackBear','bear')}
 BASE={
- 'P':dict(flaskId=13512,foodId=13933,offensivePotId=250937,mhImbueId=20749,explosiveId=260817,conjuredId=9421,elixirIds=[250350,13454,13452,13445,250329,21546,9088],extraIds=[10646,17048,12451,12460,8410,12217,10309,10310,10305]),
+ 'P':dict(flaskId=13512,foodId=13933,offensivePotId=250937,mhImbueId=20750,explosiveId=260817,conjuredId=9421,elixirIds=[250350,13454,13452,13445,250329,21546,9088],extraIds=[10646,17048,12451,12460,8410,12217,10309,10310,10305]),
  'W':dict(flaskId=13510,foodId=20452,offensivePotId=250943,mhImbueId=18262,explosiveId=260814,conjuredId=9421,elixirIds=[250350,13452,13445,250329,9088],extraIds=[10646,17048,12451,12460,8410,12217,10309,10310,10305]),
  'D':dict(flaskId=13510,foodId=20452,offensivePotId=250943,conjuredId=9421,elixirIds=[250350,13452,13445,250329,9088],extraIds=[10646,17048,12451,12460,8410,12217,10309,10310,10305]),
 }

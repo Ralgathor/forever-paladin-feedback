@@ -2,6 +2,22 @@
 
 The analysis examined these ideas and rejected them. They are not proposals.
 
+## Withdrawn on 14 December 2026: Sealed Strike
+
+| Earlier proposal (ID) | Why it was withdrawn |
+| --- | --- |
+| Sealed Strike: Holy Strike gains an effect from your active Seal (C-H11, new talent, Holy row 5) | The hotfixes of 15 December 2026 remove its main use. Illumination 70%, the cheaper Light's Vigil and the lower ranks give Holy enough mana. With Seal of Wisdom on 50% of the Holy Strikes, it gives −1 to 0 points on one tank (before 15 December: +2 to +4) and 5–6 points in raids. With Seal of Light, it gives 3–4 points in raids and decreases the one-tank healing by 4–6 points. A Retribution build with it has 10–13% less damage than the Retribution build (wowsims). Holy keeps 46 points |
+
+## Withdrawn on 12 December 2026: the class changes of 15 December
+
+The hotfixes of 15 December 2026 put the live Paladin 19–25% above the Druid on one tank, and 8–11% below it in raids (model estimate, Analysis, Healing, part 12). These Holy proposals then give too much healing.
+
+| Earlier proposal (ID) | Why it was withdrawn |
+| --- | --- |
+| Reverence: 25/50% (C-H1) | The live Paladin already reaches the one-tank goal of Holy. C-H1 adds 5–11 points on one tank: the lead goes to 24–31%, above the 20% limit (W14). In raids, it gives 4–5 points. The Reverence move to row 2 stays adopted |
+| Light's Vigil: 50% mana cost (C-H7, the part above 20%) | The live version adopts 20% less mana (rank 3: 1,072). With 670 mana, the Paladin is 7–18% above the Druid in raids. Holy is not a raid healer first |
+| Holy Power: a critical chance stack (C-H9) | It adds 12–14 points on one tank (31–38% above the Druid). With 2% for each stack, it still adds 6–7 points. Illumination 70% also decreases the mana problem of long series with no critical heal |
+
 ## Withdrawn on 4 December 2026: the class changes of 4 December
 
 | Earlier proposal (ID) | Why it was withdrawn |
@@ -11,7 +27,7 @@ The analysis examined these ideas and rejected them. They are not proposals.
 
 ## Light's Vigil options, 3 November 2026
 
-Since 2 December 2026, the proposal is the live Light's Vigil with a 50% mana cost (C-H7). The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.
+From 2 to 12 December 2026, the proposal was the live Light's Vigil with a 50% mana cost (C-H7). The hotfixes of 15 December give 20% less mana. The analysis examined these other designs for the Holy capstone. See Analysis, Healing, part 7.
 
 | Idea | Why it was withdrawn |
 | --- | --- |
