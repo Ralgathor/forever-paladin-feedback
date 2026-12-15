@@ -30,7 +30,7 @@ DEC4 = os.environ.get("TUNING") == "dec4" or DEC15
 HS_BASE = 320 * (1.2 if DEC4 else 1.0) * (2.0 if DEC15 else 1.0)
 OATH_HL, OATH_FOL, OATH_HS = (600, 350, 600) if DEC15 else tuple(x * (1.5 if DEC4 else 1.0) for x in (400, 115, 229))
 ILLUM = 0.70 if DEC15 else 0.50
-LV_COST = 1340 * (0.8 if DEC15 else 1.0)
+LV_COST = 1070 if DEC15 else 1340   # game files of build 71427 (hotfix push 115073): 1,070 (the post: 20% less)
 INF15 = DEC15
 # Lower ranks (review of 12 December 2026). Forever cuts the healing power coefficient of a low heal rank:
 # x clamp((32 + max level - 60) / 20, 0.1, 1) (wowsims EV-0243, Priest logs; Druid Regrowth 5 matches, EV-0274).

@@ -9,7 +9,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 12 chan
 
 **Hotfixes of 4 December 2026.** Righteous Fury now increases all threat by 80%, the value of the alternative C25a. Thus, the live version adopts it. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat (before: 73%) and 86% of the Druid threat (before: 55%). Oath of Light heals about 50% more, and Holy Shock has 20% more base healing. See Beta test results.
 
-**Hotfixes of 15 December 2026 (estimate).** Holy Shock, Oath of Light, Infusion of Light and Illumination heal more or cost less. Light's Vigil costs 20% less mana, a part of Light's Vigil (C-H7). Thus, the live version adopts C-H7 in part. At a 175% critical heal, the live Paladin is 19–25% above the Druid on one tank (before: 3–10% below; this uses the lower ranks with the full Oath of Light bonus) and 8–11% below it in raids (before: 40–43% below). The Warrior receives a new Enrage, but wowsims already has it. With the pre-raid tank sets of 14 December, the live tank has 90% of the Warrior threat and 80% of the Druid threat (W28). See Beta test results.
+**Hotfixes of 15 December 2026.** They went live on 15 December 2026 with hotfix push 115073 (client build 1.60.1.71427), and the game files have all the values of the post. Holy Shock, Oath of Light, Infusion of Light and Illumination heal more or cost less. Light's Vigil costs 20% less mana, a part of Light's Vigil (C-H7). Thus, the live version adopts C-H7 in part. At a 175% critical heal, the live Paladin is 19–25% above the Druid on one tank (before: 3–10% below; this uses the lower ranks with the full Oath of Light bonus) and 8–11% below it in raids (before: 40–43% below). The Warrior receives a new Enrage, but wowsims already has it. In wowsims master 484de468f (game files of 15 December, pre-raid tank sets of 14 December), the live tank has 89% of the Warrior threat and 84% of the Druid threat (W28). See Beta test results.
 
 **Contents**
 
@@ -58,7 +58,7 @@ This document gives talent proposals for the WoW Forever Paladin. It has 12 chan
 | --- | --- | --- |
 | C25a | Righteous Fury: all threat +80% | Hotfixes of 4 December 2026: Righteous Fury increases all threat by 80% (was 33%). Holy threat keeps its additional 90% |
 | C3 | Blessing of Light: removed | Blessing of Light and Greater Blessing of Light are removed. Oath of Light (new Holy talent) gives their bonus on one ally |
-| C-H7 (in part) | Light's Vigil: a lower mana cost | Hotfixes of 15 December 2026: all ranks of Light's Vigil cost 20% less mana (rank 3: 1,072, was 1,340). The proposal asked for 50% less |
+| C-H7 (in part) | Light's Vigil: a lower mana cost | Hotfixes of 15 December 2026: all ranks of Light's Vigil cost 20% less mana (rank 3: 1,070, was 1,340). The proposal asked for 50% less |
 | C-H1 (move) | Reverence to Holy row 2 | Reverence is in row 2. Its values are 15/30% |
 | C-P5 (removal) | Improved Seal of Fury: removed | Improved Seal of Fury is removed |
 | C-R1 | Conviction: attacks and spells | Conviction gives 2/4/6% critical chance with all spells and attacks |

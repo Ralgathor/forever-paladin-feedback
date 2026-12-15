@@ -9,15 +9,15 @@ The same hotfixes decrease the mana cost of Light's Vigil by 20%. This is a part
 
 ## Hotfixes of 15 December 2026
 
-Blizzard published the changes on 12 December 2026 (Sources). They go live with the weekly maintenance of 15 December. wowsims does not have them yet, thus all values in this tab are model estimates.
+Blizzard published the changes on 12 December 2026 (Sources). They went live on 15 December 2026 with hotfix push 115073 (client build 1.60.1.71427). The game files have all the values of the post (wowsims master 484de468f, 15 December). The healing values in this tab come from the model.
 
 | Change | Before | After |
 | --- | --- | --- |
-| Holy Shock base healing | 384 (rank 4) | +100%. The model uses 768. If the base is 640, the raid values are about 4 points lower |
+| Holy Shock base healing | 384 (rank 4) | +100%: 768 (game files) |
 | Oath of Light | Holy Light +600, Flash of Light +175, Holy Shock +345, mana cost | Holy Light +600, Flash of Light +350, Holy Shock +600, no mana cost |
 | Infusion of Light | Charges | No charges. Holy Light is 1 sec faster for the full 15 sec |
 | Illumination | 50% of the base mana cost | 70% |
-| Light's Vigil | 730 / 1,000 / 1,340 mana | 20% less: 584 / 800 / 1,072 mana |
+| Light's Vigil | 730 / 1,000 / 1,340 mana | 20% less: 585 / 800 / 1,070 mana (game files) |
 
 **Healing model, against the Druid, 715 healing power, 175%, 3 / 5 / 10 min**
 
@@ -29,7 +29,7 @@ Blizzard published the changes on 12 December 2026 (Sources). They go live with 
 
 - **One tank.** Oath of Light on Flash of Light gives most of the gain: Flash of Light heals 57% more on the Oath target at 715 healing power. The lead is above the 20% limit of W14 in fights of 5 and 10 min.
 - **Lower ranks.** The model uses all ranks of Flash of Light, Holy Light and Holy Shock. Forever decreases the healing power part of a low rank (Analysis, Healing, part 12). Oath of Light adds its full bonus to all ranks (assumption, Open items). In fights of 10 min, the Paladin casts Flash of Light rank 5 and Holy Light rank 1 on the tank to use less mana. This adds 9 points on one tank.
-- **Raids.** The raid case is limited by mana. Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman level (0–4% below) and below the Druid and the Priest.
+- **Raids.** The raid case is limited by mana. Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman level (3% below to 1% above) and below the Druid and the Priest.
 - **After a large hit.** The Paladin heals 34% more than the Druid in 3 sec and 51% more in 6 sec (was 2% more in 3 sec).
 - **Other healers.** The Shaman and the Priest also receive more healing on 15 December. The Druid does not change. The model Priest has no Penance, no Power Word: Shield and no Power Infusion, thus its values are too low.
 
@@ -75,13 +75,13 @@ Blizzard published the changes on 12 December 2026 (Sources). They go live with 
 | Live (15 December), 715 healing power, 175% | −11% / −8% / −11% | +19% / +25% / +25% |
 | **Oath of Light (C-H12), 715, 175%** | **−2% / +2% / −2%** | **+19% / +25% / +25%** |
 | C-H12, 900 healing power, 550 Intellect | 0% / +3% / 0% | +18% / +25% / +24% |
-| C-H12, 300 Intellect (fresh level 60) | −5% / −2% / −5% | +19% / +25% / +25% |
-| C-H12, 50% overhealing on the Oath heal | −5% / −1% / −5% | +19% / +25% / +25% |
-| C-H12, 50% of Intellect | −7% / −3% / −7% | +19% / +25% / +25% |
+| C-H12, 300 Intellect (fresh level 60) | −5% / −1% / −5% | +19% / +25% / +25% |
+| C-H12, 50% overhealing on the Oath heal | −4% / −1% / −5% | +19% / +25% / +25% |
+| C-H12, 50% of Intellect | −6% / −3% / −7% | +19% / +25% / +25% |
 
 - **Raids.** The Paladin goes from 899 to 995 healing each sec in a fight of 3 min (Druid: 1,014). It is then 2% below to 2% above the Druid, 7–11% above the Shaman and 7% below to 5% above the Priest.
 - **One tank.** The values do not change.
 - **Spells.** The cast mix does not change. The effect does not make low ranks or cheap spells more useful: the trigger is a critical heal, not a cast.
 - **Model rules.** The heal on the Oath target has 30% overhealing and no critical chance. Each critical heal counts one time: Light's Vigil counts each of its critical heals, and Divine Favor counts one.
 - **PvP.** The Paladin can put the Oath on itself or on a partner. Each critical heal on another ally then heals the Oath target for about 440 (438 Intellect). With a critical chance near 25%, this is about 110 for each heal on another ally. Monitor it (W32).
-- **Limits.** The model does not know how much damage the Oath target takes in raids. When the tank has full health, the Oath heal is overhealing. With 50% overhealing on the Oath heal, the raid values are 3–4 points lower.
+- **Limits.** The model does not know how much damage the Oath target takes in raids. When the tank has full health, the Oath heal is overhealing. With 50% overhealing on the Oath heal, the raid values are 2–3 points lower.

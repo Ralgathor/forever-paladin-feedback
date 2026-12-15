@@ -13,6 +13,7 @@ All tanks in wowsims have the full threat consumables of 17 November (part 6). S
 - **Hotfixes of 4 December 2026 (part 12).** Righteous Fury now gives +80% to all threat (C25a, adopted). Seal of Fury, Judgement of Fury and Holy Shield do 18% less damage. The Druid loses 22% threat. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat and 86% of the Druid threat. Parts 1 to 11 use the values before these hotfixes. Righteous Fury +90% (C25) is withdrawn.
 - **Hotfixes of 15 December 2026 (part 13).** The Warrior receives a new Enrage: a 30% chance on each hit taken. wowsims already uses this chance, thus the wowsims values do not change.
 - **wowsims of 14 December 2026 (part 14).** New pre-raid tank sets obey the pre-raid pool rule: no crafted class set pieces. The live tank has 90% of the Warrior threat and 80% of the Druid threat.
+- **wowsims of 15 December 2026 (part 15).** wowsims master 484de468f reads the game files of the hotfixes of 15 December. The live tank has 89% of the Warrior threat and 84% of the Druid threat.
 - **No. After the development notes of 2 November 2026, the Paladin tank has less threat than the Warrior and the Druid.** The notes give the Warrior ×1.44 and the Druid ×1.43 more threat. This replaces Blessing of Salvation (1 ÷ 0.7 = ×1.43). The Paladin received ×1.33 from Righteous Fury in the beta of 30 October, and no more on 2 November.
 - **With the same gear, the live Paladin has 70% of the Warrior threat** in the model. In wowsims, it has 76% of the Warrior and 54% of the Druid (master a0c26b1758, item pool tank sets of 29 November, full threat consumables). Before the notes, it had 101% and 108% of the Warrior.
 - **The Druid has 141% of the Warrior threat on one boss in wowsims.** Master 52471a100 (12 November) gives Lacerate 10/3 threat for each point of damage: Druid +43%. Master 129fcd89e (12 November evening) decreases the Hand of Justice and Ironfoe procs: Warrior −3%, Druid −1%. On 13 November, the new Warrior set had 5% less threat and took 9% less damage. On 15 November, new rage rules give the Warrior +3% and the Druid +7%, and the new Warrior set has 7% more threat. On 16 November, an open item search gives the Warrior set 10% more threat. On 17 November, the full threat consumables give the Druid 6% and the Warrior 3% more threat (part 6). On 18 November, the Warrior gains 1% from a new rage rule, and the new Druid set has 1% less threat. On 18 November evening, the same enchant rules give the Druid 4% and the Warrior 1% more threat. On 28 November, master dc09e002f0 gives the Warrior 5% less threat (Unbridled Wrath rule of 24 November). The new sets then give the Warrior 6% and the Druid 3% more threat. On 29 November, master a0c26b1758 gives the Warrior 1.6% less threat, and the Druid does not change. wowsims measured this rule in the game only on rank 2, at levels 38 to 50. Its own note says that the later ranks fit it only in part (part 6). On 11 November, the Druid had 99% of the Warrior.
@@ -838,3 +839,26 @@ On 14 December, wowsims master `cda92b2e9` has three changes for the tank checks
 - **Groups.** On 3 enemies, the live Paladin has 2,516 threat each sec: 105% of the Warrior (2,397) and 115% of the Druid (2,194). On 5 enemies, it has 3,024.
 - **Logs.** `models/wowsims-b2/logs/checks_cda92b2e9_pool_full.log` and `checks_cda92b2e9_pool_surv_full.log`. The runs with the old sets are in the logs with the suffix `_old_sets`.
 - **Limits.** Parts 6 to 9 keep the tables of 29 November. The order of the tanks does not change.
+
+## 15. wowsims of 15 December 2026 (game files of the hotfixes)
+
+The hotfixes of 15 December 2026 went live with hotfix push 115073 (client build 1.60.1.71427). On the same day, wowsims master `484de468f` reads the new game files. The Paladin and Druid tank spells do not change. The Warrior receives the new Enrage, Iron Will 3 ranks and the Arms changes.
+
+**wowsims, master 484de468f, pre-raid tank sets of 14 December, full threat consumables, one boss, 3 min**
+
+| Case | Threat each sec | % of the Warrior | % of the Druid | Damage taken each sec | Crushing blows |
+| --- | --- | --- | --- | --- | --- |
+| Warrior | 1,848 | 100% | 95% | 322 | 1.5% |
+| Druid | 1,946 | 105% | 100% | 307 | 15.1% |
+| **Paladin, live** | **1,638** | **89%** | **84%** | **260** | **7.7%** |
+| Paladin, Redoubt (C-P1) | 1,673 | 91% | 86% | 236 | 0.9% |
+| Paladin, +90% (C25, withdrawn) | 1,729 | 94% | 89% | 260 | 7.7% |
+| Paladin, C25 and Redoubt (C-P1) | 1,766 | 96% | 91% | 236 | 0.9% |
+
+- **Warrior.** No change (1,849 → 1,848). wowsims already rolled Enrage at 30% on each hit taken (part 13). The new game files confirm this rule.
+- **Paladin.** −1.5% (1,663 → 1,638). The damage taken and the crushing blows do not change.
+- **Druid.** −6.6% (2,083 → 1,946), and 13% less damage taken. The hotfixes do not change the Druid. Other wowsims changes of the same day (for example the boss class and armor, EV-0303) give this change.
+- **Survival sets.** The live Paladin has 1,464 threat each sec: 93% of the Warrior (1,576) and 85% of the Druid (1,724). With Redoubt (C-P1): 1,472.
+- **Groups.** On 3 enemies, the live Paladin has 2,478 threat each sec: 104% of the Warrior (2,383) and 117% of the Druid (2,118). On 5 enemies, it has 2,976.
+- **Logs.** `models/wowsims-b2/logs/checks_484de468f_pool_full.log` and `checks_484de468f_pool_surv_full.log`.
+- **Limits.** Players must confirm the Warrior and Druid values on the live realms (W28). Parts 6 to 9 keep the tables of 29 November.

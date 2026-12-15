@@ -10,25 +10,25 @@ Blizzard published two posts with class changes on 12 December 2026 ([Blizzard f
 | Holy: Oath of Light Holy Shock +600, Flash of Light +350, no mana cost | +345, +175, a mana cost | At 715 healing power: Holy Light +29%, Flash of Light +57%, Holy Shock +56% on the Oath target |
 | Holy: Infusion of Light has no charges. Holy Light is 1 sec faster for the full 15 sec | One faster Holy Light | Small effect in the model: the Paladin casts Flash of Light on one tank |
 | Holy: Illumination returns 70% of the base mana cost | 50% | The raid healing increases by about 15 points (the raid case is limited by mana) |
-| Holy: Light's Vigil mana cost −20% (all ranks) | 730 / 1,000 / 1,340 | 584 / 800 / 1,072. A part of Light's Vigil (C-H7, 50%). The live version adopts C-H7 in part |
+| Holy: Light's Vigil mana cost −20% (all ranks) | 730 / 1,000 / 1,340 | 585 / 800 / 1,070 (game files). A part of Light's Vigil (C-H7, 50%). The live version adopts C-H7 in part |
 | Priest: Soul Warding 60%, Penance +100%, Power Infusion on the Priest and on Power Word: Shield | — | The model Priest has none of these spells. Its values are too low |
 | Shaman: Riptide 8 sec cooldown and 20% of healing power each tick, a first tick, Chain Heal +50% on a Riptide target, Purification −0.1 to −0.5 sec cast time, Tidal Focus 2–10%, Mana Tide Totem +25% | — | The Shaman heals 28% more in raids and 15% more on one tank (model) |
 | Druid | — | No change |
 | Warrior: Mortal Strike 150% weapon damage, Spearing Strike gives 15 rage | 100%, a rage cost | Arms is not in the pure average of this document |
-| Warrior: Enrage, a 30% chance on each hit taken for +2–10% Physical damage, and a 100% chance on a critical hit for +5–25%, 12 sec | Only a critical hit | The wowsims Protection Warrior takes Enrage 5/5. The tank has the +10% for about 70% of the fight. Estimate: Warrior threat +5–7% |
+| Warrior: Enrage, a 30% chance on each hit taken for +2–10% Physical damage, and a 100% chance on a critical hit for +5–25%, 12 sec | Only a critical hit | The wowsims Protection Warrior takes Enrage 5/5. wowsims already rolls Enrage at 30% on each hit taken: Enrage 5/5 gives +5% threat. The game files of 15 December do not change the wowsims Warrior |
 | Warrior: Iron Will 3 ranks, 5/10/15% | 5 ranks | No effect on the comparisons |
 
-### Model results after the hotfixes of 15 December (estimate)
+### Model results after the hotfixes of 15 December
 
 | Case | After 4 December | After 15 December |
 | --- | --- | --- |
 | Holy, one tank, against the Druid (175%) | 3–10% below | 19–25% above (lower ranks, full Oath of Light bonus on each rank) |
 | Holy, raid, against the Druid (175%) | 40–43% below | 8–11% below |
-| Holy, raid, against the Shaman (175%) | 18–19% below | 0–4% below |
+| Holy, raid, against the Shaman (175%) | 18–19% below | 3% below to 1% above |
 | Holy, recovery after a large hit, 3 sec (175%) | 2% above the Druid | 34% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,478 | 2,258 (Druid: 1,312) |
-| Protection, threat against the Warrior | 89% (wowsims) | 90% (wowsims, pre-raid tank sets of 14 December). wowsims already has the new Enrage |
-| Protection, threat against the Druid | 86% (wowsims) | 80% (wowsims, pre-raid tank sets of 14 December) |
+| Protection, threat against the Warrior | 89% (wowsims) | 89% (wowsims master 484de468f, game files of 15 December, pre-raid tank sets of 14 December). wowsims already has the new Enrage |
+| Protection, threat against the Druid | 86% (wowsims) | 84% (wowsims master 484de468f). Other sim changes of 15 December decrease the Druid by 7% |
 | Retribution, against the pure average | 96% (wowsims) | About 96%. Fury in a raid takes no hits, thus Enrage gives it almost nothing |
 
 - **Holy, one tank.** The live lead is above the 20% limit of W14 in fights of 5 and 10 min. Oath of Light on Flash of Light gives most of it. In long fights, the Paladin uses lower ranks with the Oath bonus to use less mana (assumption: the full bonus on each rank).
