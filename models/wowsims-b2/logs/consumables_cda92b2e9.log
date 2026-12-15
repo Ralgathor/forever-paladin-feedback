@@ -1,0 +1,13 @@
+# wowsims Forever master cda92b2e9 (14 December 2026). Weapon oil or stone of the Paladin full threat consumables (FEEDBACK_CONSUMES_JSON), sets of 29 November, live talents, 3 min, one boss. Brilliant Wizard Oil (20749) left the sim on 11 December (4e7b2e4d38). Columns: set, imbue, (threat each sec, damage taken each sec), spell power.
+threat none ('1730.9', '276.4') 460
+threat BWO 20749 ('1730.9', '276.4') 460
+threat Wizard Oil 20750 ('1756.0', '275.7') 484
+threat Elemental Stone 18262 ('1745.2', '275.9') 460
+threat Dense Stone 12404 ('1730.9', '276.4') 460
+threat Dense Weightstone 12643 ('1743.2', '276.4') 460
+_surv none ('1518.2', '195.1') 394
+_surv BWO 20749 ('1518.2', '195.1') 394
+_surv Wizard Oil 20750 ('1541.5', '194.5') 418
+_surv Elemental Stone 18262 ('1530.6', '194.7') 394
+_surv Dense Stone 12404 ('1518.2', '195.1') 394
+_surv Dense Weightstone 12643 ('1529.4', '195.1') 394

@@ -27,13 +27,13 @@ Blizzard published two posts with class changes on 12 December 2026 ([Blizzard f
 | Holy, raid, against the Shaman (175%) | 18–19% below | 0–4% below |
 | Holy, recovery after a large hit, 3 sec (175%) | 2% above the Druid | 34% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,478 | 2,258 (Druid: 1,312) |
-| Protection, threat against the Warrior | 89% (wowsims) | About 83–85% (estimate) |
-| Protection, threat against the Druid | 86% (wowsims) | 86% (no change) |
+| Protection, threat against the Warrior | 89% (wowsims) | 90% (wowsims, pre-raid tank sets of 14 December). wowsims already has the new Enrage |
+| Protection, threat against the Druid | 86% (wowsims) | 80% (wowsims, pre-raid tank sets of 14 December) |
 | Retribution, against the pure average | 96% (wowsims) | About 96%. Fury in a raid takes no hits, thus Enrage gives it almost nothing |
 
 - **Holy, one tank.** The live lead is above the 20% limit of W14 in fights of 5 and 10 min. Oath of Light on Flash of Light gives most of it. In long fights, the Paladin uses lower ranks with the Oath bonus to use less mana (assumption: the full bonus on each rank).
 - **Holy, raids.** Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman, and below the Druid and the Priest.
-- **Protection.** The tank gap (W28) increases again against the Warrior. A wowsims run must confirm the value when wowsims has the new Enrage.
+- **Protection.** The new Enrage does not change the wowsims values, because the wowsims Warrior already rolls Enrage at 30% on each hit taken. The pre-raid tank sets of 14 December have no crafted class set pieces. With these sets, the Paladin and the Warrior lose threat, and the Druid almost does not change (W28).
 
 ## Class changes of 4 and 7 December 2026
 
@@ -65,7 +65,7 @@ Blizzard published a post with class changes on 4 December 2026 ([Blizzard forum
 | Holy, raid, against the Druid (175%) | 40–43% below | 40–43% below |
 | Holy, recovery after a large hit, 3 sec (175%) | 8% below the Druid | 2% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,368 | 1,478 (Druid: 1,312) |
-| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 96% (940 against 977, wowsims master 9d41fb062c of 8 December). wowsims has the Hunter and Rogue changes (W15) |
+| Retribution, against the pure average (wowsims, fresh level 60) | 98% | 96% (926 against 963, wowsims master cda92b2e9 of 14 December, pre-raid sets with no crafted class set pieces). wowsims has the Hunter and Rogue changes (W15) |
 
 - **Protection.** The tank gap (W28) decreases from 27 to 11 points against the Warrior. The Druid now has 104% of the Warrior threat. The wowsims master of 4 December also has a new Warrior rotation: +3.7% before the hotfixes.
 - **Holy.** At 715 healing power, the live Oath of Light now gives about +30% on Holy Light and Flash of Light, and +50% on Holy Shock.

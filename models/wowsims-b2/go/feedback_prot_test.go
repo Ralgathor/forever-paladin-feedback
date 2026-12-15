@@ -237,7 +237,7 @@ func feedbackItemIds(eq *proto.EquipmentSpec) *proto.EquipmentSpec {
 // feedbackConsumables: wowsims has no Protection Paladin consumable preset (DefaultConsumables is only a
 // Demonic Rune). The tank comparison gives the Paladin the same number of tank consumables as the Protection
 // Warrior test (ui/specs/warrior/protection/presets.ts), with Paladin choices: Greater Arcane Elixir in place of
-// Winterfall Firewater, and Brilliant Wizard Oil in place of the Dense Sharpening Stone. Checked on the survival
+// Winterfall Firewater, and Wizard Oil (Brilliant Wizard Oil until 14 December 2026) in place of the Dense Sharpening Stone. Checked on the survival
 // set with C-P1 (3,000 iterations): these give the most threat of the mixes tested.
 // FEEDBACK_CONSUMES=default keeps the Demonic Rune only (the runs before 4 November evening).
 func feedbackConsumables() *proto.ConsumesSpec {
@@ -248,7 +248,7 @@ func feedbackConsumables() *proto.ConsumesSpec {
 		OffensivePotId: 250943, // Major Frenzy Potion
 		FoodId:         20452,  // Smoked Desert Dumplings
 		ExplosiveId:    260817, // EZ-Thro Dark Bomb
-		MhImbueId:      20749,  // Brilliant Wizard Oil
+		MhImbueId:      20750,  // Wizard Oil (Brilliant Wizard Oil left the sim on 11 December 2026: Zul'Gurub is not in phase 1)
 		ConjuredId:     9421,   // Major Healthstone
 		// Elixir of Ferocity, Greater Arcane Elixir, Elixir of the Mongoose, Elixir of Greater Defense, Elixir of the Phalanx
 		ElixirIds: []int32{250350, 13454, 13452, 13445, 250329},
@@ -298,12 +298,12 @@ func feedbackPrintStats(raid *proto.Raid) {
 // one potion, one weapon oil or stone, all elixirs that stack, Juju Power and Juju Might, R.O.I.D.S., Dragonbreath Chili,
 // an explosive, Rumsey Rum and a Major Healthstone. Each tank takes the item of each kind that gives it the most threat.
 // The Paladin choices: Flask of Supreme Power (+150 spell damage), Lobster Stew (+28 spell damage), Major Spellblasting
-// Potion, Brilliant Wizard Oil and Elixir of Holy Power (+40 Holy damage). Juju Might replaces Winterfall Firewater: the two do not stack.
+// Potion, Wizard Oil (Brilliant Wizard Oil until 14 December 2026) and Elixir of Holy Power (+40 Holy damage). Juju Might replaces Winterfall Firewater: the two do not stack.
 var feedbackFullConsumes = &proto.ConsumesSpec{
 	FlaskId:        13512,  // Flask of Supreme Power
 	FoodId:         13933,  // Lobster Stew
 	OffensivePotId: 250937, // Major Spellblasting Potion
-	MhImbueId:      20749,  // Brilliant Wizard Oil
+	MhImbueId:      20750,  // Wizard Oil (14 December 2026, wowsims cda92b2e9: Brilliant Wizard Oil left the sim, logs/consumables_cda92b2e9.log)
 	ExplosiveId:    260817, // EZ-Thro Dark Bomb
 	ConjuredId:     9421,   // Major Healthstone
 	// 28 November 2026 (wowsims dc09e002f0): one elixir for each group, and only the strongest amount of each stat counts.
