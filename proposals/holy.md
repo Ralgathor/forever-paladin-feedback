@@ -1,6 +1,6 @@
 # Holy
 
-The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. The hotfixes of 15 December 2026 give Holy a large increase (estimate, Analysis, Healing, part 12). At a 175% critical heal, the live Paladin is now 19–25% above the Druid on one tank (W14). In raids, it is 8–11% below the Druid.
+The live version changes most of the Holy tree. Oath of Light, Boundless Light and the new Holy Power give the Paladin its single-target healing. The design goal of Holy is the best healer on one tank. The hotfixes of 15 December 2026 give Holy a large increase (model, Analysis, Healing, part 12). At a 175% critical heal, the live Paladin is now 19–25% above the Druid on one tank (W14). In raids, it is 8–11% below the Druid.
 
 The same hotfixes decrease the mana cost of Light's Vigil by 20%. This is a part of Light's Vigil (C-H7), thus the live version adopts C-H7 in part. Holy now has two proposals: a stronger dispel on Purifying Power (C-H10) and a raid effect on Oath of Light (C-H12). The spell changes (C2, C4, C5) also apply to Holy.
 
