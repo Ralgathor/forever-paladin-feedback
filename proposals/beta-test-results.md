@@ -15,7 +15,7 @@ Blizzard published two posts with class changes on 12 December 2026 ([Blizzard f
 | Shaman: Riptide 8 sec cooldown and 20% of healing power each tick, a first tick, Chain Heal +50% on a Riptide target, Purification −0.1 to −0.5 sec cast time, Tidal Focus 2–10%, Mana Tide Totem +25% | — | The Shaman heals 28% more in raids and 15% more on one tank (model) |
 | Druid | — | No change |
 | Warrior: Mortal Strike 150% weapon damage, Spearing Strike gives 15 rage | 100%, a rage cost | Arms is not in the pure average of this document |
-| Warrior: Enrage, a 30% chance on each hit taken for +2–10% Physical damage, and a 100% chance on a critical hit for +5–25%, 12 sec | Only a critical hit | The wowsims Protection Warrior takes Enrage 5/5. wowsims already rolls Enrage at 30% on each hit taken: Enrage 5/5 gives +5% threat. The game files of 15 December do not change the wowsims Warrior |
+| Warrior: Enrage, a 30% chance on each hit taken for +2–10% Physical damage, and a 100% chance on a critical hit for +5–25%, 12 sec | Only a critical hit | The wowsims Protection Warrior takes Enrage 5/5. wowsims already rolls Enrage at 30% on each hit taken: Enrage 5/5 gives +5% threat. Hotfix push 115123 (16 December) gives the critical hit Enrage +5–25% (the game files of 15 December gave 0%). In wowsims master 23a4e1e23, the Warrior gains 0.4% threat on one boss and 3–5% on groups |
 | Warrior: Iron Will 3 ranks, 5/10/15% | 5 ranks | No effect on the comparisons |
 
 ### Model results after the hotfixes of 15 December
@@ -27,13 +27,13 @@ Blizzard published two posts with class changes on 12 December 2026 ([Blizzard f
 | Holy, raid, against the Shaman (175%) | 18–19% below | 3% below to 1% above |
 | Holy, recovery after a large hit, 3 sec (175%) | 2% above the Druid | 34% above the Druid |
 | Holy, maximum raw healing each sec on one tank | 1,478 | 2,258 (Druid: 1,312) |
-| Protection, threat against the Warrior | 89% (wowsims) | 89% (wowsims master 484de468f, game files of 15 December, pre-raid tank sets of 14 December). wowsims already has the new Enrage |
-| Protection, threat against the Druid | 86% (wowsims) | 84% (wowsims master 484de468f). Other sim changes of 15 December decrease the Druid by 7% |
+| Protection, threat against the Warrior | 89% (wowsims) | 90% (wowsims master 23a4e1e23, game files of build 71542, pre-raid tank sets of 14 December). The critical hit Enrage gives the Warrior +0.4% |
+| Protection, threat against the Druid | 86% (wowsims) | 80% (wowsims master 23a4e1e23). The Druid does not change. The new pre-raid tank sets of 14 December give the Paladin less threat |
 | Retribution, against the pure average | 96% (wowsims) | About 96%. Fury in a raid takes no hits, thus Enrage gives it almost nothing |
 
 - **Holy, one tank.** The live lead is above the 20% limit of W14 in fights of 5 and 10 min. Oath of Light on Flash of Light gives most of it. In long fights, the Paladin uses lower ranks with the Oath bonus to use less mana (assumption: the full bonus on each rank).
 - **Holy, raids.** Illumination 70% and the cheaper Light's Vigil give most of the gain. The Paladin is near the Shaman, and below the Druid and the Priest.
-- **Protection.** The new Enrage does not change the wowsims values, because the wowsims Warrior already rolls Enrage at 30% on each hit taken. The pre-raid tank sets of 14 December have no crafted class set pieces. With these sets, the Paladin and the Warrior lose threat, and the Druid almost does not change (W28).
+- **Protection.** The new Enrage gives the wowsims Warrior +0.4% threat on one boss. A tank at the defense cap takes few critical hits, and wowsims already rolled Enrage at 30% on each hit taken. The pre-raid tank sets of 14 December have no crafted class set pieces. With these sets, the Paladin and the Warrior lose threat, and the Druid almost does not change (W28).
 
 ## Class changes of 4 and 7 December 2026
 
