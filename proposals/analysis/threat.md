@@ -13,7 +13,8 @@ All tanks in wowsims have the full threat consumables of 17 November (part 6). S
 - **Hotfixes of 4 December 2026 (part 12).** Righteous Fury now gives +80% to all threat (C25a, adopted). Seal of Fury, Judgement of Fury and Holy Shield do 18% less damage. The Druid loses 22% threat. In wowsims master acf2abe6d0 (game build 71309), the live tank has 89% of the Warrior threat and 86% of the Druid threat. Parts 1 to 11 use the values before these hotfixes. Righteous Fury +90% (C25) is withdrawn.
 - **Hotfixes of 15 December 2026 (part 13).** The Warrior receives a new Enrage: a 30% chance on each hit taken. wowsims already uses this chance, thus the wowsims values do not change.
 - **wowsims of 14 December 2026 (part 14).** New pre-raid tank sets obey the pre-raid pool rule: no crafted class set pieces. The live tank has 90% of the Warrior threat and 80% of the Druid threat.
-- **wowsims of 15 December 2026 (part 15).** wowsims master 484de468f reads the game files of the hotfixes of 15 December. The live tank has 89% of the Warrior threat and 84% of the Druid threat.
+- **wowsims of 15 December 2026 (part 15).** wowsims master 484de468f reads the game files of the hotfixes of 15 December. The live tank has 90% of the Warrior threat and 80% of the Druid threat. The first logs of this part gave 89% and 84%, from two wrong inputs (correction of 18 December).
+- **wowsims of 18 December 2026 (part 16).** Hotfix push 115123 gives the critical hit Enrage +5–25%. The Warrior gains 0.4% threat on one boss. The live tank has 90% of the Warrior threat and 80% of the Druid threat.
 - **No. After the development notes of 2 November 2026, the Paladin tank has less threat than the Warrior and the Druid.** The notes give the Warrior ×1.44 and the Druid ×1.43 more threat. This replaces Blessing of Salvation (1 ÷ 0.7 = ×1.43). The Paladin received ×1.33 from Righteous Fury in the beta of 30 October, and no more on 2 November.
 - **With the same gear, the live Paladin has 70% of the Warrior threat** in the model. In wowsims, it has 76% of the Warrior and 54% of the Druid (master a0c26b1758, item pool tank sets of 29 November, full threat consumables). Before the notes, it had 101% and 108% of the Warrior.
 - **The Druid has 141% of the Warrior threat on one boss in wowsims.** Master 52471a100 (12 November) gives Lacerate 10/3 threat for each point of damage: Druid +43%. Master 129fcd89e (12 November evening) decreases the Hand of Justice and Ironfoe procs: Warrior −3%, Druid −1%. On 13 November, the new Warrior set had 5% less threat and took 9% less damage. On 15 November, new rage rules give the Warrior +3% and the Druid +7%, and the new Warrior set has 7% more threat. On 16 November, an open item search gives the Warrior set 10% more threat. On 17 November, the full threat consumables give the Druid 6% and the Warrior 3% more threat (part 6). On 18 November, the Warrior gains 1% from a new rage rule, and the new Druid set has 1% less threat. On 18 November evening, the same enchant rules give the Druid 4% and the Warrior 1% more threat. On 28 November, master dc09e002f0 gives the Warrior 5% less threat (Unbridled Wrath rule of 24 November). The new sets then give the Warrior 6% and the Druid 3% more threat. On 29 November, master a0c26b1758 gives the Warrior 1.6% less threat, and the Druid does not change. wowsims measured this rule in the game only on rank 2, at levels 38 to 50. Its own note says that the later ranks fit it only in part (part 6). On 11 November, the Druid had 99% of the Warrior.
@@ -848,17 +849,41 @@ The hotfixes of 15 December 2026 went live with hotfix push 115073 (client build
 
 | Case | Threat each sec | % of the Warrior | % of the Druid | Damage taken each sec | Crushing blows |
 | --- | --- | --- | --- | --- | --- |
-| Warrior | 1,848 | 100% | 95% | 322 | 1.5% |
-| Druid | 1,946 | 105% | 100% | 307 | 15.1% |
-| **Paladin, live** | **1,638** | **89%** | **84%** | **260** | **7.7%** |
-| Paladin, Redoubt (C-P1) | 1,673 | 91% | 86% | 236 | 0.9% |
-| Paladin, +90% (C25, withdrawn) | 1,729 | 94% | 89% | 260 | 7.7% |
-| Paladin, C25 and Redoubt (C-P1) | 1,766 | 96% | 91% | 236 | 0.9% |
+| Warrior | 1,848 | 100% | 89% | 322 | 1.5% |
+| Druid | 2,083 | 113% | 100% | 351 | 15.0% |
+| **Paladin, live** | **1,663** | **90%** | **80%** | **260** | **7.7%** |
+| Paladin, Redoubt (C-P1) | 1,698 | 92% | 82% | 236 | 0.9% |
+| Paladin, +90% (C25, withdrawn) | 1,754 | 95% | 84% | 260 | 7.7% |
+| Paladin, C25 and Redoubt (C-P1) | 1,791 | 97% | 86% | 236 | 0.9% |
 
 - **Warrior.** No change (1,849 → 1,848). wowsims already rolled Enrage at 30% on each hit taken (part 13). The new game files confirm this rule.
-- **Paladin.** −1.5% (1,663 → 1,638). The damage taken and the crushing blows do not change.
-- **Druid.** −6.6% (2,083 → 1,946), and 13% less damage taken. The hotfixes do not change the Druid. Other wowsims changes of the same day (for example the boss class and armor, EV-0303) give this change.
-- **Survival sets.** The live Paladin has 1,464 threat each sec: 93% of the Warrior (1,576) and 85% of the Druid (1,724). With Redoubt (C-P1): 1,472.
-- **Groups.** On 3 enemies, the live Paladin has 2,478 threat each sec: 104% of the Warrior (2,383) and 117% of the Druid (2,118). On 5 enemies, it has 2,976.
-- **Logs.** `models/wowsims-b2/logs/checks_484de468f_pool_full.log` and `checks_484de468f_pool_surv_full.log`.
+- **Paladin.** No change (1,663). The damage taken and the crushing blows do not change.
+- **Druid.** No change (2,083). The hotfixes do not change the Druid.
+- **Correction of 18 December.** The first logs of this part gave the live Paladin 1,638 and the Druid 1,946. These logs used two wrong inputs. The Paladin test used Brilliant Wizard Oil, and this oil has no effect in wowsims since 14 December. The Druid test used the wowsims preset talents, not the pinned talents of the earlier rounds. With these two inputs, master 484de468f gives the exact values of the first logs. With the correct inputs, it gives the values of the table.
+- **Survival sets.** The live Paladin has 1,486 threat each sec: 94% of the Warrior (1,576) and 80% of the Druid (1,847). With Redoubt (C-P1): 1,495.
+- **Groups.** On 3 enemies, the live Paladin has 2,516 threat each sec: 106% of the Warrior (2,383) and 115% of the Druid (2,194). On 5 enemies, it has 3,024.
+- **Logs.** `models/wowsims-b2/logs/checks_484de468f_pool_full.log` and `checks_484de468f_pool_surv_full.log`. The first logs with the wrong inputs have the suffix `_wrong_inputs`.
+- **Limits.** Players must confirm the Warrior and Druid values on the live realms (W28). Parts 6 to 9 keep the tables of 29 November.
+
+## 16. wowsims of 18 December 2026 (game files of build 71542)
+
+On 16 December 2026, hotfix push 115123 gives the Enrage talent of the Warrior its critical hit values. A critical hit on the Warrior gives +5/10/15/20/25% Physical damage for 12 sec. The game files of 15 December gave 0%. A normal Enrage does not replace a critical hit Enrage with 3 sec or more left. wowsims master `23a4e1e23` (18 December) has these rules and the game files of build 71542. The Paladin and Druid tank spells do not change.
+
+**wowsims, master 23a4e1e23, pre-raid tank sets of 14 December, full threat consumables, one boss, 3 min**
+
+| Case | Threat each sec | % of the Warrior | % of the Druid | Damage taken each sec | Crushing blows |
+| --- | --- | --- | --- | --- | --- |
+| Warrior | 1,855 | 100% | 89% | 322 | 1.5% |
+| Druid | 2,083 | 112% | 100% | 351 | 15.0% |
+| **Paladin, live** | **1,663** | **90%** | **80%** | **260** | **7.7%** |
+| Paladin, Redoubt (C-P1) | 1,698 | 92% | 82% | 236 | 0.9% |
+| Paladin, +90% (C25, withdrawn) | 1,754 | 95% | 84% | 260 | 7.7% |
+| Paladin, C25 and Redoubt (C-P1) | 1,791 | 97% | 86% | 236 | 0.9% |
+
+- **Warrior.** +0.4% (1,848 → 1,855). A tank at the defense cap takes few critical hits from one boss. Thus, the critical hit Enrage is not often active.
+- **Paladin and Druid.** No change.
+- **One Judgement for each Paladin.** wowsims now removes the earlier Judgement of a Paladin when the same Paladin judges again (commit `cb5f18b2b`). This is the rule of Personal Judgement of the Crusader (C2). The tank test uses one Judgement, thus its values do not change.
+- **Survival sets.** The live Paladin has 1,486 threat each sec: 94% of the Warrior (1,580) and 80% of the Druid (1,847).
+- **Groups.** The Warrior takes more critical hits from groups. On 3 enemies, the Warrior gains 3.0% (2,454), and the live Paladin has 103% of the Warrior and 115% of the Druid (2,194). On 5 enemies, the Warrior gains 5.1% (2,955), and the live Paladin (3,024) has 102% of the Warrior and 125% of the Druid (2,418).
+- **Logs.** `models/wowsims-b2/logs/checks_23a4e1e23_pool_full.log` and `checks_23a4e1e23_pool_surv_full.log`.
 - **Limits.** Players must confirm the Warrior and Druid values on the live realms (W28). Parts 6 to 9 keep the tables of 29 November.
