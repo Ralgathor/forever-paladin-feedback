@@ -13,7 +13,7 @@ This file gives the best damage builds on one target and on groups, for the live
 
 - **RB4 is RB1 with Precision 3 in place of Reverence.** The raid buffs fill the mana, thus Reverence has no value there.
 - **The gain in a raid is small.** On one boss, RB4 has +0.2% (4 random seeds), in 3 min and in 8 min. On 3 and 5 enemies, it has +0.6–0.7%.
-- **At fresh 60, RB1 is the build.** With no buffs and no consumables, RB4 has 7.8% less damage. There, mana is the limit. Use RB1 also when a raid has few mana buffs.
+- **At fresh 60, RB1 is the build.** With no buffs and no consumables, RB4 has 7.8% less damage. There, mana is the limit. Use RB1 also in a raid with few buffs. With only five raid buffs (Mark of the Wild, Battle Shout, and the Blessings of Kings, Wisdom and Might), RB4 has 0.7–0.8% less damage.
 - **One build for one target and for groups.** A group changes the rotation, not the talents.
 - **The live and proposed trees give the same damage.** Sanctified Judgement (C-R3) at 3/3 is the same as in the live trees.
 - **Stat weights.** In a raid, Expertise rating is the best stat for each point, then Haste rating and Crit rating (part 3).

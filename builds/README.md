@@ -4,7 +4,7 @@ This folder gives the best build and the stat weights of each spec. It uses the 
 
 For EP lists to import in Sixty Upgrades (live talents, game build 1.60.1.71309 with the class hotfixes of 4 December 2026), see [statweights](../statweights/README.md).
 
-**Update of 23 December 2026.** The Holy, Protection and Retribution builds use wowsims master fd919354c of 21 December. This version has the hotfixes of 15 December and a Holy healing sim. A check removed each talent from a build to find points with no effect. The Shockadin, the level-up order and all stat weights keep their older values (wowsims commit a0c26b1758 of 29 November 2026).
+**Update of 23 December 2026.** The Holy, Protection and Retribution builds use wowsims master fd919354c of 21 December. This version has the hotfixes of 15 December and a Holy healing sim. A check removed each talent from a build to find points with no effect. The Shockadin, the level-up order and all stat weights keep their older values (see Sources: most are from wowsims commit a0c26b1758 of 29 November 2026).
 
 | Spec | File | Best proposed build | Best live build |
 | --- | --- | --- | --- |

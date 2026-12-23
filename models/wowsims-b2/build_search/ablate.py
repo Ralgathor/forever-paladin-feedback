@@ -16,7 +16,7 @@ IT = int(os.environ.get("IT", "1500"))
 def sim(spec, b, mode, case, seed, dur=180, it=None):
     env = {"_TEST": "TestFeedbackRun", "FEEDBACK_DUR": str(dur), "FEEDBACK_ITER": str(it or IT), "FEEDBACK_TALENTS": B.sim_string(b),
            "PROPOSE": B.PROP[spec] if mode == "prop" else "", "FEEDBACK_SEED": str(seed), "GOMAXPROCS": "1"}
-    if case == "fresh": env["FEEDBACK_BUFFS"] = "none"
+    if case in ("fresh", "lean"): env["FEEDBACK_BUFFS"] = {"fresh": "none", "lean": "lean"}[case]  # lean: 5 buffs, all debuffs and consumables
     if spec == "ret":
         env.update(FEEDBACK_ITEMS=S.pool_ids("ret"), FEEDBACK_ENCHANTS=S.pool_enchants("ret"))
         if case.startswith("aoe"): env.update(FEEDBACK_TARGETS=case[3:], FEEDBACK_APL="fb_aoe")

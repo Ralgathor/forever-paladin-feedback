@@ -62,7 +62,7 @@ The builds use the proposed trees of calculator version 6 (the live version, wit
 
 - **Raid DPS** comes from wowsims, one boss, 3 min, full buffs. The values with * are older (wowsims commit a0c26b1758 of 29 November 2026, where RB1 has 942 DPS). The wowsims rotation is made for RB1. Thus, the values of RB2 and RB3 are approximate.
 - **RB4 against RB1.** In a raid, RB4 has +0.2% on one boss, and +0.6–0.7% on 3 and 5 enemies. The raid buffs fill the mana, thus Reverence has no value.
-- **At fresh 60 with no buffs, RB1 is better.** RB4 has 7.8% less damage (290 against 314 DPS), because mana is the limit.
+- **At fresh 60 with no buffs, RB1 is better.** RB4 has 7.8% less damage (290 against 314 DPS), because mana is the limit. With only five raid buffs (Mark of the Wild, Battle Shout, and the Blessings of Kings, Wisdom and Might), RB4 has 0.7–0.8% less damage.
 - **Groups.** The same build is the best on 1, 3 and 5 enemies. A build with Consecrated Ground and no Unsealed Wrath has 6% less damage on 5 enemies.
 - **The Holy points give the most.** Improved Seals gives +15% on Seals and Judgements. Without Holy points (RB2), raid DPS is 8% lower.
 - **SB1 uses the [Shockadin set](https://ralgathor.github.io/forever-paladin-feedback/sets/build-shockadin.html)** (the wowsims Holy Shock set with item pool items, spell damage gear) and its rotation. Thus, its DPS against RB1 is approximate. Holy Shock gives SB1 +12%.

@@ -9,7 +9,7 @@ These scripts find and test the talent builds of `builds/`. The values use wowsi
 | bsearch.py | A hill climb for one spec, one goal and one tree: `python3 bsearch.py prot threat beta <code>` |
 | builds.json, evaluate.py | The final values of the builds: `python3 evaluate.py holy`, `prot` or `ret`. Holy uses the best of 10 rotations for each case |
 | ablate.py | Removes each talent from a build and measures the change, with 4 random seeds |
-| cand.py, long.json, long_ret.json | Compares selected builds with 4 random seeds, also in 8 min fights: `IT=700 python3 cand.py prot long.json 480 boss`, `IT=1500 python3 cand.py ret long_ret.json 180,480 st` (or `180 fresh`). The log name has the lengths and the case |
+| cand.py, long.json, long_ret.json | Compares selected builds with 4 random seeds, also in 8 min fights: `IT=700 python3 cand.py prot long.json 480 boss`, `IT=1500 python3 cand.py ret long_ret.json 180,480 st` (or `180 fresh`, `180,480 lean`: five raid buffs). The log name has the lengths and the case |
 | holy_values.py | The value of each healing talent (about 8 min on 4 cores) |
 | holy_check.py | `python3 holy_check.py > logs/holy_check.out`: HB1 and HB2 against HB3 and HB4, and Boundless Light with Holy Shock on random targets |
 | mkapl.py | Writes the Holy rotations, and a variant of each for builds without a spell |
