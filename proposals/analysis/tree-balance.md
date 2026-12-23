@@ -15,7 +15,7 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 - **Rule 1 works.** Each tree gives something to two specs, except Holy: only the threat build of the tank uses it. The main tank build takes 16 points in Retribution.
 - **Rule 2 works for Holy and Protection.** Retribution row 3 is only for Retribution and PvP.
 - **Rule 3 works.** Most Paladin talents are equal to the talents of other classes. The stronger ones are intentional or Classic values.
-- **The Paladin has few points:** 140 with the proposals, 1 above the Rogue (139). This is not a problem: the trees have as many talents as the other classes. Fewer ranks leave more points for the dips into other trees.
+- **The Paladin has few points:** 138 with the proposals, 1 below the Rogue (139). This is not a problem: the trees have as many talents as the other classes. Fewer ranks leave more points for the dips into other trees.
 
 ## 1. How the other classes use rows 1–3
 
