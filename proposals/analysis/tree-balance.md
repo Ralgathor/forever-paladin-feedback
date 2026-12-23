@@ -12,7 +12,7 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 
 ## Short answer
 
-- **Rule 1 works.** Each tree gives something to two specs, except Holy for the tank. The tank already takes 17 points in Retribution.
+- **Rule 1 works.** Each tree gives something to two specs, except Holy: only the threat build of the tank uses it. The main tank build takes 16 points in Retribution.
 - **Rule 2 works for Holy and Protection.** Retribution row 3 is only for Retribution and PvP.
 - **Rule 3 works.** Most Paladin talents are equal to the talents of other classes. The stronger ones are intentional or Classic values.
 - **The Paladin has few points:** 140 with the proposals, 1 above the Rogue (139). This is not a problem: the trees have as many talents as the other classes. Fewer ranks leave more points for the dips into other trees.
@@ -42,7 +42,7 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 | --- | --- | --- |
 | Holy | Divine Favor (1 point), Illumination, Holy Conduit | Retribution: Holy Conduit (RB4, 12 Holy points) |
 | Protection | Templar's Bulwark (1 point), Improved Hammer of Justice, Shield Specialization, Devoted Sacrifice (C-P11) | Holy: Devoted Sacrifice (12 points). PvP: Hammer of Justice each 45 sec and Swift Judgement (20–25 points) |
-| Retribution | Seal of Command (1 point), Vindication, Unyielding Faith, Pursuit of Justice | None. The tank and Holy stop in row 2 |
+| Retribution | Seal of Command (1 point), Vindication, Unyielding Faith, Pursuit of Justice | None. The tank takes Sacred Arbiter in row 4, but no row 3 talent. Holy stops in row 2 |
 
 - **Toughness removal (C-P13) moves Devoted Sacrifice to row 3.** This gives Holy a reason to invest in Protection. In row 4, it cost 17 points, and Holy did not take it.
 - **Retribution row 3 has no investment for the other specs.** Unyielding Faith (fear) and Pursuit of Justice (run speed) are PvP talents.
@@ -80,7 +80,7 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 
 - **The other classes have 139–150 points** (mean 146). The live Paladin is equal to the Rogue.
 - **With the proposals, the Paladin has 138 points.** Toughness removal (C-P13) deletes 5 ranks. Devoted Sacrifice (C-P11) and Reach of Law (C-P7) add 2 each. Sealed Strike (C-H11, withdrawn on 14 December 2026) added 2 more to Holy.
-- **The small total is not a problem.** Each Paladin tree has 17 or 18 talents, as the other classes. Fewer ranks leave more points for dips: Holy takes 20 points outside its tree, the tank 17 and Retribution 19.
+- **The small total is not a problem.** Each Paladin tree has 17 or 18 talents, as the other classes. Fewer ranks leave more points for dips: Holy takes 20 points outside its tree, the tank 17 and Retribution 20.
 - **Do not add ranks to reach the other totals.** New ranks become stat filler, as Toughness was.
 
 **Points in each row**
