@@ -28,7 +28,8 @@ The same builds in other cases:
 - **More threat: BS1 and PI1.** Use them when the damage dealers must wait for threat, in short fights and on groups. In a 3 min fight, BS1 has +1.9% threat for 4.0% more damage taken. PI1 has +2.5% threat for 1.8% more damage taken.
 - **BS1 has no gain in long fights.** It has no Benediction and no Sanctified Judgement, thus its mana is low. In 8 min, it has 0.4% less threat than BS2. PI1 has Divine Intellect 3, and keeps +1.0%.
 - **More survival: BS3.** Use it against a boss with large melee hits. It has 1.9% less damage taken for 2.3% less threat. The gear has more effect: the survival set gives 28% less damage taken for 11% less threat.
-- **Proposed against live.** PS2 has 1.9% more threat than BS2, 6% less damage taken and a 13% better TMI. Redoubt (C-P1) removes almost all crushing blows. With the survival set, BS2 has few crushing blows (1.7%). There, PS2 takes 1.4% more damage than BS2, because Toughness is removed.
+- **Proposed against live.** PS2 has 1.9% more threat than BS2, 6% less damage taken and a 13% better TMI. On one boss, Redoubt (C-P1) removes almost all crushing blows. With the survival set, BS2 has few crushing blows (1.7%). There, PS2 takes 1.4% more damage than BS2, because Toughness is removed.
+- **Groups.** On 3 and 5 enemies, the gain is small. PS2 and BS2 have the same threat to 0.3%, and the damage taken changes by −1.2% and +0.9%. Crushing blows go from 7.0% to 5.0% on 3 enemies, and from 8.6% to 7.7% on 5 enemies.
 - **Stat weights.** For threat, Expertise rating is the best stat for each point, then Hit rating, spell damage and Crit rating. For survival, Stamina, Defense rating and Block value (proposed trees) are the best (part 3).
 
 ## 1. Method
@@ -78,7 +79,7 @@ The change of threat without the talent, on the first threat build of the search
 | Sacred Arbiter | −2.3% |
 | Benediction, Sanctified Judgement, Sacred Duty | About 0% |
 
-- **Benediction and Sanctified Judgement have value only in long fights.** Without them, a survival build loses 2.1% of its threat in 8 min. They also open the row of Sacred Arbiter.
+- **Benediction and Sanctified Judgement have value only in long fights.** A survival build with Divine Strength 4 in their place loses 2.1% of its threat in 8 min. They also open the row of Sacred Arbiter.
 - **Sacred Duty opens row 3.** It also decreases the cooldowns of Divine Shield, Divine Protection and Templar's Bulwark.
 - **Vindication gives nothing in a raid.** Its effect does not stack with the Attack power debuffs of the raid.
 
@@ -106,13 +107,13 @@ Each stat + a small amount (20 Strength, Agility, Stamina or Intellect, 40 spell
 | Parry rating | −0.02 | −0.24 | −0.26 | −0.14 | −0.26 | −0.20 |
 | Armor | 0 | −0.02 | −0.04 | 0 | −0.02 | −0.03 |
 
-- **Threat.** Expertise rating gives the most threat for each point. Spell damage gives 2.4–2.5 times the threat of Strength, and Hit rating 3.4–4.4 times. The threat set of 29 November has less Hit rating: Bracers of Valor replace Gargantuan Wristguards. Thus, each point of Hit rating gives more threat. On commit dc09e002f0 (set of 28 November, more Hit rating), Hit rating gave 1.7 times. On commit ad6b13af8, Hit rating gave 3.6–3.7 times, and on commit 6084403a9 4.8–5.0 times. With the survival set, Hit rating and Expertise rating stay the best stats (Summary).
+- **Threat.** Expertise rating gives the most threat for each point. Spell damage gives 2.4–2.5 times the threat of Strength, and Hit rating 3.4–4.4 times. The threat set of 29 November has less Hit rating: Bracers of Valor replace Gargantuan Wristguards. Thus, each point of Hit rating gives more threat. On commit dc09e002f0 (set of 28 November, more Hit rating), Hit rating gave 1.7 times. On commit ad6b13af8, Hit rating gave 3.6–3.7 times, and on commit 6084403a9 4.8–5.0 times. With the survival set, Hit rating and Expertise rating stay the best stats.
 - **Crit rating, Attack power and Intellect.** Crit rating gives +0.64–0.67 threat each sec for each point, about 1.8–1.9 times Strength, and almost no survival. Attack power gives +0.16–0.17 for each point, less than half of Strength. Intellect gives almost nothing in a 3 min fight.
 - **Survival.** With Redoubt, Stamina gives the best TMI for each point. Without Redoubt (BS2), Defense rating gives the best TMI, then Stamina (−0.81 and −0.74). Defense rating gives the largest decrease of damage taken.
 - **Block rating has almost no value with Redoubt (C-P1).** With Redoubt, about 55% of the boss swings are blocks. Misses, dodges, parries and blocks fill almost all of the attack table.
 - **Dodge and parry cost threat with Redoubt.** Each dodge or parry takes the place of a block. Holy Shield and Reckoning need the blocks.
 - **Block value has more value with Redoubt:** about 55% of the swings are blocks, without Redoubt about 43%.
-- **Block rating has value without Redoubt.** Without Redoubt, only about 43% of the swings are blocks. Each point of Block rating gives +0.43–0.59 threat each sec (BT1 and BS2). The BT1 weights are in `models/wowsims-b2/logs/finals_full.log`.
+- **Block rating has value without Redoubt.** Without Redoubt, only about 43% of the swings are blocks. Each point of Block rating gives +0.43–0.59 threat each sec (BS2 and BT1, the wowsims default build). The BT1 weights are in `models/wowsims-b2/logs/finals_full.log`.
 
 ## 4. Limits
 

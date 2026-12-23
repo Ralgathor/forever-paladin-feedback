@@ -33,4 +33,5 @@ def main(spec, groups, durs, cases):
 if __name__ == "__main__":
     spec, f = sys.argv[1:3]
     o = main(spec, json.load(open(f)), [int(x) for x in sys.argv[3].split(",")], sys.argv[4].split(","))
-    json.dump(o, open(f"{B.LOGD}/cand_{os.path.basename(f)[:-5]}.json", "w"), indent=1)
+    # The name has the fight lengths and cases: a second run with other cases does not replace the first log
+    json.dump(o, open(f"{B.LOGD}/cand_{os.path.basename(f)[:-5]}_{sys.argv[3]}_{sys.argv[4]}.json".replace(",", "-"), "w"), indent=1)

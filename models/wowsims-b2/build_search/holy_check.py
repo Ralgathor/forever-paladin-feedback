@@ -1,13 +1,19 @@
-import bsearch as B
+"""The earlier builds HB1 and HB2 against HB3 and HB4 (the same healing), and Boundless Light with Holy Shock on random
+targets. 3,000 iterations. Run: python3 holy_check.py > logs/holy_check.out"""
+import json, os
 from concurrent.futures import ThreadPoolExecutor
-X={"live old HB1":("beta","50325115202121251-5-0503"),"live new":("beta","50320215012101251-50012-2530")}
-X={"live old HB1":("beta","50325115202121251-5-0503"),"live new":("beta","50320215012101251-50012-05230000200"),"prop old HB2":("prop","50320115202101251-50122000000000002-0503"),"prop new":("prop","50320215012101251-50122000000000002-0503")}
-jobs=[]
-for n,(m,c) in X.items():
-    b=B.decode(c,m); print(n,c,B.valid(b,m),sum(b.values()),{k:v for k,v in b.items() if v})
-    for d,t,a in [(1,60,"pace_nolv"),(1,600,"eff"),(9,60,"pace_nolv"),(9,300,"hps_nolv"),(9,600,"hps_nolv")]: jobs.append((n,b,m,d,t,a))
-b=B.decode(X["live old HB1"][1],"beta")
-for bl in (2,0):
-    for t,a in [(60,"pace_nolv_rnd"),(300,"hps_nolv_rnd"),(600,"hps_nolv_rnd")]: jobs.append((f"HS random, Boundless {bl}",dict(b,bl=bl),"beta",9,t,a))
-with ThreadPoolExecutor(4) as ex: R=list(ex.map(lambda j:B.run_holy_one(*j[1:],3000),jobs))
-for j,r in zip(jobs,R): print(f"{j[0]:26s} targets={j[3]} dur={j[4]} {j[5]} hps={r['hps']:.1f} hpm={r['hpm']}")
+import bsearch as B
+
+NEW = json.load(open(os.path.join(B.HERE, "builds.json")))["holy"]
+BUILDS = {"HB1 (live, before)": ("beta", "50325115202121251-5-0503"),
+          "HB2 (proposed, before)": ("prop", "50320115202101251-50122000000000002-0503"), **NEW}
+CASES = [(1, 60, "pace_nolv"), (1, 600, "eff"), (9, 60, "pace_nolv"), (9, 300, "hps_nolv"), (9, 600, "hps_nolv")]
+RANDOM = [(9, 60, "pace_nolv_rnd"), (9, 300, "hps_nolv_rnd"), (9, 600, "hps_nolv_rnd")]
+
+jobs = [(n, B.decode(c, m), m, *case) for n, (m, c) in BUILDS.items() for case in CASES]
+b = B.decode(NEW["HB3 (live)"][1], "beta")
+jobs += [(f"HB3, Boundless Light {bl}", dict(b, bl=bl), "beta", *case) for bl in (2, 0) for case in RANDOM]
+with ThreadPoolExecutor(4) as ex:
+    res = list(ex.map(lambda j: B.run_holy_one(*j[1:], 3000), jobs))
+for j, r in zip(jobs, res):
+    print(f"{j[0]:24s} targets={j[3]} dur={j[4]} {j[5]} hps={r['hps']:.1f} hpm={r['hpm']}")

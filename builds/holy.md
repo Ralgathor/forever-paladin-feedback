@@ -19,7 +19,7 @@ This file gives the best healing build for the live and the proposed trees, and 
 | Raid, 10 min | 401 | 5.15 | 409 (+2.0%) | 5.25 | Light's Vigil and Holy Shock only, with a wait for mana |
 
 - **The talents do not change with the fight.** All healing talents fit in 51 points, in both trees. Thus, one build is the best for one tank, for raids, and for short and long fights. Only the rotation changes.
-- **Mana is the limit in long fights.** In 5 and 10 min fights, the mana is empty before the end. Thus, healing for each mana point gives the total healing.
+- **Mana is the limit in long fights.** In 5 and 10 min fights, the mana is empty before the end. Thus, the mana sets the limit of the total healing.
 - **One tank gives 31–35% more healing than a raid (live trees).** Each heal on the tank has the Oath of Light bonus. In a raid, only the heals on the Oath target have it.
 - **Proposed against live.** Oath of Light (C-H12) gives +2–3% in raids and nothing on one tank. On one tank, all heals already go to the Oath target.
 - **These are raw values.** The sim targets take no damage, thus there is no overhealing. Do not compare these values with the healing model (Analysis, Healing).
@@ -45,7 +45,7 @@ This file gives the best healing build for the live and the proposed trees, and 
 ### The free points
 
 - **The earlier builds HB1 (38/5/8) and HB2 (31/12/8) heal the same.** Five test cases give the same healing and the same mana use. The difference is only in the free points.
-- **HB1 had 9 points with no use for a healer:** Improved Seals 5, Holy Conduit 2 and Consecrated Ground 2. HB3 puts them in Protection and Retribution talents with a use: saves, a shorter Silence and movement speed.
+- **HB1 had 9 points with no use for a healer:** Improved Seals 5, Holy Conduit 2 and Consecrated Ground 2. HB3 puts them in talents with a use: saves, cheaper dispels, a shorter Silence and movement speed.
 - **HB2 had 2 points with no use:** Holy Conduit 2. HB4 puts them in Purifying Power (cheaper dispels) and Divine Precision.
 - **The free points are your choice.** The sim does not measure saves, dispels or movement.
 
@@ -70,9 +70,9 @@ The change of healing without the talent, live trees (HB3). Each case uses the b
 | Boundless Light 2/2 (Holy Shock on the Oath target) | 0% | 0% | 0% | 0% | 0% | 0% |
 
 - **One tank.** Oath of Light gives the most, then the mana talents. Infusion of Light has value only in a short fight.
-- **Raids.** Holy Shock gives the most. Benediction makes it cheaper.
-- **Boundless Light depends on the target.** With Holy Shock on random raid targets, it gives +4% in 1 min, +10% in 5 min and +11% in 10 min. In a real raid, the Oath target does not always need the heal. Thus, keep it.
-- **Light's Vigil is one of two equal plans in raids.** Light's Vigil with Holy Shock, and Holy Shock with Holy Light, give almost the same healing in long fights (1.4% or less). Light's Vigil gives 7–9% more healing for each mana point. The healing model gives it more value: its 20% lower cost of 15 December gives about 10 points in raids (Analysis, Healing, part 12). The model counts overhealing, and Holy Light has more of it.
+- **Raids.** In long fights, Holy Shock gives the most. Benediction makes it cheaper. In 1 min, the mana talents and Healing Light give more.
+- **Boundless Light depends on the target.** With Holy Shock on random raid targets, it gives +4.5% in 1 min, +9.6% in 5 min and +11.0% in 10 min. In a real raid, the Oath target does not always need the heal. Thus, keep it.
+- **Light's Vigil is one of two equal plans in raids.** Light's Vigil with Holy Shock, and Holy Shock with Holy Light, give almost the same healing in long fights (1.4% or less). Light's Vigil gives 6–10% more healing for each mana point. The healing model gives it more value: its 20% lower cost of 15 December gives about 10 points in raids (Analysis, Healing, part 12). The model counts overhealing, and Holy Light has more of it.
 
 ## 3. Stat weights
 
@@ -89,7 +89,7 @@ The change of healing without the talent, live trees (HB3). Each case uses the b
 
 - **MP5 has the most value in all cases.** Its value increases with the fight length.
 - **Intellect** gives mana and critical chance. In a short fight, the critical chance has more value.
-- **Spirit** has little value: Reverence keeps only 30% of the Spirit regeneration during casts. 
+- **Spirit** has little value: Reverence keeps only 30% of the Spirit regeneration during casts.
 - **Crit rating** gives larger heals (175%) and Illumination mana.
 
 ## 4. Method and limits

@@ -23,16 +23,16 @@ For EP lists to import in Sixty Upgrades (live talents, game build 1.60.1.71309 
 | --- | --- | --- | --- | --- |
 | Holy | Healing each sec, raid, 5 min | 469 | 460 | +2.0% |
 | Holy | Healing each sec, one tank, 5 min | 602 | 602 | 0% |
-| Protection | Threat each sec | 1,712 | 1,680 | +1.9% |
-| Protection | Damage taken each sec | 237 | 253 | −6% |
-| Protection | TMI (lower is better) | 17.5 | 20.1 | −13% |
-| Protection | Crushing blows | 0.9% | 7.2% | −6.3 points |
+| Protection | Threat each sec, one boss | 1,712 | 1,680 | +1.9% |
+| Protection | Damage taken each sec, one boss | 237 | 253 | −6% |
+| Protection | TMI, one boss (lower is better) | 17.5 | 20.1 | −13% |
+| Protection | Crushing blows, one boss | 0.9% | 7.2% | −6.3 points |
 | Retribution | DPS, raid | 930 | 930 | 0% |
 | Retribution | DPS, fresh 60 | 314 | 314 | 0% |
 | Shockadin (older values) | DPS, raid | 854 | 854 | 0% |
 
 - **Holy.** One set of healing talents is the best in all cases: one tank or a raid, 1 to 10 min. The rotation changes, not the talents. The values are raw healing, with no overhealing. Oath of Light (C-H12) gives the raid gain.
-- **Protection.** BS2 and PS2 are the builds for most fights. Redoubt (C-P1) removes almost all crushing blows. The threat builds give +2–3% threat in a 3 min fight, for 2–4% more damage taken.
+- **Protection.** BS2 and PS2 are the builds for most fights. On one boss, Redoubt (C-P1) removes almost all crushing blows. On 3 and 5 enemies, PS2 and BS2 are almost equal. The threat builds give +2–3% threat in a 3 min fight, for 2–4% more damage taken.
 - **Retribution.** RB4 has 0.2% more damage than RB1 on one boss with full raid buffs, and 0.6–0.7% more on groups. At fresh 60 with no buffs, RB4 has 8% less damage than RB1. There, Reverence is necessary for mana.
 - **Shockadin.** These values are from commit a0c26b1758. On that commit, RB1 has 942 DPS, thus SB1 is 91% of RB1 in a raid ([shockadin.md](shockadin.md)).
 

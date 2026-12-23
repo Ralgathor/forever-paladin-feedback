@@ -3,7 +3,7 @@
 Run: python3 bsearch.py <spec> <objective> <tree: beta|prop> <start code> [more start codes]
   ret:  st (one boss), aoe3 (3 enemies, Consecration before Holy Strike), aoe5
   prot: threat, bal, surv (one boss); threat3 (3 enemies)
-  holy: tank_sus, raid_sus (mean of 5 and 10 min fights, best of 4 rotations), tank_burst, raid_burst (1 min)
+  holy: tank_sus, raid_sus (mean of 5 and 10 min fights, best of 4 rotations), tank_burst, raid_burst (1 min, best of 3). evaluate.py then uses 10 rotations
 A hill climb (1-point moves into talents with value, then one 2-point round), as models/wowsims-b2/search.py.
 """
 import json, os, subprocess, sys, statistics

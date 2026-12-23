@@ -1,6 +1,6 @@
 # Level-up: talent order from level 10 to 60
 
-This file gives a fast talent order to level a Paladin in the live trees, with 1 point for each level. The order ends at the raid build RB1 (Analysis, Builds). The proposed trees have the same Retribution talents, thus the order is also valid for them.
+This file gives a fast talent order to level a Paladin in the live trees, with 1 point for each level. The order ends at RB1, the build for fresh level 60 (Analysis, Builds). The proposed trees have the same Retribution talents, thus the order is also valid for them.
 
 **Older values.** This file did not change on 23 December 2026. It ends at RB1, the best build for a fresh level 60. With full raid buffs, RB4 has 0.2% more damage ([retribution.md](retribution.md)).
 

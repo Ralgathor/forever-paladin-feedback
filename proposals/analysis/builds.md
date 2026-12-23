@@ -42,6 +42,7 @@ The builds use the proposed trees of calculator version 6 (the live version, wit
 
 - **Values** come from wowsims with Redoubt (C-P1), Toughness removal (C-P13) and Sanctified Judgement (C-R3): one boss, 3 min, the pre-raid threat set of 14 December and the full threat consumables (Threat, part 6).
 - **PS2 against the live BS2.** PS2 has 1.9% more threat, 6% less damage taken and a 13% better TMI. Crushing blows go from 7.2% to 0.9%.
+- **Groups.** On 3 and 5 enemies, the gain is small. PS2 and BS2 have the same threat to 0.3%, and the damage taken changes by −1.2% and +0.9%. Crushing blows go from 7.0% to 5.0% on 3 enemies, and from 8.6% to 7.7% on 5 enemies.
 - **Threat builds.** In 3 min, PI1 has +2.5% threat against PS2 for 1.8% more damage taken. In 8 min, it has +1.0%. In the live trees, BS1 has +1.9% in 3 min, but 0.4% less threat than BS2 in 8 min. Its mana is low.
 - **Survival build (live).** BS3 has 1.9% less damage taken than BS2 for 2.3% less threat. The survival set has more effect: 28% less damage taken for 11% less threat.
 - **Survival set.** With this set, the live tank has few crushing blows (1.7%). PS2 then takes 1.4% more damage than BS2, because Toughness is removed.
