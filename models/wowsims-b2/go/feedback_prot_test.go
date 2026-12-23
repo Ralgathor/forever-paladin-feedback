@@ -64,7 +64,7 @@ func TestFeedbackRun(t *testing.T) {
 	raid := core.SinglePlayerRaidProto(player, core.FullPartyBuffs, core.FullRaidBuffs, core.FullDebuffs)
 	raid.Tanks = append(raid.Tanks, &proto.UnitReference{Type: proto.UnitReference_Player, Index: 0})
 	feedbackPrintStats(raid)
-	rsr := &proto.RaidSimRequest{Raid: raid, Encounter: enc, SimOptions: &proto.SimOptions{Iterations: feedbackIter(), RandomSeed: 101}}
+	rsr := &proto.RaidSimRequest{Raid: raid, Encounter: enc, SimOptions: &proto.SimOptions{Iterations: feedbackIter(), RandomSeed: feedbackSeed()}}
 	if os.Getenv("FEEDBACK_BURST") != "" {
 		enc.DurationVariation = 0 // the burst windows need the same fight length
 		core.BurstStart()
@@ -313,4 +313,12 @@ var feedbackFullConsumes = &proto.ConsumesSpec{
 	ElixirIds: []int32{13454, 13452, 250329, 21546, 9088},
 	// Goblin Sapper Charge, Rumsey Rum, Juju Power, Juju Might, R.O.I.D.S. and Dragonbreath Chili
 	ExtraIds: []int32{10646, 17048, 12451, 12460, 8410, 12217},
+}
+
+// FEEDBACK_SEED: the random seed (default 101). Other seeds measure the noise.
+func feedbackSeed() int64 {
+	if n, err := strconv.ParseInt(os.Getenv("FEEDBACK_SEED"), 10, 64); err == nil {
+		return n
+	}
+	return 101
 }

@@ -25,7 +25,7 @@ echo "wowsims $C9 ($(git log -1 --format=%cs))"
 
 # Patches. talents.patch and notes-2-november.patch are for commits before 9a8624af9, judgement-ranged.patch
 # for commits before 6084403a9. threat-options.patch does not apply since 8c7b5a5f5 (its options are then not active).
-PATCHES="${PATCHES:-patches/talents-9a8624af9.patch patches/burst-threat.patch patches/threat-options.patch matched_gear/dump.patch}"
+PATCHES="${PATCHES:-patches/talents-9a8624af9.patch patches/burst-threat.patch patches/threat-options.patch patches/cr3.patch matched_gear/dump.patch}"
 for p in $PATCHES; do
   if patch -p1 --fuzz=3 --dry-run -s < "$D/$p" > /dev/null 2>&1; then
     patch -p1 --fuzz=3 -s < "$D/$p"; echo "patch $p: applied"
@@ -40,12 +40,14 @@ python3 -m grpc_tools.protoc -I=./proto -I="$GRPC_PROTO" \
 cp "$D/go/proposals_sim.go" sim/paladin/
 cp "$D/go/feedback_run_test.go" "$D/go/feedback_levelup_test.go" sim/paladin/retribution/
 cp "$D/go/feedback_prot_test.go" sim/paladin/protection/feedback_run_test.go
+[ -d sim/paladin/holy ] && cp "$D/go/feedback_holy_test.go" sim/paladin/holy/   # the Holy sim is new in December 2026
 cp "$D/go/feedback_warrior_test.go" sim/warrior/protection/feedback_run_test.go
 cp "$D/go/feedback_bear_test.go" sim/druid/feralbear/
 cp "$D/go/feedback_warrior_dps_test.go" sim/warrior/dps/feedback_dps_test.go
 # APL files of the burst and Seal runs (the round of 28 November missed them once)
 cp "$D/apl/furyopen.apl.json" "$D/apl/furyopen1.apl.json" "$D/apl/sor.apl.siml" "$D/apl/soc.apl.siml" ui/specs/paladin/protection/apls/
 cp "$D/apl/charge.apl.json" ui/specs/warrior/protection/apls/
+cp "$D/apl/fb_aoe.apl.siml" ui/specs/paladin/retribution/apls/   # groups of enemies (../build_search)
 # Retribution Seal plan APLs (seal_plans_apl.py writes them into the clone)
 python3 "$D/seal_plans_apl.py" "$W" > /dev/null
 # cmd tools
@@ -58,6 +60,7 @@ B="$WORK/bin"
 build_test() { (cd "$1" && go test -tags with_db -c -o "$B/$2" .) && echo "built $2"; }
 build_test sim/paladin/retribution rettest
 build_test sim/paladin/protection prottest
+[ -d sim/paladin/holy ] && build_test sim/paladin/holy holytest
 build_test sim/warrior/protection wartest
 build_test sim/druid/feralbear beartest
 build_test sim/warrior/dps wardps

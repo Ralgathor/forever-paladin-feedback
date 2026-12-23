@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 models/wowsims-b2/round/delta_*.txt
+models/wowsims-b2/build_search/apl/

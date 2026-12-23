@@ -1,0 +1,26 @@
+HB1 (live, before)       targets=1 dur=60 pace_nolv hps=1138.7 hpm=5.776
+HB1 (live, before)       targets=1 dur=600 eff hps=539.7 hpm=7.31
+HB1 (live, before)       targets=9 dur=60 pace_nolv hps=867.8 hpm=4.402
+HB1 (live, before)       targets=9 dur=300 hps_nolv hps=460.0 hpm=4.658
+HB1 (live, before)       targets=9 dur=600 hps_nolv hps=398.4 hpm=4.779
+HB2 (proposed, before)   targets=1 dur=60 pace_nolv hps=1138.7 hpm=5.776
+HB2 (proposed, before)   targets=1 dur=600 eff hps=539.7 hpm=7.31
+HB2 (proposed, before)   targets=9 dur=60 pace_nolv hps=894.1 hpm=4.536
+HB2 (proposed, before)   targets=9 dur=300 hps_nolv hps=465.8 hpm=4.718
+HB2 (proposed, before)   targets=9 dur=600 hps_nolv hps=402.8 hpm=4.832
+HB3 (live)               targets=1 dur=60 pace_nolv hps=1138.7 hpm=5.776
+HB3 (live)               targets=1 dur=600 eff hps=539.7 hpm=7.31
+HB3 (live)               targets=9 dur=60 pace_nolv hps=867.8 hpm=4.402
+HB3 (live)               targets=9 dur=300 hps_nolv hps=460.0 hpm=4.658
+HB3 (live)               targets=9 dur=600 hps_nolv hps=398.4 hpm=4.779
+HB4 (proposed)           targets=1 dur=60 pace_nolv hps=1138.7 hpm=5.776
+HB4 (proposed)           targets=1 dur=600 eff hps=539.7 hpm=7.31
+HB4 (proposed)           targets=9 dur=60 pace_nolv hps=894.1 hpm=4.536
+HB4 (proposed)           targets=9 dur=300 hps_nolv hps=465.8 hpm=4.718
+HB4 (proposed)           targets=9 dur=600 hps_nolv hps=402.8 hpm=4.832
+HB3, Boundless Light 2   targets=9 dur=60 pace_nolv_rnd hps=852.5 hpm=4.207
+HB3, Boundless Light 2   targets=9 dur=300 hps_nolv_rnd hps=435.0 hpm=4.175
+HB3, Boundless Light 2   targets=9 dur=600 hps_nolv_rnd hps=373.1 hpm=4.208
+HB3, Boundless Light 0   targets=9 dur=60 pace_nolv_rnd hps=815.7 hpm=4.138
+HB3, Boundless Light 0   targets=9 dur=300 hps_nolv_rnd hps=397.0 hpm=4.021
+HB3, Boundless Light 0   targets=9 dur=600 hps_nolv_rnd hps=336.1 hpm=4.031

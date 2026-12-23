@@ -264,21 +264,24 @@
   "header": "Build | Points and code | Healing each sec (raid / one tank, 5 min)",
   "n": 1,
   "section": "1. Holy",
-  "source": "model"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "proposals/analysis/builds.md",
   "header": "Build | Points and code | Threat each sec",
   "n": 1,
   "section": "2. Protection",
-  "source": "model"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "proposals/analysis/builds.md",
-  "header": "Build | Points and code | Raid DPS (with the withdrawn C1)",
+  "header": "Build | Points and code | Raid DPS",
   "n": 1,
   "section": "3. Retribution",
-  "source": "model"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "proposals/analysis/builds.md",
@@ -883,22 +886,32 @@
   "header": "Spec | Measure | Proposed",
   "n": 1,
   "section": "Main results",
-  "source": "finals",
-  "commit": "a0c26b175"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/holy.md",
   "header": "Trees | Build | Points",
   "n": 1,
   "section": "Summary",
-  "source": "model"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/holy.md",
-  "header": "Talent | Raid | One tank",
+  "header": "Case | Live: healing each sec | Live: healing for each mana",
+  "n": 1,
+  "section": "Summary",
+  "source": "build_search",
+  "commit": "fd919354c"
+ },
+ {
+  "file": "builds/holy.md",
+  "header": "Talent | One tank, 1 min | One tank, 5 min",
   "n": 1,
   "section": "2. Value of each talent",
-  "source": "model"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/holy.md",
@@ -936,16 +949,24 @@
   "header": "Trees | Build | Points",
   "n": 1,
   "section": "Summary",
-  "source": "finals_full",
-  "commit": "a0c26b175"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/protection.md",
-  "header": "Trees | Build | Threat each sec",
+  "header": "Build | 8 min: threat each sec | 8 min: damage taken each sec",
   "n": 1,
   "section": "Summary",
-  "source": "finals_surv_full",
-  "commit": "a0c26b175"
+  "source": "build_search",
+  "commit": "fd919354c"
+ },
+ {
+  "file": "builds/protection.md",
+  "header": "Talent | Threat",
+  "n": 1,
+  "section": "Value of each talent",
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/protection.md",
@@ -957,19 +978,19 @@
  },
  {
   "file": "builds/retribution.md",
-  "header": "Trees | Case | Build",
+  "header": "Case | Best build | Points",
   "n": 1,
   "section": "Summary",
-  "source": "finals",
-  "commit": "a0c26b175"
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/retribution.md",
-  "header": "Build | Trees | Code",
+  "header": "Test | Result",
   "n": 1,
-  "section": "Search builds",
-  "source": "finals",
-  "commit": "a0c26b175"
+  "section": "Other tests",
+  "source": "build_search",
+  "commit": "fd919354c"
  },
  {
   "file": "builds/retribution.md",
