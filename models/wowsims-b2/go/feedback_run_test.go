@@ -62,10 +62,18 @@ func TestFeedbackRun(t *testing.T) {
 	}
 	enc := core.MakeSingleTargetEncounter(5)
 	enc.Duration = dur
+	if v := os.Getenv("FEEDBACK_TARGETS"); v != "" { // more enemies of the same boss (multi-target runs)
+		n, _ := strconv.Atoi(v)
+		t0 := enc.Targets[0]
+		enc.Targets = nil
+		for i := 0; i < n; i++ {
+			enc.Targets = append(enc.Targets, googleproto.Clone(t0).(*proto.Target))
+		}
+	}
 	rsr := &proto.RaidSimRequest{
 		Raid:       core.SinglePlayerRaidProto(player, party, raid, debuffs),
 		Encounter:  enc,
-		SimOptions: &proto.SimOptions{Iterations: feedbackIter(), RandomSeed: 101},
+		SimOptions: &proto.SimOptions{Iterations: feedbackIter(), RandomSeed: feedbackSeed()},
 	}
 	if d := os.Getenv("FEEDBACK_DUMP"); d != "" { // the request as JSON, for the wowsims links of sets/ (models/wowsims-b2/sets)
 		b, _ := protojson.Marshal(rsr)
@@ -163,4 +171,12 @@ func feedbackItemIds(eq *proto.EquipmentSpec) *proto.EquipmentSpec {
 		out.Items = append(out.Items, it)
 	}
 	return out
+}
+
+// FEEDBACK_SEED: the random seed (default 101). Other seeds measure the noise.
+func feedbackSeed() int64 {
+	if n, err := strconv.ParseInt(os.Getenv("FEEDBACK_SEED"), 10, 64); err == nil {
+		return n
+	}
+	return 101
 }

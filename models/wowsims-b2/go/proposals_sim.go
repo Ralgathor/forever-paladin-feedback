@@ -96,6 +96,38 @@ func (paladin *Paladin) applySimProposals() {
 		}))
 	}
 
+
+	// C-H12 Oath of Light (CH12): your critical heals on other targets also heal your Oath target for 100% of your
+	// Intellect. All Paladin heals count (Holy Light, Flash of Light, Holy Shock, the Light's Vigil party heal).
+	if proposeFlag("CH12") && paladin.Talents.OathOfLight && paladin.oathOfLight != nil {
+		oathHeal := paladin.RegisterSpell(core.SpellConfig{
+			ActionID:         core.ActionID{SpellID: 1328548, Tag: 12},
+			SpellSchool:      core.SpellSchoolHoly,
+			ProcMask:         core.ProcMaskSpellHealing,
+			Flags:            core.SpellFlagHelpful | core.SpellFlagNoOnCastComplete | core.SpellFlagPassiveSpell,
+			DamageMultiplier: 1,
+			ThreatMultiplier: 1,
+			ApplyEffects: func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
+				spell.CalcAndDealHealing(sim, target, paladin.GetStat(stats.Intellect), spell.OutcomeHealing)
+			},
+		})
+		paladin.MakeProcTriggerAura(core.ProcTrigger{
+			Name:               "C-H12 Oath of Light" + paladin.Label,
+			Callback:           core.CallbackOnHealDealt,
+			ClassSpellMask:     SpellMaskHealingSpells | SpellMaskLightsVigilHeal,
+			Outcome:            core.OutcomeCrit,
+			TriggerImmediately: true,
+			Handler: func(sim *core.Simulation, _ *core.Spell, result *core.SpellResult) {
+				for _, a := range paladin.oathOfLight.auras {
+					if a != nil && a.IsActive() && a.Unit != result.Target {
+						oathHeal.Cast(sim, a.Unit)
+						return
+					}
+				}
+			},
+		})
+	}
+
 	// C1: Holy Strike triggers your active Seal the same as a melee attack (Command, Righteousness, Fury).
 	// It stores and consumes no Unsealed Wrath copy.
 	if proposeFlag("C1") {
@@ -259,4 +291,12 @@ func (paladin *Paladin) judgementProcMask() core.ProcMask {
 		return core.ProcMaskMeleeMHSpecial
 	}
 	return core.ProcMaskRangedSpecial
+}
+
+// C-R3 Sanctified Judgement (CR3): 100% chance at all ranks.
+func sanctifiedChance(live float64) float64 {
+	if proposeFlag("CR3") {
+		return 1
+	}
+	return live
 }

@@ -2,6 +2,8 @@
 
 This file gives a fast talent order to level a Paladin in the live trees, with 1 point for each level. The order ends at the raid build RB1 (Analysis, Builds). The proposed trees have the same Retribution talents, thus the order is also valid for them.
 
+**Older values.** This file did not change on 23 December 2026. It ends at RB1, the best build for a fresh level 60. With full raid buffs, RB4 has 0.2% more damage ([retribution.md](retribution.md)).
+
 ## Summary
 
 Go deep in Retribution first. Take Seal of Command at level 20, Pursuit of Justice at levels 21–22 and Unsealed Wrath at level 40. Then take the Holy talents (Divine Strength, Improved Seals, Holy Conduit) and Divine Intellect. The level 60 build is RB1, 14/6/31: [`b2050250002-501-05233011201301351`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2050250002-501-05233011201301351).

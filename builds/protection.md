@@ -1,94 +1,90 @@
-# Protection: best tank build and stat weights
+# Protection: best tank builds and stat weights
 
-This file gives the best tank builds for the live trees and for the proposed trees of calculator version 6. It also gives the stat weights. All values come from wowsims Forever (see [README](README.md)).
+This file gives the best tank builds for the live trees and for the proposed trees of calculator version 6. The values come from wowsims Forever (commit fd919354c of 21 December 2026, see [README](README.md)). The stat weights are older (part 3).
 
 ## Summary
 
-| Trees | Build | Points | Code | Threat each sec | With Righteous Fury (C25) | Damage taken each sec | TMI |
+One boss, 3 min, with the pre-raid threat set:
+
+| Trees | Build | Points | Use | Code | Threat each sec | Damage taken each sec | TMI | Crushing blows |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Live | **BS2** | 0/35/16 | Most fights | [`b2-05302102313501531-52233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-05302102313501531-52233000001) | 1,680 | 253 | 20.1 | 7.2% |
+| Live | BS1 | 10/31/10 | More threat | [`b205005-05302102213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b205005-05302102213201531-5023) | 1,711 | 263 | 21.2 | 8.2% |
+| Live | BS3 | 0/37/14 | More survival | [`b2-05302102513501531-51233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-05302102513501531-51233) | 1,642 | 248 | 19.6 | 7.2% |
+| Proposed | **PS2** | 1/34/16 | Most fights | [`v6p01-05302102135015312-52233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p01-05302102135015312-52233000001) | 1,712 | 237 | 17.5 | 0.9% |
+| Proposed | PI1 | 10/31/10 | More threat | [`v6p05005-3530110213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p05005-3530110213201531-5023) | 1,756 | 241 | 17.6 | 1.0% |
+
+The same builds in other cases:
+
+| Build | 8 min: threat each sec | 8 min: damage taken each sec | 3 enemies: threat each sec | 5 enemies: threat each sec | Survival set: threat each sec | Survival set: damage taken each sec | Survival set: TMI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Proposed | PT1 | 0/34/17 | [`v6p-3530110213501531-54233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-3530110213501531-54233) | 1,481 | 2,110 | 255 | 31.4 |
-| Proposed | PS1 | 0/34/17 | [`v6p-3530110213501531-53233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-3530110213501531-53233000001) | 1,514 | 2,156 | 255 | 31.4 |
-| Proposed | PI1 | 10/31/10 | [`v6p05005-3530110213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p05005-3530110213201531-5023) | 1,565 | 2,230 | 259 | 31.7 |
-| Live | BS2 | 0/35/16 | [`b2-05302102313501531-52233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-05302102313501531-52233000001) | 1,468 | — | 276 | 36.8 |
-| Live | BT1 | 12/32/7 | [`b2050050002-05302102213301531-502`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2050050002-05302102213301531-502) | 1,453 | — | 282 | 37.5 |
-| Live | BS1 | 10/31/10 | [`b205005-05302102213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b205005-05302102213201531-5023) | 1,512 | — | 285 | 37.9 |
+| **BS2** | 1,676 | 256 | 2,544 | 3,054 | 1,502 | 181 | 13.4 |
+| BS1 | 1,668 | 266 | 2,595 | 3,113 | 1,528 | 189 | 14.3 |
+| BS3 | 1,637 | 251 | 2,506 | 3,016 | 1,469 | 178 | 13.1 |
+| **PS2** | 1,711 | 241 | 2,552 | 3,055 | 1,508 | 183 | 13.6 |
+| PI1 | 1,727 | 247 | 2,601 | 3,115 | 1,543 | 186 | 13.7 |
 
-- **Righteous Fury (C25)** is a baseline spell change, not a talent. It multiplies all threat by 1.42 in wowsims (1.9 ÷ 1.33 on the threat multiplier). In the C25 run of Analysis, Threat, part 6, on commit a0c26b1758, it is 2,070 ÷ 1,453. Thus, the build order and the stat order do not change. The C25 column uses this multiplier.
-- **Proposed: PS1 is PT1 with Sacred Arbiter.** One Benediction point goes to Sacred Arbiter: +2.2% threat, the same damage taken and the same TMI. PT1 is the tank of Analysis, Builds.
-- **Proposed: PI1 is the threat choice.** Divine Strength and Improved Seals give +3.4% threat against PS1, but 1.6% more damage taken and a 0.8% worse TMI.
-- **Live: BS2 is the tank build.** It takes Sacred Arbiter and Sanctified Judgement 3. Against the wowsims default build BT1, it has +1.0% threat, 2.3% less damage taken and a 1.9% better TMI.
-- **Live: BS1 is the threat choice.** It has only +3.0% threat against BS2, but 3.4% more damage taken and a 3.1% worse TMI.
-- **Proposed against live.** PT1 has +0.9% threat against BS2, 8% less damage taken and a 15% better TMI. PS1 has +3.1% threat. With Righteous Fury (C25), PT1 has +44% threat against BS2. Redoubt (C-P1) removes almost all crushing blows: 1.0% against 10.2%.
-
-  Since commit 8c7b5a5f5 (13 November), each melee attack against the Paladin rolls the live Redoubt, avoided attacks included. Thus, with the same set, the live BT1 takes 2.4% less damage than on 12 November. The item pool set of 13 November (Draconian Deflector, The Lion Horn of Stormwind) takes 4% less damage again. Thus, the gap is smaller. Commit 6084403a9 (15 November) gives all builds about +1% threat, and the damage taken does not change. The open search set of 16 November gives all builds 1–3% more threat and 5% less damage taken. The full threat consumables of 17 November give all builds 18–19% more threat and 1–2% less damage taken (Flask of Supreme Power, Elixir of Holy Power and other spell power items). Commit ad6b13af8 (18 November) and its new item pool sets give all builds about 1% less threat, 2% less damage taken and a 5–6% better TMI. The enchants of 18 November evening give all builds 5–6% more threat, about 4% less damage taken and an 11–12% better TMI (Analysis, Threat, part 6). Before, the Paladin sets had no enchants. On 19 November, Crusader replaces Revelation on the weapon (no Protection ability procs Revelation in the game). All builds then have 1.5–2.2% less threat, and the damage taken and the TMI change by 1% or less. The runs with Revelation are in `models/wowsims-b2/logs/finals_full_revelation.log` and `finals_surv_full_revelation.log`.
-
-  Commit dc09e002f0 (27 November) and the new searches of 28 November give all builds 2–3% more threat and 2–3% more damage taken. The TMI is up to 1.5% better. The threat set now has 4 pieces of Justice Battleplate, and the consumables take one elixir for each group. The runs on commit ad6b13af8 are in `models/wowsims-b2/logs/finals_full_ad6b13af8.log` and `finals_surv_full_ad6b13af8.log`.
-
-  Commit a0c26b1758 (29 November) and the new threat set (Bracers of Valor, Blackhand's Breadth) give all builds 1–1.5% less threat, about 1% less damage taken and a 1% better TMI. The runs on commit dc09e002f0 are in `models/wowsims-b2/logs/finals_full_dc09e002f.log` and `finals_surv_full_dc09e002f.log`.
-- **Stat weights.** For threat, Expertise rating is the best stat for each point, then Hit rating, spell damage and Crit rating. Crit rating gives about 1.8–1.9 times the threat of Strength. For survival, Stamina, Defense rating and Block value (proposed trees) are the best (part 3).
-
-**Survival set.** The table above uses the item pool threat set of 29 November, with 4 pieces of Justice Battleplate, the enchants of 28 November and Crusader on the weapon. The same builds with the item pool survival set of 28 November, with 4 pieces of Justice Battleplate and 2 pieces of Deathbone Guardian ([wowsims link](https://ralgathor.github.io/forever-paladin-feedback/sets/tank-surv-protection-paladin.html), Analysis, Threat, part 6):
-
-| Trees | Build | Threat each sec | With Righteous Fury (C25) | Damage taken each sec | TMI |
-| --- | --- | --- | --- | --- | --- |
-| Proposed | PT1 | 1,280 | 1,824 | 192 | 25.1 |
-| Proposed | PS1 | 1,307 | 1,862 | 192 | 25.1 |
-| Proposed | PI1 | 1,350 | 1,923 | 197 | 25.5 |
-| Live | BS2 | 1,293 | — | 197 | 26.8 |
-| Live | BT1 | 1,277 | — | 204 | 27.9 |
-| Live | BS1 | 1,330 | — | 207 | 28.4 |
-
-- **The build order of the proposed trees does not change.** All builds have 12–14% less threat, 24–29% less damage taken and a 20–27% better TMI than with the threat set. The survival set has Greater Stoneshield Potion (+2,000 armor). In the live trees, BS1 has 2.9% more threat than BS2 with this set too. Against the survival set of 19 November on commit ad6b13af8, all builds have 3–4% more threat and 3–4% less damage taken, but a 5–7% worse TMI. Before 19 November, without Deathbone Guardian, all builds had 3–5% more threat and took 3–8% more damage.
-- **PI1 against PS1:** +3.3% threat, 2.4% more damage taken and a 1.5% worse TMI.
-- **PT1 against BS2:** −1.0% threat, 3% less damage taken and a 6% better TMI.
-- **Stat weights** with the survival set, on commit a0c26b1758 (`models/wowsims-b2/logs/finals_surv_full.log`). For threat, Hit rating and Expertise rating are the best stats (PT1: +1.81 and +1.76 for each point). For survival, Stamina, Defense rating and Block value stay the best.
+- **BS2 and PS2 are the builds for most fights.** They have the best balance of threat and survival, in short and long fights.
+- **More threat: BS1 and PI1.** Use them when the damage dealers must wait for threat, in short fights and on groups. In a 3 min fight, BS1 has +1.9% threat for 4.0% more damage taken. PI1 has +2.5% threat for 1.8% more damage taken.
+- **BS1 has no gain in long fights.** It has no Benediction and no Sanctified Judgement, thus its mana is low. In 8 min, it has 0.4% less threat than BS2. PI1 has Divine Intellect 3, and keeps +1.0%.
+- **More survival: BS3.** Use it against a boss with large melee hits. It has 1.9% less damage taken for 2.3% less threat. The gear has more effect: the survival set gives 28% less damage taken for 11% less threat.
+- **Proposed against live.** PS2 has 1.9% more threat than BS2, 6% less damage taken and a 13% better TMI. Redoubt (C-P1) removes almost all crushing blows. With the survival set, BS2 has few crushing blows (1.7%). There, PS2 takes 1.4% more damage than BS2, because Toughness is removed.
+- **Stat weights.** For threat, Expertise rating is the best stat for each point, then Hit rating, spell damage and Crit rating. For survival, Stamina, Defense rating and Block value (proposed trees) are the best (part 3).
 
 ## 1. Method
 
-- **Sim.** wowsims Forever, master of 29 November 2026 (commit a0c26b1758, Holy Shield rank 4). It has the patches of `models/wowsims-b2/patches`. wowsims itself now has the ranged judgements of the hotfixes of 11 November. The proposed trees use the flags of all kept proposals: Redoubt (C-P1) and Toughness removal (C-P13). The talent search ran on master of 1 November (commit 895cd67f9), with the Holy Strike Seal trigger (C1), withdrawn on 2 November 2026. The builds and stat weights then ran again on commit a0c26b1758 without it. They use the item pool sets of 29 November, and the enchants and the full threat consumables of 28 November (Analysis, Threat, part 6). The runs without the enchants are in `models/wowsims-b2/logs/finals_full_no_enchants.log` and `finals_surv_full_no_enchants.log`. The runs on commit 6084403a9 are in `models/wowsims-b2/logs/finals_full_6084403a9.log` and `finals_surv_full_6084403a9.log`, the runs on commit ad6b13af8 in `finals_full_ad6b13af8.log` and `finals_surv_full_ad6b13af8.log`, and the runs on commit dc09e002f0 in `finals_full_dc09e002f.log` and `finals_surv_full_dc09e002f.log`.
-- **Fight.** 3 min, one level 63 boss that attacks the Paladin from the front. Full buffs. Full threat consumables of 28 November, for example Flask of Supreme Power, Lobster Stew and Elixir of Holy Power, with one elixir for each group (Analysis, Threat, part 6). The runs with the consumables of 16 November are in `models/wowsims-b2/logs/finals.log` (threat set, commit a0c26b1758) and `finals_surv.log` (survival set, earlier commit). 3,000 iterations, the same random seed for all runs.
-- **Gear and rotation.** The item pool Protection set of 29 November, Analysis, Threat, part 6 ([wowsims link](https://ralgathor.github.io/forever-paladin-feedback/sets/tank-pool-protection-paladin.html)): no raid, PvP or high reputation items. The enchants obey the same rules. The default rotation of wowsims Forever. The talent search ran with the wowsims default set. This set has raid, PvP and reputation items. With the default set, PT1 had 1,056 threat each sec, 295 damage taken each sec and a TMI of 45.3, and BS2 had 1,006, 331 and 56.3. The build order does not change.
+- **Sim.** wowsims Forever, master of 21 December 2026 (commit fd919354c). The proposed trees use flags for Redoubt (C-P1), Toughness removal (C-P13) and Sanctified Judgement (C-R3).
+- **Fight.** 3 min, one level 63 boss that attacks the Paladin from the front, full buffs, 3,000 iterations. The 8 min fights use 4 random seeds with 700 iterations each. With 3 or 5 enemies, each enemy hits for 1/3 of the boss.
+- **Gear.** The pre-raid sets of 14 December: [threat set](https://ralgathor.github.io/forever-paladin-feedback/sets/tank-pool-protection-paladin.html) and [survival set](https://ralgathor.github.io/forever-paladin-feedback/sets/tank-surv-protection-paladin.html), with the full threat consumables (Analysis, Threat, part 6). The survival set has Greater Stoneshield Potion.
 - **TMI.** The damage intake value of wowsims with a 6 sec window: less is better.
-- **Talent search.** A hill climb (`models/wowsims-b2/search.py`) with moves of 1 point into a talent with tank value, at 1,000 iterations. The score is 40% threat, 20% damage, 20% damage taken and 20% TMI, each against the start build. The best builds then run at 3,000 iterations. The logs are `search_prot*.log`.
-- **Starts.** BT1 and BS2 for the live trees. PT1 for the proposed trees.
-- **Limit of the search.** A move of 1 or 2 points cannot reach a talent in a far row. Sacred Arbiter is in Retribution row 4 and needs 15 Retribution points first. Thus, BS2 is a hand-made start: the search from BS2 found no better move. Improved Seals needs 5 Holy points first, thus the search does not find a Holy dip. PI1 is a hand-made check (part 2).
+- **Talent search.** A hill climb (`models/wowsims-b2/build_search/bsearch.py`), then tests of selected builds (`cand.py`). A climb moves 1 or 2 points. Improved Seals needs 10 points, thus the climb does not find it. BS1 and PI1 are selected by hand.
+- **Filler check.** `ablate.py` removes each talent from a build and measures the change with 4 random seeds.
 
 ## 2. Builds
 
-### Proposed: PT1, PS1 and PI1
+### Live: BS2, BS1 and BS3
 
-[`v6p-3530110213501531-54233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-3530110213501531-54233) (0/34/17).
+- **BS2** ([`b2-05302102313501531-52233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-05302102313501531-52233000001), 0/35/16).
+  - Protection: Redoubt 5, Precision 3, Sacred Duty 2, Templar's Bulwark, Shield Specialization 2, Toughness 3, Swift Judgement, Improved Righteous Fury 3, Anticipation 5, Holy Shield, Reckoning 5, Iron Creed 3, Shieldsworn.
+  - Retribution: Deflection 5, Benediction 2, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Sacred Arbiter.
+- **BS1** ([`b205005-05302102213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b205005-05302102213201531-5023), 10/31/10). Divine Strength 5 and Improved Seals 5. The points come from Anticipation 3, Toughness 1, Benediction 2, Sanctified Judgement 3 and Sacred Arbiter.
+- **BS3** ([`b2-05302102513501531-51233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-05302102513501531-51233), 0/37/14). Toughness 5. The points come from Sacred Arbiter and Benediction 1.
 
-- Protection: Divine Intellect 3, Redoubt 5, Precision 3, Sacred Duty 1, Templar's Bulwark, Shield Specialization 2, Swift Judgement, Improved Righteous Fury 3, Anticipation 5, Holy Shield, Reckoning 5, Iron Creed 3, Shieldsworn.
-- Retribution: Deflection 5, Benediction 4, Improved Judgement 2, Conviction 3, Sanctified Judgement 3.
-- **Dungeon tank** ([`v6p-353011021350153102-52233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-353011021350153102-52233), 0/36/15): Reach of Law 2 in place of Benediction 2. Judgement and Swift Judgement then pull from 20 yards with Seal of Fury. wowsims does not model the pull, and the raid values do not change.
-- **PS1** ([`v6p-3530110213501531-53233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-3530110213501531-53233000001)): Benediction 3 and Sacred Arbiter in place of Benediction 4.
-- **Deflection 5, not Benediction 5.** After Improved Judgement, Conviction and Sanctified Judgement, 9 points stay for Deflection and Benediction. One point in Deflection gives 1.5% less damage taken. One point in Benediction gives 0.3% more threat. With Benediction 5 and Deflection 4, PT1 had 1,217 threat each sec, 274 damage taken each sec and a TMI of 38.9 (consumables of 16 November).
-- **Improved Seals (PI1, threat choice).** Divine Strength 5 and Improved Seals 5 cost 10 points. The best points to give up, against PS1: 3 Anticipation points, Benediction 3, Sanctified Judgement 3 and Sacred Arbiter. PI1 is 10/31/10, [`v6p05005-3530110213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p05005-3530110213201531-5023). Against PS1, it has +3.4% threat (1,565 each sec), but 1.6% more damage taken (259) and a 0.8% worse TMI (31.7).
+### Proposed: PS2 and PI1
 
-  It is the same trade as BS1 in the live trees. On 1 November (Holy Shield rank 3, default set), other places cost more. Anticipation 3 gave 1,020 / 300 / 46.1, and Retribution 7 (Deflection 5, Improved Judgement 2) gave 990 / 296 / 45.8.
+- **PS2** ([`v6p01-05302102135015312-52233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p01-05302102135015312-52233000001), 1/34/16).
+  - Holy: Divine Strength 1.
+  - Protection: Redoubt 5, Precision 3, Sacred Duty 2, Templar's Bulwark, Shield Specialization 2, Swift Judgement, Improved Righteous Fury 3, Anticipation 5, Holy Shield, Reckoning 5, Iron Creed 3, Shieldsworn, Devoted Sacrifice 2.
+  - Retribution: Deflection 5, Benediction 2, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Sacred Arbiter.
+- **PS2 replaces PS1** ([`v6p-3530110213501531-53233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-3530110213501531-53233000001), 0/34/17). PS1 has Divine Intellect 3 only to open the rows. PS2 takes Devoted Sacrifice (C-P11) and one more point of Sacred Duty in its place. The threat and the damage taken stay the same (0.1% in 3 min).
+- **PI1** ([`v6p05005-3530110213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p05005-3530110213201531-5023), 10/31/10). Divine Strength 5 and Improved Seals 5. The points come from Anticipation, Benediction, Sanctified Judgement and Sacred Arbiter. It keeps Divine Intellect 3: in 8 min fights, it gives 0.5% more threat than Devoted Sacrifice.
+- **PT1** ([`v6p-3530110213501531-54233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-3530110213501531-54233), 0/34/17) is PS1 with Benediction 4 in place of Sacred Arbiter. It has 2.3% less threat (1,671).
+- **Dungeon tank** ([`v6p-353011021350153102-52233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#v6p-353011021350153102-52233), 0/36/15): PT1 with Reach of Law 2 in place of Benediction 2. Judgement and Swift Judgement then pull from 20 yards with Seal of Fury. wowsims does not model the pull.
 
-### Live: BS2
+### Value of each talent
 
-[`b2-05302102313501531-52233000001`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-05302102313501531-52233000001) (0/35/16).
+The change of threat without the talent, on the first threat build of the search, one boss, 3 min.
 
-- Protection: Redoubt 5, Precision 3, Sacred Duty 2, Templar's Bulwark, Shield Specialization 2, Toughness 3, Swift Judgement, Improved Righteous Fury 3, Anticipation 5, Holy Shield, Reckoning 5, Iron Creed 3, Shieldsworn.
-- Retribution: Deflection 5, Benediction 2, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Sacred Arbiter.
-- **Sacred Arbiter.** Holy Strike does +20% damage and refreshes the Judgements on the target. On 1 November (Holy Shield rank 3, default set), Toughness 4 in its place gave 936 threat each sec, 326 damage taken each sec and a TMI of 55.7.
-- **Sanctified Judgement, not Benediction.** The build with Benediction 5 in place of Benediction 2 and Sanctified Judgement 3 was tested. On 1 November (Holy Shield rank 3, default set), it had 957 threat each sec, 329 damage taken each sec and a TMI of 56.4. Sanctified Judgement gives more mana, thus Holy Shield is active for a longer time.
-- **No Holy points.** The 16 Retribution points leave no points for Holy. Divine Strength and Improved Seals give less than Sacred Arbiter and the Protection talents.
+| Talent | Threat |
+| --- | --- |
+| Holy Shield | −17.8% |
+| Shieldsworn | −12.4% |
+| Shield Specialization | −4.7% |
+| Iron Creed | −3.9%, and 6.5% more damage taken |
+| Precision | −3.8% |
+| Reckoning | −3.6% |
+| Conviction | −3.0% |
+| Improved Judgement | −2.5% |
+| Sacred Arbiter | −2.3% |
+| Benediction, Sanctified Judgement, Sacred Duty | About 0% |
 
-### Live: BT1 and BS1
-
-[`b2050050002-05302102213301531-502`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2050050002-05302102213301531-502) (12/32/7).
-
-- Holy: Divine Strength 5, Improved Seals 5, Holy Conduit 2.
-- Protection: Redoubt 5, Precision 3, Sacred Duty 2, Templar's Bulwark, Shield Specialization 2, Toughness 2, Swift Judgement, Improved Righteous Fury 3, Anticipation 3, Holy Shield, Reckoning 5, Iron Creed 3, Shieldsworn.
-- Retribution: Deflection 5, Improved Judgement 2.
-- **BS1** ([`b205005-05302102213201531-5023`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b205005-05302102213201531-5023)): no Holy Conduit, Anticipation 2, and Conviction 3.
-- **The tank build of the Analysis model** (B2T, 0/38/13, [`b2-25301102513501531-05233`](https://ralgathor.github.io/forever-paladin-feedback/calculator/#b2-25301102513501531-05233)) gives 1,213 threat each sec and 297 damage taken each sec. Its TMI is 37.8.
+- **Benediction and Sanctified Judgement have value only in long fights.** Without them, a survival build loses 2.1% of its threat in 8 min. They also open the row of Sacred Arbiter.
+- **Sacred Duty opens row 3.** It also decreases the cooldowns of Divine Shield, Divine Protection and Templar's Bulwark.
+- **Vindication gives nothing in a raid.** Its effect does not stack with the Attack power debuffs of the raid.
 
 ## 3. Stat weights
+
+**Older values.** They come from commit a0c26b1758 of 29 November 2026, with the set of that date, builds BS2 and PT1. The numbers of the other commits below are for the record.
 
 Each stat + a small amount (20 Strength, Agility, Stamina or Intellect, 40 spell damage, 40 Attack power, 10 rating, 20 Block value, 200 armor). The table gives the change for each point. A negative change of damage taken or TMI is better.
 
@@ -120,8 +116,8 @@ Each stat + a small amount (20 Strength, Agility, Stamina or Intellect, 40 spell
 
 ## 4. Limits
 
-- The values come from wowsims, not from combat logs. wowsims does not model Lay on Hands.
-- The talent search is a hill climb. It gives a good build, not a proven best build.
-- The stat weights are for the item pool set. A change of gear changes them.
-- One boss only. Dungeon enemies cannot hit with crushing blows. Thus, a dungeon tank has other choices (Analysis, Builds).
-- The earlier values (trees of 18 October, with a gear search) are in the history of the repository.
+- The values come from wowsims, not from combat logs. wowsims does not model Lay on Hands, thus Devoted Sacrifice (C-P11) has no value in the sim.
+- The talent search gives a good build, not a proven best build.
+- The values are for the pre-raid sets. A change of gear changes them.
+- Dungeon enemies cannot hit with crushing blows. Thus, a dungeon tank has other choices (Analysis, Builds).
+- The builds and values of 29 November are in the history of the repository.

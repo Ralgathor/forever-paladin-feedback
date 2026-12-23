@@ -1,0 +1,22 @@
+## live-threat 02-05302102213401531-52233000001
+base     boss.tps=1685.3 boss.dtps=258.0 boss.tmi=20.8 surv.tps=1507.0 surv.dtps=185.3 surv.tmi=13.9 e3.tps=2551.6 e3.dtps=201.9 e3.tmi=11.7
+-ds2     boss.tps=-0.27±0.00 boss.dtps=+0.08±0.00 boss.tmi=+0.06±0.01 surv.tps=-0.25±0.00 surv.dtps=+0.00±0.00 surv.tmi=+0.00±0.00 e3.tps=-0.20±0.00 e3.dtps=+0.25±0.00 e3.tmi=+0.30±0.02
+-red5    boss.tps=-1.04±0.01 boss.dtps=+4.98±0.02 boss.tmi=+7.93±0.05 surv.tps=-0.35±0.01 surv.dtps=+1.15±0.06 surv.tmi=+2.78±0.06 e3.tps=-0.90±0.02 e3.dtps=+10.60±0.10 e3.tmi=+15.43±0.20
+-pre3    boss.tps=-3.79±0.01 boss.dtps=-0.36±0.03 boss.tmi=-0.02±0.07 surv.tps=-4.05±0.02 surv.dtps=-0.01±0.11 surv.tmi=+0.56±0.12 e3.tps=-3.65±0.01 e3.dtps=+0.47±0.02 e3.tmi=+1.28±0.04
+-sd2     boss.tps=+0.00±0.00 boss.dtps=+0.00±0.00 boss.tmi=+0.00±0.00 surv.tps=+0.00±0.00 surv.dtps=+0.00±0.00 surv.tmi=+0.00±0.00 e3.tps=+0.00±0.00 e3.dtps=+0.00±0.00 e3.tmi=+0.00±0.00
+-tb1     boss.tps=+0.18±0.04 boss.dtps=+6.44±0.06 boss.tmi=+2.62±0.08 surv.tps=+0.24±0.01 surv.dtps=+6.61±0.05 surv.tmi=+2.73±0.03 e3.tps=+0.29±0.01 e3.dtps=+6.36±0.08 e3.tmi=+2.49±0.14
+-ss2     boss.tps=-4.74±0.03 boss.dtps=+1.59±0.07 boss.tmi=+1.73±0.06 surv.tps=-5.21±0.00 surv.dtps=+2.70±0.04 surv.tmi=+4.34±0.05 e3.tps=-3.64±0.01 e3.dtps=+3.29±0.01 e3.tmi=+4.20±0.03
+-tou2    boss.tps=+0.00±0.00 boss.dtps=+1.98±0.00 boss.tmi=+2.94±0.00 surv.tps=+0.00±0.00 surv.dtps=+1.78±0.00 surv.tmi=+2.87±0.00 e3.tps=+0.00±0.00 e3.dtps=+2.36±0.01 e3.tmi=+3.45±0.03
+-sj1     boss.tps=-1.80±0.03 boss.dtps=-0.15±0.12 boss.tmi=-0.72±0.18 surv.tps=-1.61±0.02 surv.dtps=-0.19±0.06 surv.tmi=+0.00±0.10 e3.tps=-1.07±0.01 e3.dtps=+0.20±0.10 e3.tmi=+0.06±0.16
+-irf3    boss.tps=+0.00±0.00 boss.dtps=+15.54±0.01 boss.tmi=+23.96±0.01 surv.tps=+0.00±0.00 surv.dtps=+16.41±0.01 surv.tmi=+26.50±0.02 e3.tps=+0.00±0.00 e3.dtps=+18.86±0.01 e3.tmi=+27.96±0.04
+-ant4    boss.tps=+0.04±0.03 boss.dtps=+5.40±0.06 boss.tmi=+7.14±0.13 surv.tps=+0.28±0.01 surv.dtps=+6.95±0.07 surv.tmi=+10.35±0.09 e3.tps=+0.27±0.02 e3.dtps=+6.62±0.05 e3.tmi=+9.12±0.12
+-hsh1    boss.tps=-17.84±0.03 boss.dtps=+9.30±0.08 boss.tmi=+13.79±0.05 surv.tps=-18.75±0.00 surv.dtps=+14.01±0.14 surv.tmi=+27.53±0.11 e3.tps=-16.46±0.01 e3.dtps=+10.56±0.09 e3.tmi=+14.43±0.13
+-rec5    boss.tps=-3.55±0.05 boss.dtps=-0.76±0.02 boss.tmi=+0.31±0.06 surv.tps=-3.53±0.02 surv.dtps=-0.22±0.06 surv.tmi=+1.90±0.05 e3.tps=-5.48±0.03 e3.dtps=+0.30±0.03 e3.tmi=+4.31±0.08
+-ic3     boss.tps=-3.89±0.00 boss.dtps=+6.54±0.01 boss.tmi=+9.77±0.00 surv.tps=-3.77±0.00 surv.dtps=+6.91±0.00 surv.tmi=+10.84±0.00 e3.tps=-2.58±0.00 e3.dtps=+7.94±0.01 e3.tmi=+11.59±0.01
+-shs1    boss.tps=-12.41±0.02 boss.dtps=+1.53±0.07 boss.tmi=+3.06±0.15 surv.tps=-12.09±0.01 surv.dtps=+1.77±0.01 surv.tmi=+3.50±0.06 e3.tps=-5.67±0.01 e3.dtps=+2.10±0.07 e3.tmi=+3.71±0.14
+-def5    boss.tps=+0.54±0.03 boss.dtps=+11.22±0.04 boss.tmi=+11.54±0.08 surv.tps=+0.45±0.01 surv.dtps=+14.51±0.10 surv.tmi=+18.72±0.09 e3.tps=+0.08±0.01 e3.dtps=+13.11±0.06 e3.tmi=+17.05±0.08
+-ben2    boss.tps=+0.01±0.00 boss.dtps=+0.00±0.00 boss.tmi=+0.00±0.00 surv.tps=+0.01±0.00 surv.dtps=+0.00±0.00 surv.tmi=+0.00±0.00 e3.tps=+0.02±0.00 e3.dtps=+0.00±0.00 e3.tmi=+0.00±0.00
+-ij2     boss.tps=-2.47±0.03 boss.dtps=+0.19±0.04 boss.tmi=+0.01±0.14 surv.tps=-2.52±0.02 surv.dtps=-0.20±0.03 surv.tmi=-0.18±0.04 e3.tps=-1.70±0.01 e3.dtps=-0.02±0.05 e3.tmi=-0.06±0.12
+-con3    boss.tps=-3.03±0.01 boss.dtps=+0.39±0.02 boss.tmi=+0.76±0.02 surv.tps=-3.12±0.01 surv.dtps=+0.63±0.01 surv.tmi=+1.17±0.02 e3.tps=-2.78±0.00 e3.dtps=+1.09±0.00 e3.tmi=+1.66±0.03
+-sanj3   boss.tps=+0.03±0.00 boss.dtps=-0.04±0.00 boss.tmi=-0.06±0.01 surv.tps=-0.01±0.00 surv.dtps=+0.05±0.00 surv.tmi=+0.07±0.00 e3.tps=+0.09±0.00 e3.dtps=+0.00±0.00 e3.tmi=+0.00±0.00
+-sa1     boss.tps=-2.31±0.00 boss.dtps=+0.00±0.00 boss.tmi=+0.00±0.00 surv.tps=-2.21±0.00 surv.dtps=+0.00±0.00 surv.tmi=+0.00±0.00 e3.tps=-1.53±0.00 e3.dtps=+0.00±0.00 e3.tmi=+0.00±0.00

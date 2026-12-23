@@ -1,7 +1,7 @@
 """Check that each sim table of the proposals and builds folders is up to date after a wowsims round (28 November 2026).
 
 tables.json gives the source of each table: a group of run.py ('checks_full', 'seal_plans' ...), a manual sim step
-('pure_average', 'levelup', 'links'), 'model' (a Python model with no wowsims run) or 'static' (text only).
+('pure_average', 'levelup', 'links', 'build_search'), 'model' (a Python model with no wowsims run) or 'static' (text only).
 A table is found by its file, the first cells of its header row and its number among the tables with the same header.
 Each sim table also has "commit": the wowsims commit of its values. A table from two groups has "commits", one for
 each group, and is up to date only when all its groups have the commit.
@@ -29,7 +29,7 @@ REPO = os.path.abspath(os.path.join(R, '..', '..', '..'))
 MANIFEST = os.path.join(R, 'tables.json')
 FILES = ['proposals/*.md', 'proposals/analysis/*.md', 'builds/*.md']
 SKIP = {'proposals/withdrawn-ideas.md', 'proposals/sources.md'}
-MANUAL = {'pure_average', 'levelup', 'links'}
+MANUAL = {'pure_average', 'levelup', 'links', 'build_search'}
 
 def tables():
     out = []

@@ -96,6 +96,9 @@ The folders: `patches/` (the wowsims patches), `go/` (the sim flags and the test
 | patches/talents.patch | Calls the flags after the talents, the Reckoning flags and the `NOTOUGH` flag |
 | go/feedback_run_test.go | One Retribution sim: `FEEDBACK_DUR` (sec), `FEEDBACK_BUFFS` (`full`, `lean` or `none`), 3,000 iterations. `FEEDBACK_SHOCK=1`: the wowsims Holy Shock set, item swap set, rotation, talents and consumables (builds/shockadin.md). `FEEDBACK_BOOKTOTEMS=1`: Strength of Earth Totem and Grace of Air Totem at the book rank of the Ruins of Ahn'Qiraj (rank 2 in the raid buffs) |
 | go/feedback_prot_test.go | One Protection sim (default tank set, full buffs, level 63 boss in front): threat, damage taken, TMI (6 sec window) and the boss attack table |
+| go/feedback_holy_test.go | One Holy sim (`sim/paladin/holy`, new in wowsims in December 2026): healing each sec, mana spent, healing for each mana point and time with no mana. `FEEDBACK_APL`: a rotation file (JSON). The number of targets and the fight length are settings |
+| patches/cr3.patch | Sanctified Judgement (C-R3), flag `CR3`: 100% chance at all ranks |
+| build_search/ | The talent builds of builds/ (23 December 2026, commit fd919354c). See build_search/README.md |
 | go/feedback_warrior_test.go | The same for the Protection Warrior (pre-raid set), for comparison |
 | go/feedback_bear_test.go | The same for the Druid tank (default Bear set): threat, damage taken, TMI and crushing blows |
 | go/feedback_warrior_dps_test.go | One Fury or Arms Warrior sim for Analysis, Damage, part 9: `FEEDBACK_SPEC` (`fury` or `arms`), `FEEDBACK_GEAR` (`prebis` or `p1`), full buffs |
@@ -103,6 +106,7 @@ The folders: `patches/` (the wowsims patches), `go/` (the sim flags and the test
 | `FEEDBACK_MANA` | In the Paladin tank test: also print the mana sources (Analysis, Mana) |
 | `FEEDBACK_BOSS` | In the Paladin and Warrior tank tests: `fast` (a swing each 1.2 sec, 60% damage), `dw` (two weapons), or both |
 | `FEEDBACK_TARGETS` | In the three tank tests: the number of targets. Each target hits for 1/3 of the boss. The tests then print the threat on each target |
+| `FEEDBACK_SEED` | In the Paladin tests: the random seed (default 101). In the Retribution test, `FEEDBACK_TARGETS` also works: n enemies of the same boss |
 | `FEEDBACK_DUMP` | In the three tank tests and the Retribution test: a file path. The test writes its sim request to this file as JSON. sets/zzsets_main.go makes the wowsims links from these files |
 | `FEEDBACK_ITEMS` | In the three tank tests and the Retribution test (also with `FEEDBACK_SHOCK=1`): 17 item ids, separated by commas (0 = empty slot). They replace the items of the default set. The enchants of each slot stay, and an item of the default set keeps its random suffix. `FEEDBACK_ENCHANTS`: 17 enchant ids, separated by commas, in the same tests. `0` or an empty slot gives no enchant, and `-` keeps the enchant of the set. search.py and run_pool.sh use the enchant search results (`FEEDBACK_ENCHANTS=default` keeps the enchants of the default sets). tank_gear/run_pool.sh, run_seal_plans.sh and search.py use it: search.py and finals.py run the item pool sets (`FEEDBACK_GEAR=default` keeps the default sets) |
 | go/allspecs_main.go, logs/allspecs.log | All damage specs with pre-raid gear and the same buffs (Analysis, Damage, part 7). The file header gives the steps |

@@ -29,18 +29,18 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 
 | Tree | What Retribution takes | What Protection takes | What Holy takes |
 | --- | --- | --- | --- |
-| Holy | +10% Strength, mana during casts, +15% Seals and Judgements (RB1: 14 points) | Nothing | — |
-| Protection | +10% Intellect (RB1: 5 points). PvP: Guardian's Favor, Sacred Duty | — | +10% Intellect, Hand of Protection each 3 min, Divine Shield −60 sec (HB2: 12 points) |
-| Retribution | — | Parry, instant spells −10%, Judgement −2 sec, +6% critical hit, Judgement mana (PT1: 17 points) | Instant spells −10%, +6% critical heal chance (HB2: 8 points) |
+| Holy | +10% Strength, +15% Seals and Judgements (RB4: 12 points). At fresh 60, also mana during casts (RB1: 14 points) | Only the threat build: +10% Strength, +15% Seals and Judgements (PI1: 10 points) | — |
+| Protection | +10% Intellect, +3% hit (RB4: 8 points). PvP: Guardian's Favor, Sacred Duty | — | +10% Intellect, Hand of Protection each 3 min, Divine Shield −60 sec (HB4: 12 points) |
+| Retribution | — | Parry, instant spells −10%, Judgement −2 sec, +6% critical hit, Judgement mana (PS2: 16 points) | Instant spells −10%, +6% critical heal chance (HB4: 8 points) |
 
-- **Holy gives nothing to the tank.** The tank already has the most points outside its tree (17, in Retribution).
+- **Holy gives little to the tank.** The main tank build has 16 points in Retribution and only 1 in Holy. The threat build (PI1) takes Improved Seals: +2.5% threat in a 3 min fight.
 - **The Holy dip into Protection has no filler.** Divine Intellect opens row 2. Guardian's Favor and Sacred Duty open row 3 for Devoted Sacrifice (C-P11). All of these are saves or mana.
 
 ## 3. Rule 2: row 3 is an investment
 
 | Tree | Row 3 talents | Who puts 10 points or more in the tree |
 | --- | --- | --- |
-| Holy | Divine Favor (1 point), Illumination, Holy Conduit | Retribution: Holy Conduit (RB1, 14 Holy points) |
+| Holy | Divine Favor (1 point), Illumination, Holy Conduit | Retribution: Holy Conduit (RB4, 12 Holy points) |
 | Protection | Templar's Bulwark (1 point), Improved Hammer of Justice, Shield Specialization, Devoted Sacrifice (C-P11) | Holy: Devoted Sacrifice (12 points). PvP: Hammer of Justice each 45 sec and Swift Judgement (20–25 points) |
 | Retribution | Seal of Command (1 point), Vindication, Unyielding Faith, Pursuit of Justice | None. The tank and Holy stop in row 2 |
 
@@ -92,7 +92,7 @@ This tab uses the proposed trees of calculator version 6 (the live version, with
 | Retribution | 10 / 8 / 8 / 6 / 6 / 5 / 1 | 26 | 17 |
 | Mean of the other 24 trees | — | 28.6 | 19.1 |
 
-- **Holy rows 4–6 have 15 points,** equal to the lowest other tree (Discipline). Thus, HB2 has 2 filler points (Holy Conduit). This costs no healing talent.
+- **Holy rows 4–6 have 15 points,** equal to the lowest other tree (Discipline). Thus, HB4 has 3 filler points (Purifying Power 2, Divine Precision 1). This costs no healing talent.
 - **Protection and Retribution** are in the range of the other trees.
 
 ## 6. Limits

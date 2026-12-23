@@ -1,0 +1,13 @@
+diff --git a/sim/paladin/talents_retribution.go b/sim/paladin/talents_retribution.go
+index 0a47cba..062cfd8 100644
+--- a/sim/paladin/talents_retribution.go
++++ b/sim/paladin/talents_retribution.go
+@@ -161,7 +161,7 @@ func (paladin *Paladin) applySanctifiedJudgement() {
+ 		Name:               "Sanctified Judgement" + paladin.Label,
+ 		Callback:           core.CallbackOnSpellHitDealt,
+ 		ClassSpellMask:     SpellMaskAllJudgements,
+-		ProcChance:         spellData.SanctifiedJudgement.EffectAt(1).FractionAt(paladin.Talents.SanctifiedJudgement),
++		ProcChance:         sanctifiedChance(spellData.SanctifiedJudgement.EffectAt(1).FractionAt(paladin.Talents.SanctifiedJudgement)), // CR3: 100%
+ 		TriggerImmediately: true,
+ 		Handler: func(sim *core.Simulation, _ *core.Spell, _ *core.SpellResult) {
+ 			if seal := paladin.activeSeal(); seal != nil {

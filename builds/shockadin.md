@@ -2,6 +2,8 @@
 
 This file gives the Holy Shock damage build ("Shockadin") on one target. It uses the live trees and the proposed trees of calculator version 6. It also gives the stat weights. All values come from wowsims Forever (see [README](README.md)).
 
+**Older values.** This file did not change on 23 December 2026. Its values come from wowsims commit a0c26b1758 of 29 November 2026, before the hotfixes of 4 and 15 December. RB1 is the Retribution build of that date (942 DPS). The proposed values use Reverence 50% (C-H1) and the cost of Light's Vigil (C-H7), two proposals that are withdrawn.
+
 ## Summary
 
 | Trees | Case | Build | Points | Code | DPS | % of RB1 |
