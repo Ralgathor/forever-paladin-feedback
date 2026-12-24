@@ -20,6 +20,7 @@ The aggro loss uses the damage sets of 24 December (`../README.md`).
 | Raid, new, with Hand of Edward the Odd | 1,634 | 130.7 | 5.8 | 2.3% |
 
 - **Pre-raid.** The set of the first search does not change. It has 4% less damage taken than the set of 11 December, for 3% less threat.
+- **Pre-raid check.** The review tested all 192 combinations of the best other items for 7 slots. The sets with a clearly better score use Jang'thraze the Protector: 3% less damage taken, but an aggro loss of 5.3% to 5.6%. Thus, the set stays.
 - **Raid.** The first set of 24 December does not have sufficient threat against the new raid damage sets. The new set has 10% more threat for 1% more damage taken.
 - **Raid gear.** The new raid set uses a raid weapon (Amalgamation Splitter) and a raid cloak (Cloak of the Verdant Conclave). It does not use Howling Hide, because its effect on the boss needs a test in the game.
 - **Weapons.** The searches do not use Hand of Edward the Odd (a rare world drop) or Sageblade (an expensive craft). They are upgrades for threat.
@@ -31,7 +32,7 @@ The aggro loss uses the damage sets of 24 December (`../README.md`).
 3. The aggro check of the 21 best combinations without Howling Hide. The new set is the all-raid set with the best survival and an aggro loss clearly below 5%.
 4. A last search from the new set, with a floor of 1,590 (`log_raid.txt`). It finds only Talisman of Evasion for the neck: 2% less damage taken, but a higher TMI. The score is almost equal, thus the set keeps Oath of Elune.
 
-Threat per sec alone is not sufficient. Two sets with 1,550 threat per sec can have an aggro loss of 4.0% and 6.2%, because hit chance decreases the bad starts. Thus, always do the aggro check.
+Threat per sec alone is not sufficient. Two sets with about 1,550 threat per sec have an aggro loss of 4.0% and 6.2%. Bad starts and the spread between fights also count. Thus, always do the aggro check.
 
 ## Aggro loss
 

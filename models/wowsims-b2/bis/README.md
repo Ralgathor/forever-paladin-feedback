@@ -2,7 +2,7 @@
 
 This folder has two sets for each spec: a pre-raid BiS set and a raid BiS set. The sets show the progression from fresh level 60 to the raids of Forever phase 1. The raids opened on 9 December 2026: Barrow Deeps (10 players), Hyjal Summit (20 players) and Onyxia's Lair (40 players).
 
-All runs use wowsims Forever master commit `694f13b39` (10 December 2026). This commit has the raid loot and the Tier 1 token gear. Earlier commits do not have the raid loot. The pages `sets/preraid-*.html` and `sets/raid-*.html` open the sets in wowsims: https://ralgathor.github.io/forever-paladin-feedback/sets/
+The sets of 24 December use wowsims Forever master commit `a42b7bb5e` (23 December 2026). The Shockadin set and the tables of 11 December use commit `694f13b39` (10 December 2026). The pages `sets/preraid-*.html` and `sets/raid-*.html` open the sets in wowsims: https://ralgathor.github.io/forever-paladin-feedback/sets/
 
 ## Why new sets
 
@@ -14,7 +14,7 @@ The item pool sets of 28 and 29 November have pieces of the crafted class sets o
 
 ## New sets of 24 December 2026
 
-All sets of `preraid/` and `raid/` come from new searches, except the Shockadin set. They use wowsims Forever master `a42b7bb5e` (23 December 2026) and the corrected item pools of [threat_floor/README.md](threat_floor/README.md). The searches of 11 December did not find the raid loot of item level 68 or higher, or the available items of patch 1.6 or later. The Protection Paladin sets now use the talents of BS2 (`../../../builds/protection.md`).
+All sets of `preraid/` and `raid/` come from new searches, except the Shockadin set. They use wowsims Forever master `a42b7bb5e` (23 December 2026) and the corrected item pools of [threat_floor/README.md](threat_floor/README.md). The searches of 11 December did not have the raid loot of item level 68 or higher. They also did not have the available items of patch 1.6 or later. The Protection Paladin sets now use the talents of BS2 (`../../../builds/protection.md`).
 
 The "old" columns are the sets of 11 December on the same commit, with the same talents, enchants and consumables.
 
@@ -45,9 +45,12 @@ The "old" columns are the sets of 11 December on the same commit, with the same 
 | Bear Druid, survival | 1,863.0 → 1,896.7 | 291.0 → 299.3 | 2,150.5 → 2,071.5 | 281.0 → 274.7 |
 
 - **Protection Paladin, raid.** The new survival set has almost the threat of the threat set (1,612 and 1,639) and 16% less damage taken. Thus, use the survival set.
+- **Sageblade.** Both threat sets of the Protection Paladin use this expensive craft. The survival sets do not use it.
 - **Threat sets.** The score of the threat search also counts damage taken and TMI. Thus, a new threat set can have less threat than the old set and much less damage taken.
-- **Against the Warrior and the Druid.** With the threat sets, the live Paladin has 84% of the Warrior threat and 79% of the Druid threat (pre-raid). With the raid sets, it has 79% and 64%.
+- **Against the Warrior and the Druid.** These values compare the threat sets. Pre-raid, the live Paladin has 84% of the Warrior threat and 79% of the Druid threat. In raid gear, it has 79% and 64%.
 - **Howling Hide.** The survival sets of the Warrior and the Druid (raid), and both pre-raid Warrior sets, use this cloak. The simulation adds its effect (−60 attack power) to Demoralizing Roar. A test in the game must confirm this.
+
+**Limit.** The damage, Warrior, Druid and threat searches change one slot at a time (and the set bonuses of the tanks). Thus, a combination of items can be better than these sets.
 
 **Steps.** `../round/setup.sh <clone> a42b7bb5e`, then `drive.sh <copy> <preraid|raid>` and `finals.sh <copy>`. The Protection Paladin survival sets come from `threat_floor/search_floor.py`. The raid threat search of the Druid stopped in pass 2 and started again from its last set (`raid/logs/log1_bear.txt`, then `log_bear.txt`). The Shockadin set keeps its old items: the Shockadin test does not build on this commit.
 
@@ -64,16 +67,17 @@ Both pools keep the rules of `../matched_gear/README.md` (item pool) and `../tan
 **Pre-raid pool (`POOL=preraid`, the default)**
 
 - The item pool rules of 28 November: item level 63 or lower, no raid or world boss drops, no Revered or Exalted reputation items, no PvP items.
+- Since 24 December: the available items of patch 1.6 or later (item ids 19000 to 23999), to item level 65.
 - The reissued dungeon sets of Forever (Soulforge, Heroism, Feralheart, Sorcerer's, Darkmantle) stay in the pool. wowsims lists them as reissued dungeon sets (`ReissuedDungeonSets` in `tools/database/overrides.go`).
 
 **Raid pool (`POOL=raid`)**
 
 - All items of the pre-raid pool.
-- The raid loot of Barrow Deeps, Hyjal Summit and Onyxia's Lair. Since 24 December, the rule uses the raid sources of the wowsims data. The rule of 11 December follows. The wowsims data had no source for this loot. The rule takes the epic items of item level 64 or 65 with no source and a Forever item id (270000 or higher), and Eskhandar's Left Claw and Eskhandar's Pelt (Barrow Deeps).
-- The Tier 1 token gear (item level 65, 6 pieces for each set, no equip limit).
-- The Onyxia's Lair drops of the wowsims data.
-- Crafted gear, vendor items and Revered or Exalted reputation items of item level 64 or 65.
-- Not the items of item level 67 or higher without a raid source.
+- The raid loot of Barrow Deeps, Hyjal Summit and Onyxia's Lair, from the raid sources of the wowsims data (item level 64 to 75).
+- The epic Forever items with no source, of item level 64 to 75 (item id 270000 or higher).
+- The Tier 1 token gear (item level 70 to 72, no equip limit).
+- Crafted gear, vendor items and Revered or Exalted reputation items of item level 64 to 66.
+- No other items of item level 67 or higher.
 - Not the Classic raids (Molten Core, Blackwing Lair, Zul'Gurub, Ahn'Qiraj, Naxxramas) and no PvP items.
 
 The enchants and consumables do not change: `../tank_gear/enchants_*.json` and `../matched_gear/enchants_fair.json`, with the same full buffs.
