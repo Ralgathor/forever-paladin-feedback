@@ -21,6 +21,19 @@ All runs use wowsims Forever master `a42b7bb5e` (23 December 2026) and the talen
 - **Raid.** 13% less damage taken, with 1% more threat. New items: Howling Hide, Justice Chestguard, Fallen World Girdle, Talusguard Legplates, Justice Sabatons, Nordrassil's Ward, Basaltus' Seal and Defender's Grip Stabilizer.
 - **Weapons.** The search does not use Hand of Edward the Odd (a rare world drop) or Sageblade (an expensive craft). They are upgrades for threat.
 
+## Raid loot for the cloak and the weapon of the raid set
+
+The raid set uses Howling Hide (cloak) and Jang'thraze the Protector (weapon) because of their effects. Howling Hide decreases the attack power of the boss by 60. Jang'thraze absorbs physical damage. The simulation adds the effect of Howling Hide to Demoralizing Roar. A test in the game must confirm this.
+
+| Cloak | Weapon | Threat per sec | Damage taken per sec | TMI |
+| --- | --- | --- | --- | --- |
+| Howling Hide | Jang'thraze the Protector | 1,458 | 127.3 | 5.6 |
+| Cloak of the Verdant Conclave | Jang'thraze the Protector | 1,484 | 131.3 | 5.9 |
+| Omenfur Pelt | Jang'thraze the Protector | 1,481 | 131.5 | 5.8 |
+| Howling Hide | Amalgamation Splitter | 1,531 | 133.2 | 5.9 |
+| Cloak of the Verdant Conclave | Amalgamation Splitter | 1,558 | 136.9 | 6.2 |
+| Omenfur Pelt | Amalgamation Splitter | 1,554 | 137.1 | 6.1 |
+
 ## Aggro loss
 
 Aggro loss is the chance that one damage dealer takes the boss from the tank during the fight. The check uses one player of each spec: Fury Warrior, Combat Rogue, Hunter, Fire Mage, Demonology Warlock and Retribution.
@@ -35,10 +48,11 @@ A raid with more than one Warrior or Warlock has more risk. The raid damage sets
 
 ## Item pool corrections
 
-`../../matched_gear/opt.py` has two corrections:
+`../../matched_gear/opt.py` has three corrections:
 
 - **Items of patch 1.6 or later (item ids 19000 to 23999).** The old rule removed all of them. Now an item stays if wowsims gives it phase 1, its source is known, and it is not a battleground reward. The pre-raid pool also accepts these items at item level 64 and 65.
 - **Raid loot.** The hotfix of 22 December changed the raid loot from item level 64–65 to 68–75, and the wowsims data now has its sources. The old rule stopped at item level 65, thus it lost this loot. The new rule uses the source.
+- **Names of honor rank gear.** The old rule removed each item with a name such as "Commander" or "Champion". It also removed 18 items that are not PvP gear, for example Phantom Commander Cloak. Now these items stay. None of them improves the two new sets.
 
 Items of phase 2 (not available or not known in wowsims) are out of both pools.
 

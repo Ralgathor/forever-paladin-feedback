@@ -6,6 +6,10 @@ atl={i['id']:i.get('sources',[]) for i in json.load(open(f'{W}/assets/db_inputs/
 RAID_ZONES={2717,2677,2159,1977,3429,3428,3456}
 WORLD_BOSS={6109,12397,14889,14888,14887,14890}
 PVP=("Marshal","General","Warlord","Knight-","Lieutenant","Champion","Legionnaire","Blood Guard","Centurion","Commander")
+def pvp_name(it):
+    # Honor rank gear has these names and no drop, craft or quest. Other items with these names stay (Phantom Commander Cloak).
+    if not any(p in it['name'] for p in PVP): return False
+    return not any(k in s for s in it.get('sources') or [] for k in ('drop','crafted','quest'))
 CLASS={'DpsWarrior':1,'Retribution':2,'Hunter':3,'Rogue':4,'Fire':8,'DemonologyFireBrand':9}
 ARMOR={1:{1,2,3,4},2:{1,2,3,4},3:{1,2,3},4:{1,2},8:{1},9:{1}}
 # melee weapon types allowed (1 axe,2 dagger,3 fist,4 mace,5 offhand,6 polearm,7 shield,8 staff,9 sword)
@@ -53,7 +57,7 @@ def phase_ok(it):
 def raid_ok(it):
     if not phase_ok(it): return False
     if it.get('quality',0)>4 or it.get('quality',0)<2 or it.get('reqLvl',0)>60: return False
-    if any(p in it['name'] for p in PVP) or it.get('factionRestriction')==2: return False
+    if pvp_name(it) or it.get('factionRestriction')==2: return False
     if forever_raid_loot(it): return True
     if ilvl(it)>66: return False  # item level 66: the legs of dungeon set 0.5
     srcs=(it.get('sources') or [])+atl.get(it['id'],[])
@@ -80,7 +84,7 @@ def _pre_raid(it):
     # Item level 64 and 65: only the items of LATE (their source is known and is not a raid)
     if ilvl(it)>(65 if it['id'] in LATE else 63) or it.get('quality',0)>4 or it.get('quality',0)<2: return False
     if it.get('reqLvl',0)>60: return False
-    if any(p in it['name'] for p in PVP): return False
+    if pvp_name(it): return False
     if it.get('factionRestriction')==2: return False
     for s in (it.get('sources') or [])+atl.get(it['id'],[]):
         if 'pvp' in s or (s.get('rep') or {}).get('repFactionId') in PVPREP: return False
