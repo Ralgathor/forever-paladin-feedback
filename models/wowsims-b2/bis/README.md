@@ -12,6 +12,8 @@ The item pool sets of 28 and 29 November have pieces of the crafted class sets o
 - All 72 crafted pieces are in one equip limit group (limitCategory 708, wowsims data). The datamine gives a limit of 1 piece at the start of Forever, and 2 with the Guardians of Hyjal reputation. The old sets have 2 to 4 pieces.
 - The old Retribution and Shockadin sets have two Initiate's Signets. The signets are in one equip limit group (710).
 
+**New survival sets for the Protection Paladin (24 December 2026).** `preraid/set_prot_surv.json` and `raid/set_prot_surv.json` come from a new search with a threat floor, the BS2 talents and corrected item pools. See [threat_floor/README.md](threat_floor/README.md). The rules and tables below are those of 11 December.
+
 ## Rules
 
 Both pools keep the rules of `../matched_gear/README.md` (item pool) and `../tank_gear/README.md` (tank sets), with these changes.

@@ -22,17 +22,40 @@ def ilvl(it): return it['scalingOptions']['0'].get('ilvl',0)
 POOL=os.environ.get('POOL','preraid')
 TIER_CRAFT=708
 ONYXIA=2159
-RAID_OLD_IDS={18202,18204}  # Eskhandar's Left Claw and Eskhandar's Pelt: Barrow Deeps (Chillhowl) in Forever
+# 24 December 2026: the raid loot now has sources in the wowsims data, and the hotfix of 22 December changed its item
+# level from 64-65 to 68-75. Before, the rule took item level 64-65 with no source, thus it lost this loot.
+OPEN_RAIDS={2159,16597,16871}  # Onyxia's Lair, Hyjal Summit, Barrow Deeps
+RAID_REP=2819                  # The Watchers (Hyjal Summit)
+def raid_drop(it): return any((s.get('drop') or {}).get('zoneId') in OPEN_RAIDS for s in it.get('sources') or [])
 def forever_raid_loot(it):
-    # The wowsims data has no source for the raid loot of Forever: epic items of item level 64 or 65 with no source,
-    # Forever item ids (270000 or higher) or the Classic ids of RAID_OLD_IDS.
-    if it.get('sources') or it.get('quality')!=4 or not 64<=ilvl(it)<=65: return False
-    return it['id']>=270000 or it['id'] in RAID_OLD_IDS
+    # Loot of an open raid: a drop or a reputation item. Or an epic Forever item of item level 64 or more with no source.
+    srcs=it.get('sources') or []
+    if any('pvp' in s for s in srcs): return False
+    if raid_drop(it) or any((s.get('rep') or {}).get('repFactionId')==RAID_REP for s in srcs): return True
+    return not srcs and it.get('quality')==4 and 64<=ilvl(it)<=75 and it['id']>=270000
+# 24 December 2026: items with a Classic id of 19000-23999 (patch 1.6 or later). Before, the rule removed all of them.
+# Now wowsims gives the phase of each item (tools/database/item_phases.go): 1 = available now, 2 = not known.
+# An item of this range stays in the pool only with phase 1, a known source, and no battleground vendor or quest.
+LATE=range(19000,24000)
+PVP_VENDORS={'Grunnda Wolfheart','Jekyll Flandring','Gaelden Hammersmith','Thanthaldis Snowgleam','Illiyana Moonblaze','Kelm Hargunth'}  # Alterac Valley, Warsong Gulch
+PVP_QUESTS=('Hero of the','Korrak','Arena Grandmaster')
+def late_ok(it):
+    srcs=(it.get('sources') or [])+atl.get(it['id'],[])
+    if not srcs: return False
+    for s in srcs:
+        if 'pvp' in s or (s.get('soldBy') or {}).get('npcName') in PVP_VENDORS: return False
+        if any(q in ((s.get('quest') or {}).get('name') or '') for q in PVP_QUESTS): return False
+    return True
+def phase_ok(it):
+    if it.get('phase',1)!=1: return False  # phase not known: old raids and their materials (Core Leather, Fiery Core ...)
+    if it['id'] in LATE: return late_ok(it)
+    return it['id'] not in RAIDISH
 def raid_ok(it):
-    if 19000<=it['id']<24000 or it['id'] in RAIDISH: return False
-    if ilvl(it)>65 or it.get('quality',0)>4 or it.get('quality',0)<2 or it.get('reqLvl',0)>60: return False
+    if not phase_ok(it): return False
+    if it.get('quality',0)>4 or it.get('quality',0)<2 or it.get('reqLvl',0)>60: return False
     if any(p in it['name'] for p in PVP) or it.get('factionRestriction')==2: return False
     if forever_raid_loot(it): return True
+    if ilvl(it)>66: return False  # item level 66: the legs of dungeon set 0.5
     srcs=(it.get('sources') or [])+atl.get(it['id'],[])
     for s in srcs:
         if 'pvp' in s or (s.get('rep') or {}).get('repFactionId') in PVPREP: return False
@@ -53,9 +76,9 @@ def pre_raid(it):
     if POOL=='raid': return raid_ok(it)
     return _pre_raid(it)
 def _pre_raid(it):
-    # Launch content only: Classic items of patch 1.6 or later have item ids 19000-23999 (ZG, PvP rewards, AQ, dungeon set 2, Naxxramas era)
-    if 19000<=it['id']<24000: return False
-    if ilvl(it)>63 or it['id'] in RAIDISH or it.get('quality',0)>4 or it.get('quality',0)<2: return False
+    if not phase_ok(it) or raid_drop(it): return False
+    # Item level 64 and 65: only the items of LATE (their source is known and is not a raid)
+    if ilvl(it)>(65 if it['id'] in LATE else 63) or it.get('quality',0)>4 or it.get('quality',0)<2: return False
     if it.get('reqLvl',0)>60: return False
     if any(p in it['name'] for p in PVP): return False
     if it.get('factionRestriction')==2: return False

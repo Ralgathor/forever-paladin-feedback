@@ -1,6 +1,7 @@
 package protection
 
 import (
+	"encoding/json"
 	"fmt"
 	"os"
 	"strconv"
@@ -96,6 +97,10 @@ func TestFeedbackRun(t *testing.T) {
 	}
 	if os.Getenv("FEEDBACK_BURST") != "" {
 		core.BurstReport(os.Getenv("FEEDBACK_BURST"), int(rsr.SimOptions.Iterations), []float64{1.5, 3, 4.5, 6, 8, 10, 15, 20, 30}, []float64{3, 6, 10})
+		if f := os.Getenv("FEEDBACK_BURSTDUMP"); f != "" { // the threat timelines (bis/threat_floor/aggro.py)
+			b, _ := json.Marshal(core.BurstTimelines())
+			os.WriteFile(f, b, 0644)
+		}
 	}
 	if res.Error != nil {
 		t.Fatal(res.Error.Message)
