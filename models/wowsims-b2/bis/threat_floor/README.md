@@ -6,7 +6,7 @@ All runs use wowsims Forever master `a42b7bb5e` (23 December 2026) and the talen
 
 ## Results
 
-The aggro loss uses the damage sets of 24 December (`../README.md`).
+The aggro loss uses the damage sets of 24 December (`../README.md`). The values come from runs of 2,000 iterations. The table of `../README.md` uses 3,000 iterations, thus its values are different by about 0.1%.
 
 | Set | Threat per sec | Damage taken per sec | TMI | Aggro loss |
 | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ The aggro loss uses the damage sets of 24 December (`../README.md`).
 
 - **Pre-raid.** The set of the first search does not change. It has 4% less damage taken than the set of 11 December, for 3% less threat.
 - **Pre-raid check.** The review tested all 192 combinations of the best other items for 7 slots. The sets with a clearly better score use Jang'thraze the Protector: 3% less damage taken, but an aggro loss of 5.3% to 5.6%. Thus, the set stays.
+- **Pre-raid, epic world drops.** The pre-raid set has two rare epic world drops: Stockade Pauldrons and The Lion Horn of Stormwind. With Sentinel's Pauldrons (craft) and Mark of Tyranny (quest) in their place, the set has 1,422 threat per sec, 177.3 damage taken per sec and a TMI of 13.5. The aggro loss stays at 3.5%.
 - **Raid.** The first set of 24 December does not have sufficient threat against the new raid damage sets. The new set has 10% more threat for 1% more damage taken.
 - **Raid gear.** The new raid set uses a raid weapon (Amalgamation Splitter) and a raid cloak (Cloak of the Verdant Conclave). It does not use Howling Hide, because its effect on the boss needs a test in the game.
 - **Weapons.** The searches do not use Hand of Edward the Odd (a rare world drop) or Sageblade (an expensive craft). They are upgrades for threat.

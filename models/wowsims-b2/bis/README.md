@@ -50,6 +50,8 @@ The "old" columns are the sets of 11 December on the same commit, with the same 
 - **Against the Warrior and the Druid.** These values compare the threat sets. Pre-raid, the live Paladin has 84% of the Warrior threat and 79% of the Druid threat. In raid gear, it has 79% and 64%.
 - **Howling Hide.** The survival sets of the Warrior and the Druid (raid), and both pre-raid Warrior sets, use this cloak. The simulation adds its effect (−60 attack power) to Demoralizing Roar. A test in the game must confirm this.
 
+**Items with no known source.** Two raid sets use an epic item that has no source in the wowsims data: Quel'Shalla, the Perfect Darkness (Fury Warrior) and Doomwarden Spaulders (Bear Druid, threat). wowsims gives them phase 1 (available now). The raid pool has 9 items of this type.
+
 **Limit.** The damage, Warrior, Druid and threat searches change one slot at a time (and the set bonuses of the tanks). Thus, a combination of items can be better than these sets.
 
 **Steps.** `../round/setup.sh <clone> a42b7bb5e`, then `drive.sh <copy> <preraid|raid>` and `finals.sh <copy>`. The Protection Paladin survival sets come from `threat_floor/search_floor.py`. The raid threat search of the Druid stopped in pass 2 and started again from its last set (`raid/logs/log1_bear.txt`, then `log_bear.txt`). The Shockadin set keeps its old items: the Shockadin test does not build on this commit.
