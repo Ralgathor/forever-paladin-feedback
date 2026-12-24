@@ -1,0 +1,8 @@
+START pre {"tps": 1398.2057350710113, "dps": 408.6046263943387, "dtps": 174.09208834679643, "tmi": 12.796622572035503}
+SLOT 0 16 Libram of Invocation -> Libram of Fervor 1.0 -> 1.0047 tps 1429 dtps 173.4 tmi 12.73
+2026/12/24 02:00:13 running 10000 iterations took 20.880468305s
+2026/12/24 02:00:14 running 10000 iterations took 21.915860458s
+FINAL start {"tps": 1397.615294024601, "dps": 408.48162706957993, "dtps": 174.1584682175064, "tmi": 12.828477231574318}
+FINAL new {"tps": 1428.370986841503, "dps": 416.70666569214666, "dtps": 173.50388291580177, "tmi": 12.757577807898237}
+SET [18313, 13177, 14552, 18511, 14624, 250583, 226990, 14620, 11927, 11787, 275971, 276396, 14557, 4130, 18737, 18499, 23203]
+SETNAMES Helm of Awareness ; Talisman of Evasion ; Stockade Pauldrons ; Shifting Cloak ; Deathbone Chestplate ; Warder's Wristguards ; Soulforge Handguards ; Deathbone Girdle ; Legplates of the Eternal Guardian ; Shalehusk Boots ; Initiate's Signet of Vigilance ; Ezra's Seal of Authenticity ; The Lion Horn of Stormwind ; Smotts' Compass ; Bone Slicing Hatchet ; Barrier Shield ; Libram of Fervor

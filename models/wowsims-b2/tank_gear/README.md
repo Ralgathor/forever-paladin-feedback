@@ -3,7 +3,7 @@
 The tank sets of Analysis, Threat, parts 5 to 9, and Protection: a threat set and a survival set for each class (see Survival sets). Each set obeys the item pool rules of the damage sets (`../matched_gear/opt.py`, `pre_raid`):
 
 - No raid drops.
-- No items of the Zul'Gurub and Ahn'Qiraj patches (item ids 19000 to 23999).
+- No items of the Zul'Gurub and Ahn'Qiraj patches (item ids 19000 to 23999). Since 24 December 2026, `opt.py` keeps those that are available now (`../bis/threat_floor/README.md`).
 - No PvP items.
 - No Revered or Exalted reputation items.
 - Item level 63 or lower.

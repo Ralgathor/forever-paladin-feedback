@@ -39,7 +39,7 @@ new file mode 100644
 index 0000000000..c9010c5b2d
 --- /dev/null
 +++ b/sim/core/zz_burst.go
-@@ -0,0 +1,113 @@
+@@ -0,0 +1,130 @@
 +package core
 +
 +import (
@@ -152,4 +152,21 @@ index 0000000000..c9010c5b2d
 +		}
 +		fmt.Printf("BURST %s window %.0f peak %.1f p10peak %.1f steady %.1f\n", label, w, mp/float64(len(runs)), pct(peaks, 0.1), avg/float64(len(runs)))
 +	}
++}
++
++// BurstTimelines returns the cumulative threat at each 0.5 sec, for each iteration.
++func BurstTimelines() [][]float64 {
++	var out [][]float64
++	for _, b := range burstRuns {
++		var c []float64
++		s := 0.0
++		for i, v := range b {
++			s += v
++			if (i+1)%5 == 0 {
++				c = append(c, s)
++			}
++		}
++		out = append(out, c)
++	}
++	return out
 +}
