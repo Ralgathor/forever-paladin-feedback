@@ -11,6 +11,7 @@ FLOOR = float(os.environ['FLOOR']); IT = int(os.environ.get('ITERS', '2000'))
 EFF = set(int(x) for x in open(os.environ['EFFECTS']))
 pool = [it for it in d['items'] if pre_raid(it) and ok_class(it, 2) and 'randomSuffixOptions' not in it and ilvl(it) >= 45]
 BAN = {2243, 22383}  # Hand of Edward the Odd, Sageblade: too hard to obtain for the default set
+BAN |= {int(x) for x in os.environ.get('BAN', '').split(',') if x}  # BAN=<item ids>: more items to ignore
 pool = [it for it in pool if it['id'] not in BAN]
 if os.environ.get('DELTA'):
     DL = set(json.load(open(os.environ['DELTA']))); pool = [it for it in pool if it['id'] in DL]
@@ -52,6 +53,8 @@ for p in range(3):
         C = [it for it in pool if fits(it, s) and it['id'] not in used and not lim_clash(cur, s, it['id'])]
         L = sorted(C, key=lambda it: -val(it, W))[:8] + sorted(C, key=lambda it: -val(it, WS))[:8]
         L += [it for it in C if it['id'] in EFF and it.get('itemEffects')]
+        L += sorted(C, key=lambda it: -st(it).get(5, 0))[:3]  # spell damage: threat, and the Seal of Fury shield
+        if s == 14: L += [it for it in C if ilvl(it) >= 60]  # all weapons of a high item level
         if os.environ.get('DELTA'): L = C
         seen = set(); L = [it for it in L if not (it['id'] in seen or seen.add(it['id']))]
         if not L: continue

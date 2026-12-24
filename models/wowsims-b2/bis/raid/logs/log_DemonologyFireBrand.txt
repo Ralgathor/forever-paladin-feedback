@@ -1,49 +1,62 @@
-EP {0: 0.0, 1: 0.0, 3: 0.222, 5: 0.747, 7: 0.606, 11: 0.141, 14: 0.0, 15: 0.0, 17: 0.727, 18: 0.334, 19: 0.212, 20: 0.0, 13: 0.055} {0: 0.0, 1: 0.0, 2: 0.0}
-cands {0: 16, 1: 17, 2: 15, 3: 16, 4: 16, 5: 15, 6: 15, 7: 15, 8: 15, 9: 15, 10: 20, 11: 20, 12: 55, 13: 55, 14: 39, 15: 0, 16: 26}
-start 667.3
-  pass0 slot0 all: Demonheart Skullcap 669.3 ; Deathmist Mask 665.4 ; Crown of the Hollow Queen 666.6 ; Crimson Felt Hat 663.7 ; Spellpower Goggles Xtreme Plus 659.5
-  pass0 slot0: Eye of Flame -> Demonheart Skullcap 667.3->669.3
-  pass0 slot1 all: Lady Maye's Pendant 670.2 ; Archlight Talisman 668.6 ; Museum Keeper's Chain 667.8 ; Conqueror's Pendant 669.1 ; Demon Worshipper's Necklace 668.7
-  pass0 slot2 all: Demonheart Spaulders 682.7 ; Dreamless Sky Epaulets 676.8 ; Theramore Shoulderpads 664.9 ; Deathmist Mantle 664.5 ; Shroud of the Nathrezim 664.2
-  pass0 slot2: Burial Shawl -> Demonheart Spaulders 669.3->682.7
-  pass0 slot3 all: Astral Veil 693.3 ; Arcanoweave Cloak 690.3 ; Sapphiron Drape 686.5 ; Mageflame Cloak 682.7 ; Eskhandar's Pelt 680.6
-  pass0 slot3: Hide of the Wild -> Astral Veil 682.7->693.3
-  pass0 slot4 all: Demonheart Robes 696.9 ; Robe of Withered Boughs 691.5 ; Alanna's Embrace 689.6 ; Robe of Everlasting Night 688.7 ; Vest of Unshackled Beasts 686.3
-  pass0 slot4: Robes of Dark Summons -> Demonheart Robes 693.3->696.9
-  pass0 slot5 all: Moonwake Bands 701.1 ; Sublime Wristguards 698.3 ; Netherflame Cuffs 697.1 ; Cultist's Cuffs 697.0 ; Deathmist Bracers 695.2
-  pass0 slot5: Runecloth Cuffs -> Moonwake Bands 696.9->701.1
-  pass0 slot6 all: Demonheart Gloves 708.0 ; Hands of Power 698.3 ; Deathmist Wraps 697.4 ; Gloves of Spell Mastery 696.2 ; Compound Gloves 693.6
-  pass0 slot6: Inferno Gloves -> Demonheart Gloves 701.1->708.0
-  pass0 slot7 all: Magician's Cord 703.6 ; Belt of Restorative Gales 703.1 ; Webwoven Sash 702.6 ; Ban'thok Sash 702.5 ; Valconian Sash 698.1
-  pass0 slot8 all: Demonheart Leggings 715.6 ; Wildweave Pants 714.7 ; Moonscribe Trousers 710.3 ; Dreadspun Legwraps 703.8 ; Ghostweave Pants 703.2
-  pass0 slot8: Skyshroud Leggings -> Demonheart Leggings 708.0->715.6
-  pass0 slot9 all: Fire Striders 716.3 ; Dragonrider Boots 715.3 ; Demonheart Boots 715.3 ; Venomspew Footpads 714.8 ; Footwraps of the Fallen Watch 712.5
-  pass0 slot10 all: Maiden's Circle 714.4 ; Warden's Signet of Brilliance 716.6 ; Band of the Bound Wyrm 717.6 ; Watcher's Signet of Brilliance 714.9 ; Jereman's Bauble 712.9
-  pass0 slot10: Songstone of Ironforge -> Band of the Bound Wyrm 715.6->717.6
-  pass0 slot11 all: Warden's Signet of Brilliance 718.6 ; Songstone of Ironforge 717.6 ; Watcher's Signet of Brilliance 716.9 ; Maiden's Circle 716.4 ; Jereman's Bauble 714.3
-  pass0 slot12 all: Weakness Analyzer 721.5 ; Infernal Lasso 717.6 ; Briarwood Reed 717.9 ; Chained Essence of Eranikus 715.8 ; Pimgib's Collar 715.1
-  pass0 slot12: Eye of the Beast -> Weakness Analyzer 717.6->721.5
-  pass0 slot13 all: Briarwood Reed 719.1 ; Infernal Lasso 718.4 ; Chained Essence of Eranikus 716.5 ; Eye of the Beast 716.9 ; Pimgib's Collar 716.3
-  pass0 slot14 all: Soulrip Staff 724.4 ; Headmaster's Charge 720.9 ; Rod of the Ogre Magi 710.9 ; Nanaya's Control Spire 711.0 ; Staff of Sorrow 710.3
-  pass0 slot14: Elemental Mage Staff -> Soulrip Staff 721.5->724.4
-  pass0 slot16 all: Wand of Forgotten Wails 725.9 ; Oblivion's Touch 722.7 ; Brilliant Wand 722.7 ; Pyric Caduceus 722.7 ; Sorrow's Reflection 721.9
-  pass0 slot16: Bonecreeper Stylus -> Wand of Forgotten Wails 724.4->725.9
-  pass1 slot0 all: Eye of Flame 719.1 ; Deathmist Mask 715.4 ; Crown of the Hollow Queen 715.1 ; Crimson Felt Hat 715.1 ; Spellpower Goggles Xtreme Plus 711.0
-  pass1 slot1 all: Lady Maye's Pendant 726.3 ; Conqueror's Pendant 725.6 ; Demon Worshipper's Necklace 725.1 ; Whisperchain Amulet 725.0 ; Illegible Dogtags 725.3
-  pass1 slot2 all: Dreamless Sky Epaulets 722.6 ; Burial Shawl 714.4 ; Theramore Shoulderpads 710.5 ; Kentic Amice 709.7 ; Spritewing Mantle 709.5
-  pass1 slot3 all: Arcanoweave Cloak 723.5 ; Sapphiron Drape 717.9 ; Mageflame Cloak 715.1 ; Hide of the Wild 713.8 ; Spritecaster Cape 713.7
-  pass1 slot4 all: Robes of Dark Summons 716.2 ; Robe of Withered Boughs 714.6 ; Alanna's Embrace 713.5 ; Vest of Unshackled Beasts 710.3 ; Robe of Everlasting Night 712.3
-  pass1 slot5 all: Sublime Wristguards 723.6 ; Runecloth Cuffs 722.5 ; Cultist's Cuffs 721.2 ; Netherflame Cuffs 722.0 ; Deathmist Bracers 720.1
-  pass1 slot6 all: Inferno Gloves 725.5 ; Hands of Power 722.5 ; Gloves of Spell Mastery 721.2 ; Deathmist Wraps 722.3 ; Compound Gloves 717.9
-  pass1 slot7 all: Magician's Cord 721.3 ; Belt of Restorative Gales 720.5 ; Ban'thok Sash 719.4 ; Webwoven Sash 719.2 ; Deathmist Belt 716.0
-  pass1 slot8 all: Wildweave Pants 724.0 ; Moonscribe Trousers 719.4 ; Skyshroud Leggings 718.1 ; Dreadspun Legwraps 713.5 ; Ghostweave Pants 712.7
-  pass1 slot9 all: Fire Striders 726.7 ; Venomspew Footpads 725.3 ; Dragonrider Boots 724.3 ; Demonheart Boots 724.3 ; Footwraps of the Fallen Watch 723.1
-  pass1 slot10 all: Warden's Signet of Brilliance 723.3 ; Songstone of Ironforge 721.8 ; Watcher's Signet of Brilliance 721.7 ; Channeler's Ring 721.6 ; Maiden's Circle 720.5
-  pass1 slot11 all: Songstone of Ironforge 725.9 ; Warden's Signet of Brilliance 723.8 ; Watcher's Signet of Brilliance 722.1 ; Maiden's Circle 721.8 ; Ring of Violet Diamonds 720.7
-  pass1 slot12 all: Briarwood Reed 722.3 ; Infernal Lasso 722.3 ; Eye of the Beast 721.7 ; Chained Essence of Eranikus 720.6 ; Pimgib's Collar 719.5
-  pass1 slot13 all: Briarwood Reed 723.5 ; Infernal Lasso 722.4 ; Chained Essence of Eranikus 721.4 ; Pimgib's Collar 720.7 ; Cleansed Vilebranch Icon 720.0
-  pass1 slot14 all: Headmaster's Charge 723.0 ; Elemental Mage Staff 722.9 ; Staff of Sorrow 712.4 ; Rod of the Ogre Magi 712.8 ; Nanaya's Control Spire 712.5
-  pass1 slot16 all: Bonecreeper Stylus 724.4 ; Oblivion's Touch 722.7 ; Brilliant Wand 722.7 ; Pyric Caduceus 722.7 ; Sorrow's Reflection 721.9
-FINAL DemonologyFireBrand 725.1 +- 0.3
-SET Demonheart Skullcap(65) ; Star of Mystaria(63) ; Demonheart Spaulders(65) ; Astral Veil(65) ; Demonheart Robes(65) ; Moonwake Bands(65) ; Demonheart Gloves(65) ; Belt of the Archmage(62) ; Demonheart Leggings(65) ; Omnicast Boots(59) ; Band of the Bound Wyrm(65) ; Eye of Orgrimmar(60) ; Weakness Analyzer(65) ; Royal Seal of Eldre'Thalas(62) ; Soulrip Staff(65) ; Lord Sakrasis' Scepter(47) ; Wand of Forgotten Wails(65)
-ILVL 62.8 epics 11
+EP {0: 0.0, 1: 0.0, 3: 0.261, 5: 0.828, 7: 0.683, 11: 0.181, 14: 0.0, 15: 0.0, 17: 0.729, 18: 0.357, 19: 0.219, 20: 0.0, 13: 0.023} {0: 0.0, 1: 0.0, 2: 0.0}
+cands {0: 16, 1: 17, 2: 15, 3: 19, 4: 16, 5: 15, 6: 15, 7: 15, 8: 15, 9: 16, 10: 21, 11: 21, 12: 63, 13: 63, 14: 42, 15: 0, 16: 26}
+start 760.9
+  pass0 slot0 all: Spellweaver's Turban 757.3 ; Crown of the Hollow Queen 756.3 ; Eye of Flame 753.4 ; Tempestwing Circlet 751.8 ; Circlet of Preserved Moments 751.3
+  pass0 slot1 all: King's Covenant 781.1 ; Shockseed Amulet 769.6 ; Orb of the Darkmoon 767.6 ; Nacreous Shell Necklace 765.6 ; Lady Maye's Pendant 762.0
+  pass0 slot1: Star of Mystaria -> King's Covenant 760.9->781.1
+  pass0 slot2 all: Deepburn Mantle 786.1 ; Dreamless Sky Epaulets 780.0 ; Argent Shoulders 768.5 ; Mantle of the Timbermaw 769.5 ; Spritewing Mantle 767.3
+  pass0 slot2: Demonheart Spaulders -> Deepburn Mantle 781.1->786.1
+  pass0 slot3 all: Decayer's Drape 785.3 ; Arcanoweave Cloak 782.7 ; Sapphiron Drape 779.1 ; Drape of the Black March 775.2 ; Hide of the Wild 773.2
+  pass0 slot4 all: Robe of Withered Boughs 780.5 ; Vest of Unshackled Beasts 771.3 ; Robes of Dark Summons 768.8 ; Alanna's Embrace 765.2 ; Darlissa's Embrace 766.6
+  pass0 slot5 all: Black Court Bindings 795.4 ; Bracers of the Unmade King 784.4 ; Shackles of Lost Sisters 777.2 ; Cultist's Cuffs 775.3 ; Sublime Wristguards 777.4
+  pass0 slot5: Moonwake Bands -> Black Court Bindings 786.1->795.4
+  pass0 slot6 all: Gloves of Distant Self 793.9 ; Inferno Gloves 787.1 ; Deathmist Wraps 782.6 ; Hands of Power 784.0 ; Sandworm Skin Gloves 785.2
+  pass0 slot7 all: Webwoven Sash 791.6 ; Ban'thok Sash 790.0 ; Belt of Restorative Gales 791.1 ; Cincture of Possession 791.0 ; Magician's Cord 790.3
+  pass0 slot8 all: Wildweave Pants 788.6 ; Moonscribe Trousers 786.6 ; Dreadspun Legwraps 786.7 ; Legwraps of Gathering Flame 782.6 ; Skyshroud Leggings 776.8
+  pass0 slot9 all: Demonheart Boots 800.8 ; Footpads of Final Judgment 797.4 ; Shriekstep Slippers 795.5 ; Blackthorne Boots 796.2 ; Footwraps of the Fallen Watch 796.2
+  pass0 slot9: Omnicast Boots -> Demonheart Boots 795.4->800.8
+  pass0 slot10 all: Signet of Darkhallow 805.2 ; Warden's Signet of Brilliance 797.8 ; Rune Band of Wizardry 797.0 ; Ring of Violet Diamonds 795.2 ; Watcher's Signet of Brilliance 795.3
+  pass0 slot10: Band of the Bound Wyrm -> Signet of Darkhallow 800.8->805.2
+  pass0 slot11 all: Band of the Bound Wyrm 808.6 ; Warden's Signet of Brilliance 806.9 ; Channeler's Ring 805.9 ; Rune Band of Wizardry 804.3 ; Watcher's Signet of Brilliance 804.4
+  pass0 slot11: Eye of Orgrimmar -> Band of the Bound Wyrm 805.2->808.6
+  pass0 slot12 all: Prism of Duality 810.9 ; Briarwood Reed 804.9 ; Second Wind 804.1 ; Infernal Lasso 805.3 ; Chained Essence of Eranikus 804.4
+  pass0 slot12: Weakness Analyzer -> Prism of Duality 808.6->810.9
+  pass0 slot13 all: Weakness Analyzer 812.0 ; Briarwood Reed 808.3 ; Chained Essence of Eranikus 807.6 ; Infernal Lasso 807.4 ; Second Wind 806.9
+  pass0 slot14 all: Key to the Kingdom 807.8 ; Parallax 802.6 ; Elemental Mage Staff 791.5 ; Headmaster's Charge 789.9 ; Nanaya's Control Spire 780.0
+  pass0 slot16 all: Bonecreeper Stylus 808.1 ; Ritssyn's Wand of Bad Mojo 806.9 ; Sorrow's Reflection 806.9 ; Oblivion's Touch 806.6 ; Brilliant Wand 806.6
+  pass1 slot0 all: Crown of the Hollow Queen 809.9 ; Spellweaver's Turban 804.8 ; Eye of Flame 801.1 ; Tempestwing Circlet 800.3 ; Circlet of Preserved Moments 799.2
+  pass1 slot1 all: Shockseed Amulet 799.6 ; Orb of the Darkmoon 797.7 ; Nacreous Shell Necklace 794.6 ; Lady Maye's Pendant 792.7 ; Beads of Ogre Mojo 792.0
+  pass1 slot2 all: Dreamless Sky Epaulets 806.1 ; Demonheart Spaulders 802.2 ; Mantle of the Timbermaw 795.5 ; Argent Shoulders 793.8 ; Burial Shawl 793.2
+  pass1 slot3 all: Decayer's Drape 811.6 ; Arcanoweave Cloak 807.3 ; Sapphiron Drape 804.3 ; Drape of the Black March 801.0 ; Mageflame Cloak 800.0
+  pass1 slot4 all: Robe of Withered Boughs 811.8 ; Vest of Unshackled Beasts 804.4 ; Robes of Dark Summons 799.9 ; Darlissa's Embrace 799.6 ; Alanna's Embrace 797.0
+  pass1 slot5 all: Bracers of the Unmade King 800.9 ; Moonwake Bands 800.4 ; Sublime Wristguards 792.9 ; Runecloth Cuffs 792.0 ; Shackles of Lost Sisters 791.9
+  pass1 slot6 all: Gloves of Distant Self 816.0 ; Inferno Gloves 808.6 ; Sandworm Skin Gloves 807.4 ; Hands of Power 805.7 ; Grips of Tortured Worlds 805.4
+  pass1 slot6: Demonheart Gloves -> Gloves of Distant Self 810.9->816.0
+  pass1 slot7 all: Webwoven Sash 812.7 ; Magician's Cord 812.5 ; Cincture of Possession 811.8 ; Belt of Restorative Gales 811.1 ; Ban'thok Sash 810.8
+  pass1 slot8 all: Wildweave Pants 810.6 ; Moonscribe Trousers 807.6 ; Dreadspun Legwraps 807.5 ; Legwraps of Gathering Flame 804.1 ; Skyshroud Leggings 798.7
+  pass1 slot9 all: Footpads of Final Judgment 806.4 ; Fire Striders 805.2 ; Blackthorne Boots 804.7 ; Omnicast Boots 804.3 ; Footwraps of the Fallen Watch 804.0
+  pass1 slot10 all: Songstone of Ironforge 807.2 ; Eye of Orgrimmar 807.2 ; Warden's Signet of Brilliance 805.6 ; Rune Band of Wizardry 804.2 ; Watcher's Signet of Brilliance 803.1
+  pass1 slot11 all: Channeler's Ring 812.7 ; Songstone of Ironforge 812.7 ; Eye of Orgrimmar 812.7 ; Ring of Violet Diamonds 811.9 ; Rune Band of Wizardry 812.0
+  pass1 slot12 all: Weakness Analyzer 814.5 ; Second Wind 810.7 ; Briarwood Reed 810.8 ; Chained Essence of Eranikus 810.3 ; Infernal Lasso 810.9
+  pass1 slot13 all: Weakness Analyzer 817.2 ; Infernal Lasso 813.5 ; Briarwood Reed 813.5 ; Chained Essence of Eranikus 812.8 ; Second Wind 812.7
+  pass1 slot14 all: Key to the Kingdom 814.4 ; Parallax 808.9 ; Elemental Mage Staff 797.9 ; Headmaster's Charge 796.0 ; Nanaya's Control Spire 786.7
+  pass1 slot16 all: Bonecreeper Stylus 813.0 ; Ritssyn's Wand of Bad Mojo 812.2 ; Sorrow's Reflection 812.2 ; Pyric Caduceus 812.1 ; Felflick's Fire Flicker 810.8
+  pass2 slot0 all: Crown of the Hollow Queen 808.2 ; Spellweaver's Turban 803.2 ; Eye of Flame 799.6 ; Tempestwing Circlet 798.6 ; Circlet of Preserved Moments 797.6
+  pass2 slot1 all: Shockseed Amulet 804.6 ; Orb of the Darkmoon 802.7 ; Nacreous Shell Necklace 800.3 ; Lady Maye's Pendant 798.6 ; Umbrinoth's Heart 797.5
+  pass2 slot2 all: Demonheart Spaulders 812.3 ; Dreamless Sky Epaulets 811.9 ; Mantle of the Timbermaw 801.0 ; Spritewing Mantle 799.2 ; Burial Shawl 798.8
+  pass2 slot3 all: Decayer's Drape 816.3 ; Arcanoweave Cloak 812.1 ; Sapphiron Drape 809.1 ; Drape of the Black March 806.5 ; Mageflame Cloak 804.9
+  pass2 slot4 all: Robe of Withered Boughs 810.1 ; Vest of Unshackled Beasts 802.7 ; Robes of Dark Summons 798.3 ; Darlissa's Embrace 798.1 ; Alanna's Embrace 795.3
+  pass2 slot5 all: Bracers of the Unmade King 807.2 ; Moonwake Bands 806.5 ; Sublime Wristguards 798.4 ; Runecloth Cuffs 797.2 ; Shackles of Lost Sisters 797.6
+  pass2 slot6 all: Demonheart Gloves 810.9 ; Inferno Gloves 808.6 ; Sandworm Skin Gloves 807.4 ; Hands of Power 805.7 ; Grips of Tortured Worlds 805.4
+  pass2 slot7 all: Webwoven Sash 812.7 ; Magician's Cord 812.5 ; Cincture of Possession 811.8 ; Belt of Restorative Gales 811.1 ; Ban'thok Sash 810.8
+  pass2 slot8 all: Wildweave Pants 810.6 ; Moonscribe Trousers 807.6 ; Dreadspun Legwraps 807.5 ; Legwraps of Gathering Flame 804.1 ; Skyshroud Leggings 798.7
+  pass2 slot9 all: Footpads of Final Judgment 806.4 ; Fire Striders 805.2 ; Blackthorne Boots 804.7 ; Omnicast Boots 804.3 ; Footwraps of the Fallen Watch 804.0
+  pass2 slot10 all: Songstone of Ironforge 807.2 ; Eye of Orgrimmar 807.2 ; Warden's Signet of Brilliance 805.6 ; Rune Band of Wizardry 804.2 ; Watcher's Signet of Brilliance 803.1
+  pass2 slot11 all: Channeler's Ring 812.7 ; Songstone of Ironforge 812.7 ; Eye of Orgrimmar 812.7 ; Ring of Violet Diamonds 811.9 ; Rune Band of Wizardry 812.0
+  pass2 slot12 all: Weakness Analyzer 814.5 ; Second Wind 810.7 ; Briarwood Reed 810.8 ; Chained Essence of Eranikus 810.3 ; Infernal Lasso 810.9
+  pass2 slot13 all: Weakness Analyzer 817.2 ; Infernal Lasso 813.5 ; Briarwood Reed 813.5 ; Chained Essence of Eranikus 812.8 ; Second Wind 812.7
+  pass2 slot14 all: Key to the Kingdom 814.4 ; Parallax 808.9 ; Elemental Mage Staff 797.9 ; Headmaster's Charge 796.0 ; Nanaya's Control Spire 786.7
+  pass2 slot16 all: Bonecreeper Stylus 813.0 ; Ritssyn's Wand of Bad Mojo 812.2 ; Sorrow's Reflection 812.2 ; Pyric Caduceus 812.1 ; Felflick's Fire Flicker 810.8
+FINAL DemonologyFireBrand 816.2 +- 0.3
+SET Demonheart Skullcap(70) ; King's Covenant(72) ; Deepburn Mantle(72) ; Astral Veil(68) ; Demonheart Robes(72) ; Black Court Bindings(75) ; Gloves of Distant Self(70) ; Belt of the Archmage(62) ; Demonheart Leggings(72) ; Demonheart Boots(70) ; Signet of Darkhallow(72) ; Band of the Bound Wyrm(72) ; Prism of Duality(65) ; Royal Seal of Eldre'Thalas(62) ; Soulrip Staff(70) ; Lord Sakrasis' Scepter(47) ; Wand of Forgotten Wails(70)
+ILVL 68.3 epics 15

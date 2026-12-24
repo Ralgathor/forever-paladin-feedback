@@ -1,64 +1,51 @@
-EP {0: 0.398, 1: 0.65, 3: 0.0, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.361, 15: 0.0, 17: 0.478, 18: 0.492, 19: 0.238, 20: 0.075, 13: 0.0} {0: 2.9252457359357664, 1: 0.6791464334276839, 2: 0.0}
-cands {0: 19, 1: 16, 2: 15, 3: 17, 4: 16, 5: 15, 6: 17, 7: 15, 8: 15, 9: 15, 10: 20, 11: 20, 12: 57, 13: 57, 14: 79, 15: 67, 16: 37}
-start 895.9
-  pass0 slot0 all: Grimstitch Mask 896.5 ; Mask of Festering Madness 892.8 ; Outlaw's Collar 893.2 ; Darkmantle Cap 892.2 ; Eye of Rend 888.4
-  pass0 slot1 all: Seed of Unreason 899.5 ; Skywarden Pendant 892.7 ; Gorget of Remorse 891.5 ; Riptide Pendant 891.5 ; Imperial Jewel 891.2
-  pass0 slot1: Mark of Fordring -> Seed of Unreason 895.9->899.5
-  pass0 slot2 all: Theramore Pauldrons 897.5 ; Grimstitch Spaulders 896.3 ; Darkmantle Spaulders 891.3 ; Twin Fang Mantle 891.4 ; Spaulders of Lost Paths 890.2
-  pass0 slot3 all: Cloak of the Unerring 897.7 ; Howler's Furs 897.3 ; Omenfur Pelt 896.5 ; Eskhandar's Pelt 894.1 ; Shroud of Bygone Thrones 894.2
-  pass0 slot4 all: Scarletfang Vest 895.9 ; Grimstitch Chestpiece 895.5 ; Breastplate of Bloodthirst 894.2 ; Timbermaw Tunic 895.1 ; Darkmantle Tunic 891.0
-  pass0 slot5 all: Bands of the Abyss 895.0 ; Bracers of the Eclipse 893.7 ; Astral Bindings 890.9 ; Darkmantle Bracers 891.2 ; Deepfury Bracers 890.1
-  pass0 slot6 all: Theramore Gloves 894.8 ; Grimstitch Gloves 894.7 ; Theramore Gloves 891.6 ; Darkmantle Grips 890.6 ; Cadaverous Gloves 888.8
-  pass0 slot7 all: Moonsplitter Cord 899.1 ; Winterhide Cinch 894.4 ; Darkmantle Belt 891.6 ; Cadaverous Belt 890.8 ; Girdle of Beastial Fury 890.4
-  pass0 slot8 all: Grimstitch Pants 893.9 ; Plaguehound Leggings 890.4 ; Dusksong Dungarees 890.4 ; Warbear Woolies 889.3 ; Nightsaber Leggings 888.7
-  pass0 slot9 all: Stillwater Striders 903.2 ; Grimstitch Boots 901.4 ; Grovewalker Treads 899.6 ; Foreststalker Treads 899.1 ; Swiftwalker Boots 896.3
-  pass0 slot9: Darkmantle Footpads -> Stillwater Striders 899.5->903.2
-  pass0 slot10 all: Loop of Lingering Echoes 911.1 ; Warden's Signet of Ferocity 908.3 ; Gloomrunner's Ring 906.4 ; Watcher's Signet of Ferocity 906.9 ; Cutthroat's Signet 904.6
-  pass0 slot10: Initiate's Signet of Ferocity -> Loop of Lingering Echoes 903.2->911.1
-  pass0 slot11 all: Warden's Signet of Ferocity 916.2 ; Watcher's Signet of Ferocity 914.7 ; Gloomrunner's Ring 914.4 ; Cutthroat's Signet 912.5 ; Ring of Last Light 910.9
-  pass0 slot11: Blackstone Ring -> Warden's Signet of Ferocity 911.1->916.2
-  pass0 slot12 all: Blackhand's Breadth 918.0 ; Behemoth Bones 917.7 ; Counterattack Lodestone 916.2 ; The Hanging Thread 916.2 ; Bolt's Charged Eyeball 915.3
-  pass0 slot13 all: Blackhand's Breadth 915.7 ; Behemoth Bones 915.9 ; Counterattack Lodestone 914.4 ; The Hanging Thread 914.4 ; Bolt's Charged Eyeball 913.4
-  pass0 slot14 all: Rumination 928.1 ; Deepscar Knucklebreaker 919.3 ; Vis'kag the Bloodletter 915.4 ; Yjn'raathma, Sword of the Still Wind 911.9 ; Greenhammer 906.6
-  pass0 slot14: Felstriker -> Rumination 916.2->928.1
-  pass0 slot15 all: Eskhandar's Left Claw 930.4 ; Bonescraper 927.0 ; Alcor's Sunrazor 926.1 ; Frightalon 922.9 ; Tooth of the Matriarch 922.7
-  pass0 slot15: Felstriker -> Eskhandar's Left Claw 928.1->930.4
-  pass0 slot16 all: Crystalstring Hornbow 930.9 ; Riphook 929.4 ; Ancient Bone Bow 929.0 ; Escape Plan 929.0 ; Wraithfang Knives 929.4
-  pass1 slot0 all: Grimstitch Mask 930.2 ; Outlaw's Collar 929.3 ; Darkmantle Cap 927.9 ; Mask of Festering Madness 926.4 ; Eye of Rend 923.2
-  pass1 slot1 all: Mark of Fordring 926.8 ; Riptide Pendant 922.4 ; Skywarden Pendant 922.5 ; Imperial Jewel 921.2 ; Gorget of Remorse 921.1
-  pass1 slot2 all: Theramore Pauldrons 929.8 ; Grimstitch Spaulders 927.6 ; Darkmantle Spaulders 921.5 ; Twin Fang Mantle 921.1 ; Wyrmtongue Shoulders 919.4
-  pass1 slot3 all: Cloak of the Unerring 927.8 ; Howler's Furs 927.2 ; Omenfur Pelt 926.9 ; Drape of the Black Thorn 925.5 ; Blackveil Cape 924.7
-  pass1 slot4 all: Timbermaw Tunic 926.8 ; Grimstitch Chestpiece 925.6 ; Breastplate of Bloodthirst 923.6 ; Scarletfang Vest 924.3 ; Vest of the Lightless Sky 922.8
-  pass1 slot5 all: Bands of the Abyss 925.9 ; Bracers of the Eclipse 924.6 ; Astral Bindings 922.5 ; Darkmantle Bracers 921.6 ; Deepfury Bracers 921.0
-  pass1 slot6 all: Grimstitch Gloves 923.4 ; Theramore Gloves 923.0 ; Theramore Gloves 920.1 ; Darkmantle Grips 919.2 ; Cadaverous Gloves 916.7
-  pass1 slot7 all: Moonsplitter Cord 928.8 ; Winterhide Cinch 925.2 ; Darkmantle Belt 919.6 ; Cadaverous Belt 919.0 ; Cloudrunner Girdle 918.8
-  pass1 slot8 all: Grimstitch Pants 924.9 ; Plaguehound Leggings 922.7 ; Nightsaber Leggings 920.2 ; Dusksong Dungarees 919.4 ; Blademaster Leggings 918.8
-  pass1 slot9 all: Grimstitch Boots 927.0 ; Foreststalker Treads 926.1 ; Grovewalker Treads 925.3 ; Darkmantle Footpads 925.1 ; Mongoose Boots 922.0
-  pass1 slot10 all: Gloomrunner's Ring 924.4 ; Ring of Last Light 923.1 ; Cutthroat's Signet 923.1 ; Painweaver Band 921.7 ; Blackstone Ring 921.1
-  pass1 slot11 all: Watcher's Signet of Ferocity 929.0 ; Ring of Last Light 928.2 ; Gloomrunner's Ring 928.7 ; Cutthroat's Signet 927.4 ; Painweaver Band 926.8
-  pass1 slot12 all: Blackhand's Breadth 934.5 ; Behemoth Bones 932.2 ; Counterattack Lodestone 930.7 ; The Hanging Thread 930.7 ; Bolt's Charged Eyeball 929.1
-  pass1 slot12: Chained Essence of Eranikus -> Blackhand's Breadth 930.4->934.5
-  pass1 slot13 all: Behemoth Bones 933.7 ; Counterattack Lodestone 932.3 ; The Hanging Thread 932.3 ; Chained Essence of Eranikus 931.8 ; Bolt's Charged Eyeball 930.7
-  pass1 slot14 all: Deepscar Knucklebreaker 924.6 ; Felstriker 920.1 ; Vis'kag the Bloodletter 919.1 ; Yjn'raathma, Sword of the Still Wind 915.8 ; Greenhammer 911.9
-  pass1 slot15 all: Bonescraper 930.9 ; Felstriker 931.3 ; Alcor's Sunrazor 930.0 ; Frightalon 926.8 ; King Mosh's Tooth 928.3
-  pass1 slot16 all: Crystalstring Hornbow 934.7 ; Riphook 933.4 ; Ancient Bone Bow 932.9 ; Escape Plan 932.9 ; Eaglehorn Long Bow 932.3
-  pass2 slot0 all: Grimstitch Mask 933.9 ; Outlaw's Collar 933.0 ; Darkmantle Cap 931.8 ; Mask of Festering Madness 930.0 ; Eye of Rend 926.7
-  pass2 slot1 all: Mark of Fordring 930.8 ; Riptide Pendant 926.3 ; Skywarden Pendant 926.1 ; Imperial Jewel 925.0 ; Will of the Martyr 924.2
-  pass2 slot2 all: Theramore Pauldrons 933.6 ; Grimstitch Spaulders 931.5 ; Darkmantle Spaulders 925.3 ; Twin Fang Mantle 924.8 ; Wyrmtongue Shoulders 923.3
-  pass2 slot3 all: Cloak of the Unerring 931.5 ; Howler's Furs 930.8 ; Omenfur Pelt 930.6 ; Drape of the Black Thorn 929.6 ; Blackveil Cape 928.6
-  pass2 slot4 all: Timbermaw Tunic 930.8 ; Grimstitch Chestpiece 929.3 ; Breastplate of Bloodthirst 927.4 ; Scarletfang Vest 928.0 ; Vest of the Lightless Sky 926.8
-  pass2 slot5 all: Bands of the Abyss 929.9 ; Bracers of the Eclipse 928.4 ; Astral Bindings 926.1 ; Darkmantle Bracers 925.5 ; Deepfury Bracers 924.9
-  pass2 slot6 all: Theramore Gloves 927.0 ; Grimstitch Gloves 927.2 ; Theramore Gloves 924.0 ; Darkmantle Grips 923.1 ; Cadaverous Gloves 920.6
-  pass2 slot7 all: Moonsplitter Cord 932.6 ; Winterhide Cinch 929.2 ; Darkmantle Belt 923.5 ; Cadaverous Belt 922.9 ; Cloudrunner Girdle 922.8
-  pass2 slot8 all: Grimstitch Pants 928.7 ; Plaguehound Leggings 926.8 ; Nightsaber Leggings 924.3 ; Blademaster Leggings 922.9 ; Greatbear Legguards 922.3
-  pass2 slot9 all: Grimstitch Boots 930.8 ; Foreststalker Treads 930.0 ; Grovewalker Treads 929.2 ; Darkmantle Footpads 928.8 ; Swiftwalker Boots 925.8
-  pass2 slot10 all: Gloomrunner's Ring 927.8 ; Ring of Last Light 927.1 ; Cutthroat's Signet 926.7 ; Painweaver Band 925.6 ; Blackstone Ring 924.7
-  pass2 slot11 all: Watcher's Signet of Ferocity 933.0 ; Gloomrunner's Ring 932.4 ; Ring of Last Light 932.1 ; Cutthroat's Signet 931.3 ; Painweaver Band 930.6
-  pass2 slot12 all: Behemoth Bones 932.2 ; Counterattack Lodestone 930.7 ; The Hanging Thread 930.7 ; Chained Essence of Eranikus 930.4 ; Bolt's Charged Eyeball 929.1
-  pass2 slot13 all: Behemoth Bones 933.7 ; Counterattack Lodestone 932.3 ; The Hanging Thread 932.3 ; Chained Essence of Eranikus 931.8 ; Bolt's Charged Eyeball 930.7
-  pass2 slot14 all: Deepscar Knucklebreaker 924.6 ; Felstriker 920.1 ; Vis'kag the Bloodletter 919.1 ; Yjn'raathma, Sword of the Still Wind 915.8 ; Greenhammer 911.9
-  pass2 slot15 all: Bonescraper 930.9 ; Felstriker 931.3 ; Alcor's Sunrazor 930.0 ; Frightalon 926.8 ; King Mosh's Tooth 928.3
-  pass2 slot16 all: Crystalstring Hornbow 934.7 ; Riphook 933.4 ; Ancient Bone Bow 932.9 ; Escape Plan 932.9 ; Eaglehorn Long Bow 932.3
-FINAL Rogue 934.1 +- 0.4
-SET Shadowcraft Cap(62) ; Seed of Unreason(65) ; Shadowcraft Spaulders(60) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Shadowcraft Bracers(57) ; Devilsaur Gauntlets(58) ; Assassin's Waistguard(60) ; Devilsaur Leggings(60) ; Stillwater Striders(65) ; Loop of Lingering Echoes(65) ; Warden's Signet of Ferocity(65) ; Blackhand's Breadth(63) ; Highborne Research Tablet(55) ; Rumination(65) ; Eskhandar's Left Claw(65) ; Precisely Calibrated Boomstick(48)
-ILVL 61.0 epics 9
+EP {0: 0.391, 1: 0.687, 3: 0.0, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.355, 15: 0.0, 17: 0.353, 18: 0.571, 19: 0.385, 20: 0.078, 13: 0.0} {0: 2.898083555802816, 1: 0.538583751712656, 2: 0.0}
+cands {0: 19, 1: 16, 2: 15, 3: 19, 4: 16, 5: 15, 6: 16, 7: 15, 8: 15, 9: 16, 10: 21, 11: 21, 12: 63, 13: 63, 14: 85, 15: 69, 16: 40}
+start 963.5
+  pass0 slot0 all: Thaloruun, Crown of the Wild King 978.9 ; Mask of Festering Madness 967.4 ; Hood of Fractured Halls 964.6 ; Grimstitch Mask 963.8 ; Outlaw's Collar 962.5
+  pass0 slot0: Shadowcraft Cap -> Thaloruun, Crown of the Wild King 963.5->978.9
+  pass0 slot1 all: Locket of Forbidden Love 983.0 ; Mark of Fordring 975.3 ; Amulet of the Darkmoon 975.0 ; Eskhandar's Collar 973.8 ; Skywarden Pendant 973.7
+  pass0 slot1: Seed of Unreason -> Locket of Forbidden Love 978.9->983.0
+  pass0 slot2 all: Theramore Pauldrons 993.6 ; Grimstitch Spaulders 993.2 ; Twin Fang Mantle 985.6 ; Darkmantle Spaulders 984.6 ; Spaulders of Lost Paths 982.2
+  pass0 slot2: Shadowcraft Spaulders -> Theramore Pauldrons 983.0->993.6
+  pass0 slot3 all: Phantom Commander Cloak 995.1 ; Drape of the Black Thorn 993.9 ; Omenfur Pelt 992.3 ; Eskhandar's Pelt 992.5 ; Cloak of the Unerring 989.8
+  pass0 slot4 all: Scarletfang Vest 996.2 ; Vest of the Lightless Sky 993.6 ; Grimstitch Chestpiece 990.1 ; Timbermaw Tunic 990.0 ; Breastplate of Bloodthirst 986.9
+  pass0 slot4: Dawn Armor -> Scarletfang Vest 993.6->996.2
+  pass0 slot5 all: Destructive Bindings 1007.4 ; Nightwarden Bindings 1003.9 ; Stillwind's Bindings 1003.1 ; Bands of the Abyss 1003.5 ; Bracers of the Eclipse 1001.3
+  pass0 slot5: Shadowcraft Bracers -> Destructive Bindings 996.2->1007.4
+  pass0 slot6 all: Gloves of Stolen Divinity 1010.2 ; Talons of the Iron Raven 1007.4 ; Grimstitch Gloves 1006.7 ; Theramore Gloves 1005.2 ; Godhunter Grips 1004.0
+  pass0 slot6: Devilsaur Gauntlets -> Gloves of Stolen Divinity 1007.4->1010.2
+  pass0 slot7 all: Moonsplitter Cord 1017.2 ; Lover's Guile 1012.3 ; Cord of Ancient Burden 1006.6 ; Might of the Timbermaw 1003.8 ; Darkmantle Belt 1001.3
+  pass0 slot7: Assassin's Waistguard -> Moonsplitter Cord 1010.2->1017.2
+  pass0 slot8 all: Dusksong Dungarees 1024.2 ; Grimstitch Pants 1020.7 ; Plaguehound Leggings 1016.5 ; Warbear Woolies 1016.3 ; Nightsaber Leggings 1015.3
+  pass0 slot8: Devilsaur Leggings -> Dusksong Dungarees 1017.2->1024.2
+  pass0 slot9 all: Foreststalker Treads 1020.9 ; Grovewalker Treads 1019.9 ; Boots of Hidden Tracks 1019.4 ; Grimstitch Boots 1019.5 ; Darkmantle Footpads 1017.4
+  pass0 slot10 all: Band of Fallen Ambition 1024.7 ; The Uncertain Circle 1020.3 ; Ring of Last Light 1017.5 ; Gloomrunner's Ring 1016.6 ; Cutthroat's Signet 1015.2
+  pass0 slot11 all: Band of Fallen Ambition 1030.2 ; Ring of Last Light 1022.6 ; The Uncertain Circle 1023.0 ; Gloomrunner's Ring 1022.2 ; Watcher's Signet of Ferocity 1022.3
+  pass0 slot11: Warden's Signet of Ferocity -> Band of Fallen Ambition 1024.2->1030.2
+  pass0 slot12 all: Darkmoon Card: Maelstrom 1032.4 ; Heart of Wyrmthalak 1031.5 ; Behemoth Bones 1029.3 ; Hand of Justice 1027.4 ; Chained Essence of Eranikus 1028.0
+  pass0 slot12: Blackhand's Breadth -> Darkmoon Card: Maelstrom 1030.2->1032.4
+  pass0 slot13 all: Heart of Wyrmthalak 1035.4 ; Blackhand's Breadth 1034.1 ; Behemoth Bones 1033.2 ; Chained Essence of Eranikus 1031.8 ; Counterattack Lodestone 1031.7
+  pass0 slot13: Highborne Research Tablet -> Heart of Wyrmthalak 1032.4->1035.4
+  pass0 slot14 all: Yjn'raathma, Sword of the Still Wind 1025.4 ; Vis'kag the Bloodletter 1024.1 ; Quel'Shalla, the Perfect Darkness 1021.9 ; Deepscar Knucklebreaker 1022.9 ; Teebu's Blazing Longsword 1019.8
+  pass0 slot15 all: Secare'alas, Edge of Shattering Skies 1026.2 ; Bonescraper 1027.4 ; Sacred Glade Talwar 1025.0 ; Alcor's Sunrazor 1024.9 ; Lefty's Brass Knuckle 1025.8
+  pass0 slot16 all: Crystalstring Hornbow 1035.5 ; Dragonslayer's Javelin 1034.8 ; Riphook 1034.5 ; Ancient Bone Bow 1033.9 ; Escape Plan 1033.9
+  pass1 slot0 all: Mask of Festering Madness 1023.5 ; Hood of Fractured Halls 1021.3 ; Grimstitch Mask 1020.5 ; Outlaw's Collar 1018.5 ; Darkmantle Cap 1017.1
+  pass1 slot1 all: Seed of Unreason 1032.1 ; Mark of Fordring 1028.3 ; Amulet of the Darkmoon 1028.0 ; Skywarden Pendant 1027.0 ; Eskhandar's Collar 1026.8
+  pass1 slot2 all: Grimstitch Spaulders 1035.0 ; Twin Fang Mantle 1027.8 ; Darkmantle Spaulders 1026.0 ; Dark Warder's Pauldrons 1024.6 ; Shadowcraft Spaulders 1023.9
+  pass1 slot3 all: Phantom Commander Cloak 1037.3 ; Drape of the Black Thorn 1035.5 ; Eskhandar's Pelt 1034.7 ; Omenfur Pelt 1034.3 ; Cloak of the Unerring 1032.7
+  pass1 slot4 all: Vest of the Lightless Sky 1031.7 ; Dawn Armor 1031.7 ; Grimstitch Chestpiece 1029.1 ; Breastplate of Bloodthirst 1025.1 ; Timbermaw Tunic 1025.3
+  pass1 slot5 all: Nightwarden Bindings 1032.8 ; Stillwind's Bindings 1030.6 ; Bands of the Abyss 1029.1 ; Bracers of the Eclipse 1027.7 ; Darkmantle Bracers 1023.8
+  pass1 slot6 all: Talons of the Iron Raven 1034.3 ; Grimstitch Gloves 1031.3 ; Godhunter Grips 1028.9 ; Theramore Gloves 1029.7 ; Theramore Gloves 1026.7
+  pass1 slot7 all: Lover's Guile 1030.7 ; Assassin's Waistguard 1029.1 ; Cord of Ancient Burden 1026.5 ; Might of the Timbermaw 1023.7 ; Darkmantle Belt 1021.2
+  pass1 slot8 all: Grimstitch Pants 1031.7 ; Devilsaur Leggings 1027.3 ; Plaguehound Leggings 1026.5 ; Warbear Woolies 1026.2 ; Nightsaber Leggings 1025.2
+  pass1 slot9 all: Foreststalker Treads 1031.5 ; Grimstitch Boots 1030.8 ; Grovewalker Treads 1030.6 ; Boots of Hidden Tracks 1029.8 ; Darkmantle Footpads 1028.4
+  pass1 slot10 all: The Uncertain Circle 1032.0 ; Warden's Signet of Ferocity 1029.9 ; Ring of Last Light 1028.6 ; Watcher's Signet of Ferocity 1028.0 ; Gloomrunner's Ring 1027.5
+  pass1 slot11 all: Warden's Signet of Ferocity 1029.1 ; Ring of Last Light 1027.6 ; Gloomrunner's Ring 1027.4 ; Watcher's Signet of Ferocity 1027.2 ; The Uncertain Circle 1028.0
+  pass1 slot12 all: Blackhand's Breadth 1033.2 ; Behemoth Bones 1032.3 ; Highborne Research Tablet 1031.5 ; Chained Essence of Eranikus 1031.0 ; Counterattack Lodestone 1030.8
+  pass1 slot13 all: Blackhand's Breadth 1034.1 ; Behemoth Bones 1033.2 ; Highborne Research Tablet 1032.4 ; Chained Essence of Eranikus 1031.8 ; Counterattack Lodestone 1031.7
+  pass1 slot14 all: Yjn'raathma, Sword of the Still Wind 1025.4 ; Vis'kag the Bloodletter 1024.1 ; Quel'Shalla, the Perfect Darkness 1021.9 ; Deepscar Knucklebreaker 1022.9 ; Teebu's Blazing Longsword 1019.8
+  pass1 slot15 all: Secare'alas, Edge of Shattering Skies 1026.2 ; Bonescraper 1027.4 ; Sacred Glade Talwar 1025.0 ; Alcor's Sunrazor 1024.9 ; Lefty's Brass Knuckle 1025.8
+  pass1 slot16 all: Crystalstring Hornbow 1035.5 ; Dragonslayer's Javelin 1034.8 ; Riphook 1034.5 ; Ancient Bone Bow 1033.9 ; Escape Plan 1033.9
+FINAL Rogue 1034.9 +- 0.4
+SET Thaloruun, Crown of the Wild King(75) ; Locket of Forbidden Love(75) ; Theramore Pauldrons(65) ; Cape of the Black Baron(63) ; Scarletfang Vest(68) ; Destructive Bindings(72) ; Gloves of Stolen Divinity(72) ; Moonsplitter Cord(65) ; Dusksong Dungarees(70) ; Stillwater Striders(68) ; Loop of Lingering Echoes(68) ; Band of Fallen Ambition(72) ; Darkmoon Card: Maelstrom(65) ; Heart of Wyrmthalak(61) ; Rumination(70) ; Eskhandar's Left Claw(70) ; Precisely Calibrated Boomstick(48)
+ILVL 67.5 epics 15

@@ -1,22 +1,41 @@
-EP {0: 0.101, 1: 0.584, 3: 0.277, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.092, 15: 0.155, 17: 0.729, 18: 0.484, 19: 0.334, 20: 0.07, 13: 0.0} {0: 1.2742581091730472, 1: 0.0, 2: 1.3224359779039787}
-cands {0: 18, 1: 16, 2: 15, 3: 17, 4: 16, 5: 15, 6: 17, 7: 16, 8: 15, 9: 16, 10: 20, 11: 20, 12: 50, 13: 50, 14: 54, 15: 0, 16: 29}
-start 686.4
-  pass0 slot0 all: Beastmaster's Cap 681.2 ; Backwood Helm 677.5 ; Mask of the Unforgiven 677.8 ; Crown of Tyranny 673.8 ; Dinofrill Casque 673.7
-  pass0 slot1 all: Star of Mystaria 684.4 ; Evil Eye Pendant 682.3 ; Skibi's Pendant 681.7 ; Tempest Talisman 681.7 ; Imperial Jewel 681.3
-  pass0 slot2 all: Hermit's Pauldron 685.7 ; Stratholme Militia Shoulderguard 683.8 ; Death's Clutch 683.7 ; Bone Golem Shoulders 683.7 ; Wyrmtongue Shoulders 683.1
-  pass0 slot3 all: Windserpent Scaled Cloak 682.6 ; Shifting Cloak 682.5 ; Heliotrope Cloak 682.5 ; Blackveil Cape 681.5 ; Blisterbane Wrap 681.5
-  pass0 slot4 all: Beastmaster's Tunic 676.0 ; Breastplate of Bloodthirst 676.8 ; Furbolg Rib Protector 674.3 ; Ogre Forged Hauberk 673.0 ; Onyxia Scale Breastplate 672.1
-  pass0 slot5 all: Bracers of the Eclipse 682.2 ; Marksman Bands 681.0 ; Satyrhide Armbands 681.0 ; Slashclaw Bracers 681.0 ; Deepfury Bracers 679.4
-  pass0 slot6 all: Gordok's Gloves 682.9 ; Voone's Vice Grips 683.9 ; Gauntlets of Accuracy 683.5 ; Devilsaur Gauntlets 681.9 ; Skul's Fingerbone Claws 680.2
-  pass0 slot7 all: Warpwood Binding 684.5 ; Substandard Belt Chain 680.5 ; Clutch of Andros 681.2 ; Chiselbrand Girdle 680.0 ; Belt of the Archmage 680.0
-  pass0 slot8 all: Plaguehound Leggings 684.9 ; Legguards of the Chromatic Defier 681.6 ; Blademaster Leggings 680.2 ; Leggings of Destruction 678.9 ; Devilsaur Leggings 679.0
-  pass0 slot9 all: Beastmaster's Treads 682.6 ; Bloodmail Boots 682.2 ; Scalegut Treaders 680.8 ; Mongoose Boots 680.4 ; Shadowcraft Boots 680.9
-  pass0 slot10 all: Blackstone Ring 686.4 ; Eagle's Head Signet 684.9 ; Painweaver Band 683.9 ; Innervating Band 683.2 ; Ring of Demonic Guile 684.2
-  pass0 slot11 all: Eagle's Head Signet 684.1 ; Blackstone Ring 685.4 ; Painweaver Band 683.1 ; Innervating Band 682.4 ; Masons Fraternity Ring 681.9
-  pass0 slot12 all: Chained Essence of Eranikus 681.3 ; Bolt's Charged Eyeball 679.2 ; Behemoth Bones 678.5 ; Cleansed Vilebranch Medallion 678.4 ; Counterattack Lodestone 677.5
-  pass0 slot13 all: Chained Essence of Eranikus 686.1 ; Bolt's Charged Eyeball 682.8 ; Behemoth Bones 682.3 ; Cleansed Vilebranch Medallion 682.4 ; Counterattack Lodestone 681.3
-  pass0 slot14 all: Arcanite Reaper 686.0 ; Demonshear 681.2 ; Dreadforge Retaliator 678.3 ; Flameslash Crescent 677.9 ; Stoneslayer 675.1
-  pass0 slot16 all: Blackcrow 683.5 ; Heartseeking Crossbow 681.0 ; Carapace Spine Crossbow 677.5 ; Dwarven Hand Cannon 676.6 ; Flawless Arcanite Rifle 672.0
-FINAL Hunter 684.9 +- 0.3
-SET Black Dragonscale Helm(61) ; Mark of Fordring(63) ; Truestrike Shoulders(61) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Beaststalker's Bindings(57) ; Beaststalker's Gloves(59) ; Ranger's Belt(60) ; Beaststalker's Pants(61) ; Windreaver Greaves(61) ; Initiate's Signet of Ferocity(63) ; Tarnished Elven Ring(61) ; Highborne Research Tablet(55) ; Blackhand's Breadth(63) ; The Blackrock Slicer(58) ; Deep Jungle Rifle(63)
-ILVL 60.6 epics 3
+EP {0: 0.1, 1: 0.578, 3: 0.272, 5: 0.0, 7: 0.0, 11: 0.0, 14: 0.091, 15: 0.153, 17: 0.766, 18: 0.488, 19: 0.283, 20: 0.072, 13: 0.0} {0: 1.2513809202192647, 1: 0.0, 2: 1.2932250489378703}
+cands {0: 18, 1: 16, 2: 15, 3: 18, 4: 16, 5: 15, 6: 17, 7: 16, 8: 15, 9: 16, 10: 20, 11: 20, 12: 58, 13: 58, 14: 57, 15: 0, 16: 32}
+start 704.1
+  pass0 slot0 all: Beastmaster's Cap 699.1 ; Backwood Helm 695.4 ; Mask of the Unforgiven 695.1 ; Dinofrill Casque 691.7 ; Crown of Tyranny 691.7
+  pass0 slot1 all: Beads of Ogre Might 704.0 ; Pendant of Celerity 703.9 ; Amulet of the Darkmoon 703.0 ; Star of Mystaria 701.8 ; Nacreous Shell Necklace 700.4
+  pass0 slot2 all: Hermit's Pauldron 703.5 ; Shadowcraft Spaulders 701.1 ; Death's Clutch 701.2 ; Stratholme Militia Shoulderguard 701.2 ; Wyrmhide Spaulders 701.2
+  pass0 slot3 all: Windserpent Scaled Cloak 700.1 ; Heliotrope Cloak 700.6 ; Shifting Cloak 700.3 ; Shadow Prowler's Cloak 699.8 ; Blackveil Cape 699.3
+  pass0 slot4 all: Breastplate of Bloodthirst 694.5 ; Beastmaster's Tunic 693.4 ; Furbolg Rib Protector 691.5 ; Ogre Forged Hauberk 690.5 ; Shadowcraft Tunic 690.2
+  pass0 slot5 all: Bracers of the Eclipse 700.0 ; Slashclaw Bracers 699.1 ; Marksman Bands 698.7 ; Satyrhide Armbands 698.8 ; Deepfury Bracers 697.2
+  pass0 slot6 all: Gauntlets of Accuracy 701.7 ; Voone's Vice Grips 701.6 ; Gordok's Gloves 701.0 ; Stormshroud Gloves 700.1 ; Devilsaur Gauntlets 700.0
+  pass0 slot7 all: Marksman's Girdle 705.9 ; Warpwood Binding 702.5 ; Sash of the Grand Hunt 700.2 ; Clutch of Andros 699.2 ; Belt of the Trickster 699.4
+  pass0 slot7: Ranger's Belt -> Marksman's Girdle 704.1->705.9
+  pass0 slot8 all: Plaguehound Leggings 703.5 ; Legguards of the Chromatic Defier 700.5 ; Blademaster Leggings 699.1 ; Leggings of Destruction 698.7 ; Devilsaur Leggings 698.2
+  pass0 slot9 all: Bloodmail Boots 701.5 ; Beastmaster's Treads 701.7 ; Shadowcraft Boots 700.1 ; Scalegut Treaders 700.1 ; Timmy's Galoshes 699.3
+  pass0 slot10 all: Blackstone Ring 705.9 ; Ring of Demonic Guile 703.7 ; Painweaver Band 703.8 ; Eagle's Head Signet 703.9 ; Amalgam's Band 702.4
+  pass0 slot11 all: Blackstone Ring 705.0 ; Ring of Demonic Guile 702.9 ; Eagle's Head Signet 702.9 ; Painweaver Band 702.9 ; Innervating Band 701.5
+  pass0 slot12 all: Heart of Wyrmthalak 709.4 ; Chained Essence of Eranikus 703.0 ; Darkmoon Card: Maelstrom 700.0 ; Bolt's Charged Eyeball 699.0 ; Behemoth Bones 698.1
+  pass0 slot12: Highborne Research Tablet -> Heart of Wyrmthalak 705.9->709.4
+  pass0 slot13 all: Highborne Research Tablet 712.6 ; Chained Essence of Eranikus 710.4 ; Darkmoon Card: Maelstrom 707.3 ; Bolt's Charged Eyeball 705.6 ; Behemoth Bones 705.0
+  pass0 slot13: Blackhand's Breadth -> Highborne Research Tablet 709.4->712.6
+  pass0 slot14 all: Arcanite Reaper 710.6 ; Demonshear 706.2 ; Dreadforge Retaliator 702.8 ; Stoneslayer 699.2 ; Huntsman's Harpoon 699.5
+  pass0 slot16 all: Blackcrow 709.8 ; Heartseeking Crossbow 706.7 ; Carapace Spine Crossbow 701.5 ; Dwarven Hand Cannon 703.1 ; Flawless Arcanite Rifle 699.4
+  pass1 slot0 all: Beastmaster's Cap 706.7 ; Backwood Helm 704.0 ; Dinofrill Casque 700.2 ; Crown of Tyranny 700.0 ; Deathmaw's Guise 699.2
+  pass1 slot1 all: Beads of Ogre Might 711.8 ; Pendant of Celerity 711.8 ; Amulet of the Darkmoon 711.1 ; Nacreous Shell Necklace 708.0 ; Tempest Talisman 707.8
+  pass1 slot2 all: Hermit's Pauldron 711.4 ; Wyrmhide Spaulders 709.7 ; Soulstealer Mantle 708.8 ; Death's Clutch 709.5 ; Bone Golem Shoulders 709.1
+  pass1 slot3 all: Shifting Cloak 708.8 ; Heliotrope Cloak 708.3 ; Shadow Prowler's Cloak 708.3 ; Windserpent Scaled Cloak 707.8 ; Blackveil Cape 707.9
+  pass1 slot4 all: Breastplate of Bloodthirst 702.7 ; Beastmaster's Tunic 701.9 ; Furbolg Rib Protector 699.0 ; Shadowcraft Tunic 697.9 ; Ogre Forged Hauberk 698.2
+  pass1 slot5 all: Bracers of the Eclipse 708.0 ; Slashclaw Bracers 707.6 ; Marksman Bands 707.3 ; Satyrhide Armbands 707.4 ; Deepfury Bracers 705.8
+  pass1 slot6 all: Gauntlets of Accuracy 710.1 ; Gordok's Gloves 708.8 ; Stormshroud Gloves 708.3 ; Devilsaur Gauntlets 708.3 ; Gauntlets of Deftness 707.7
+  pass1 slot7 all: Ranger's Belt 710.5 ; Warpwood Binding 708.6 ; Sash of the Grand Hunt 706.6 ; Clutch of Andros 705.8 ; Belt of the Trickster 705.8
+  pass1 slot8 all: Plaguehound Leggings 710.9 ; Legguards of the Chromatic Defier 707.2 ; Blademaster Leggings 706.3 ; Defias Enforcer's Legguards 705.3 ; Leggings of Destruction 705.3
+  pass1 slot9 all: Bloodmail Boots 708.2 ; Beastmaster's Treads 708.1 ; Shadowcraft Boots 706.5 ; Scalegut Treaders 706.3 ; Timmy's Galoshes 705.7
+  pass1 slot10 all: Blackstone Ring 712.6 ; Ring of Demonic Guile 710.5 ; Eagle's Head Signet 710.0 ; Painweaver Band 709.7 ; Venomvessel Ring 708.3
+  pass1 slot11 all: Blackstone Ring 711.6 ; Ring of Demonic Guile 709.5 ; Eagle's Head Signet 709.3 ; Painweaver Band 709.0 ; Venomvessel Ring 707.4
+  pass1 slot12 all: Chained Essence of Eranikus 706.9 ; Blackhand's Breadth 705.9 ; Darkmoon Card: Maelstrom 703.8 ; Bolt's Charged Eyeball 702.3 ; Rune of the Guard Captain 701.2
+  pass1 slot13 all: Chained Essence of Eranikus 710.4 ; Blackhand's Breadth 709.4 ; Darkmoon Card: Maelstrom 707.3 ; Bolt's Charged Eyeball 705.6 ; Behemoth Bones 705.0
+  pass1 slot14 all: Arcanite Reaper 710.6 ; Demonshear 706.2 ; Dreadforge Retaliator 702.8 ; Stoneslayer 699.2 ; Huntsman's Harpoon 699.5
+  pass1 slot16 all: Blackcrow 709.8 ; Heartseeking Crossbow 706.7 ; Carapace Spine Crossbow 701.5 ; Dwarven Hand Cannon 703.1 ; Flawless Arcanite Rifle 699.4
+FINAL Hunter 711.1 +- 0.3
+SET Black Dragonscale Helm(61) ; Mark of Fordring(63) ; Truestrike Shoulders(61) ; Cape of the Black Baron(63) ; Dawn Armor(61) ; Beaststalker's Bindings(57) ; Beaststalker's Gloves(59) ; Marksman's Girdle(61) ; Beaststalker's Pants(61) ; Windreaver Greaves(61) ; Initiate's Signet of Ferocity(63) ; Tarnished Elven Ring(61) ; Heart of Wyrmthalak(61) ; Highborne Research Tablet(55) ; The Blackrock Slicer(58) ; Deep Jungle Rifle(63)
+ILVL 60.6 epics 2

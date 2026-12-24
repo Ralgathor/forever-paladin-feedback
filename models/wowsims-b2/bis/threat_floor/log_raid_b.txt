@@ -1,0 +1,11 @@
+START /tmp/claude-0/fb1.json {"tps": 1532.3852659327251, "dps": 465.2162523994874, "dtps": 133.94605205720697, "tmi": 5.933138607646788}
+SLOT 0 1 Oath of Elune -> Amulet of the Darkmoon 0.9753 -> 0.9884 tps 1547 dtps 134.2 tmi 6.06
+SLOT 0 15 Barrow Bastion -> Bulwark of Lost Seasons 0.9884 -> 0.9952 tps 1571 dtps 133.2 tmi 6.03
+SLOT 1 1 Amulet of the Darkmoon -> Oath of Elune 0.9952 -> 1.0258 tps 1559 dtps 131.0 tmi 5.77
+2026/12/24 10:06:54 running 10000 iterations took 33.797411702s
+2026/12/24 10:06:54 running 10000 iterations took 34.14024911s
+FINAL start {"tps": 1530.743323429947, "dps": 464.945354214619, "dtps": 133.216902682136, "tmi": 5.913627909733249}
+FINAL new {"tps": 1557.081226376844, "dps": 478.5361399505052, "dtps": 131.47826684288722, "tmi": 5.793866475219286}
+SET [280937, 278538, 280942, 284262, 280941, 278445, 278418, 278926, 278920, 280939, 279518, 278269, 18406, 272440, 280207, 278216, 279247]
+SETNAMES Justice Greathelm ; Oath of Elune ; Justice Pauldrons ; Howling Hide ; Justice Chestguard ; Vambraces of Bound Spirit ; Suffocating Gauntlets ; Fallen World Girdle ; Talusguard Legplates ; Justice Sabatons ; Nordrassil's Ward ; Basaltus' Seal ; Onyxia Blood Talisman ; Defender's Grip Stabilizer ; Amalgamation Splitter ; Bulwark of Lost Seasons ; Steadfast Libram
+ALLDONE

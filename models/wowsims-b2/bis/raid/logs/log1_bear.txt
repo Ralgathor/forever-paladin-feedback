@@ -1,0 +1,14 @@
+REF {"tps": 2478.0576233904335, "dps": 745.6169660812835, "dtps": 344.59425877121186, "tmi": 13.189070979805365}
+BASE 1.0 {"tps": 2478.0576233904335, "dps": 745.6169660812835, "dtps": 344.59425877121186, "tmi": 13.189070979805365}
+PASS 0
+SLOT 0 Roostkeeper's Visage -> Thaloruun, Crown of the Wild King 278488 75 ['ilvl'] 1.0 -> 1.007
+SLOT 2 Spaulders of Lost Paths -> Doomwarden Spaulders 278987 72 ['ilvl'] 1.007 -> 1.0156
+SLOT 5 Astral Bindings -> Destructive Bindings 278948 72 ['ilvl'] 1.0156 -> 1.0216
+SLOT 7 Winterhide Cinch -> Cord of Ancient Burden 278497 75 ['ilvl'] 1.0216 -> 1.0344
+SLOT 12 Adaptive Combat Assistant -> Darkmoon Card: Heroism 19287 65 ['id', 'ilvl'] 1.0344 -> 1.0377
+PASS 1
+SLOT 6 Grovekeeper Gauntlets -> Mooncrusher Handguards 278924 72 ['ilvl'] 1.0377 -> 1.0398
+SLOT 9 Grovekeeper Treads -> Ashleaf Treads 278409 70 ['ilvl'] 1.0398 -> 1.0448
+PASS 2
+SLOT 1 Great Bear's Mark -> Locket of Forbidden Love 279498 75 ['ilvl'] 1.0448 -> 1.0469
+SLOT 5 Destructive Bindings -> Nightwarden Bindings 278977 72 ['ilvl'] 1.0469 -> 1.0495

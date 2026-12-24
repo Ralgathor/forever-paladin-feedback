@@ -1,2 +1,2 @@
-TMI avg=11
-RESULT dur=180 propose="" tps=1795.6 dps=535.1 dtps=210.2 swings=78.7 hit=2.2% miss=12.4% dodge=21.6% parry=19.0% block=43.4% crit=0.0% crush=1.4%
+TMI avg=9
+RESULT dur=180 propose="" tps=1811.3 dps=542.4 dtps=200.2 swings=79.8 hit=2.4% miss=12.5% dodge=22.2% parry=17.1% block=44.4% crit=0.0% crush=1.5%

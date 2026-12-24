@@ -1,13 +1,14 @@
-OUT 2 Shoulders of Glory -> Spaulders of Valor
-OUT 6 Gauntlets of Glory -> Handguards of Heroism
-OUT 8 Legplates of Glory -> Warmaster Legguards
-OUT 9 Sabatons of Glory -> Sabatons of Heroism
-REF {"tps": 1995.3891616009307, "dps": 600.9271911620745, "dtps": 304.21383088067915, "tmi": 19.907126260434165}
-BASE 0.9456 {"tps": 1811.922175587905, "dps": 542.8833391654532, "dtps": 301.145561500992, "tmi": 19.943877395560946}
+OUT 7 Valiant's Waistguard -> Brigam Girdle
+REF {"tps": 1842.7850769237932, "dps": 540.3896904307417, "dtps": 325.46454141065925, "tmi": 19.817688895713477}
+BASE 0.9924 {"tps": 1841.7436968280756, "dps": 538.8179621789329, "dtps": 333.83736639576045, "tmi": 19.996332999847752}
 PASS 0
-SLOT 8 Warmaster Legguards -> Legplates of Valor 16732 61 [] 0.9456 -> 0.9506
+SLOT 0 Lionheart Helm -> Faceguard of Heroism 226869 60 [] 0.9924 -> 0.998
+SLOT 3 Shifting Cloak -> Howling Hide 284262 57 [] 0.998 -> 1.0017
+SLOT 5 Gargantuan Wristguards -> Bracers of Valor 16735 57 [] 1.0017 -> 1.0043
 PASS 1
-FINAL old {"tps": 1996.6663905144653, "dps": 601.3541745029498, "dtps": 304.8576468227889, "tmi": 19.914840225676073} 0.9999
-FINAL new {"tps": 1842.3446211713542, "dps": 554.2824188074554, "dtps": 305.75968863252126, "tmi": 20.171115094362023} 0.9502
-SET [12640, 275736, 16733, 18511, 226862, 280010, 226870, 272403, 16732, 226871, 17713, 2246, 18466, 14557, 11684, 18696, 18323]
-SETNAMES Lionheart Helm ; Horn of Ve'han ; Spaulders of Valor ; Shifting Cloak ; Breastplate of Heroism ; Gargantuan Wristguards ; Handguards of Heroism ; Valiant's Waistguard ; Legplates of Valor ; Sabatons of Heroism ; Blackstone Ring ; Myrmidon's Signet ; Royal Seal of Eldre'Thalas ; The Lion Horn of Stormwind ; Ironfoe ; Intricately Runed Shield ; Satyr's Bow
+SLOT 0 Faceguard of Heroism -> Lionheart Helm 12640 61 [] 1.0043 -> 1.007
+PASS 2
+FINAL old {"tps": 1850.3312174786267, "dps": 542.6328518547572, "dtps": 326.52599818172706, "tmi": 19.821669670608795} 1.0018
+FINAL new {"tps": 1864.9644472711227, "dps": 546.15374681632, "dtps": 329.89510711407667, "tmi": 19.513484882946674} 1.0074
+SET [12640, 275736, 16733, 284262, 226862, 16735, 226870, 13142, 16732, 226871, 17713, 2246, 18466, 14557, 11684, 18696, 18323]
+SETNAMES Lionheart Helm ; Horn of Ve'han ; Spaulders of Valor ; Howling Hide ; Breastplate of Heroism ; Bracers of Valor ; Handguards of Heroism ; Brigam Girdle ; Legplates of Valor ; Sabatons of Heroism ; Blackstone Ring ; Myrmidon's Signet ; Royal Seal of Eldre'Thalas ; The Lion Horn of Stormwind ; Ironfoe ; Intricately Runed Shield ; Satyr's Bow
