@@ -40,7 +40,8 @@ Aggro loss is the chance that one damage dealer takes the boss from the tank dur
 
 - A damage dealer takes the boss with more than 110% (melee) or 130% (ranged) of the tank threat.
 - The damage dealers start 3 sec after the tank. They do not use abilities that decrease threat.
-- The pre-raid tank sets run against the pre-raid damage sets of `../../matched_gear/ec_jobs.json`, and the raid tank sets against the raid damage sets of 11 December (`dps_jobs_raid.json`).
+- The pre-raid tank sets run against the pre-raid damage sets (`../../matched_gear/ec_jobs.json`).
+- The raid tank sets run against the raid damage sets of 11 December (`dps_jobs_raid.json`).
 - The check makes 10,000 pairs from 2,000 tank fights and 2,000 fights of each spec. The error is about 0.5 points.
 - The limit is 5%. The floor of the searches is 1,360 (pre-raid) and 1,450 (raid) threat per sec.
 
@@ -51,18 +52,18 @@ A raid with more than one Warrior or Warlock has more risk. The raid damage sets
 `../../matched_gear/opt.py` has three corrections:
 
 - **Items of patch 1.6 or later (item ids 19000 to 23999).** The old rule removed all of them. Now an item stays if wowsims gives it phase 1, its source is known, and it is not a battleground reward. The pre-raid pool also accepts these items at item level 64 and 65.
-- **Raid loot.** The hotfix of 22 December changed the raid loot from item level 64–65 to 68–75, and the wowsims data now has its sources. The old rule stopped at item level 65, thus it lost this loot. The new rule uses the source.
+- **Raid loot.** The hotfix of 22 December changed the raid loot from item level 64–65 to 68–75. The wowsims data now has its sources. The old rule stopped at item level 65, thus it lost this loot. The new rule uses the source.
 - **Names of honor rank gear.** The old rule removed each item with a name such as "Commander" or "Champion". It also removed 18 items that are not PvP gear, for example Phantom Commander Cloak. Now these items stay. None of them improves the two new sets.
 
 Items of phase 2 (not available or not known in wowsims) are out of both pools.
 
-**The other sets still use the old pools.** The damage sets, the threat sets, and the Warrior and Druid sets need a new search before a comparison with these two sets.
+**The other sets still use the old pools.** These are the damage sets, the threat sets, and the Warrior and Druid sets. They need a new search before a comparison with these two sets.
 
 ## Files
 
 | File | Content |
 | --- | --- |
-| search_floor.py | The search. Slot by slot, 3 passes at most, 1,000 iterations for each item |
+| search_floor.py | The search. Slot by slot, 3 passes at most, 1,000 iterations for each item (`ITERS=1000`) |
 | log_preraid.txt, log_raid.txt | The last search of each set. The start sets come from earlier searches with the old pools |
 | zzburst_main.go | The threat of each damage spec, each 0.5 sec |
 | aggro.py | The aggro check |
