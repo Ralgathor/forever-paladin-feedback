@@ -12,6 +12,7 @@ import (
 	"github.com/wowsims/forever/sim/core"
 	"github.com/wowsims/forever/sim/core/proto"
 	"google.golang.org/protobuf/encoding/protojson"
+	googleproto "google.golang.org/protobuf/proto"
 )
 
 type job struct {
@@ -55,6 +56,9 @@ func one(j *job, ret *proto.RaidSimRequest) {
 		p.BonusStats = us
 	}
 	if !j.Own {
+		// 24 December 2026: one copy for each job. The Warlock and Hunter sims change the debuffs of the request
+		// (Curse of Elements, Hunter's Mark). Before, a job file with more than one spec lost them for the next jobs.
+		ret := googleproto.Clone(ret).(*proto.RaidSimRequest)
 		r.Raid.Buffs = ret.Raid.Buffs
 		r.Raid.Debuffs = ret.Raid.Debuffs
 		r.Raid.Parties[0].Buffs = ret.Raid.Parties[0].Buffs

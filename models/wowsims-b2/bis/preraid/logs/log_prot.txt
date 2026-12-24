@@ -1,15 +1,16 @@
-OUT 2 Justice Pauldrons -> Stockade Pauldrons
-OUT 6 Justice Handguards -> Soulforge Handguards
-OUT 8 Justice Legguards -> Warmaster Legguards
-OUT 9 Justice Sabatons -> Shalehusk Boots
-REF {"tps": 1774.3001609880966, "dps": 535.0885512899222, "dtps": 261.9513992032731, "tmi": 20.541104334238053}
-BASE 0.9531 {"tps": 1669.5251686747004, "dps": 503.36799217661826, "dtps": 259.0851438385362, "tmi": 22.049453468138672}
+REF {"tps": 1630.6420355987086, "dps": 470.35573756965016, "dtps": 238.14715952911314, "tmi": 19.3966368262894}
+BASE 1.0 {"tps": 1630.6420355987086, "dps": 470.35573756965016, "dtps": 238.14715952911314, "tmi": 19.3966368262894}
 PASS 0
-SLOT 5 Bracers of Valor -> Warder's Wristguards 250583 50 [] 0.9531 -> 0.9606
-SLOT 8 Warmaster Legguards -> Legplates of the Eternal Guardian 11927 57 [] 0.9606 -> 0.965
-SLOT 13 Blackhand's Breadth -> Mark of Tyranny 13966 63 [] 0.965 -> 0.9698
+SLOT 1 Horn of Ve'han -> Talisman of Evasion 13177 60 [] 1.0 -> 1.0058
+SLOT 8 Legplates of the Eternal Guardian -> Legplates of Vigilance 22328 63 ['id'] 1.0058 -> 1.0088
+SLOT 11 Myrmidon's Signet -> Band of the Steadfast Hero 22331 62 ['id'] 1.0088 -> 1.0109
+SLOT 14 Hand of Edward the Odd -> Sageblade 22383 64 ['id', 'ilvl'] 1.0109 -> 1.0189
+SLOT 16 Libram of Invocation -> Libram of Fervor 23203 65 ['id', 'ilvl'] 1.0189 -> 1.032
 PASS 1
-FINAL old {"tps": 1770.9720071238648, "dps": 534.1693705266387, "dtps": 260.5414766515625, "tmi": 20.502621236149047} 1.0004
-FINAL new {"tps": 1655.6089887980822, "dps": 496.73029028330546, "dtps": 243.72232187316757, "tmi": 21.02207730228419} 0.9693
-SET [250599, 275736, 14552, 18511, 226992, 250583, 226990, 250573, 11927, 11787, 275971, 2246, 14557, 13966, 2243, 12602, 249442]
-SETNAMES Stalwart Helm ; Horn of Ve'han ; Stockade Pauldrons ; Shifting Cloak ; Soulforge Chestguards ; Warder's Wristguards ; Soulforge Handguards ; Warder's Waistguard ; Legplates of the Eternal Guardian ; Shalehusk Boots ; Initiate's Signet of Vigilance ; Myrmidon's Signet ; The Lion Horn of Stormwind ; Mark of Tyranny ; Hand of Edward the Odd ; Draconian Deflector ; Libram of Invocation
+SLOT 0 Stalwart Helm -> Enriched Thorium Helm 250597 63 [] 1.032 -> 1.0345
+SLOT 4 Soulforge Chestguards -> Breastplate of the Chromatic Flight 12895 62 [] 1.0345 -> 1.0382
+PASS 2
+FINAL old {"tps": 1632.5140207289805, "dps": 470.75110819166036, "dtps": 239.18148475061668, "tmi": 19.482811082056987} 0.9989
+FINAL new {"tps": 1566.0908001153025, "dps": 452.2660227667642, "dtps": 218.9508435093855, "tmi": 16.00989359772227} 1.0363
+SET [250597, 13177, 14552, 18511, 12895, 250583, 226990, 250573, 22328, 11787, 275971, 22331, 14557, 13966, 22383, 12602, 23203]
+SETNAMES Enriched Thorium Helm ; Talisman of Evasion ; Stockade Pauldrons ; Shifting Cloak ; Breastplate of the Chromatic Flight ; Warder's Wristguards ; Soulforge Handguards ; Warder's Waistguard ; Legplates of Vigilance ; Shalehusk Boots ; Initiate's Signet of Vigilance ; Band of the Steadfast Hero ; The Lion Horn of Stormwind ; Mark of Tyranny ; Sageblade ; Draconian Deflector ; Libram of Fervor

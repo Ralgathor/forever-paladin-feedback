@@ -1,10 +1,9 @@
-START raid {"tps": 1456.8570941582473, "dps": 430.2891570296077, "dtps": 135.66864526055508, "tmi": 6.251557532515367}
-SLOT 0 2 Thundercrest Pauldrons -> Justice Pauldrons 1.0 -> 1.0238 tps 1457 dtps 134.2 tmi 6.03
-SLOT 0 7 Belt of Fallen Kingdoms -> Fallen World Girdle 1.0238 -> 1.0878 tps 1460 dtps 128.5 tmi 5.58
-SLOT 0 13 Seed of Eternity -> Defender's Grip Stabilizer 1.0878 -> 1.095 tps 1460 dtps 126.8 tmi 5.58
-2026/12/24 02:04:56 running 10000 iterations took 21.319843751s
-2026/12/24 02:04:56 running 10000 iterations took 21.45516446s
-FINAL start {"tps": 1453.760856256556, "dps": 429.38452177678926, "dtps": 136.00826109419285, "tmi": 6.291679427764959}
-FINAL new {"tps": 1457.6096572445917, "dps": 427.47977756363275, "dtps": 127.28881522273552, "tmi": 5.611082579553043}
-SET [280937, 278538, 280942, 284262, 280941, 278445, 278418, 278926, 278920, 280939, 279518, 278269, 18406, 272440, 11086, 278992, 279247]
-SETNAMES Justice Greathelm ; Oath of Elune ; Justice Pauldrons ; Howling Hide ; Justice Chestguard ; Vambraces of Bound Spirit ; Suffocating Gauntlets ; Fallen World Girdle ; Talusguard Legplates ; Justice Sabatons ; Nordrassil's Ward ; Basaltus' Seal ; Onyxia Blood Talisman ; Defender's Grip Stabilizer ; Jang'thraze the Protector ; Barrow Bastion ; Steadfast Libram
+START /tmp/claude-0/fd1.json {"tps": 1610.9913188940368, "dps": 499.5937457470602, "dtps": 128.22516780822542, "tmi": 5.670918991899666}
+SLOT 0 1 Oath of Elune -> Talisman of Evasion 1.0 -> 1.0065 tps 1607 dtps 125.5 tmi 5.72
+2026/12/24 10:57:24 running 10000 iterations took 27.461032049s
+2026/12/24 10:57:26 running 10000 iterations took 29.223490307s
+FINAL start {"tps": 1609.9149590196232, "dps": 499.27847438480194, "dtps": 128.2412515927236, "tmi": 5.6753290198997295}
+FINAL new {"tps": 1607.122799302437, "dps": 498.48935220178413, "dtps": 125.9934439565954, "tmi": 5.755323060450222}
+SET [280937, 13177, 278297, 278446, 278979, 278507, 278418, 278926, 278920, 280939, 279518, 278269, 18406, 272440, 280207, 278216, 279247]
+SETNAMES Justice Greathelm ; Talisman of Evasion ; Thundercrest Pauldrons ; Cloak of the Verdant Conclave ; Warden's Resolve ; Dream Prison Shackles ; Suffocating Gauntlets ; Fallen World Girdle ; Talusguard Legplates ; Justice Sabatons ; Nordrassil's Ward ; Basaltus' Seal ; Onyxia Blood Talisman ; Defender's Grip Stabilizer ; Amalgamation Splitter ; Bulwark of Lost Seasons ; Steadfast Libram
+ALLDONE

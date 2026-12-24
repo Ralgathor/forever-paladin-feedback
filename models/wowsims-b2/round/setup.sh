@@ -58,7 +58,13 @@ done
 # Build (go test -c and go build use all cores; one at a time keeps the memory low)
 B="$WORK/bin"
 build_test() { (cd "$1" && go test -tags with_db -c -o "$B/$2" .) && echo "built $2"; }
-build_test sim/paladin/retribution rettest
+# Since a42b7bb5e (23 December 2026) the wowsims Retribution test has other names, and rettest does not build.
+# Then there is no Shockadin dump, and the shock step does not run. The other searches do not need it.
+rm -f "$B/rettest"
+build_test sim/paladin/retribution rettest || {
+  echo "rettest: NOT built (no Shockadin dump)"
+  rm -f sim/paladin/retribution/feedback_*_test.go   # they stop the build of the wowsims test, thus the Retribution spec dump
+}
 build_test sim/paladin/protection prottest
 [ -d sim/paladin/holy ] && build_test sim/paladin/holy holytest
 build_test sim/warrior/protection wartest
@@ -90,8 +96,9 @@ echo "spec dumps: $(ls /tmp/zzdump | grep -c Average-Default)"
 (cd sim/paladin/protection && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_DUMP="$WORK/dumps/prot.json" "$B/prottest" -test.run TestFeedbackRun > /dev/null)
 (cd sim/warrior/protection && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_DUMP="$WORK/dumps/war.json" "$B/wartest" -test.run TestFeedbackRun > /dev/null)
 (cd sim/druid/feralbear && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_DUMP="$WORK/dumps/bear.json" "$B/beartest" -test.run TestFeedbackBear > /dev/null)
-(cd sim/paladin/retribution && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_BUFFS=full FEEDBACK_SHOCK=1 FEEDBACK_DUMP="$WORK/dumps/shock.json" "$B/rettest" -test.run TestFeedbackRun > /dev/null)
-for x in prot war bear shock; do [ -s "$WORK/dumps/$x.json" ] || { echo "ERROR: no tank dump $x.json"; exit 1; }; done
+[ -x "$B/rettest" ] && (cd sim/paladin/retribution && FEEDBACK_DUR=180 FEEDBACK_ITER=10 FEEDBACK_BUFFS=full FEEDBACK_SHOCK=1 FEEDBACK_DUMP="$WORK/dumps/shock.json" "$B/rettest" -test.run TestFeedbackRun > /dev/null)
+SH=shock; [ -x "$B/rettest" ] || SH=
+for x in prot war bear $SH; do [ -s "$WORK/dumps/$x.json" ] || { echo "ERROR: no tank dump $x.json"; exit 1; }; done
 ls "$WORK/dumps"
 echo "$C9" > "$WORK/commit"
 echo "setup done: wowsims $C9, binaries in $B"

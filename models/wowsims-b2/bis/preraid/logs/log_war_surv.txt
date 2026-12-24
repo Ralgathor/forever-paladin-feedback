@@ -1,14 +1,14 @@
-OUT 2 Pauldrons of Glory -> Spaulders of Valor
-OUT 6 Handguards of Glory -> Handguards of Heroism
-OUT 8 Legguards of Glory -> Warmaster Legguards
-OUT 9 Sabatons of Glory -> Sabatons of Heroism
-REF {"tps": 1617.3784106246185, "dps": 482.7300039027405, "dtps": 232.79914098143635, "tmi": 13.88383155267707}
-BASE 0.9438 {"tps": 1515.3443897241125, "dps": 450.99304784032074, "dtps": 243.51610841443556, "tmi": 14.757522834421218}
+OUT 7 Valiant's Waistguard -> Brigam Girdle
+REF {"tps": 1561.0417006015498, "dps": 452.6752645368664, "dtps": 260.79871495856935, "tmi": 14.808271673646765}
+BASE 0.9905 {"tps": 1582.2636935118178, "dps": 458.8653784518205, "dtps": 270.3687129282855, "tmi": 15.026430759203475}
 PASS 0
-SLOT 4 Chestguard of Heroism -> Breastplate of the Chromatic Flight 12895 62 [] 0.9438 -> 0.9462
-SLOT 5 Vigorsteel Vambraces -> Gargantuan Wristguards 280010 63 [] 0.9462 -> 0.9501
+SLOT 3 Shifting Cloak -> Howling Hide 284262 57 [] 0.9905 -> 0.9953
+SLOT 5 Gargantuan Wristguards -> Vigorsteel Vambraces 13951 62 [] 0.9953 -> 0.999
+SLOT 7 Brigam Girdle -> Handcrafted Mastersmith Girdle 13502 63 [] 0.999 -> 1.0014
+SLOT 8 Warmaster Legguards -> Cloudkeeper Legplates 14554 62 [] 1.0014 -> 1.0041
+SLOT 14 Krol Blade -> Persuader 22384 63 ['id'] 1.0041 -> 1.0085
 PASS 1
-FINAL old {"tps": 1620.257098323584, "dps": 483.6152347279041, "dtps": 233.74956758566555, "tmi": 13.944367862709454} 0.9982
-FINAL new {"tps": 1538.7313059009698, "dps": 458.2400597497601, "dtps": 244.75093681820502, "tmi": 15.085127320541659} 0.942
-SET [226869, 13177, 16733, 18511, 12895, 280010, 226870, 272403, 12935, 226871, 2246, 276396, 14557, 18466, 2244, 18696, 13023]
-SETNAMES Faceguard of Heroism ; Talisman of Evasion ; Spaulders of Valor ; Shifting Cloak ; Breastplate of the Chromatic Flight ; Gargantuan Wristguards ; Handguards of Heroism ; Valiant's Waistguard ; Warmaster Legguards ; Sabatons of Heroism ; Myrmidon's Signet ; Ezra's Seal of Authenticity ; The Lion Horn of Stormwind ; Royal Seal of Eldre'Thalas ; Krol Blade ; Intricately Runed Shield ; Eaglehorn Long Bow
+FINAL old {"tps": 1563.1106842529416, "dps": 453.2987959451377, "dtps": 262.4850125076807, "tmi": 14.845915887968859} 0.9978
+FINAL new {"tps": 1605.9410707205166, "dps": 468.92258855399103, "dtps": 265.7303337131419, "tmi": 14.70047650670975} 1.0081
+SET [226869, 13177, 16733, 284262, 12895, 13951, 226870, 13502, 14554, 226871, 2246, 276396, 14557, 18466, 22384, 18696, 13023]
+SETNAMES Faceguard of Heroism ; Talisman of Evasion ; Spaulders of Valor ; Howling Hide ; Breastplate of the Chromatic Flight ; Vigorsteel Vambraces ; Handguards of Heroism ; Handcrafted Mastersmith Girdle ; Cloudkeeper Legplates ; Sabatons of Heroism ; Myrmidon's Signet ; Ezra's Seal of Authenticity ; The Lion Horn of Stormwind ; Royal Seal of Eldre'Thalas ; Persuader ; Intricately Runed Shield ; Eaglehorn Long Bow
